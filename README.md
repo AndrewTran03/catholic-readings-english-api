@@ -1,4 +1,4 @@
-# `Catholic Readings English` API
+# `Catholic Readings English` API (`CREA`)
 
 ⭐️ `Front (Landing)` Page (🏡): [`https://andrewtran03.github.io/catholic-readings-english-api/`](https://andrewtran03.github.io/catholic-readings-english-api) ⭐️
 
