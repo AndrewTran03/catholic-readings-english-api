@@ -7,12 +7,14 @@
   "lectionary": "468",
   "readings": {
     "firstReading": "Galatians 5:1-6",
+    "firstReadingText": "Brothers and sisters:\nFor freedom Christ set us free;\nso stand firm and do not submit again to the yoke of slavery.\nIt is I, Paul, who am telling you\nthat if you have yourselves circumcised,\nChrist will be of no benefit to you.\nOnce again I declare to every man who has himself circumcised\nthat he is bound to observe the entire law.\nYou are separated from Christ,\nyou who are trying to be justified by law;\nyou have fallen from grace.\nFor through the Spirit, by faith, we await the hope of righteousness.\nFor in Christ Jesus,\nneither circumcision nor uncircumcision counts for anything,\nbut only faith working through love.",
     "psalm": "Psalm 119:41, 43, 44, 45, 47, 48",
     "psalmRefrain": "Let your mercy come to me, O Lord.",
     "psalmText": "R. (41a) Let your mercy come to me, O Lord.\nLet your mercy come to me, O LORD,\nyour salvation according to your promise.\nR. Let your mercy come to me, O Lord.\nTake not the word of truth from my mouth,\nfor in your ordinances is my hope.\nR. Let your mercy come to me, O Lord.\nAnd I will keep your law continually,\nforever and ever.\nR. Let your mercy come to me, O Lord.\nAnd I will walk at liberty,\nbecause I seek your precepts.\nR. Let your mercy come to me, O Lord.\nAnd I will delight in your commands,\nwhich I love.\nR. Let your mercy come to me, O Lord.\nAnd I will lift up my hands to your commands\nand meditate on your statutes.\nR. Let your mercy come to me, O Lord.",
     "gospelAcclamation": "Hebrews 4:12",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nThe word of God is living and effective,\nable to discern reflections and thoughts of the heart.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 11:37-41"
+    "gospel": "Luke 11:37-41",
+    "gospelText": "After Jesus had spoken,\na Pharisee invited him to dine at his home.\nHe entered and reclined at table to eat.\nThe Pharisee was amazed to see\nthat he did not observe the prescribed washing before the meal.\nThe Lord said to him, “Oh you Pharisees!\nAlthough you cleanse the outside of the cup and the dish,\ninside you are filled with plunder and evil.\nYou fools!\nDid not the maker of the outside also make the inside?\nBut as to what is within, give alms,\nand behold, everything will be clean for you.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/101326.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-13.json"

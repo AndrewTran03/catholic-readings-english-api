@@ -7,13 +7,16 @@
   "lectionary": "18",
   "readings": {
     "firstReading": "Numbers 6:22-27",
+    "firstReadingText": "The LORD said to Moses:\n“Speak to Aaron and his sons and tell them:\nThis is how you shall bless the Israelites.\nSay to them:\nThe LORD bless you and keep you!\nThe LORD let his face shine upon\nyou, and be gracious to you!\nThe LORD look upon you kindly and\ngive you peace!\nSo shall they invoke my name upon the Israelites,\nand I will bless them.”",
     "psalm": "Psalm 67:2-3, 5, 6, 8",
     "psalmRefrain": "May God bless us in his mercy.",
     "psalmText": "R. (2a) May God bless us in his mercy.\nMay God have pity on us and bless us;\nmay he let his face shine upon us.\nSo may your way be known upon earth;\namong all nations, your salvation.\nR. May God bless us in his mercy.\nMay the nations be glad and exult\nbecause you rule the peoples in equity;\nthe nations on the earth you guide.\nR. May God bless us in his mercy.\nMay the peoples praise you, O God;\nmay all the peoples praise you!\nMay God bless us,\nand may all the ends of the earth fear him!\nR. May God bless us in his mercy.",
     "secondReading": "Galatians 4:4-7",
+    "secondReadingText": "Brothers and sisters:\nWhen the fullness of time had come, God sent his Son,\nborn of a woman, born under the law,\nto ransom those under the law,\nso that we might receive adoption as sons.\nAs proof that you are sons,\nGod sent the Spirit of his Son into our hearts,\ncrying out, “Abba, Father!”\nSo you are no longer a slave but a son,\nand if a son then also an heir, through God.",
     "gospelAcclamation": "Hebrews 1:1-2",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nIn the past God spoke to our ancestors through the prophets;\nin these last days, he has spoken to us through the Son.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 2:16-21"
+    "gospel": "Luke 2:16-21",
+    "gospelText": "The shepherds went in haste to Bethlehem and found Mary and Joseph,\nand the infant lying in the manger.\nWhen they saw this,\nthey made known the message\nthat had been told them about this child.\nAll who heard it were amazed\nby what had been told them by the shepherds.\nAnd Mary kept all these things,\nreflecting on them in her heart.\nThen the shepherds returned,\nglorifying and praising God\nfor all they had heard and seen,\njust as it had been told to them.\nWhen eight days were completed for his circumcision,\nhe was named Jesus, the name given him by the angel\nbefore he was conceived in the womb."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/010125.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-01.json"

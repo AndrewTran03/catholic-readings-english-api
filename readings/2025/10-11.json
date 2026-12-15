@@ -7,12 +7,14 @@
   "lectionary": "466",
   "readings": {
     "firstReading": "Joel 4:12-21",
+    "firstReadingText": "Thus says the LORD:\nLet the nations bestir themselves and come up\nto the Valley of Jehoshaphat;\nFor there will I sit in judgment\nupon all the neighboring nations.\nApply the sickle,\nfor the harvest is ripe;\nCome and tread,\nfor the wine press is full;\nThe vats overflow,\nfor great is their malice.\nCrowd upon crowd\nin the valley of decision;\nFor near is the day of the LORD\nin the valley of decision.\nSun and moon are darkened,\nand the stars withhold their brightness.\nThe LORD roars from Zion,\nand from Jerusalem raises his voice;\nThe heavens and the earth quake,\nbut the LORD is a refuge to his people,\na stronghold to the children of Israel.\nThen shall you know that I, the LORD, am your God,\ndwelling on Zion, my holy mountain;\nJerusalem shall be holy,\nand strangers shall pass through her no more.\nAnd then, on that day,\nthe mountains shall drip new wine,\nand the hills shall flow with milk;\nAnd the channels of Judah\nshall flow with water:\nA fountain shall issue from the house of the LORD,\nto water the Valley of Shittim.\nEgypt shall be a waste,\nand Edom a desert waste,\nBecause of violence done to the people of Judah,\nbecause they shed innocent blood in their land.\nBut Judah shall abide forever,\nand Jerusalem for all generations.\nI will avenge their blood,\nand not leave it unpunished.\nThe LORD dwells in Zion.",
     "psalm": "Psalm 97:1-2, 5-6, 11-12",
     "psalmRefrain": "Rejoice in the Lord, you just!",
     "psalmText": "R. (12a) Rejoice in the Lord, you just!\nThe LORD is king; let the earth rejoice;\nlet the many isles be glad.\nClouds and darkness are round about him,\njustice and judgment are the foundation of his throne.\nR. Rejoice in the Lord, you just!\nThe mountains melt like wax before the LORD,\nbefore the LORD of all the earth.\nThe heavens proclaim his justice,\nand all peoples see his glory.\nR. Rejoice in the Lord, you just!\nLight dawns for the just;\nand gladness, for the upright of heart.\nBe glad in the LORD, you just,\nand give thanks to his holy name.\nR. Rejoice in the Lord, you just!",
     "gospelAcclamation": "Luke 11:28",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are those who hear the word of God\nand observe it.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 11:27-28"
+    "gospel": "Luke 11:27-28",
+    "gospelText": "While Jesus was speaking,\na woman from the crowd called out and said to him,\n\"Blessed is the womb that carried you\nand the breasts at which you nursed.\"\nHe replied,\"Rather, blessed are those\nwho hear the word of God and observe it.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/101125.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-11.json"

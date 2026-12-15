@@ -7,12 +7,14 @@
   "lectionary": "442",
   "readings": {
     "firstReading": "1 Timothy 1:15-17",
+    "firstReadingText": "Beloved:\nThis saying is trustworthy and deserves full acceptance:\nChrist Jesus came into the world to save sinners.\nOf these I am the foremost.\nBut for that reason I was mercifully treated,\nso that in me, as the foremost,\nChrist Jesus might display all his patience as an example\nfor those who would come to believe in him for everlasting life.\nTo the king of ages, incorruptible, invisible, the only God,\nhonor and glory forever and ever. Amen.",
     "psalm": "Psalm 113:1b-2, 3-4, 5 and 6-7",
     "psalmRefrain": "Blessed be the name of the Lord for ever.",
     "psalmText": "R. (2) Blessed be the name of the Lord for ever.\nPraise, you servants of the LORD,\npraise the name of the LORD.\nBlessed be the name of the LORD\nboth now and forever.\nR. Blessed be the name of the Lord for ever.\nFrom the rising to the setting of the sun\nis the name of the LORD to be praised.\nHigh above all nations is the LORD;\nabove the heavens is his glory.\nR. Blessed be the name of the Lord for ever.\nWho is like the LORD, our God,\nand looks upon the heavens and the earth below?\nHe raises up the lowly from the dust;\nfrom the dunghill he lifts up the poor.\nR. Blessed be the name of the Lord for ever.",
     "gospelAcclamation": "John 14:23",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever loves me will keep my word,\nand my Father will love him,\nand we will come to him.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 6:43-49"
+    "gospel": "Luke 6:43-49",
+    "gospelText": "Jesus said to his disciples:\n\"A good tree does not bear rotten fruit,\nnor does a rotten tree bear good fruit.\nFor every tree is known by its own fruit.\nFor people do not pick figs from thornbushes,\nnor do they gather grapes from brambles.\nA good person out of the store of goodness in his heart produces good,\nbut an evil person out of a store of evil produces evil;\nfor from the fullness of the heart the mouth speaks.\n\"Why do you call me, 'Lord, Lord,' but not do what I command?\nI will show you what someone is like who comes to me,\nlistens to my words, and acts on them.\nThat one is like a man building a house,\nwho dug deeply and laid the foundation on rock;\nwhen the flood came, the river burst against that house\nbut could not shake it because it had been well built.\nBut the one who listens and does not act\nis like a person who built a house on the ground\nwithout a foundation.\nWhen the river burst against it,\nit collapsed at once and was completely destroyed.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/091325.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-13.json"

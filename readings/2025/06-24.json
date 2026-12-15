@@ -7,29 +7,17 @@
   "lectionary": "587",
   "readings": {
     "firstReading": "Isaiah 49:1-6",
+    "firstReadingText": "Hear me, O coastlands,\nlisten, O distant peoples.\nThe LORD called me from birth,\nfrom my mother’s womb he gave me my name.\nHe made of me a sharp-edged sword\nand concealed me in the shadow of his arm.\nHe made me a polished arrow,\nin his quiver he hid me.\nYou are my servant, he said to me,\nIsrael, through whom I show my glory.\nThough I thought I had toiled in vain,\nand for nothing, uselessly, spent my strength,\nyet my reward is with the LORD,\nmy recompense is with my God.\nFor now the LORD has spoken\nwho formed me as his servant from the womb,\nthat Jacob may be brought back to him\nand Israel gathered to him;\nand I am made glorious in the sight of the LORD,\nand my God is now my strength!\nIt is too little, he says, for you to be my servant,\nto raise up the tribes of Jacob,\nand restore the survivors of Israel;\nI will make you a light to the nations,\nthat my salvation may reach to the ends of the earth.",
     "psalm": "Psalm 139:1b-3, 13-14ab, 14c-15",
     "psalmRefrain": "I praise you, for I am wonderfully made.",
     "psalmText": "R. (14) I praise you, for I am wonderfully made.\nO LORD, you have probed me, you know me:\nyou know when I sit and when I stand;\nyou understand my thoughts from afar.\nMy journeys and my rest you scrutinize,\nwith all my ways you are familiar.\nR. I praise you for I am wonderfully made.\nTruly you have formed my inmost being;\nyou knit me in my mother’s womb.\nI give you thanks that I am fearfully, wonderfully made;\nwonderful are your works.\nR. I praise you, for I am wonderfully made.\nMy soul also you knew full well;\nnor was my frame unknown to you\nWhen I was made in secret,\nwhen I was fashioned in the depths of the earth.\nR. I praise you, for I am wonderfully made.",
     "secondReading": "Acts 13:22-26",
+    "secondReadingText": "In those days, Paul said:\n“God raised up David as king;\nof him God testified,\nI have found David, son of Jesse, a man after my own heart;\nhe will carry out my every wish.\nFrom this man’s descendants God, according to his promise,\nhas brought to Israel a savior, Jesus.\nJohn heralded his coming by proclaiming a baptism of repentance\nto all the people of Israel;\nand as John was completing his course, he would say,\n‘What do you suppose that I am? I am not he.\nBehold, one is coming after me;\nI am not worthy to unfasten the sandals of his feet.’\n“My brothers, sons of the family of Abraham,\nand those others among you who are God-fearing,\nto us this word of salvation has been sent.”",
     "gospelAcclamation": "See Luke 1:76",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nYou, child, will be called prophet of the Most High,\nfor you will go before the Lord to prepare his way.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 1:57-66, 80"
+    "gospel": "Luke 1:57-66, 80",
+    "gospelText": "When the time arrived for Elizabeth to have her child\nshe gave birth to a son.\nHer neighbors and relatives heard\nthat the Lord had shown his great mercy toward her,\nand they rejoiced with her.\nWhen they came on the eighth day to circumcise the child,\nthey were going to call him Zechariah after his father,\nbut his mother said in reply,\n“No. He will be called John.”\nBut they answered her,\n“There is no one among your relatives who has this name.”\nSo they made signs, asking his father what he wished him to be called.\nHe asked for a tablet and wrote, “John is his name,”\nand all were amazed.\nImmediately his mouth was opened, his tongue freed,\nand he spoke blessing God.\nThen fear came upon all their neighbors,\nand all these matters were discussed\nthroughout the hill country of Judea.\nAll who heard these things took them to heart, saying,\n“What, then, will this child be?”\nFor surely the hand of the Lord was with him.\nThe child grew and became strong in spirit,\nand he was in the desert until the day\nof his manifestation to Israel."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/062425-Mass.cfm",
-  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-24.json",
-  "additionalMasses": [
-    {
-      "name": "Vigil",
-      "readings": {
-        "firstReading": "Jeremiah 1:4-10",
-        "psalm": "Psalm 71:1-2, 3-4a, 5-6ab, 15ab and 17",
-        "psalmRefrain": "Since my mother’s womb, you have been my strength.",
-        "psalmText": "R. (6) Since my mother’s womb, you have been my strength.\nIn you, O LORD, I take refuge;\nlet me never be put to shame.\nIn your justice rescue me, and deliver me;\nincline your ear to me, and save me.\nR. Since my mother’s womb, you have been my strength.\nBe my rock of refuge,\na stronghold to give me safety,\nfor you are my rock and my fortress.\nO my God, rescue me from the hand of the wicked.\nR. Since my mother’s womb, you have been my strength.\nFor you are my hope, O Lord;\nmy trust, O LORD, from my youth.\nOn you I depend from birth;\nfrom my mother’s womb you are my strength.\nR. Since my mother’s womb, you have been my strength.\nMy mouth shall declare your justice,\nday by day your salvation.\nO God, you have taught me from my youth,\nand till the present I proclaim your wondrous deeds.\nR. Since my mother’s womb, you have been my strength.",
-        "secondReading": "1 Peter 1:8-12",
-        "gospelAcclamation": "See John 1:7; Luke 1:17",
-        "gospelAcclamationText": "R. Alleluia, alleluia.\nHe came to testify to the light,\nto prepare a people fit for the Lord.\nR. Alleluia, alleluia.",
-        "gospel": "Luke 1:5-17"
-      }
-    }
-  ]
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-24.json"
 }

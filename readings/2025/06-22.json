@@ -7,13 +7,16 @@
   "lectionary": "169",
   "readings": {
     "firstReading": "Genesis 14:18-20",
+    "firstReadingText": "In those days, Melchizedek, king of Salem, brought out bread and wine,\nand being a priest of God Most High,\nhe blessed Abram with these words:\n\"Blessed be Abram by God Most High,\nthe creator of heaven and earth;\nand blessed be God Most High,\nwho delivered your foes into your hand.\"\nThen Abram gave him a tenth of everything.",
     "psalm": "Psalm 110:1, 2, 3, 4",
     "psalmRefrain": "You are a priest for ever, in the line of Melchizedek.",
     "psalmText": "R (4b) You are a priest for ever, in the line of Melchizedek.\nThe LORD said to my Lord:\"Sit at my right hand\ntill I make your enemies your footstool.\"\nR You are a priest for ever, in the line of Melchizedek.\nThe scepter of your power the LORD will stretch forth from Zion:\n\"Rule in the midst of your enemies.\"\nR You are a priest for ever, in the line of Melchizedek.\n\"Yours is princely power in the day of your birth, in holy splendor;\nbefore the daystar, like the dew, I have begotten you.\"\nR You are a priest for ever, in the line of Melchizedek.\nThe LORD has sworn, and he will not repent:\n\"You are a priest forever, according to the order of Melchizedek.\"\nR You are a priest for ever, in the line of Melchizedek.",
     "secondReading": "1 Corinthians 11:23-26",
+    "secondReadingText": "Brothers and sisters:\nI received from the Lord what I also handed on to you,\nthat the Lord Jesus, on the night he was handed over,\ntook bread, and, after he had given thanks,\nbroke it and said,\"This is my body that is for you.\nDo this in remembrance of me.\"\nIn the same way also the cup, after supper, saying,\n\"This cup is the new covenant in my blood.\nDo this, as often as you drink it, in remembrance of me.\"\nFor as often as you eat this bread and drink the cup,\nyou proclaim the death of the Lord until he comes.",
     "gospelAcclamation": "John 6:51",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the living bread that came down from heaven, says the Lord;\nwhoever eats this bread will live forever.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 9:11b-17"
+    "gospel": "Luke 9:11b-17",
+    "gospelText": "Jesus spoke to the crowds about the kingdom of God,\nand he healed those who needed to be cured.\nAs the day was drawing to a close,\nthe Twelve approached him and said,\n\"Dismiss the crowd\nso that they can go to the surrounding villages and farms\nand find lodging and provisions;\nfor we are in a deserted place here.\"\nHe said to them,\"Give them some food yourselves.\"\nThey replied,\"Five loaves and two fish are all we have,\nunless we ourselves go and buy food for all these people.\"\nNow the men there numbered about five thousand.\nThen he said to his disciples,\n\"Have them sit down in groups of about fifty.\"\nThey did so and made them all sit down.\nThen taking the five loaves and the two fish,\nand looking up to heaven,\nhe said the blessing over them, broke them,\nand gave them to the disciples to set before the crowd.\nThey all ate and were satisfied.\nAnd when the leftover fragments were picked up,\nthey filled twelve wicker baskets."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/062225.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-22.json"

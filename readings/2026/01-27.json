@@ -7,12 +7,14 @@
   "lectionary": "318",
   "readings": {
     "firstReading": "2 Samuel 6:12b-15, 17-19",
+    "firstReadingText": "David went to bring up the ark of God from the house of Obed-edom\ninto the City of David amid festivities.\nAs soon as the bearers of the ark of the LORD had advanced six steps,\nhe sacrificed an ox and a fatling.\nThen David, girt with a linen apron,\ncame dancing before the LORD with abandon,\nas he and all the house of Israel were bringing up the ark of the LORD\nwith shouts of joy and to the sound of the horn.\nThe ark of the LORD was brought in and set in its place\nwithin the tent David had pitched for it.\nThen David offered burnt offerings and peace offerings before the LORD.\nWhen he finished making these offerings,\nhe blessed the people in the name of the LORD of hosts.\nHe then distributed among all the people,\nto each man and each woman in the entire multitude of Israel,\na loaf of bread, a cut of roast meat, and a raisin cake.\nWith this, all the people left for their homes.",
     "psalm": "Psalm 24:7, 8, 9, 10",
     "psalmRefrain": "Who is this king of glory? It is the Lord!",
     "psalmText": "R. (8) Who is this king of glory? It is the Lord!\nLift up, O gates, your lintels;\nreach up, you ancient portals,\nthat the king of glory may come in!\nR. Who is this king of glory? It is the Lord!\nWho is this king of glory?\nThe LORD, strong and mighty,\nthe LORD, mighty in battle.\nR. Who is this king of glory? It is the Lord!\nLift up, O gates, your lintels;\nreach up, you ancient portals,\nthat the king of glory may come in!\nR. Who is this king of glory? It is the Lord!\nWho is this king of glory?\nThe LORD of hosts; he is the king of glory.\nR. Who is this king of glory? It is the Lord!",
     "gospelAcclamation": "See Matthew 11:25",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, Father, Lord of heaven and earth;\nyou have revealed to little ones the mysteries of the Kingdom.\nR. Alleluia, alleluia.",
-    "gospel": "Mark 3:31-35"
+    "gospel": "Mark 3:31-35",
+    "gospelText": "The mother of Jesus and his brothers arrived at the house.\nStanding outside, they sent word to Jesus and called him.\nA crowd seated around him told him,\n\"Your mother and your brothers and your sisters\nare outside asking for you.\"\nBut he said to them in reply,\n\"Who are my mother and my brothers?\"\nAnd looking around at those seated in the circle he said,\n\"Here are my mother and my brothers.\nFor whoever does the will of God\nis my brother and sister and mother.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/012726.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-27.json"

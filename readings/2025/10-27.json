@@ -7,12 +7,14 @@
   "lectionary": "479",
   "readings": {
     "firstReading": "Romans 8:12-17",
+    "firstReadingText": "Brothers and sisters,\nwe are not debtors to the flesh,\nto live according to the flesh.\nFor if you live according to the flesh, you will die,\nbut if by the spirit you put to death the deeds of the body,\nyou will live.\nFor those who are led by the Spirit of God are sons of God.\nFor you did not receive a spirit of slavery to fall back into fear,\nbut you received a spirit of adoption,\nthrough which we cry,\"Abba, Father!\"\nThe Spirit himself bears witness with our spirit\nthat we are children of God,\nand if children, then heirs,\nheirs of God and joint heirs with Christ,\nif only we suffer with him\nso that we may also be glorified with him.",
     "psalm": "Psalm 68:2 and 4, 6-7ab, 20-21",
     "psalmRefrain": "Our God is the God of salvation.",
     "psalmText": "R. (21a) Our God is the God of salvation.\nGod arises; his enemies are scattered,\nand those who hate him flee before him.\nBut the just rejoice and exult before God;\nthey are glad and rejoice.\nR. Our God is the God of salvation.\nThe father of orphans and the defender of widows\nis God in his holy dwelling.\nGod gives a home to the forsaken;\nhe leads forth prisoners to prosperity.\nR. Our God is the God of salvation.\nBlessed day by day be the Lord,\nwho bears our burdens; God, who is our salvation.\nGod is a saving God for us;\nthe LORD, my Lord, controls the passageways of death.\nR. Our God is the God of salvation.",
     "gospelAcclamation": "John 17:17b, 17a",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nYour word, O Lord, is truth;\nconsecrate us in the truth.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 13:10-17"
+    "gospel": "Luke 13:10-17",
+    "gospelText": "Jesus was teaching in a synagogue on the sabbath.\nAnd a woman was there who for eighteen years\nhad been crippled by a spirit;\nshe was bent over, completely incapable of standing erect.\nWhen Jesus saw her, he called to her and said,\n\"Woman, you are set free of your infirmity.\"\nHe laid his hands on her,\nand she at once stood up straight and glorified God.\nBut the leader of the synagogue,\nindignant that Jesus had cured on the sabbath,\nsaid to the crowd in reply,\n\"There are six days when work should be done.\nCome on those days to be cured, not on the sabbath day.\"\nThe Lord said to him in reply,\"Hypocrites!\nDoes not each one of you on the sabbath\nuntie his ox or his ass from the manger\nand lead it out for watering?\nThis daughter of Abraham,\nwhom Satan has bound for eighteen years now,\nought she not to have been set free on the sabbath day\nfrom this bondage?\"\nWhen he said this, all his adversaries were humiliated;\nand the whole crowd rejoiced at all the splendid deeds done by him."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/102725.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-27.json"

@@ -7,12 +7,14 @@
   "lectionary": "222",
   "readings": {
     "firstReading": "Isaiah 58:9b-14",
+    "firstReadingText": "Thus says the LORD:\nIf you remove from your midst oppression,\nfalse accusation and malicious speech;\nIf you bestow your bread on the hungry\nand satisfy the afflicted;\nThen light shall rise for you in the darkness,\nand the gloom shall become for you like midday;\nThen the LORD will guide you always\nand give you plenty even on the parched land.\nHe will renew your strength,\nand you shall be like a watered garden,\nlike a spring whose water never fails.\nThe ancient ruins shall be rebuilt for your sake,\nand the foundations from ages past you shall raise up;\n“Repairer of the breach,” they shall call you,\n“Restorer of ruined homesteads.”\nIf you hold back your foot on the sabbath\nfrom following your own pursuits on my holy day;\nIf you call the sabbath a delight,\nand the LORD’s holy day honorable;\nIf you honor it by not following your ways,\nseeking your own interests, or speaking with malice—\nThen you shall delight in the LORD,\nand I will make you ride on the heights of the earth;\nI will nourish you with the heritage of Jacob, your father,\nfor the mouth of the LORD has spoken.",
     "psalm": "Psalm 86:1-2, 3-4, 5-6",
     "psalmRefrain": "Teach me your way, O Lord, that I may walk in your truth.",
     "psalmText": "R. (11ab) Teach me your way, O Lord, that I may walk in your truth.\nIncline your ear, O LORD; answer me,\nfor I am afflicted and poor.\nKeep my life, for I am devoted to you;\nsave your servant who trusts in you.\nYou are my God.\nR. Teach me your way, O Lord, that I may walk in your truth.\nHave mercy on me, O Lord,\nfor to you I call all the day.\nGladden the soul of your servant,\nfor to you, O Lord, I lift up my soul.\nR. Teach me your way, O Lord, that I may walk in your truth.\nFor you, O Lord, are good and forgiving,\nabounding in kindness to all who call upon you.\nHearken, O LORD, to my prayer\nand attend to the sound of my pleading.\nR. Teach me your way, O Lord, that I may walk in your truth.",
     "gospelAcclamation": "Ezekiel 33:11",
     "gospelAcclamationText": "I take no pleasure in the death of the wicked man, says the Lord,\nbut rather in his conversion, that he may live.",
-    "gospel": "Luke 5:27-32"
+    "gospel": "Luke 5:27-32",
+    "gospelText": "Jesus saw a tax collector named Levi sitting at the customs post.\nHe said to him, “Follow me.”\nAnd leaving everything behind, he got up and followed him.\nThen Levi gave a great banquet for him in his house,\nand a large crowd of tax collectors\nand others were at table with them.\nThe Pharisees and their scribes complained to his disciples, saying,\n“Why do you eat and drink with tax collectors and sinners?”\nJesus said to them in reply,\n“Those who are healthy do not need a physician, but the sick do.\nI have not come to call the righteous to repentance but sinners.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/022126.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/02-21.json"

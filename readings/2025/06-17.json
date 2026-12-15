@@ -7,12 +7,14 @@
   "lectionary": "366",
   "readings": {
     "firstReading": "2 Corinthians 8:1-9",
+    "firstReadingText": "We want you to know, brothers and sisters, of the grace of God\nthat has been given to the churches of Macedonia,\nfor in a severe test of affliction,\nthe abundance of their joy and their profound poverty\noverflowed in a wealth of generosity on their part.\nFor according to their means, I can testify,\nand beyond their means, spontaneously,\nthey begged us insistently for the favor of taking part\nin the service to the holy ones,\nand this, not as we expected,\nbut they gave themselves first to the Lord\nand to us through the will of God,\nso that we urged Titus that, as he had already begun,\nhe should also complete for you this gracious act also.\nNow as you excel in every respect,\nin faith, discourse, knowledge, all earnestness,\nand in the love we have for you,\nmay you excel in this gracious act also.\nI say this not by way of command,\nbut to test the genuineness of your love\nby your concern for others.\nFor you know the gracious act of our Lord Jesus Christ,\nthat for your sake he became poor although he was rich,\nso that by his poverty you might become rich.",
     "psalm": "Psalm 146:2, 5-6ab, 6c- 7, 8-9a",
-    "psalmRefrain": "Praise the Lord, my soul!",
+    "psalmRefrain": "Alleluia.",
     "psalmText": "R.(1b) Praise the Lord, my soul!\nor:\nR. Alleluia.\nPraise the LORD, my soul!\nI will praise the LORD all my life;\nI will sing praise to my God while I live.\nR. Praise the Lord, my soul!\nor:\nR. Alleluia.\nBlessed he whose help is the God of Jacob,\nwhose hope is in the LORD, his God,\nWho made heaven and earth,\nthe sea and all that is in them.\nR. Praise the Lord, my soul!\nor:\nR. Alleluia.\nWho keeps faith forever,\nsecures justice for the oppressed,\ngives food to the hungry.\nThe LORD sets captives free.\nR. Praise the Lord, my soul!\nor:\nR. Alleluia.\nThe LORD gives sight to the blind.\nThe LORD raises up those who were bowed down;\nthe LORD loves the just.\nThe LORD protects strangers.\nR. Praise the Lord, my soul!\nor:\nR. Alleluia.",
     "gospelAcclamation": "John 13:34",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nI give you a new commandment:\nlove one another as I have loved you.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 5:43-48"
+    "gospel": "Matthew 5:43-48",
+    "gospelText": "Jesus said to his disciples:\n\"You have heard that it was said,\nYou shall love your neighbor and hate your enemy.\nBut I say to you, love your enemies\nand pray for those who persecute you,\nthat you may be children of your heavenly Father,\nfor he makes his sun rise on the bad and the good,\nand causes rain to fall on the just and the unjust.\nFor if you love those who love you, what recompense will you have?\nDo not the tax collectors do the same?\nAnd if you greet your brothers only,\nwhat is unusual about that?\nDo not the pagans do the same?\nSo be perfect, just as your heavenly Father is perfect.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/061725.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-17.json"

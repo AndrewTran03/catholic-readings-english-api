@@ -7,12 +7,14 @@
   "lectionary": "315",
   "readings": {
     "firstReading": "Hebrews 8:6-13",
+    "firstReadingText": "Brothers and sisters:\nNow our high priest has obtained so much more excellent a ministry\nas he is mediator of a better covenant,\nenacted on better promises.\nFor if that first covenant had been faultless,\nno place would have been sought for a second one.\nBut he finds fault with them and says:\nBehold, the days are coming, says the Lord,\nwhen I will conclude a new covenant with the house of\nIsrael and the house of Judah.\nIt will not be like the covenant I made with their fathers\nthe day I took them by the hand to lead\nthem forth from the land of Egypt;\nfor they did not stand by my covenant\nand I ignored them, says the Lord.\nBut this is the covenant I will establish with the house of Israel\nafter those days, says the Lord:\nI will put my laws in their minds\nand I will write them upon their hearts.\nI will be their God,\nand they shall be my people.\nAnd they shall not teach, each one his fellow citizen and kin, saying,\n“Know the Lord,”\nfor all shall know me, from least to greatest.\nFor I will forgive their evildoing\nand remember their sins no more.\nWhen he speaks of a “new” covenant,\nhe declares the first one obsolete.\nAnd what has become obsolete\nand has grown old is close to disappearing.",
     "psalm": "Psalm 85:8, 10, 11-12, 13-14",
     "psalmRefrain": "Kindness and truth shall meet.",
     "psalmText": "R. (11a) Kindness and truth shall meet.\nShow us, O LORD, your mercy,\nand grant us your salvation.\nNear indeed is his salvation to those who fear him,\nglory dwelling in our land.\nR. Kindness and truth shall meet.\nKindness and truth shall meet;\njustice and peace shall kiss.\nTruth shall spring out of the earth,\nand justice shall look down from heaven.\nR. Kindness and truth shall meet.\nThe LORD himself will give his benefits;\nour land shall yield its increase.\nJustice shall walk before him,\nand salvation, along the way of his steps.\nR. Kindness and truth shall meet.",
     "gospelAcclamation": "2 Corinthians 5:19-21",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nGod was reconciling the world to himself in Christ,\nand entrusting to us the message of reconciliation.\nR. Alleluia, alleluia.",
-    "gospel": "Mark 3:13-19"
+    "gospel": "Mark 3:13-19",
+    "gospelText": "Jesus went up the mountain and summoned those whom he wanted\nand they came to him.\nHe appointed Twelve, whom he also named Apostles,\nthat they might be with him\nand he might send them forth to preach\nand to have authority to drive out demons:\nHe appointed the Twelve:\nSimon, whom he named Peter;\nJames, son of Zebedee,\nand John the brother of James, whom he named Boanerges,\nthat is, sons of thunder;\nAndrew, Philip, Bartholomew,\nMatthew, Thomas, James the son of Alphaeus;\nThaddeus, Simon the Cananean,\nand Judas Iscariot who betrayed him."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/012425.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-24.json"

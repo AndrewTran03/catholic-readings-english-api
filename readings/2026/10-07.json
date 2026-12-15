@@ -7,12 +7,14 @@
   "lectionary": "463",
   "readings": {
     "firstReading": "Galatians 2:1-2, 7-14",
+    "firstReadingText": "Brothers and sisters:\nAfter fourteen years I again went up to Jerusalem with Barnabas,\ntaking Titus along also.\nI went up in accord with a revelation,\nand I presented to them the Gospel that I preach to the Gentiles–\nbut privately to those of repute–\nso that I might not be running, or have run, in vain.\nOn the contrary,\nwhen they saw that I had been entrusted with the Gospel to the uncircumcised,\njust as Peter to the circumcised,\nfor the one who worked in Peter for an apostolate to the circumcised\nworked also in me for the Gentiles,\nand when they recognized the grace bestowed upon me,\nJames and Cephas and John,\nwho were reputed to be pillars,\ngave me and Barnabas their right hands in partnership,\nthat we should go to the Gentiles\nand they to the circumcised.\nOnly, we were to be mindful of the poor,\nwhich is the very thing I was eager to do.\nAnd when Cephas came to Antioch,\nI opposed him to his face because he clearly was wrong.\nFor, until some people came from James,\nhe used to eat with the Gentiles;\nbut when they came, he began to draw back and separated himself,\nbecause he was afraid of the circumcised.\nAnd the rest of the Jews acted hypocritically along with him,\nwith the result that even Barnabas\nwas carried away by their hypocrisy.\nBut when I saw that they were not on the right road\nin line with the truth of the Gospel,\nI said to Cephas in front of all,\n\"If you, though a Jew,\nare living like a Gentile and not like a Jew,\nhow can you compel the Gentiles to live like Jews?\"",
     "psalm": "Psalm 117:1bc, 2",
     "psalmRefrain": "Go out to all the world, and tell the Good News.",
     "psalmText": "R. Go out to all the world, and tell the Good News.\nPraise the LORD, all you nations,\nglorify him, all you peoples!\nR. Go out to all the world, and tell the Good News.\nFor steadfast is his kindness toward us,\nand the fidelity of the LORD endures forever.\nR. Go out to all the world, and tell the Good News.",
     "gospelAcclamation": "Romans 8:15bc",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nYou have received a spirit of adoption as sons\nthrough which we cry: Abba! Father!\nR. Alleluia, alleluia.",
-    "gospel": "Luke 11:1-4"
+    "gospel": "Luke 11:1-4",
+    "gospelText": "Jesus was praying in a certain place, and when he had finished,\none of his disciples said to him,\n\"Lord, teach us to pray just as John taught his disciples.\"\nHe said to them,\"When you pray, say:\nFather, hallowed be your name,\nyour Kingdom come.\nGive us each day our daily bread\nand forgive us our sins\nfor we ourselves forgive everyone in debt to us,\nand do not subject us to the final test.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/100726.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-07.json"

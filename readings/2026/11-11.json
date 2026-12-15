@@ -7,12 +7,14 @@
   "lectionary": "493",
   "readings": {
     "firstReading": "Titus 3:1-7",
+    "firstReadingText": "Beloved:\nRemind them to be under the control of magistrates and authorities,\nto be obedient, to be open to every good enterprise.\nThey are to slander no one, to be peaceable, considerate,\nexercising all graciousness toward everyone.\nFor we ourselves were once foolish, disobedient, deluded,\nslaves to various desires and pleasures,\nliving in malice and envy,\nhateful ourselves and hating one another.\nBut when the kindness and generous love\nof God our savior appeared,\nnot because of any righteous deeds we had done\nbut because of his mercy,\nhe saved us through the bath of rebirth\nand renewal by the Holy Spirit,\nwhom he richly poured out on us\nthrough Jesus Christ our savior,\nso that we might be justified by his grace\nand become heirs in hope of eternal life.",
     "psalm": "Psalm 23:1b-3a, 3bc-4, 5, 6",
     "psalmRefrain": "The Lord is my shepherd; there is nothing I shall want.",
     "psalmText": "R. (1) The Lord is my shepherd; there is nothing I shall want.\nThe LORD is my shepherd; I shall not want.\nIn verdant pastures he gives me repose;\nBeside restful waters he leads me;\nhe refreshes my soul.\nR. The Lord is my shepherd; there is nothing I shall want.\nHe guides me in right paths\nfor his name’s sake.\nEven though I walk in the dark valley\nI fear no evil; for you are at my side\nWith your rod and your staff\nthat give me courage.\nR. The Lord is my shepherd; there is nothing I shall want.\nYou spread the table before me\nin the sight of my foes;\nYou anoint my head with oil;\nmy cup overflows.\nR. The Lord is my shepherd; there is nothing I shall want.\nOnly goodness and kindness follow me\nall the days of my life;\nAnd I shall dwell in the house of the LORD\nfor years to come.\nR. The Lord is my shepherd; there is nothing I shall want.",
     "gospelAcclamation": "1 Thessalonians 5:18",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nIn all circumstances, give thanks,\nfor this is the will of God for you in Christ Jesus.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 17:11-19"
+    "gospel": "Luke 17:11-19",
+    "gospelText": "As Jesus continued his journey to Jerusalem,\nhe traveled through Samaria and Galilee.\nAs he was entering a village, ten lepers met him.\nThey stood at a distance from him and raised their voice, saying,\n“Jesus, Master! Have pity on us!”\nAnd when he saw them, he said,\n“Go show yourselves to the priests.”\nAs they were going they were cleansed.\nAnd one of them, realizing he had been healed,\nreturned, glorifying God in a loud voice;\nand he fell at the feet of Jesus and thanked him.\nHe was a Samaritan.\nJesus said in reply,\n“Ten were cleansed, were they not?\nWhere are the other nine?\nHas none but this foreigner returned to give thanks to God?”\nThen he said to him, “Stand up and go;\nyour faith has saved you.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/111126.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/11-11.json"

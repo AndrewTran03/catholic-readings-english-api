@@ -7,12 +7,14 @@
   "lectionary": "485",
   "readings": {
     "firstReading": "Romans 11:29-36",
+    "firstReadingText": "Brothers and sisters:\nThe gifts and the call of God are irrevocable.\nJust as you once disobeyed God\nbut have now received mercy\nbecause of their disobedience,\nso they have now disobeyed in order that,\nby virtue of the mercy shown to you,\nthey too may now receive mercy.\nFor God delivered all to disobedience,\nthat he might have mercy upon all.\nOh, the depth of the riches and wisdom and knowledge of God!\nHow inscrutable are his judgments and how unsearchable his ways!\nFor who has known the mind of the Lord\nor who has been his counselor?\nOr who has given him anything\nthat he may be repaid?\nFor from him and through him and for him are all things.\nTo God be glory forever. Amen.",
     "psalm": "Psalm 69:30-31, 33-34, 36",
     "psalmRefrain": "Lord, in your great love, answer me.",
     "psalmText": "R. (14c) Lord, in your great love, answer me.\nBut I am afflicted and in pain;\nlet your saving help, O God, protect me.\nI will praise the name of God in song,\nand I will glorify him with thanksgiving.\nR. Lord, in your great love, answer me.\n\"See, you lowly ones, and be glad;\nyou who seek God, may your hearts revive!\nFor the LORD hears the poor,\nand his own who are in bonds he spurns not.\"\nR. Lord, in your great love, answer me.\nFor God will save Zion\nand rebuild the cities of Judah.\nThey shall dwell in the land and own it,\nand the descendants of his servants shall inherit it,\nand those who love his name shall inhabit it.\nR. Lord, in your great love, answer me.",
     "gospelAcclamation": "John 8:31b-32",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nIf you remain in my word, you will truly be my disciples,\nand you will know the truth, says the Lord.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 14:12-14"
+    "gospel": "Luke 14:12-14",
+    "gospelText": "On a sabbath Jesus went to dine\nat the home of one of the leading Pharisees.\nHe said to the host who invited him,\n\"When you hold a lunch or a dinner,\ndo not invite your friends or your brothers or sisters\nor your relatives or your wealthy neighbors,\nin case they may invite you back and you have repayment.\nRather, when you hold a banquet,\ninvite the poor, the crippled, the lame, the blind;\nblessed indeed will you be because of their inability to repay you.\nFor you will be repaid at the resurrection of the righteous.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/110325.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-03.json"

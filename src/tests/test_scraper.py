@@ -102,13 +102,33 @@ def test_fixture_solemnity_jan_1_2026():
 
     r = rec["readings"]
     assert r["firstReading"] == "Numbers 6:22-27"
+    assert r["firstReadingText"].startswith("The LORD said to Moses:")
+    assert r["firstReadingText"].endswith("and I will bless them.”")
+    assert "\n" in r["firstReadingText"]
     assert r["psalm"] == "Psalm 67:2-3, 5, 6, 8"
     assert r["psalmRefrain"] == "May God bless us in his mercy."
     assert r["psalmText"].startswith("R. (2a) May God bless us in his mercy.")
     assert r["secondReading"] == "Galatians 4:4-7"
+    assert r["secondReadingText"].startswith("Brothers and sisters:")
+    assert r["secondReadingText"].endswith("and if a son then also an heir, through God.")
     assert r["gospelAcclamation"] == "Hebrews 1:1-2"
     assert "In the past God spoke to our ancestors" in r["gospelAcclamationText"]
     assert r["gospel"] == "Luke 2:16-21"
+    assert r["gospelText"].startswith("The shepherds went in haste to Bethlehem")
+    assert r["gospelText"].endswith("before he was conceived in the womb.")
+    assert list(r.keys()) == [
+        "firstReading",
+        "firstReadingText",
+        "psalm",
+        "psalmRefrain",
+        "psalmText",
+        "secondReading",
+        "secondReadingText",
+        "gospelAcclamation",
+        "gospelAcclamationText",
+        "gospel",
+        "gospelText",
+    ]
 
 
 @pytest.mark.unit()
@@ -142,11 +162,17 @@ def test_palm_sunday_skips_procession_and_sequence_and_alternates():
     assert rec["lectionary"] == "37"
     r = rec["readings"]
     assert r["firstReading"] == "Isaiah 50:4-7"
+    assert r["firstReadingText"] == "The Lord GOD has given me a well-trained tongue..."
+    assert "Jerusalem" not in r["firstReadingText"]
     assert r["psalmRefrain"] == "My God, my God, why have you abandoned me?"
     assert r["secondReading"] == "Philippians 2:6-11"
+    assert r["secondReadingText"] == "Christ Jesus, though he was in the form of God..."
+    assert "sequence" not in r["secondReadingText"].lower()
     assert r["gospelAcclamation"] == "Philippians 2:8-9"
     assert "sequence" not in r["gospelAcclamationText"].lower()
     assert r["gospel"] == "Matthew 26:14-27:66"
+    assert r["gospelText"] == "The Passion of our Lord Jesus Christ..."
+    assert "Short form alternate" not in r["gospelText"]
 
 
 @pytest.mark.unit()
@@ -179,20 +205,35 @@ def test_easter_vigil_all_seven_readings_and_epistle():
     assert rec["season"] == "Holy Week"
     r = rec["readings"]
     assert r["firstReading"] == "Genesis 1:1-2:2"
+    assert r["firstReadingText"] == "In the beginning..."
     assert r["secondReading"] == "Genesis 22:1-18"
+    assert r["secondReadingText"] == "God put Abraham to the test..."
     add = r["additionalReadings"]
     assert add["secondPsalm"] == "Psalm 16:5, 8, 9-10, 11"
     assert add["thirdReading"] == "Exodus 14:15-15:1"
+    assert add["thirdReadingText"] == "The LORD said to Moses..."
     assert add["fourthReading"] == "Isaiah 54:5-14"
+    assert add["fourthReadingText"] == "The One who has become your husband..."
     assert add["fifthReading"] == "Isaiah 55:1-11"
+    assert add["fifthReadingText"] == "Thus says the LORD..."
     assert add["sixthReading"] == "Baruch 3:9-15, 32-4:4"
+    assert add["sixthReadingText"] == "Hear, O Israel..."
     assert add["seventhReading"] == "Ezekiel 36:16-17a, 18-28"
+    assert add["seventhReadingText"] == "The word of the LORD came to me..."
     assert add["epistle"] == "Romans 6:3-11"
-    assert "secondPsalm" not in r and "thirdReading" not in r and "epistle" not in r
+    assert add["epistleText"] == "Brothers and sisters..."
+    assert (
+        "secondPsalm" not in r
+        and "thirdReading" not in r
+        and "thirdReadingText" not in r
+        and "epistle" not in r
+        and "epistleText" not in r
+    )
     assert list(r.keys()).index("additionalReadings") < list(r.keys()).index("gospelAcclamation")
     assert r["gospelAcclamation"] == "Psalm 118:1-2, 16-17, 22-23"
     assert "Give thanks to the LORD." in r["gospelAcclamationText"]
     assert r["gospel"] == "Matthew 28:1-10"
+    assert r["gospelText"] == "After the sabbath..."
 
 
 @pytest.mark.unit()
@@ -445,3 +486,55 @@ def test_inline_verse_before_gospel_split_from_psalm_body():
     assert r["gospelAcclamationText"] == (
         "I hope in the LORD, I trust in his word;\nwith him there is kindness and plenteous redemption."
     )
+
+
+@pytest.mark.unit()
+def test_reading_texts_skip_or_headers_preserve_nested_blocks_and_validate_warnings(tmp_path: Path):
+    html = (
+        "<html><head><title>Easter Vigil</title></head><body>"
+        '<div class="b-lectionary"><h2>Easter Vigil</h2><p>Lectionary: 41</p></div>'
+        '<div class="b-verse"><div class="innerblock">'
+        '<header class="content-header"><h3 class="name">Reading I</h3>'
+        '<p class="address"><a>Genesis 1:1-2:2</a></p></header>'
+        '<div class="content-body"><p>In the beginning.</p><p>God created the heavens.</p></div>'
+        '<header class="content-header"><h3 class="name">Or</h3>'
+        '<p class="address"><a>Genesis 1:1, 26-31a</a></p></header>'
+        "<p>Short form reading should be ignored.</p>"
+        '<header class="content-header"><h3 class="name">Responsorial Psalm</h3>'
+        '<p class="address"><a>Psalm 104:1-2</a></p></header>'
+        "<p>R. Lord, send out your Spirit.<br>Bless the LORD.</p>"
+        '<header class="content-header"><h3 class="name">Alleluia</h3>'
+        '<p class="address"><a>Psalm 118:1-2</a></p></header>'
+        "<p>R. Alleluia.</p>"
+        '<header class="content-header"><h3 class="name">Gospel</h3>'
+        '<p class="address"><a>Matthew 28:1-10</a></p></header>'
+        "<p>After the sabbath.</p>"
+        '<header class="content-header"><h3 class="name">or</h3>'
+        '<p class="address"><a>Matthew 28:1-7</a></p></header>'
+        "<p>Short form gospel should be ignored.</p>"
+        "</div></div></body></html>"
+    )
+    rec = parse_usccb_html(html, date(2026, 4, 4))
+    assert rec is not None
+    r = rec["readings"]
+    assert r["firstReadingText"] == "In the beginning.\nGod created the heavens."
+    assert "Short form" not in r["firstReadingText"]
+    assert r["gospelText"] == "After the sabbath."
+    assert "Short form" not in r["gospelText"]
+
+    import json
+
+    ok_file = tmp_path / "04-04.json"
+    ok_file.write_text(json.dumps(rec), encoding="utf-8")
+    errs, warns = validate_file(2026, ok_file)
+    assert errs == []
+    assert warns == []
+
+    # Missing reading texts produce warnings (not errors)
+    del rec["readings"]["firstReadingText"]
+    del rec["readings"]["gospelText"]
+    ok_file.write_text(json.dumps(rec), encoding="utf-8")
+    errs, warns = validate_file(2026, ok_file)
+    assert errs == []
+    assert "Missing firstReadingText" in warns
+    assert "Missing gospelText" in warns

@@ -7,12 +7,14 @@
   "lectionary": "378",
   "readings": {
     "firstReading": "Amos 3:1-8; 4:11-12",
+    "firstReadingText": "Hear this word, O children of Israel, that the Lord pronounces over you,\nover the whole family that I brought up from the land of Egypt:\nYou alone have I favored,\nmore than all the families of the earth;\nTherefore I will punish you\nfor all your crimes. Do two walk together\nunless they have agreed?\nDoes a lion roar in the forest\nwhen it has no prey?\nDoes a young lion cry out from its den\nunless it has seized something?\nIs a bird brought to earth by a snare\nwhen there is no lure for it?\nDoes a snare spring up from the ground\nwithout catching anything?\nIf the trumpet sounds in a city,\nwill the people not be frightened?\nIf evil befalls a city,\nhas not the Lord caused it?\nIndeed, the Lord God does nothing\nwithout revealing his plan\nto his servants, the prophets.The lion roars--\nwho will not be afraid!\nThe Lord God speaks--\nwho will not prophesy!\nI brought upon you such upheaval\nas when God overthrew Sodom and Gomorrah:\nyou were like a brand plucked from the fire;\nYet you returned not to me,\nsays the Lord.\nSo now I will deal with you in my own way, O Israel!\nand since I will deal thus with you,\nprepare to meet your God, O Israel.",
     "psalm": "Psalm 5:4b-6a, 6b-7, 8",
     "psalmRefrain": "Lead me in your justice, Lord.",
     "psalmText": "R. (9a) Lead me in your justice, Lord.\nAt dawn I bring my plea expectantly before you.\nFor you, O God, delight not in wickedness;\nno evil man remains with you;\nthe arrogant may not stand in your sight.\nR. Lead me in your justice, Lord.\nYou hate all evildoers;\nyou destroy all who speak falsehood;\nThe bloodthirsty and the deceitful\nthe Lord abhors.\nR. Lead me in your justice, Lord.\nBut I, because of your abundant mercy,\nwill enter your house;\nI will worship at your holy temple\nin fear of you, O Lord.\nR. Lead me in your justice, Lord.",
     "gospelAcclamation": "Psalm 130:5",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nI trust in the Lord;\nmy soul trusts in his word.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 8:23-27"
+    "gospel": "Matthew 8:23-27",
+    "gospelText": "As Jesus got into a boat, his disciples followed him.\nSuddenly a violent storm came up on the sea,\nso that the boat was being swamped by waves;\nbut he was asleep.\nThey came and woke him, saying,\n“Lord, save us! We are perishing!”\nHe said to them, “Why are you terrified, O you of little faith?”\nThen he got up, rebuked the winds and the sea,\nand there was great calm.\nThe men were amazed and said, “What sort of man is this,\nwhom even the winds and the sea obey?”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/063026",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-30.json"

@@ -7,11 +7,13 @@
   "lectionary": "666",
   "readings": {
     "firstReading": "Ephesians 2:19-22",
+    "firstReadingText": "Brothers and sisters:\nYou are no longer strangers and sojourners,\nbut you are fellow citizens with the holy ones\nand members of the household of God,\nbuilt upon the foundation of the Apostles and prophets,\nwith Christ Jesus himself as the capstone.\nThrough him the whole structure is held together\nand grows into a temple sacred in the Lord;\nin him you also are being built together\ninto a dwelling place of God in the Spirit.",
     "psalm": "Psalm 19:2-3, 4-5",
     "psalmRefrain": "Their message goes out through all the earth.",
     "psalmText": "R. (5a) Their message goes out through all the earth.\nThe heavens declare the glory of God,\nand the firmament proclaims his handiwork.\nDay pours out the word to day,\nand night to night imparts knowledge.\nR. Their message goes out through all the earth.\nNot a word nor a discourse\nwhose voice is not heard;\nThrough all the earth their voice resounds,\nand to the ends of the world, their message.\nR. Their message goes out through all the earth.",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nWe praise you, O God,\nwe acclaim you as Lord;\nthe glorious company of Apostles praise you.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 6:12-16"
+    "gospel": "Luke 6:12-16",
+    "gospelText": "Jesus went up to the mountain to pray,\nand he spent the night in prayer to God.\nWhen day came, he called his disciples to himself,\nand from them he chose Twelve, whom he also named Apostles:\nSimon, whom he named Peter, and his brother Andrew,\nJames, John, Philip, Bartholomew, Matthew,\nThomas, James the son of Alphaeus,\nSimon who was called a Zealot,\nand Judas the son of James,\nand Judas Iscariot, who became a traitor."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/102825.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-28.json"

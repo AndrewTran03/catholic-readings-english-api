@@ -7,12 +7,14 @@
   "lectionary": "326",
   "readings": {
     "firstReading": "1 Kings 2:1-4, 10-12",
+    "firstReadingText": "When the time of David's death drew near,\nhe gave these instructions to his son Solomon:\n\"I am going the way of all flesh.\nTake courage and be a man.\nKeep the mandate of the LORD, your God, following his ways\nand observing his statutes, commands, ordinances, and decrees\nas they are written in the law of Moses,\nthat you may succeed in whatever you do,\nwherever you turn, and the LORD may fulfill\nthe promise he made on my behalf when he said,\n'If your sons so conduct themselves\nthat they remain faithful to me with their whole heart\nand with their whole soul,\nyou shall always have someone of your line\non the throne of Israel.'\"\nDavid rested with his ancestors and was buried in the City of David.\nThe length of David's reign over Israel was forty years:\nhe reigned seven years in Hebron\nand thirty-three years in Jerusalem.\nSolomon was seated on the throne of his father David,\nwith his sovereignty firmly established.",
     "psalm": "1 Chronicles 29:10, 11ab, 11d-12a, 12bcd",
     "psalmRefrain": "Lord, you are exalted over all.",
     "psalmText": "R. (12b) Lord, you are exalted over all.\n\"Blessed may you be, O LORD,\nGod of Israel our father,\nfrom eternity to eternity.\"\nR. Lord, you are exalted over all.\n\"Yours, O LORD, are grandeur and power,\nmajesty, splendor, and glory.\"\nR. Lord, you are exalted over all.\n\"LORD, you are exalted over all.\nYours, O LORD, is the sovereignty;\nyou are exalted as head over all.\nRiches and honor are from you.\"\nR. Lord, you are exalted over all.\n\"In your hand are power and might;\nit is yours to give grandeur and strength to all.\"\nR. Lord, you are exalted over all.",
     "gospelAcclamation": "Mark 1:15",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Kingdom of God is at hand;\nrepent and believe in the Gospel.\nR. Alleluia, alleluia.",
-    "gospel": "Mark 6:7-13"
+    "gospel": "Mark 6:7-13",
+    "gospelText": "Jesus summoned the Twelve and began to send them out two by two\nand gave them authority over unclean spirits.\nHe instructed them to take nothing for the journey but a walking stick\n–no food, no sack, no money in their belts.\nThey were, however, to wear sandals but not a second tunic.\nHe said to them,\n\"Wherever you enter a house, stay there until you leave from there.\nWhatever place does not welcome you or listen to you,\nleave there and shake the dust off your feet\nin testimony against them.\"\nSo they went off and preached repentance.\nThe Twelve drove out many demons,\nand they anointed with oil many who were sick and cured them."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/020526.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/02-05.json"

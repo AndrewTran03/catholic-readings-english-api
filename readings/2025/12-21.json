@@ -7,13 +7,16 @@
   "lectionary": "10",
   "readings": {
     "firstReading": "Isaiah 7:10-14",
+    "firstReadingText": "The LORD spoke to Ahaz, saying:\nAsk for a sign from the LORD, your God;\nlet it be deep as the netherworld, or high as the sky!\nBut Ahaz answered,\n\"I will not ask! I will not tempt the LORD!\"\nThen Isaiah said:\nListen, O house of David!\nIs it not enough for you to weary people,\nmust you also weary my God?\nTherefore the Lord himself will give you this sign:\nthe virgin shall conceive, and bear a son,\nand shall name him Emmanuel.",
     "psalm": "Psalm 24:1-2, 3-4, 5-6.",
     "psalmRefrain": "Let the Lord enter; he is king of glory.",
     "psalmText": "R. (7c and 10b) Let the Lord enter; he is king of glory.\nThe LORD's are the earth and its fullness;\nthe world and those who dwell in it.\nFor he founded it upon the seas\nand established it upon the rivers.\nR. Let the Lord enter; he is king of glory.\nWho can ascend the mountain of the LORD?\nor who may stand in his holy place?\nOne whose hands are sinless, whose heart is clean,\nwho desires not what is vain.\nR. Let the Lord enter; he is king of glory.\nHe shall receive a blessing from the LORD,\na reward from God his savior.\nSuch is the race that seeks for him,\nthat seeks the face of the God of Jacob.\nR. Let the Lord enter; he is king of glory.",
     "secondReading": "Romans 1:1-7",
+    "secondReadingText": "Paul, a slave of Christ Jesus,\ncalled to be an apostle and set apart for the gospel of God,\nwhich he promised previously through his prophets in the holy Scriptures,\nthe gospel about his Son, descended from David according to the flesh,\nbut established as Son of God in power\naccording to the Spirit of holiness\nthrough resurrection from the dead, Jesus Christ our Lord.\nThrough him we have received the grace of apostleship,\nto bring about the obedience of faith,\nfor the sake of his name, among all the Gentiles,\namong whom are you also, who are called to belong to Jesus Christ;\nto all the beloved of God in Rome, called to be holy.\nGrace to you and peace from God our Father\nand the Lord Jesus Christ.",
     "gospelAcclamation": "Matthew 1:23",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nThe virgin shall conceive, and bear a son,\nand they shall name him Emmanuel.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 1:18-24"
+    "gospel": "Matthew 1:18-24",
+    "gospelText": "This is how the birth of Jesus Christ came about.\nWhen his mother Mary was betrothed to Joseph,\nbut before they lived together,\nshe was found with child through the Holy Spirit.\nJoseph her husband, since he was a righteous man,\nyet unwilling to expose her to shame,\ndecided to divorce her quietly.\nSuch was his intention when, behold,\nthe angel of the Lord appeared to him in a dream and said,\n\"Joseph, son of David,\ndo not be afraid to take Mary your wife into your home.\nFor it is through the Holy Spirit\nthat this child has been conceived in her.\nShe will bear a son and you are to name him Jesus,\nbecause he will save his people from their sins.\"\nAll this took place to fulfill what the Lord had said through the prophet:\nBehold, the virgin shall conceive and bear a son,\nand they shall name him Emmanuel,\nwhich means\"God is with us.\"\nWhen Joseph awoke,\nhe did as the angel of the Lord had commanded him\nand took his wife into his home."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/122125.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/12-21.json"

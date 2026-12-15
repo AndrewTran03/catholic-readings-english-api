@@ -7,12 +7,14 @@
   "lectionary": "308",
   "readings": {
     "firstReading": "Hebrews 3:7-14",
+    "firstReadingText": "The Holy Spirit says:\nOh, that today you would hear his voice,\n“Harden not your hearts as at the rebellion\nin the day of testing in the desert,\nwhere your ancestors tested and tried me\nand saw my works for forty years.\nBecause of this I was provoked with that generation\nand I said, ‘They have always been of erring heart,\nand they do not know my ways.’\nAs I swore in my wrath,\n‘They shall not enter into my rest.’”\nTake care, brothers and sisters,\nthat none of you may have an evil and unfaithful heart,\nso as to forsake the living God.\nEncourage yourselves daily while it is still “today,”\nso that none of you may grow hardened by the deceit of sin.\nWe have become partners of Christ\nif only we hold the beginning of the reality firm until the end.",
     "psalm": "Psalm 95:6-7c, 8-9, 10-11",
     "psalmRefrain": "If today you hear his voice, harden not your hearts.",
     "psalmText": "R. (8) If today you hear his voice, harden not your hearts.\nCome, let us bow down in worship;\nlet us kneel before the LORD who made us.\nFor he is our God,\nand we are the people he shepherds, the flock he guides.\nR. If today you hear his voice, harden not your hearts.\nOh, that today you would hear his voice:\n“Harden not your hearts as at Meribah,\nas in the day of Massah in the desert,\nWhere your fathers tempted me;\nthey tested me though they had seen my works.”\nR. If today you hear his voice, harden not your hearts.\nForty years I was wearied of that generation;\nI said: “This people’s heart goes astray,\nthey do not know my ways.”\nTherefore I swore in my anger:\n“They shall never enter my rest.”\nR. If today you hear his voice, harden not your hearts.",
     "gospelAcclamation": "Matthew 4:23",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nJesus preached the Gospel of the Kingdom\nand cured every disease among the people.\nR. Alleluia, alleluia.",
-    "gospel": "Mark 1:40-45"
+    "gospel": "Mark 1:40-45",
+    "gospelText": "A leper came to him and kneeling down begged him and said,\n“If you wish, you can make me clean.”\nMoved with pity, he stretched out his hand,\ntouched the leper, and said to him,\n“I do will it. Be made clean.”\nThe leprosy left him immediately, and he was made clean.\nThen, warning him sternly, he dismissed him at once.\nThen he said to him, “See that you tell no one anything,\nbut go, show yourself to the priest\nand offer for your cleansing what Moses prescribed;\nthat will be proof for them.”\nThe man went away and began to publicize the whole matter.\nHe spread the report abroad\nso that it was impossible for Jesus to enter a town openly.\nHe remained outside in deserted places,\nand people kept coming to him from everywhere."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/011625.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-16.json"

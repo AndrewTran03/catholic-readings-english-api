@@ -7,12 +7,14 @@
   "lectionary": "476",
   "readings": {
     "firstReading": "Ephesians 3:14-21",
+    "firstReadingText": "Brothers and sisters:\nI kneel before the Father,\nfrom whom every family in heaven and on earth is named,\nthat he may grant you in accord with the riches of his glory\nto be strengthened with power through his Spirit in the inner self,\nand that Christ may dwell in your hearts through faith;\nthat you, rooted and grounded in love,\nmay have strength to comprehend with all the holy ones\nwhat is the breadth and length and height and depth,\nand to know the love of Christ that surpasses knowledge,\nso that you may be filled with all the fullness of God.\nNow to him who is able to accomplish far more than all we ask or imagine,\nby the power at work within us,\nto him be glory in the Church and in Christ Jesus\nto all generations, forever and ever. Amen.",
     "psalm": "Psalm 33:1-2, 4-5, 11-12, 18-19",
     "psalmRefrain": "The earth is full of the goodness of the Lord.",
     "psalmText": "R. (5b) The earth is full of the goodness of the Lord.\nExult, you just, in the LORD;\npraise from the upright is fitting.\nGive thanks to the LORD on the harp;\nwith the ten-stringed lyre chant his praises.\nR. The earth is full of the goodness of the Lord.\nFor upright is the word of the LORD,\nand all his works are trustworthy.\nHe loves justice and right;\nof the kindness of the LORD the earth is full.\nR. The earth is full of the goodness of the Lord.\nBut the plan of the LORD stands forever;\nthe design of his heart, through all generations.\nBlessed the nation whose God is the LORD,\nthe people he has chosen for his own inheritance.\nR. The earth is full of the goodness of the Lord.\nBut see, the eyes of the LORD are upon those who fear him,\nupon those who hope for his kindness,\nTo deliver them from death\nand preserve them in spite of famine.\nR. The earth is full of the goodness of the Lord.",
     "gospelAcclamation": "Philippians 3:8-9",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nI consider all things so much rubbish\nthat I may gain Christ and be found in him.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 12:49-53"
+    "gospel": "Luke 12:49-53",
+    "gospelText": "Jesus said to his disciples:\n“I have come to set the earth on fire,\nand how I wish it were already blazing!\nThere is a baptism with which I must be baptized,\nand how great is my anguish until it is accomplished!\nDo you think that I have come to establish peace on the earth?\nNo, I tell you, but rather division.\nFrom now on a household of five will be divided,\nthree against two and two against three;\na father will be divided against his son\nand a son against his father,\na mother against her daughter\nand a daughter against her mother,\na mother-in-law against her daughter-in-law\nand a daughter-in-law against her mother-in-law.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/102226.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-22.json"

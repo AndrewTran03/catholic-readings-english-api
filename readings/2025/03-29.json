@@ -7,12 +7,14 @@
   "lectionary": "242",
   "readings": {
     "firstReading": "Hosea 6:1-6",
+    "firstReadingText": "“Come, let us return to the LORD,\nit is he who has rent, but he will heal us;\nhe has struck us, but he will bind our wounds.\nHe will revive us after two days;\non the third day he will raise us up,\nto live in his presence.\nLet us know, let us strive to know the LORD;\nas certain as the dawn is his coming,\nand his judgment shines forth like the light of day!\nHe will come to us like the rain,\nlike spring rain that waters the earth.”\nWhat can I do with you, Ephraim?\nWhat can I do with you, Judah?\nYour piety is like a morning cloud,\nlike the dew that early passes away.\nFor this reason I smote them through the prophets,\nI slew them by the words of my mouth;\nFor it is love that I desire, not sacrifice,\nand knowledge of God rather than burnt offerings.",
     "psalm": "Psalm 51:3-4, 18-19, 20-21ab",
     "psalmRefrain": "It is mercy I desire, and not sacrifice.",
     "psalmText": "R. (see Hosea 6:6) It is mercy I desire, and not sacrifice.\nHave mercy on me, O God, in your goodness;\nin the greatness of your compassion wipe out my offense.\nThoroughly wash me from my guilt\nand of my sin cleanse me.\nR. It is mercy I desire, and not sacrifice.\nFor you are not pleased with sacrifices;\nshould I offer a burnt offering, you would not accept it.\nMy sacrifice, O God, is a contrite spirit;\na heart contrite and humbled, O God, you will not spurn.\nR. It is mercy I desire, and not sacrifice.\nBe bountiful, O LORD, to Zion in your kindness\nby rebuilding the walls of Jerusalem;\nThen shall you be pleased with due sacrifices,\nburnt offerings and holocausts.\nR. It is mercy I desire, and not sacrifice.",
     "gospelAcclamation": "Psalm 95:8",
     "gospelAcclamationText": "If today you hear his voice,\nharden not your hearts.",
-    "gospel": "Luke 18:9-14"
+    "gospel": "Luke 18:9-14",
+    "gospelText": "Jesus addressed this parable\nto those who were convinced of their own righteousness\nand despised everyone else.\n“Two people went up to the temple area to pray;\none was a Pharisee and the other was a tax collector.\nThe Pharisee took up his position and spoke this prayer to himself,\n‘O God, I thank you that I am not like the rest of humanity —\ngreedy, dishonest, adulterous — or even like this tax collector.\nI fast twice a week,\nand I pay tithes on my whole income.’\nBut the tax collector stood off at a distance\nand would not even raise his eyes to heaven\nbut beat his breast and prayed,\n‘O God, be merciful to me a sinner.’\nI tell you, the latter went home justified, not the former;\nfor everyone who exalts himself will be humbled,\nand the one who humbles himself will be exalted.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/032925.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/03-29.json"

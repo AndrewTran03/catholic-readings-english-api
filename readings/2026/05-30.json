@@ -7,12 +7,14 @@
   "lectionary": "352",
   "readings": {
     "firstReading": "Jude 17, 20b-25",
+    "firstReadingText": "Beloved, remember the words spoken beforehand\nby the Apostles of our Lord Jesus Christ.\nBuild yourselves up in your most holy faith; pray in the Holy Spirit.\nKeep yourselves in the love of God\nand wait for the mercy of our Lord Jesus Christ\nthat leads to eternal life.\nOn those who waver, have mercy;\nsave others by snatching them out of the fire;\non others have mercy with fear,\nabhorring even the outer garment stained by the flesh.\nTo the one who is able to keep you from stumbling\nand to present you unblemished and exultant,\nin the presence of his glory,\nto the only God, our savior,\nthrough Jesus Christ our Lord\nbe glory, majesty, power, and authority\nfrom ages past, now, and for ages to come. Amen.",
     "psalm": "Psalm 63:2, 3-4, 5-6",
     "psalmRefrain": "My soul is thirsting for you, O Lord my God.",
     "psalmText": "R. (2b) My soul is thirsting for you, O Lord my God.\nO God, you are my God whom I seek;\nfor you my flesh pines and my soul thirsts\nlike the earth, parched, lifeless and without water.\nR. My soul is thirsting for you, O Lord my God.\nThus have I gazed toward you in the sanctuary\nto see your power and your glory,\nFor your kindness is a greater good than life;\nmy lips shall glorify you.\nR. My soul is thirsting for you, O Lord my God.\nThus will I bless you while I live;\nlifting up my hands, I will call upon your name.\nAs with the riches of a banquet shall my soul be satisfied,\nand with exultant lips my mouth shall praise you.\nR. My soul is thirsting for you, O Lord my God.",
     "gospelAcclamation": "See Colossians 3:16a, 17c",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nLet the word of Christ dwell in you richly;\ngiving thanks to God the Father through him.\nR. Alleluia, alleluia.",
-    "gospel": "Mark 11:27-33"
+    "gospel": "Mark 11:27-33",
+    "gospelText": "Jesus and his disciples returned once more to Jerusalem.\nAs he was walking in the temple area,\nthe chief priests, the scribes, and the elders\napproached him and said to him,\n“By what authority are you doing these things?\nOr who gave you this authority to do them?”\nJesus said to them, “I shall ask you one question.\nAnswer me, and I will tell you by what authority I do these things.\nWas John’s baptism of heavenly or of human origin? Answer me.”\nThey discussed this among themselves and said,\n“If we say, ‘Of heavenly origin,’ he will say,\n‘Then why did you not believe him?’\nBut shall we say, ‘Of human origin’?”–\nthey feared the crowd,\nfor they all thought John really was a prophet.\nSo they said to Jesus in reply, “We do not know.”\nThen Jesus said to them,\n“Neither shall I tell you by what authority I do these things.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/053026.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/05-30.json"

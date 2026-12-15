@@ -7,12 +7,14 @@
   "lectionary": "383",
   "readings": {
     "firstReading": "Hosea 2:16, 17c-18, 21-22",
+    "firstReadingText": "Thus says the LORD:\nI will allure her;\nI will lead her into the desert\nand speak to her heart.\nShe shall respond there as in the days of her youth,\nwhen she came up from the land of Egypt.\nOn that day, says the LORD,\nShe shall call me “My husband,”\nand never again “My baal.”\nI will espouse you to me forever:\nI will espouse you in right and in justice,\nin love and in mercy;\nI will espouse you in fidelity,\nand you shall know the LORD.",
     "psalm": "Psalm 145:2-3, 4-5, 6-7, 8-9",
     "psalmRefrain": "The Lord is gracious and merciful.",
     "psalmText": "R. (8a) The Lord is gracious and merciful.\nEvery day will I bless you,\nand I will praise your name forever and ever.\nGreat is the LORD and highly to be praised;\nhis greatness is unsearchable.\nR. The Lord is gracious and merciful.\nGeneration after generation praises your works\nand proclaims your might.\nThey speak of the splendor of your glorious majesty\nand tell of your wondrous works.\nR. The Lord is gracious and merciful.\nThey discourse of the power of your terrible deeds\nand declare your greatness.\nThey publish the fame of your abundant goodness\nand joyfully sing of your justice.\nR. The Lord is gracious and merciful.\nThe LORD is gracious and merciful,\nslow to anger and of great kindness.\nThe LORD is good to all\nand compassionate toward all his works.\nR. The Lord is gracious and merciful.",
     "gospelAcclamation": "See 2 Timothy 1:10",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nOur Savior Jesus Christ has destroyed death\nand brought life to light through the Gospel.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 9:18-26"
+    "gospel": "Matthew 9:18-26",
+    "gospelText": "While Jesus was speaking, an official came forward,\nknelt down before him, and said,\n“My daughter has just died.\nBut come, lay your hand on her, and she will live.”\nJesus rose and followed him, and so did his disciples.\nA woman suffering hemorrhages for twelve years came up behind him\nand touched the tassel on his cloak.\nShe said to herself, “If only I can touch his cloak, I shall be cured.”\nJesus turned around and saw her, and said,\n“Courage, daughter! Your faith has saved you.”\nAnd from that hour the woman was cured.\nWhen Jesus arrived at the official’s house\nand saw the flute players and the crowd who were making a commotion,\nhe said, “Go away! The girl is not dead but sleeping.”\nAnd they ridiculed him.\nWhen the crowd was put out, he came and took her by the hand,\nand the little girl arose.\nAnd news of this spread throughout all that land."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/070626.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-06.json"

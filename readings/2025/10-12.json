@@ -7,13 +7,16 @@
   "lectionary": "144",
   "readings": {
     "firstReading": "2 Kings 5:14-17",
+    "firstReadingText": "Naaman went down and plunged into the Jordan seven times\nat the word of Elisha, the man of God.\nHis flesh became again like the flesh of a little child,\nand he was clean of his leprosy.\nNaaman returned with his whole retinue to the man of God.\nOn his arrival he stood before Elisha and said,\n\"Now I know that there is no God in all the earth,\nexcept in Israel.\nPlease accept a gift from your servant.\"\nElisha replied,\"As the LORD lives whom I serve, I will not take it;\"\nand despite Naaman's urging, he still refused.\nNaaman said:\"If you will not accept,\nplease let me, your servant, have two mule-loads of earth,\nfor I will no longer offer holocaust or sacrifice\nto any other god except to the LORD.\"",
     "psalm": "Psalm 98:1, 2-3, 3-4",
     "psalmRefrain": "The Lord has revealed to the nations his saving power.",
     "psalmText": "R. (cf. 2b) The Lord has revealed to the nations his saving power.\nSing to the LORD a new song,\nfor he has done wondrous deeds;\nhis right hand has won victory for him,\nhis holy arm.\nR. The Lord has revealed to the nations his saving power.\nThe LORD has made his salvation known:\nin the sight of the nations he has revealed his justice.\nHe has remembered his kindness and his faithfulness\ntoward the house of Israel.\nR. The Lord has revealed to the nations his saving power.\nAll the ends of the earth have seen\nthe salvation by our God.\nSing joyfully to the LORD, all you lands:\nbreak into song; sing praise.\nR. The Lord has revealed to the nations his saving power.",
     "secondReading": "2 Timothy 2:8-13",
+    "secondReadingText": "Beloved:\nRemember Jesus Christ, raised from the dead, a descendant of David:\nsuch is my gospel, for which I am suffering,\neven to the point of chains, like a criminal.\nBut the word of God is not chained.\nTherefore, I bear with everything for the sake of those who are chosen,\nso that they too may obtain the salvation that is in Christ Jesus,\ntogether with eternal glory.\nThis saying is trustworthy:\nIf we have died with him\nwe shall also live with him;\nif we persevere\nwe shall also reign with him.\nBut if we deny him\nhe will deny us.\nIf we are unfaithful\nhe remains faithful,\nfor he cannot deny himself.",
     "gospelAcclamation": "1 Thessalonians 5:18",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nIn all circumstances, give thanks,\nfor this is the will of God for you in Christ Jesus.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 17:11-19"
+    "gospel": "Luke 17:11-19",
+    "gospelText": "As Jesus continued his journey to Jerusalem,\nhe traveled through Samaria and Galilee.\nAs he was entering a village, ten lepers met him.\nThey stood at a distance from him and raised their voices, saying,\n\"Jesus, Master! Have pity on us!\"\nAnd when he saw them, he said,\n\"Go show yourselves to the priests.\"\nAs they were going they were cleansed.\nAnd one of them, realizing he had been healed,\nreturned, glorifying God in a loud voice;\nand he fell at the feet of Jesus and thanked him.\nHe was a Samaritan.\nJesus said in reply,\n\"Ten were cleansed, were they not?\nWhere are the other nine?\nHas none but this foreigner returned to give thanks to God?\"\nThen he said to him,\"Stand up and go;\nyour faith has saved you.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/101225.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-12.json"

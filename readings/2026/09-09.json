@@ -7,12 +7,14 @@
   "lectionary": "439",
   "readings": {
     "firstReading": "1 Corinthians 7:25-31",
+    "firstReadingText": "Brothers and sisters:\nIn regard to virgins, I have no commandment from the Lord,\nbut I give my opinion as one who by the Lord’s mercy is trustworthy.\nSo this is what I think best because of the present distress:\nthat it is a good thing for a person to remain as he is.\nAre you bound to a wife? Do not seek a separation.\nAre you free of a wife? Then do not look for a wife.\nIf you marry, however, you do not sin,\nnor does an unmarried woman sin if she marries;\nbut such people will experience affliction in their earthly life,\nand I would like to spare you that.\nI tell you, brothers, the time is running out.\nFrom now on, let those having wives act as not having them,\nthose weeping as not weeping,\nthose rejoicing as not rejoicing,\nthose buying as not owning,\nthose using the world as not using it fully.\nFor the world in its present form is passing away.",
     "psalm": "Psalm 45:11-12, 14-15, 16-17",
     "psalmRefrain": "Listen to me, daughter; see and bend your ear.",
     "psalmText": "R. (11) Listen to me, daughter; see and bend your ear.\nHear, O daughter, and see; turn your ear,\nforget your people and your father’s house.\nSo shall the king desire your beauty;\nfor he is your lord, and you must worship him.\nR. Listen to me, daughter; see and bend your ear.\nAll glorious is the king’s daughter as she enters;\nher raiment is threaded with spun gold.\nIn embroidered apparel she is borne in to the king;\nbehind her the virgins of her train are brought to you.\nR. Listen to me, daughter; see and bend your ear.\nThey are borne in with gladness and joy;\nthey enter the palace of the king.\nThe place of your fathers your sons shall have;\nyou shall make them princes through all the land.\nR. Listen to me, daughter; see and bend your ear.",
     "gospelAcclamation": "Luke 6:23ab",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nRejoice and leap for joy!\nYour reward will be great in heaven.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 6:20-26"
+    "gospel": "Luke 6:20-26",
+    "gospelText": "Raising his eyes toward his disciples Jesus said:\n“Blessed are you who are poor,\nfor the Kingdom of God is yours.\nBlessed are you who are now hungry,\nfor you will be satisfied.\nBlessed are you who are now weeping,\nfor you will laugh.\nBlessed are you when people hate you,\nand when they exclude and insult you,\nand denounce your name as evil\non account of the Son of Man.\nRejoice and leap for joy on that day!\nBehold, your reward will be great in heaven.\nFor their ancestors treated the prophets\nin the same way.\nBut woe to you who are rich,\nfor you have received your consolation.\nBut woe to you who are filled now,\nfor you will be hungry.\nWoe to you who laugh now,\nfor you will grieve and weep.\nWoe to you when all speak well of you,\nfor their ancestors treated the false\nprophets in this way.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/090926.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-09.json"

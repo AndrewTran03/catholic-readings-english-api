@@ -7,12 +7,14 @@
   "lectionary": "365",
   "readings": {
     "firstReading": "2 Corinthians 6:1-10",
+    "firstReadingText": "Brothers and sisters:\nAs your fellow workers, we appeal to you\nnot to receive the grace of God in vain.\nFor he says:\nIn an acceptable time I heard you,\nand on the day of salvation I helped you.\nBehold, now is a very acceptable time;\nbehold, now is the day of salvation.\nWe cause no one to stumble in anything,\nin order that no fault may be found with our ministry;\non the contrary, in everything we commend ourselves\nas ministers of God, through much endurance,\nin afflictions, hardships, constraints,\nbeatings, imprisonments, riots,\nlabors, vigils, fasts;\nby purity, knowledge, patience, kindness,\nin the Holy Spirit, in unfeigned love, in truthful speech,\nin the power of God;\nwith weapons of righteousness at the right and at the left;\nthrough glory and dishonor, insult and praise.\nWe are treated as deceivers and yet are truthful;\nas unrecognized and yet acknowledged;\nas dying and behold we live;\nas chastised and yet not put to death;\nas sorrowful yet always rejoicing;\nas poor yet enriching many;\nas having nothing and yet possessing all things.",
     "psalm": "Psalm 98:1, 2b, 3ab, 3cd-4",
     "psalmRefrain": "The Lord has made known his salvation.",
     "psalmText": "R.(2a) The Lord has made known his salvation.\nSing to the LORD a new song,\nfor he has done wondrous deeds;\nHis right hand has won victory for him,\nhis holy arm.\nR. The Lord has made known his salvation.\nIn the sight of the nations he has revealed his justice.\nHe has remembered his kindness and his faithfulness\ntoward the house of Israel.\nR. The Lord has made known his salvation.\nAll the ends of the earth have seen\nthe salvation by our God.\nSing joyfully to the LORD, all you lands;\nbreak into song; sing praise.\nR. The Lord has made known his salvation.",
     "gospelAcclamation": "Psalm 119:105",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nA lamp to my feet is your word,\na light to my path.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 5:38-42"
+    "gospel": "Matthew 5:38-42",
+    "gospelText": "Jesus said to his disciples:\n\"You have heard that it was said,\nAn eye for an eye and a tooth for a tooth.\nBut I say to you, offer no resistance to one who is evil.\nWhen someone strikes you on your right cheek,\nturn the other one to him as well.\nIf anyone wants to go to law with you over your tunic,\nhand him your cloak as well.\nShould anyone press you into service for one mile,\ngo with him for two miles.\nGive to the one who asks of you,\nand do not turn your back on one who wants to borrow.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/061625.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-16.json"

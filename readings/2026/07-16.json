@@ -7,12 +7,14 @@
   "lectionary": "392",
   "readings": {
     "firstReading": "Isaiah 26:7-9, 12, 16-19",
+    "firstReadingText": "The way of the just is smooth;\nthe path of the just you make level.\nYes, for your way and your judgments, O LORD,\nwe look to you;\nYour name and your title\nare the desire of our souls.\nMy soul yearns for you in the night,\nyes, my spirit within me keeps vigil for you;\nWhen your judgment dawns upon the earth,\nthe world's inhabitants learn justice.\nO LORD, you mete out peace to us,\nfor it is you who have accomplished all we have done.\nO LORD, oppressed by your punishment,\nwe cried out in anguish under your chastising.\nAs a woman about to give birth\nwrithes and cries out in her pains,\nso were we in your presence, O LORD.\nWe conceived and writhed in pain,\ngiving birth to wind;\nSalvation we have not achieved for the earth,\nthe inhabitants of the world cannot bring it forth.\nBut your dead shall live, their corpses shall rise;\nawake and sing, you who lie in the dust.\nFor your dew is a dew of light,\nand the land of shades gives birth.",
     "psalm": "Psalm 102:13-14ab and 15, 16-18, 19-21",
     "psalmRefrain": "From heaven the Lord looks down on the earth.",
     "psalmText": "R. (20b) From heaven the Lord looks down on the earth.\nYou, O LORD, abide forever,\nand your name through all generations.\nYou will arise and have mercy on Zion,\nfor it is time to pity her.\nFor her stones are dear to your servants,\nand her dust moves them to pity.\nR. From heaven the Lord looks down on the earth.\nThe nations shall revere your name, O LORD,\nand all the kings of the earth your glory,\nWhen the LORD has rebuilt Zion\nand appeared in his glory;\nWhen he has regarded the prayer of the destitute,\nand not despised their prayer.\nR. From heaven the Lord looks down on the earth.\nLet this be written for the generation to come,\nand let his future creatures praise the LORD:\n\"The LORD looked down from his holy height,\nfrom heaven he beheld the earth,\nTo hear the groaning of the prisoners,\nto release those doomed to die.\"\nR. From heaven the Lord looks down on the earth.",
     "gospelAcclamation": "Matthew 11:28",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nCome to me, all you who labor and are burdened,\nand I will give you rest, says the Lord.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 11:28-30"
+    "gospel": "Matthew 11:28-30",
+    "gospelText": "Jesus said:\n\"Come to me, all you who labor and are burdened,\nand I will give you rest.\nTake my yoke upon you and learn from me,\nfor I am meek and humble of heart;\nand you will find rest for yourselves.\nFor my yoke is easy, and my burden light.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/071626.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-16.json"

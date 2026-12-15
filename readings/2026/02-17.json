@@ -7,12 +7,14 @@
   "lectionary": "336",
   "readings": {
     "firstReading": "James 1:12-18",
+    "firstReadingText": "Blessed is he who perseveres in temptation,\nfor when he has been proven he will receive the crown of life\nthat he promised to those who love him.\nNo one experiencing temptation should say,\n\"I am being tempted by God\";\nfor God is not subject to temptation to evil,\nand he himself tempts no one.\nRather, each person is tempted when lured and enticed by his desire.\nThen desire conceives and brings forth sin,\nand when sin reaches maturity it gives birth to death.\nDo not be deceived, my beloved brothers and sisters:\nall good giving and every perfect gift is from above,\ncoming down from the Father of lights,\nwith whom there is no alteration or shadow caused by change.\nHe willed to give us birth by the word of truth\nthat we may be a kind of firstfruits of his creatures.",
     "psalm": "Psalm 94:12-13a, 14-15, 18-19",
     "psalmRefrain": "Blessed the man you instruct, O Lord.",
     "psalmText": "R. (12a) Blessed the man you instruct, O Lord.\nBlessed the man whom you instruct, O LORD,\nwhom by your law you teach,\nGiving him rest from evil days.\nR. Blessed the man you instruct, O Lord.\nFor the LORD will not cast off his people,\nnor abandon his inheritance;\nBut judgment shall again be with justice,\nand all the upright of heart shall follow it.\nR. Blessed the man you instruct, O Lord.\nWhen I say,\"My foot is slipping,\"\nyour mercy, O LORD, sustains me;\nWhen cares abound within me,\nyour comfort gladdens my soul.\nR. Blessed the man you instruct, O Lord.",
     "gospelAcclamation": "John 14:23",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever loves me will keep my word, says the Lord;\nand my Father will love him\nand we will come to him.\nR. Alleluia, alleluia.",
-    "gospel": "Mark 8:14-21"
+    "gospel": "Mark 8:14-21",
+    "gospelText": "The disciples had forgotten to bring bread,\nand they had only one loaf with them in the boat.\nJesus enjoined them,\"Watch out,\nguard against the leaven of the Pharisees\nand the leaven of Herod.\"\nThey concluded among themselves that\nit was because they had no bread.\nWhen he became aware of this he said to them,\n\"Why do you conclude that it is because you have no bread?\nDo you not yet understand or comprehend?\nAre your hearts hardened?\nDo you have eyes and not see, ears and not hear?\nAnd do you not remember,\nwhen I broke the five loaves for the five thousand,\nhow many wicker baskets full of fragments you picked up?\"\nThey answered him,\"Twelve.\"\n\"When I broke the seven loaves for the four thousand,\nhow many full baskets of fragments did you pick up?\"\nThey answered him,\"Seven.\"\nHe said to them,\"Do you still not understand?\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/021726.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/02-17.json"

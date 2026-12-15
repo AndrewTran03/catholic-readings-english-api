@@ -7,12 +7,14 @@
   "lectionary": "477",
   "readings": {
     "firstReading": "Ephesians 4:1-6",
+    "firstReadingText": "Brothers and sisters:\nI, a prisoner for the Lord,\nurge you to live in a manner worthy of the call you have received,\nwith all humility and gentleness, with patience,\nbearing with one another through love,\nstriving to preserve the unity of the spirit\nthrough the bond of peace;\none Body and one Spirit,\nas you were also called to the one hope of your call;\none Lord, one faith, one baptism;\none God and Father of all,\nwho is over all and through all and in all.",
     "psalm": "Psalm 24:1-2, 3-4ab, 5-6",
     "psalmRefrain": "Lord, this is the people that longs to see your face.",
     "psalmText": "R. (see 6) Lord, this is the people that longs to see your face.\nThe LORD’s are the earth and its fullness;\nthe world and those who dwell in it.\nFor he founded it upon the seas\nand established it upon the rivers.\nR. Lord, this is the people that longs to see your face.\nWho can ascend the mountain of the LORD?\nor who may stand in his holy place?\nHe whose hands are sinless, whose heart is clean,\nwho desires not what is vain.\nR. Lord, this is the people that longs to see your face.\nHe shall receive a blessing from the LORD,\na reward from God his savior.\nSuch is the race that seeks for him,\nthat seeks the face of the God of Jacob.\nR. Lord, this is the people that longs to see your face.",
     "gospelAcclamation": "See Matthew 11:25",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, Father, Lord of heaven and earth;\nyou have revealed to little ones the mysteries of the Kingdom.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 12:54-59"
+    "gospel": "Luke 12:54-59",
+    "gospelText": "Jesus said to the crowds,\n“When you see a cloud rising in the west\nyou say immediately that it is going to rain–and so it does;\nand when you notice that the wind is blowing from the south\nyou say that it is going to be hot–and so it is.\nYou hypocrites!\nYou know how to interpret the appearance of the earth and the sky;\nwhy do you not know how to interpret the present time?\n“Why do you not judge for yourselves what is right?\nIf you are to go with your opponent before a magistrate,\nmake an effort to settle the matter on the way;\notherwise your opponent will turn you over to the judge,\nand the judge hand you over to the constable,\nand the constable throw you into prison.\nI say to you, you will not be released\nuntil you have paid the last penny.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/102326.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-23.json"

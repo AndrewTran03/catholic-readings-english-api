@@ -7,12 +7,14 @@
   "lectionary": "359",
   "readings": {
     "firstReading": "1 Kings 17:1-6",
+    "firstReadingText": "Elijah the Tishbite, from Tishbe in Gilead, said to Ahab:\n“As the LORD, the God of Israel, lives, whom I serve,\nduring these years there shall be no dew or rain except at my word.”\nThe LORD then said to Elijah:\n“Leave here, go east\nand hide in the Wadi Cherith, east of the Jordan.\nYou shall drink of the stream,\nand I have commanded ravens to feed you there.”\nSo he left and did as the LORD had commanded.\nHe went and remained by the Wadi Cherith, east of the Jordan.\nRavens brought him bread and meat in the morning,\nand bread and meat in the evening,\nand he drank from the stream.",
     "psalm": "Psalm 121:1bc-2, 3-4, 5-6, 7-8",
     "psalmRefrain": "Our help is from the Lord, who made heaven and earth.",
     "psalmText": "R. (see 2) Our help is from the Lord, who made heaven and earth.\nI lift up my eyes toward the mountains;\nwhence shall help come to me?\nMy help is from the LORD,\nwho made heaven and earth.\nR. Our help is from the Lord, who made heaven and earth.\nMay he not suffer your foot to slip;\nmay he slumber not who guards you:\nIndeed he neither slumbers nor sleeps,\nthe guardian of Israel.\nR. Our help is from the Lord, who made heaven and earth.\nThe LORD is your guardian; the LORD is your shade;\nhe is beside you at your right hand.\nThe sun shall not harm you by day,\nnor the moon by night.\nR. Our help is from the Lord, who made heaven and earth.\nThe LORD will guard you from all evil;\nhe will guard your life.\nThe LORD will guard your coming and your going,\nboth now and forever.\nR. Our help is from the Lord, who made heaven and earth.",
     "gospelAcclamation": "Matthew 5:12a",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nRejoice and be glad;\nfor your reward will be great in heaven.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 5:1-12"
+    "gospel": "Matthew 5:1-12",
+    "gospelText": "When Jesus saw the crowds, he went up the mountain,\nand after he had sat down, his disciples came to him.\nHe began to teach them, saying:\n“Blessed are the poor in spirit,\nfor theirs is the Kingdom of heaven.\nBlessed are they who mourn,\nfor they will be comforted.\nBlessed are the meek,\nfor they will inherit the land.\nBlessed are they who hunger and thirst for righteousness,\nfor they will be satisfied.\nBlessed are the merciful,\nfor they will be shown mercy.\nBlessed are the clean of heart,\nfor they will see God.\nBlessed are the peacemakers,\nfor they will be called children of God.\nBlessed are they who are persecuted for the sake of righteousness,\nfor theirs is the Kingdom of heaven.\nBlessed are you when they insult you and persecute you\nand utter every kind of evil against you falsely because of me.\nRejoice and be glad,\nfor your reward will be great in heaven.\nThus they persecuted the prophets who were before you.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/060826.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-08.json"

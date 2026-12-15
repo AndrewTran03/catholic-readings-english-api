@@ -7,12 +7,14 @@
   "lectionary": "441",
   "readings": {
     "firstReading": "1 Timothy 1:1-2, 12-14",
+    "firstReadingText": "Paul, an Apostle of Christ Jesus by command of God our savior\nand of Christ Jesus our hope,\nto Timothy, my true child in faith:\ngrace, mercy, and peace from God the Father\nand Christ Jesus our Lord.\nI am grateful to him who has strengthened me, Christ Jesus our Lord,\nbecause he considered me trustworthy\nin appointing me to the ministry.\nI was once a blasphemer and a persecutor and an arrogant man,\nbut I have been mercifully treated\nbecause I acted out of ignorance in my unbelief.\nIndeed, the grace of our Lord has been abundant,\nalong with the faith and love that are in Christ Jesus.",
     "psalm": "Psalm 16:1b-2a and 5, 7-8, 11",
     "psalmRefrain": "You are my inheritance, O Lord.",
     "psalmText": "R. (see 5) You are my inheritance, O Lord.\nKeep me, O God, for in you I take refuge;\nI say to the LORD, “My Lord are you.”\nO LORD, my allotted portion and my cup,\nyou it is who hold fast my lot.\nR. You are my inheritance, O Lord.\nI bless the LORD who counsels me;\neven in the night my heart exhorts me.\nI set the LORD ever before me;\nwith him at my right hand I shall not be disturbed.\nR. You are my inheritance, O Lord.\nYou will show me the path to life,\nfullness of joys in your presence,\nthe delights at your right hand forever.\nR. You are my inheritance, O Lord.",
     "gospelAcclamation": "See John 17:17b, 17a",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nYour word, O Lord, is truth;\nconsecrate us in the truth.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 6:39-42"
+    "gospel": "Luke 6:39-42",
+    "gospelText": "Jesus told his disciples a parable:\n“Can a blind person guide a blind person?\nWill not both fall into a pit?\nNo disciple is superior to the teacher;\nbut when fully trained,\nevery disciple will be like his teacher.\nWhy do you notice the splinter in your brother’s eye,\nbut do not perceive the wooden beam in your own?\nHow can you say to your brother,\n‘Brother, let me remove that splinter in your eye,’\nwhen you do not even notice the wooden beam in your own eye?\nYou hypocrite! Remove the wooden beam from your eye first;\nthen you will see clearly\nto remove the splinter in your brother’s eye.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/091225.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-12.json"

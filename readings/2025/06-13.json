@@ -7,12 +7,14 @@
   "lectionary": "363",
   "readings": {
     "firstReading": "2 Corinthians 4:7-15",
+    "firstReadingText": "Brothers and sisters:\nWe hold this treasure in earthen vessels,\nthat the surpassing power may be of God and not from us.\nWe are afflicted in every way, but not constrained;\nperplexed, but not driven to despair;\npersecuted, but not abandoned;\nstruck down, but not destroyed;\nalways carrying about in the Body the dying of Jesus,\nso that the life of Jesus may also be manifested in our body.\nFor we who live are constantly being given up to death\nfor the sake of Jesus,\nso that the life of Jesus may be manifested in our mortal flesh.\nSo death is at work in us, but life in you.\nSince, then, we have the same spirit of faith,\naccording to what is written,\"I believed, therefore I spoke,\"\nwe too believe and therefore speak,\nknowing that the one who raised the Lord Jesus\nwill raise us also with Jesus\nand place us with you in his presence.\nEverything indeed is for you,\nso that the grace bestowed in abundance on more and more people\nmay cause the thanksgiving to overflow for the glory of God.",
     "psalm": "Psalm 116:10-11, 15-16, 17-18",
-    "psalmRefrain": "To you, Lord, I will offer a sacrifice of praise.",
+    "psalmRefrain": "Alleluia.",
     "psalmText": "R.(17a) To you, Lord, I will offer a sacrifice of praise.\nor:\nR. Alleluia.\nI believed, even when I said,\n\"I am greatly afflicted\";\nI said in my alarm,\n\"No man is dependable.\"\nR. To you, Lord, I will offer a sacrifice of praise.\nor:\nR. Alleluia.\nPrecious in the eyes of the LORD\nis the death of his faithful ones.\nO LORD, I am your servant;\nI am your servant, the son of your handmaid;\nyou have loosed my bonds.\nR. To you, Lord, I will offer a sacrifice of praise.\nor:\nR. Alleluia.\nTo you will I offer sacrifice of thanksgiving,\nand I will call upon the name of the LORD.\nMy vows to the LORD I will pay\nin the presence of all his people.\nR. To you, Lord, I will offer a sacrifice of praise.\nor:\nR. Alleluia.",
     "gospelAcclamation": "Philippians 2:15d, 16a",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nShine like lights in the world,\nas you hold on to the word of life.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 5:27-32"
+    "gospel": "Matthew 5:27-32",
+    "gospelText": "Jesus said to his disciples:\n\"You have heard that it was said, You shall not commit adultery.\nBut I say to you,\neveryone who looks at a woman with lust\nhas already committed adultery with her in his heart.\nIf your right eye causes you to sin,\ntear it out and throw it away.\nIt is better for you to lose one of your members\nthan to have your whole body thrown into Gehenna.\nAnd if your right hand causes you to sin,\ncut it off and throw it away.\nIt is better for you to lose one of your members\nthan to have your whole body go into Gehenna.\n\"It was also said,\nWhoever divorces his wife must give her a bill of divorce.\nBut I say to you,\nwhoever divorces his wife (unless the marriage is unlawful)\ncauses her to commit adultery,\nand whoever marries a divorced woman commits adultery.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/061325.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-13.json"

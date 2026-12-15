@@ -7,13 +7,16 @@
   "lectionary": "148",
   "readings": {
     "firstReading": "Exodus 22:20-26",
+    "firstReadingText": "Thus says the LORD:\n\"You shall not molest or oppress an alien,\nfor you were once aliens yourselves in the land of Egypt.\nYou shall not wrong any widow or orphan.\nIf ever you wrong them and they cry out to me,\nI will surely hear their cry.\nMy wrath will flare up, and I will kill you with the sword;\nthen your own wives will be widows, and your children orphans.\n\"If you lend money to one of your poor neighbors among my people,\nyou shall not act like an extortioner toward him\nby demanding interest from him.\nIf you take your neighbor's cloak as a pledge,\nyou shall return it to him before sunset;\nfor this cloak of his is the only covering he has for his body.\nWhat else has he to sleep in?\nIf he cries out to me, I will hear him; for I am compassionate.\"",
     "psalm": "Psalm 18:2-3, 3-4, 47, 51",
     "psalmRefrain": "I love you, Lord, my strength.",
     "psalmText": "R. (2) I love you, Lord, my strength.\nI love you, O LORD, my strength,\nO LORD, my rock, my fortress, my deliverer.\nR. I love you, Lord, my strength.\nMy God, my rock of refuge,\nmy shield, the horn of my salvation, my stronghold!\nPraised be the LORD, I exclaim,\nand I am safe from my enemies.\nR. I love you, Lord, my strength.\nThe LORD lives and blessed be my rock!\nExtolled be God my savior.\nYou who gave great victories to your king\nand showed kindness to your anointed.\nR. I love you, Lord, my strength.",
     "secondReading": "1 Thessalonians 1:5c-10",
+    "secondReadingText": "Brothers and sisters:\nYou know what sort of people we were among you for your sake.\nAnd you became imitators of us and of the Lord,\nreceiving the word in great affliction, with joy from the Holy Spirit,\nso that you became a model for all the believers\nin Macedonia and in Achaia.\nFor from you the word of the Lord has sounded forth\nnot only in Macedonia and in Achaia,\nbut in every place your faith in God has gone forth,\nso that we have no need to say anything.\nFor they themselves openly declare about us\nwhat sort of reception we had among you,\nand how you turned to God from idols\nto serve the living and true God\nand to await his Son from heaven,\nwhom he raised from the dead,\nJesus, who delivers us from the coming wrath.",
     "gospelAcclamation": "John 14:23",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever loves me will keep my word, says the Lord,\nand my Father will love him and we will come to him.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 22:34-40"
+    "gospel": "Matthew 22:34-40",
+    "gospelText": "When the Pharisees heard that Jesus had silenced the Sadducees,\nthey gathered together, and one of them,\na scholar of the law tested him by asking,\n\"Teacher, which commandment in the law is the greatest?\"\nHe said to him,\n\"You shall love the Lord, your God,\nwith all your heart,\nwith all your soul,\nand with all your mind.\nThis is the greatest and the first commandment.\nThe second is like it:\nYou shall love your neighbor as yourself.\nThe whole law and the prophets depend on these two commandments.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/102526.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-25.json"

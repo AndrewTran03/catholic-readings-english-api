@@ -7,12 +7,14 @@
   "lectionary": "356",
   "readings": {
     "firstReading": "2 Timothy 2:8-15",
+    "firstReadingText": "Beloved:\nRemember Jesus Christ, raised from the dead, a descendant of David:\nsuch is my Gospel, for which I am suffering,\neven to the point of chains, like a criminal.\nBut the word of God is not chained.\nTherefore, I bear with everything for the sake of those who are chosen,\nso that they too may obtain the salvation that is in Christ Jesus,\ntogether with eternal glory.\nThis saying is trustworthy:\nIf we have died with him\nwe shall also live with him;\nif we persevere\nwe shall also reign with him.\nBut if we deny him\nhe will deny us.\nIf we are unfaithful\nhe remains faithful,\nfor he cannot deny himself.\nRemind people of these things\nand charge them before God to stop disputing about words.\nThis serves no useful purpose since it harms those who listen.\nBe eager to present yourself as acceptable to God,\na workman who causes no disgrace,\nimparting the word of truth without deviation.",
     "psalm": "Psalm 25:4-5ab, 8-9, 10 and 14",
     "psalmRefrain": "Teach me your ways, O Lord.",
     "psalmText": "R. (4) Teach me your ways, O Lord.\nYour ways, O LORD, make known to me;\nteach me your paths,\nGuide me in your truth and teach me,\nfor you are God my savior.\nR. Teach me your ways, O Lord.\nGood and upright is the LORD;\nthus he shows sinners the way.\nHe guides the humble to justice,\nhe teaches the humble his way.\nR. Teach me your ways, O Lord.\nAll the paths of the LORD are kindness and constancy\ntoward those who keep his covenant and his decrees.\nThe friendship of the LORD is with those who fear him,\nand his covenant, for their instruction.\nR. Teach me your ways, O Lord.",
     "gospelAcclamation": "See 2 Timothy 1:10",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nOur Savior Jesus Christ has destroyed death\nand brought life to light through the Gospel.\nR. Alleluia, alleluia.",
-    "gospel": "Mark 12:28-34"
+    "gospel": "Mark 12:28-34",
+    "gospelText": "One of the scribes came to Jesus and asked him,\n\"Which is the first of all the commandments?\"\nJesus replied,\"The first is this:\nHear, O Israel!\nThe Lord our God is Lord alone!\nYou shall love the Lord your God with all your heart,\nwith all your soul, with all your mind,\nand with all your strength.\nThe second is this:\nYou shall love your neighbor as yourself.\nThere is no other commandment greater than these.\"\nThe scribe said to him,\"Well said, teacher.\nYou are right in saying,\nHe is One and there is no other than he.\nAnd to love him with all your heart,\nwith all your understanding,\nwith all your strength,\nand to love your neighbor as yourself\nis worth more than all burnt offerings and sacrifices.\"\nAnd when Jesus saw that he answered with understanding,\nhe said to him,\"You are not far from the Kingdom of God.\"\nAnd no one dared to ask him any more questions."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/060426.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-04.json"

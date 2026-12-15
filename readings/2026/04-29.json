@@ -7,12 +7,14 @@
   "lectionary": "281",
   "readings": {
     "firstReading": "Acts 12:24—13:5a",
+    "firstReadingText": "The word of God continued to spread and grow.\nAfter Barnabas and Saul completed their relief mission,\nthey returned to Jerusalem,\ntaking with them John, who is called Mark.\nNow there were in the Church at Antioch prophets and teachers:\nBarnabas, Symeon who was called Niger, Lucius of Cyrene,\nManaen who was a close friend of Herod the tetrarch, and Saul.\nWhile they were worshiping the Lord and fasting, the Holy Spirit said,\n“Set apart for me Barnabas and Saul\nfor the work to which I have called them.”\nThen, completing their fasting and prayer,\nthey laid hands on them and sent them off.\nSo they, sent forth by the Holy Spirit,\nwent down to Seleucia\nand from there sailed to Cyprus.\nWhen they arrived in Salamis,\nthey proclaimed the word of God in the Jewish synagogues.",
     "psalm": "Psalm 67:2-3, 5, 6 and 8",
     "psalmRefrain": "O God, let all the nations praise you!",
     "psalmText": "R. (4) O God, let all the nations praise you!\nor:\nR. Alleluia.\nMay God have pity on us and bless us;\nmay he let his face shine upon us.\nSo may your way be known upon earth;\namong all nations, your salvation.\nR. O God, let all the nations praise you!\nor:\nR. Alleluia.\nMay the nations be glad and exult\nbecause you rule the peoples in equity;\nthe nations on the earth you guide.\nR. O God, let all the nations praise you!\nor:\nR. Alleluia.\nMay the peoples praise you, O God;\nmay all the peoples praise you!\nMay God bless us,\nand may all the ends of the earth fear him!\nR. O God, let all the nations praise you!\nor:\nR. Alleluia.",
     "gospelAcclamation": "John 8:12",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the light of the world, says the Lord;\nwhoever follows me will have the light of life.\nR. Alleluia, alleluia.",
-    "gospel": "John 12:44-50"
+    "gospel": "John 12:44-50",
+    "gospelText": "Jesus cried out and said,\n“Whoever believes in me believes not only in me\nbut also in the one who sent me,\nand whoever sees me sees the one who sent me.\nI came into the world as light,\nso that everyone who believes in me might not remain in darkness.\nAnd if anyone hears my words and does not observe them,\nI do not condemn him,\nfor I did not come to condemn the world but to save the world.\nWhoever rejects me and does not accept my words\nhas something to judge him: the word that I spoke,\nit will condemn him on the last day,\nbecause I did not speak on my own,\nbut the Father who sent me commanded me what to say and speak.\nAnd I know that his commandment is eternal life.\nSo what I say, I say as the Father told me.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/042926.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/04-29.json"

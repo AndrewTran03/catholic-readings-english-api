@@ -7,13 +7,16 @@
   "lectionary": "84",
   "readings": {
     "firstReading": "Sirach 27:4-7",
+    "firstReadingText": "When a sieve is shaken, the husks appear;\nso do one’s faults when one speaks.\nAs the test of what the potter molds is in the furnace,\nso in tribulation is the test of the just.\nThe fruit of a tree shows the care it has had;\nso too does one’s speech disclose the bent of one’s mind.\nPraise no one before he speaks,\nfor it is then that people are tested.",
     "psalm": "Psalm 92:2-3, 13-14, 15-16",
     "psalmRefrain": "Lord, it is good to give thanks to you.",
     "psalmText": "R (cf. 2a) Lord, it is good to give thanks to you.\nIt is good to give thanks to the LORD,\nto sing praise to your name, Most High,\nTo proclaim your kindness at dawn\nand your faithfulness throughout the night.\nR Lord, it is good to give thanks to you.\nThe just one shall flourish like the palm tree,\nlike a cedar of Lebanon shall he grow.\nThey that are planted in the house of the LORD\nshall flourish in the courts of our God.\nR Lord, it is good to give thanks to you.\nThey shall bear fruit even in old age;\nvigorous and sturdy shall they be,\nDeclaring how just is the LORD,\nmy rock, in whom there is no wrong.\nR Lord, it is good to give thanks to you.",
     "secondReading": "1 Corinthians 15:54-58",
+    "secondReadingText": "Brothers and sisters:\nWhen this which is corruptible clothes itself with incorruptibility\nand this which is mortal clothes itself with immortality,\nthen the word that is written shall come about:\nDeath is swallowed up in victory.\nWhere, O death, is your victory?\nWhere, O death, is your sting?\nThe sting of death is sin,\nand the power of sin is the law.\nBut thanks be to God who gives us the victory\nthrough our Lord Jesus Christ.\nTherefore, my beloved brothers and sisters,\nbe firm, steadfast, always fully devoted to the work of the Lord,\nknowing that in the Lord your labor is not in vain.",
     "gospelAcclamation": "Philippians 2:15d, 16a",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nShine like lights in the world\nas you hold on to the word of life.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 6:39-45"
+    "gospel": "Luke 6:39-45",
+    "gospelText": "Jesus told his disciples a parable,\n“Can a blind person guide a blind person?\nWill not both fall into a pit?\nNo disciple is superior to the teacher;\nbut when fully trained,\nevery disciple will be like his teacher.\nWhy do you notice the splinter in your brother’s eye,\nbut do not perceive the wooden beam in your own?\nHow can you say to your brother,\n‘Brother, let me remove that splinter in your eye,’\nwhen you do not even notice the wooden beam in your own eye?\nYou hypocrite! Remove the wooden beam from your eye first;\nthen you will see clearly\nto remove the splinter in your brother’s eye.\n“A good tree does not bear rotten fruit,\nnor does a rotten tree bear good fruit.\nFor every tree is known by its own fruit.\nFor people do not pick figs from thornbushes,\nnor do they gather grapes from brambles.\nA good person out of the store of goodness in his heart produces good,\nbut an evil person out of a store of evil produces evil;\nfor from the fullness of the heart the mouth speaks.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/030225.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/03-02.json"

@@ -7,13 +7,16 @@
   "lectionary": "141",
   "readings": {
     "firstReading": "Habakkuk 1:2-3; 2:2-4",
+    "firstReadingText": "How long, O LORD? I cry for help\nbut you do not listen!\nI cry out to you,\"Violence!\"\nbut you do not intervene.\nWhy do you let me see ruin;\nwhy must I look at misery?\nDestruction and violence are before me;\nthere is strife, and clamorous discord.\nThen the LORD answered me and said:\nWrite down the vision clearly upon the tablets,\nso that one can read it readily.\nFor the vision still has its time,\npresses on to fulfillment, and will not disappoint;\nif it delays, wait for it,\nit will surely come, it will not be late.\nThe rash one has no integrity;\nbut the just one, because of his faith, shall live.",
     "psalm": "Psalm 95:1-2, 6-7, 8-9",
     "psalmRefrain": "If today you hear his voice, harden not your hearts.",
     "psalmText": "R. (8) If today you hear his voice, harden not your hearts.\nCome, let us sing joyfully to the LORD;\nlet us acclaim the Rock of our salvation.\nLet us come into his presence with thanksgiving;\nlet us joyfully sing psalms to him.\nR. If today you hear his voice, harden not your hearts.\nCome, let us bow down in worship;\nlet us kneel before the LORD who made us.\nFor he is our God,\nand we are the people he shepherds, the flock he guides.\nR. If today you hear his voice, harden not your hearts.\nOh, that today you would hear his voice:\n\"Harden not your hearts as at Meribah,\nas in the day of Massah in the desert,\nWhere your fathers tempted me;\nthey tested me though they had seen my works.\"\nR. If today you hear his voice, harden not your hearts.",
     "secondReading": "2 Timothy 1:6-8, 13-14",
+    "secondReadingText": "Beloved:\nI remind you, to stir into flame\nthe gift of God that you have through the imposition of my hands.\nFor God did not give us a spirit of cowardice\nbut rather of power and love and self-control.\nSo do not be ashamed of your testimony to our Lord,\nnor of me, a prisoner for his sake;\nbut bear your share of hardship for the gospel\nwith the strength that comes from God.\nTake as your norm the sound words that you heard from me,\nin the faith and love that are in Christ Jesus.\nGuard this rich trust with the help of the Holy Spirit\nthat dwells within us.",
     "gospelAcclamation": "1 Peter 1:25",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nThe word of the Lord remains forever.\nThis is the word that has been proclaimed to you.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 17:5-10"
+    "gospel": "Luke 17:5-10",
+    "gospelText": "The apostles said to the Lord,\"Increase our faith.\"\nThe Lord replied,\n\"If you have faith the size of a mustard seed,\nyou would say to this mulberry tree,\n'Be uprooted and planted in the sea,' and it would obey you.\n\"Who among you would say to your servant\nwho has just come in from plowing or tending sheep in the field,\n'Come here immediately and take your place at table'?\nWould he not rather say to him,\n'Prepare something for me to eat.\nPut on your apron and wait on me while I eat and drink.\nYou may eat and drink when I am finished'?\nIs he grateful to that servant because he did what was commanded?\nSo should it be with you.\nWhen you have done all you have been commanded,\nsay, 'We are unprofitable servants;\nwe have done what we were obliged to do.'\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/100525.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-05.json"

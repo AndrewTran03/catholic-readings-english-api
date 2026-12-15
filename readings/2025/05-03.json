@@ -7,12 +7,14 @@
   "lectionary": "561",
   "readings": {
     "firstReading": "1 Corinthians 15:1-8",
+    "firstReadingText": "I am reminding you, brothers and sisters,\nof the Gospel I preached to you,\nwhich you indeed received and in which you also stand.\nThrough it you are also being saved,\nif you hold fast to the word I preached to you,\nunless you believed in vain.\nFor I handed on to you as of first importance what I also received:\nthat Christ died for our sins\nin accordance with the Scriptures;\nthat he was buried;\nthat he was raised on the third day\nin accordance with the Scriptures;\nthat he appeared to Cephas, then to the Twelve.\nAfter that, he appeared to more\nthan five hundred brothers and sisters at once,\nmost of whom are still living,\nthough some have fallen asleep.\nAfter that he appeared to James,\nthen to all the Apostles.\nLast of all, as to one born abnormally,\nhe appeared to me.",
     "psalm": "Psalm 19:2-3, 4-5",
     "psalmRefrain": "Their message goes out through all the earth.",
     "psalmText": "R. (5) Their message goes out through all the earth.\nor:\nR. Alleluia.\nThe heavens declare the glory of God;\nand the firmament proclaims his handiwork.\nDay pours out the word to day;\nand night to night imparts knowledge.\nR. Their message goes out through all the earth.\nor:\nR. Alleluia.\nNot a word nor a discourse\nwhose voice is not heard;\nThrough all the earth their voice resounds,\nand to the ends of the world, their message.\nR. Their message goes out through all the earth.\nor:\nR. Alleluia.",
     "gospelAcclamation": "John 14:6b, 9c",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the way, the truth, and the life, says the Lord;\nPhilip, whoever has seen me has seen the Father.\nR. Alleluia, alleluia.",
-    "gospel": "John 14:6-14"
+    "gospel": "John 14:6-14",
+    "gospelText": "Jesus said to Thomas,\"I am the way and the truth and the life.\nNo one comes to the Father except through me.\nIf you know me, then you will also know my Father.\nFrom now on you do know him and have seen him.\"\nPhilip said to him,\n\"Master, show us the Father, and that will be enough for us.\"\nJesus said to him,\"Have I been with you for so long a time\nand you still do not know me, Philip?\nWhoever has seen me has seen the Father.\nHow can you say, 'Show us the Father'?\nDo you not believe that I am in the Father and the Father is in me?\nThe words that I speak to you I do not speak on my own.\nThe Father who dwells in me is doing his works.\nBelieve me that I am in the Father and the Father is in me,\nor else, believe because of the works themselves.\nAmen, amen, I say to you,\nwhoever believes in me will do the works that I do,\nand will do greater ones than these,\nbecause I am going to the Father.\nAnd whatever you ask in my name, I will do,\nso that the Father may be glorified in the Son.\nIf you ask anything of me in my name, I will do it.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/050325.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/05-03.json"

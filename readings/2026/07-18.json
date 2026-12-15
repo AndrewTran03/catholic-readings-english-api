@@ -7,12 +7,14 @@
   "lectionary": "394",
   "readings": {
     "firstReading": "Micah 2:1-5",
+    "firstReadingText": "Woe to those who plan iniquity,\nand work out evil on their couches;\nIn the morning light they accomplish it\nwhen it lies within their power.\nThey covet fields, and seize them;\nhouses, and they take them;\nThey cheat an owner of his house,\na man of his inheritance.\nTherefore thus says the LORD:\nBehold, I am planning against this race an evil\nfrom which you shall not withdraw your necks;\nNor shall you walk with head high,\nfor it will be a time of evil.\nOn that day a satire shall be sung over you,\nand there shall be a plaintive chant:\n\"Our ruin is complete,\nour fields are portioned out among our captors,\nThe fields of my people are measured out,\nand no one can get them back!\"\nThus you shall have no one\nto mark out boundaries by lot\nin the assembly of the LORD.",
     "psalm": "Psalm 10:1-2, 3-4, 7-8, 14",
     "psalmRefrain": "Do not forget the poor, O Lord!",
     "psalmText": "R. (12b) Do not forget the poor, O Lord!\nWhy, O LORD, do you stand aloof?\nWhy hide in times of distress?\nProudly the wicked harass the afflicted,\nwho are caught in the devices the wicked have contrived.\nR. Do not forget the poor, O Lord!\nFor the wicked man glories in his greed,\nand the covetous blasphemes, sets the LORD at nought.\nThe wicked man boasts,\"He will not avenge it\";\n\"There is no God,\"sums up his thoughts.\nR. Do not forget the poor, O Lord!\nHis mouth is full of cursing, guile and deceit;\nunder his tongue are mischief and iniquity.\nHe lurks in ambush near the villages;\nin hiding he murders the innocent;\nhis eyes spy upon the unfortunate.\nR. Do not forget the poor, O Lord!\nYou do see, for you behold misery and sorrow,\ntaking them in your hands.\nOn you the unfortunate man depends;\nof the fatherless you are the helper.\nR. Do not forget the poor, O Lord!",
     "gospelAcclamation": "2 Corinthians 5:19",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nGod was reconciling the world to himself in Christ,\nand entrusting to us the message of reconciliation.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 12:14-21"
+    "gospel": "Matthew 12:14-21",
+    "gospelText": "The Pharisees went out and took counsel against Jesus\nto put him to death.\nWhen Jesus realized this, he withdrew from that place.\nMany people followed him, and he cured them all,\nbut he warned them not to make him known.\nThis was to fulfill what had been spoken through Isaiah the prophet:\nBehold, my servant whom I have chosen,\nmy beloved in whom I delight;\nI shall place my Spirit upon him,\nand he will proclaim justice to the Gentiles.\nHe will not contend or cry out,\nnor will anyone hear his voice in the streets.\nA bruised reed he will not break,\na smoldering wick he will not quench,\nuntil he brings justice to victory.\nAnd in his name the Gentiles will hope."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/071826.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-18.json"

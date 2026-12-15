@@ -7,12 +7,14 @@
   "lectionary": "466",
   "readings": {
     "firstReading": "Galatians 3:22-29",
+    "firstReadingText": "Brothers and sisters:\nScripture confined all things under the power of sin,\nthat through faith in Jesus Christ\nthe promise might be given to those who believe.\nBefore faith came, we were held in custody under law,\nconfined for the faith that was to be revealed.\nConsequently, the law was our disciplinarian for Christ,\nthat we might be justified by faith.\nBut now that faith has come, we are no longer under a disciplinarian.\nFor through faith you are all children of God in Christ Jesus.\nFor all of you who were baptized into Christ\nhave clothed yourselves with Christ.\nThere is neither Jew nor Greek,\nthere is neither slave nor free person,\nthere is not male and female;\nfor you are all one in Christ Jesus.\nAnd if you belong to Christ, then you are Abraham’s descendants,\nheirs according to the promise.",
     "psalm": "Psalm 105:2-3, 4-5, 6-7",
     "psalmRefrain": "The Lord remembers his covenant for ever.",
     "psalmText": "R. (8a) The Lord remembers his covenant for ever.\nor:\nR. Alleluia.\nSing to him, sing his praise,\nproclaim all his wondrous deeds.\nGlory in his holy name;\nrejoice, O hearts that seek the LORD!\nR. The Lord remembers his covenant for ever.\nor:\nR. Alleluia.\nLook to the LORD in his strength;\nseek to serve him constantly.\nRecall the wondrous deeds that he has wrought,\nhis portents, and the judgments he has uttered.\nR. The Lord remembers his covenant for ever.\nor:\nR. Alleluia.\nYou descendants of Abraham, his servants,\nsons of Jacob, his chosen ones!\nHe, the LORD, is our God;\nthroughout the earth his judgments prevail.\nR. The Lord remembers his covenant for ever.\nor:\nR. Alleluia.",
     "gospelAcclamation": "Luke 11:28",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are those who hear the word of God\nand observe it.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 11:27-28"
+    "gospel": "Luke 11:27-28",
+    "gospelText": "While Jesus was speaking,\na woman from the crowd called out and said to him,\n“Blessed is the womb that carried you\nand the breasts at which you nursed.”\nHe replied, “Rather, blessed are those\nwho hear the word of God and observe it.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/101026.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-10.json"

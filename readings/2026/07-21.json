@@ -7,12 +7,14 @@
   "lectionary": "396",
   "readings": {
     "firstReading": "Micah 7:14-15, 18-20",
+    "firstReadingText": "Shepherd your people with your staff,\nthe flock of your inheritance,\nThat dwells apart in a woodland,\nin the midst of Carmel.\nLet them feed in Bashan and Gilead,\nas in the days of old;\nAs in the days when you came from the land of Egypt,\nshow us wonderful signs.Who is there like you, the God who removes guilt\nand pardons sin for the remnant of his inheritance;\nWho does not persist in anger forever,\nbut delights rather in clemency,\nAnd will again have compassion on us,\ntreading underfoot our guilt?\nYou will cast into the depths of the sea\nall our sins;\nYou will show faithfulness to Jacob,\nand grace to Abraham,\nAs you have sworn to our fathers\nfrom days of old.",
     "psalm": "Psalm 85:2-4, 5-6, 7-8",
     "psalmRefrain": "Lord, show us your mercy and love.",
     "psalmText": "R. (8a) Lord, show us your mercy and love.\nYou have favored, O LORD, your land;\nyou have brought back the captives of Jacob.\nYou have forgiven the guilt of your people;\nyou have covered all their sins.\nYou have withdrawn all your wrath;\nyou have revoked your burning anger.\nR. Lord, show us your mercy and love.\nRestore us, O God our savior,\nand abandon your displeasure against us.\nWill you be ever angry with us,\nprolonging your anger to all generations?\nR. Lord, show us your mercy and love.\nWill you not instead give us life;\nand shall not your people rejoice in you?\nShow us, O LORD, your kindness,\nand grant us your salvation.\nR. Lord, show us your mercy and love.",
     "gospelAcclamation": "John 14:23",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever loves me will keep my word,\nand my Father will love him\nand we will come to him.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 12:46-50"
+    "gospel": "Matthew 12:46-50",
+    "gospelText": "While Jesus was speaking to the crowds,\nhis mother and his brothers appeared outside,\nwishing to speak with him.\nSomeone told him, “Your mother and your brothers are standing outside,\nasking to speak with you.”\nBut he said in reply to the one who told him,\n“Who is my mother? Who are my brothers?”\nAnd stretching out his hand toward his disciples, he said,\n“Here are my mother and my brothers.\nFor whoever does the will of my heavenly Father\nis my brother, and sister, and mother.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/072126.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-21.json"

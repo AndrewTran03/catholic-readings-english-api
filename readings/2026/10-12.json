@@ -7,12 +7,14 @@
   "lectionary": "467",
   "readings": {
     "firstReading": "Galatians 4:22-24, 26-27, 31–5:1",
+    "firstReadingText": "Brothers and sisters:\nIt is written that Abraham had two sons,\none by the slave woman and the other by the freeborn woman.\nThe son of the slave woman was born naturally,\nthe son of the freeborn through a promise.\nNow this is an allegory.\nThese women represent two covenants.\nOne was from Mount Sinai, bearing children for slavery;\nthis is Hagar.\nBut the Jerusalem above is freeborn, and she is our mother.\nFor it is written:\nRejoice, you barren one who bore no children;\nbreak forth and shout, you who were not in labor;\nfor more numerous are the children of the deserted one\nthan of her who has a husband.\nTherefore, brothers and sisters,\nwe are children not of the slave woman\nbut of the freeborn woman.\nFor freedom Christ set us free; so stand firm\nand do not submit again to the yoke of slavery.",
     "psalm": "Psalm 113:1b-2, 3-4, 5a, 6-7",
     "psalmRefrain": "Blessed be the name of the Lord forever.",
     "psalmText": "R. (see 2) Blessed be the name of the Lord forever.\nor:\nR. Alleluia, alleluia.\nPraise, you servants of the LORD,\npraise the name of the LORD.\nBlessed be the name of the LORD\nboth now and forever.\nR. Blessed be the name of the Lord forever.\nor:\nR. Alleluia, alleluia.\nFrom the rising to the setting of the sun\nis the name of the LORD to be praised.\nHigh above all nations is the LORD;\nabove the heavens is his glory.\nR. Blessed be the name of the Lord forever.\nor:\nR. Alleluia, alleluia.\nWho is like the LORD, our God,\nwho looks upon the heavens and the earth below?\nHe raises up the lowly from the dust;\nfrom the dunghill he lifts up the poor.\nR. Blessed be the name of the Lord forever.\nor:\nR. Alleluia, alleluia.",
     "gospelAcclamation": "Psalm 95:8",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nIf today you hear his voice,\nharden not your hearts.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 11:29-32"
+    "gospel": "Luke 11:29-32",
+    "gospelText": "While still more people gathered in the crowd, Jesus said to them,\n“This generation is an evil generation;\nit seeks a sign, but no sign will be given it,\nexcept the sign of Jonah.\nJust as Jonah became a sign to the Ninevites,\nso will the Son of Man be to this generation.\nAt the judgment\nthe queen of the south will rise with the men of this generation\nand she will condemn them,\nbecause she came from the ends of the earth\nto hear the wisdom of Solomon,\nand there is something greater than Solomon here.\nAt the judgment the men of Nineveh will arise with this generation\nand condemn it,\nbecause at the preaching of Jonah they repented,\nand there is something greater than Jonah here.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/101226.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-12.json"

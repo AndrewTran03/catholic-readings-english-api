@@ -7,12 +7,14 @@
   "lectionary": "357",
   "readings": {
     "firstReading": "2 Timothy 3:10-17",
+    "firstReadingText": "You have followed my teaching, way of life,\npurpose, faith, patience, love, endurance, persecutions,\nand sufferings, such as happened to me\nin Antioch, Iconium, and Lystra,\npersecutions that I endured.\nYet from all these things the Lord delivered me.\nIn fact, all who want to live religiously in Christ Jesus\nwill be persecuted.\nBut wicked people and charlatans will go from bad to worse,\ndeceivers and deceived.\nBut you, remain faithful to what you have learned and believed,\nbecause you know from whom you learned it,\nand that from infancy you have known the sacred Scriptures,\nwhich are capable of giving you wisdom for salvation\nthrough faith in Christ Jesus.\nAll Scripture is inspired by God and is useful for teaching,\nfor refutation, for correction,\nand for training in righteousness,\nso that one who belongs to God may be competent,\nequipped for every good work.",
     "psalm": "Psalm 119:157, 160, 161, 165, 166, 168",
     "psalmRefrain": "O Lord, great peace have they who love your law.",
     "psalmText": "R. (165a) O Lord, great peace have they who love your law.\nThough my persecutors and my foes are many,\nI turn not away from your decrees.\nR. O Lord, great peace have they who love your law.\nPermanence is your word’s chief trait;\neach of your just ordinances is everlasting.\nR. O Lord, great peace have they who love your law.\nPrinces persecute me without cause\nbut my heart stands in awe of your word.\nR. O Lord, great peace have they who love your law.\nThose who love your law have great peace,\nand for them there is no stumbling block.\nR. O Lord, great peace have they who love your law.\nI wait for your salvation, O Lord,\nand your commands I fulfill.\nR. O Lord, great peace have they who love your law.\nI keep your precepts and your decrees,\nfor all my ways are before you.\nR. O Lord, great peace have they who love your law.",
     "gospelAcclamation": "John 14:23",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever loves me will keep my word,\nand my Father will love him\nand we will come to him.\nR. Alleluia, alleluia.",
-    "gospel": "Mark 12:35-37"
+    "gospel": "Mark 12:35-37",
+    "gospelText": "As Jesus was teaching in the temple area he said,\n“How do the scribes claim that the Christ is the son of David?\nDavid himself, inspired by the Holy Spirit, said:\nThe Lord said to my lord,\n‘Sit at my right hand\nuntil I place your enemies under your feet.’\nDavid himself calls him ‘lord’;\nso how is he his son?”\nThe great crowd heard this with delight."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/060526.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-05.json"

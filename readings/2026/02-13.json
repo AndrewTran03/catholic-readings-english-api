@@ -7,12 +7,14 @@
   "lectionary": "333",
   "readings": {
     "firstReading": "1 Kings 11:29-32; 12:19",
+    "firstReadingText": "Jeroboam left Jerusalem,\nand the prophet Ahijah the Shilonite met him on the road.\nThe two were alone in the area,\nand the prophet was wearing a new cloak.\nAhijah took off his new cloak,\ntore it into twelve pieces, and said to Jeroboam:\n“Take ten pieces for yourself;\nthe LORD, the God of Israel, says:\n‘I will tear away the kingdom from Solomon’s grasp\nand will give you ten of the tribes.\nOne tribe shall remain to him for the sake of David my servant,\nand of Jerusalem,\nthe city I have chosen out of all the tribes of Israel.’”\nIsrael went into rebellion against David’s house to this day.",
     "psalm": "Psalm 81:10-11ab, 12-13, 14-15",
     "psalmRefrain": "I am the Lord, your God: hear my voice.",
     "psalmText": "R. (11a and 9a) I am the Lord, your God: hear my voice.\n\"There shall be no strange god among you\nnor shall you worship any alien god.\nI, the LORD, am your God\nwho led you forth from the land of Egypt.\"\nR. I am the Lord, your God: hear my voice.\n\"My people heard not my voice,\nand Israel obeyed me not;\nSo I gave them up to the hardness of their hearts;\nthey walked according to their own counsels.\"\nR. I am the Lord, your God: hear my voice.\n\"If only my people would hear me,\nand Israel walk in my ways,\nQuickly would I humble their enemies;\nagainst their foes I would turn my hand.\"\nR. I am the Lord, your God: hear my voice.",
     "gospelAcclamation": "See Acts 16:14b",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nOpen our hearts, O Lord,\nto listen to the words of your Son.\nR. Alleluia, alleluia.",
-    "gospel": "Mark 7:31-37"
+    "gospel": "Mark 7:31-37",
+    "gospelText": "Jesus left the district of Tyre\nand went by way of Sidon to the Sea of Galilee,\ninto the district of the Decapolis.\nAnd people brought to him a deaf man who had a speech impediment\nand begged him to lay his hand on him.\nHe took him off by himself away from the crowd.\nHe put his finger into the man's ears\nand, spitting, touched his tongue;\nthen he looked up to heaven and groaned, and said to him,\n\"Ephphatha!\"(that is,\"Be opened!\")\nAnd immediately the man's ears were opened,\nhis speech impediment was removed,\nand he spoke plainly.\nHe ordered them not to tell anyone.\nBut the more he ordered them not to,\nthe more they proclaimed it.\nThey were exceedingly astonished and they said,\n\"He has done all things well.\nHe makes the deaf hear and the mute speak.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/021326.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/02-13.json"

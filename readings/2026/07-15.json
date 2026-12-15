@@ -7,12 +7,14 @@
   "lectionary": "391",
   "readings": {
     "firstReading": "Isaiah 10:5-7, 13b-16",
+    "firstReadingText": "Thus says the LORD:\nWoe to Assyria! My rod in anger,\nmy staff in wrath.\nAgainst an impious nation I send him,\nand against a people under my wrath I order him\nTo seize plunder, carry off loot,\nand tread them down like the mud of the streets.\nBut this is not what he intends,\nnor does he have this in mind;\nRather, it is in his heart to destroy,\nto make an end of nations not a few.\nFor he says:\n“By my own power I have done it,\nand by my wisdom, for I am shrewd.\nI have moved the boundaries of peoples,\ntheir treasures I have pillaged,\nand, like a giant, I have put down the enthroned.\nMy hand has seized like a nest\nthe riches of nations;\nAs one takes eggs left alone,\nso I took in all the earth;\nNo one fluttered a wing,\nor opened a mouth, or chirped!”\nWill the axe boast against him who hews with it?\nWill the saw exalt itself above him who wields it?\nAs if a rod could sway him who lifts it,\nor a staff him who is not wood!\nTherefore the Lord, the LORD of hosts,\nwill send among his fat ones leanness,\nAnd instead of his glory there will be kindling\nlike the kindling of fire.",
     "psalm": "Psalm 94:5-6, 7-8, 9-10, 14-15",
     "psalmRefrain": "The Lord will not abandon his people.",
     "psalmText": "R. (14a) The Lord will not abandon his people.\nYour people, O LORD, they trample down,\nyour inheritance they afflict.\nWidow and stranger they slay,\nthe fatherless they murder.\nR. The Lord will not abandon his people.\nAnd they say, “The LORD sees not;\nthe God of Jacob perceives not.”\nUnderstand, you senseless ones among the people;\nand, you fools, when will you be wise?\nR. The Lord will not abandon his people.\nShall he who shaped the ear not hear?\nor he who formed the eye not see?\nShall he who instructs nations not chastise,\nhe who teaches men knowledge?\nR. The Lord will not abandon his people.\nFor the LORD will not cast off his people,\nnor abandon his inheritance;\nBut judgment shall again be with justice,\nand all the upright of heart shall follow it.\nR. The Lord will not abandon his people",
     "gospelAcclamation": "Matthew 11:25",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, Father, Lord of heaven and earth,\nyou have revealed to little ones the mysteries of the Kingdom.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 11:25-27"
+    "gospel": "Matthew 11:25-27",
+    "gospelText": "At that time Jesus exclaimed:\n“I give praise to you, Father, Lord of heaven and earth,\nfor although you have hidden these things\nfrom the wise and the learned\nyou have revealed them to the childlike.\nYes, Father, such has been your gracious will.\nAll things have been handed over to me by my Father.\nNo one knows the Son except the Father,\nand no one knows the Father except the Son\nand anyone to whom the Son wishes to reveal him.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/071526.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-15.json"

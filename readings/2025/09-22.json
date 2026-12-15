@@ -7,12 +7,14 @@
   "lectionary": "449",
   "readings": {
     "firstReading": "Ezra 1:1-6",
+    "firstReadingText": "In the first year of Cyrus, king of Persia,\nin order to fulfill the word of the LORD spoken by Jeremiah,\nthe LORD inspired King Cyrus of Persia\nto issue this proclamation throughout his kingdom,\nboth by word of mouth and in writing:\n\"Thus says Cyrus, king of Persia:\n'All the kingdoms of the earth\nthe LORD, the God of heaven, has given to me,\nand he has also charged me to build him a house in Jerusalem,\nwhich is in Judah.\nTherefore, whoever among you belongs to any part of his people,\nlet him go up, and may his God be with him!\nLet everyone who has survived, in whatever place he may have dwelt,\nbe assisted by the people of that place\nwith silver, gold, goods, and cattle,\ntogether with free-will offerings\nfor the house of God in Jerusalem.'\"\nThen the family heads of Judah and Benjamin\nand the priests and Levites–\neveryone, that is, whom God had inspired to do so–\nprepared to go up to build the house of the LORD in Jerusalem.\nAll their neighbors gave them help in every way,\nwith silver, gold, goods, and cattle,\nand with many precious gifts\nbesides all their free-will offerings.",
     "psalm": "Psalm 126:1b-2ab, 2cd-3, 4-5, 6",
     "psalmRefrain": "The Lord has done marvels for us.",
     "psalmText": "R. (3) The Lord has done marvels for us.\nWhen the LORD brought back the captives of Zion,\nwe were like men dreaming.\nThen our mouth was filled with laughter,\nand our tongue with rejoicing.\nR. The Lord has done marvels for us.\nThen they said among the nations,\n\"The LORD has done great things for them.\"\nThe LORD has done great things for us;\nwe are glad indeed.\nR. The Lord has done marvels for us.\nRestore our fortunes, O LORD,\nlike the torrents in the southern desert.\nThose that sow in tears\nshall reap rejoicing.\nR. The Lord has done marvels for us.\nAlthough they go forth weeping,\ncarrying the seed to be sown,\nThey shall come back rejoicing,\ncarrying their sheaves.\nR. The Lord has done marvels for us.",
     "gospelAcclamation": "Matthew 5:16",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nLet your light shine before others,\nthat they may see your good deeds and glorify your heavenly Father.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 8:16-18"
+    "gospel": "Luke 8:16-18",
+    "gospelText": "Jesus said to the crowd:\n\"No one who lights a lamp conceals it with a vessel\nor sets it under a bed;\nrather, he places it on a lampstand\nso that those who enter may see the light.\nFor there is nothing hidden that will not become visible,\nand nothing secret that will not be known and come to light.\nTake care, then, how you hear.\nTo anyone who has, more will be given,\nand from the one who has not,\neven what he seems to have will be taken away.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/092225.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-22.json"

@@ -7,12 +7,14 @@
   "lectionary": "239",
   "readings": {
     "firstReading": "Deuteronomy 4:1, 5-9",
+    "firstReadingText": "Moses spoke to the people and said:\n\"Now, Israel, hear the statutes and decrees\nwhich I am teaching you to observe,\nthat you may live, and may enter in and take possession of the land\nwhich the LORD, the God of your fathers, is giving you.\nTherefore, I teach you the statutes and decrees\nas the LORD, my God, has commanded me,\nthat you may observe them in the land you are entering to occupy.\nObserve them carefully,\nfor thus will you give evidence\nof your wisdom and intelligence to the nations,\nwho will hear of all these statutes and say,\n'This great nation is truly a wise and intelligent people.'\nFor what great nation is there\nthat has gods so close to it as the LORD, our God, is to us\nwhenever we call upon him?\nOr what great nation has statutes and decrees\nthat are as just as this whole law\nwhich I am setting before you today?\n\"However, take care and be earnestly on your guard\nnot to forget the things which your own eyes have seen,\nnor let them slip from your memory as long as you live,\nbut teach them to your children and to your children's children.\"",
     "psalm": "Psalm 147:12-13, 15-16, 19-20",
     "psalmRefrain": "Praise the Lord, Jerusalem.",
     "psalmText": "R. (12a) Praise the Lord, Jerusalem.\nGlorify the LORD, O Jerusalem;\npraise your God, O Zion.\nFor he has strengthened the bars of your gates;\nhe has blessed your children within you.\nR. Praise the Lord, Jerusalem.\nHe sends forth his command to the earth;\nswiftly runs his word!\nHe spreads snow like wool;\nfrost he strews like ashes.\nR. Praise the Lord, Jerusalem.\nHe has proclaimed his word to Jacob,\nhis statutes and his ordinances to Israel.\nHe has not done thus for any other nation;\nhis ordinances he has not made known to them.\nR. Praise the Lord, Jerusalem.",
     "gospelAcclamation": "John 6:63c, 68c",
     "gospelAcclamationText": "Your words, Lord, are Spirit and life;\nyou have the words of everlasting life.",
-    "gospel": "Matthew 5:17-19"
+    "gospel": "Matthew 5:17-19",
+    "gospelText": "Jesus said to his disciples:\n\"Do not think that I have come to abolish the law or the prophets.\nI have come not to abolish but to fulfill.\nAmen, I say to you, until heaven and earth pass away,\nnot the smallest letter or the smallest part of a letter\nwill pass from the law,\nuntil all things have taken place.\nTherefore, whoever breaks one of the least of these commandments\nand teaches others to do so\nwill be called least in the Kingdom of heaven.\nBut whoever obeys and teaches these commandments\nwill be called greatest in the Kingdom of heaven.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/032625.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/03-26.json"

@@ -7,12 +7,14 @@
   "lectionary": "647",
   "readings": {
     "firstReading": "Daniel 7:9-10, 13-14",
+    "firstReadingText": "As I watched:\nThrones were set up\nand the Ancient One took his throne.\nHis clothing was bright as snow,\nand the hair on his head as white as wool;\nHis throne was flames of fire,\nwith wheels of burning fire.\nA surging stream of fire\nflowed out from where he sat;\nThousands upon thousands were ministering to him,\nand myriads upon myriads attended him.\nThe court was convened, and the books were opened.\nAs the visions during the night continued, I saw\nOne like a son of man coming,\non the clouds of heaven;\nWhen he reached the Ancient One\nand was presented before him,\nHe received dominion, glory, and kingship;\nnations and peoples of every language serve him.\nHis dominion is an everlasting dominion\nthat shall not be taken away,\nhis kingship shall not be destroyed.",
     "psalm": "Psalm 138:1-2ab, 2cde-3, 4-5",
     "psalmRefrain": "In the sight of the angels I will sing your praises, Lord.",
     "psalmText": "R. (1) In the sight of the angels I will sing your praises, Lord.\nI will give thanks to you, O LORD, with all my heart,\nfor you have heard the words of my mouth;\nin the presence of the angels I will sing your praise;\nI will worship at your holy temple\nand give thanks to your name.\nR. In the sight of the angels I will sing your praises, Lord.\nBecause of your kindness and your truth;\nfor you have made great above all things\nyour name and your promise.\nWhen I called, you answered me;\nyou built up strength within me.\nR. In the sight of the angels I will sing your praises, Lord.\nAll the kings of the earth shall give thanks to you, O LORD\nwhen they hear the words of your mouth;\nAnd they shall sing of the ways of the LORD\n\"Great is the glory of the LORD\nR. In the sight of the angels I will sing your praises, Lord.",
     "gospelAcclamation": "Psalm 103:21",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nBless the LORD, all you angels,\nyou ministers, who do his will.\nR. Alleluia, alleluia.",
-    "gospel": "John 1:47-51"
+    "gospel": "John 1:47-51",
+    "gospelText": "Jesus saw Nathanael coming toward him and said of him,\n\"Here is a true child of Israel.\nThere is no duplicity in him.\"\nNathanael said to him,\"How do you know me?\"\nJesus answered and said to him,\n\"Before Philip called you, I saw you under the fig tree.\"\nNathanael answered him,\n\"Rabbi, you are the Son of God; you are the King of Israel.\"\nJesus answered and said to him,\n\"Do you believe\nbecause I told you that I saw you under the fig tree?\nYou will see greater things than this.\"\nAnd he said to him,\"Amen, amen, I say to you,\nyou will see heaven opened\nand the angels of God ascending and descending on the Son of Man.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/092926.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-29.json"

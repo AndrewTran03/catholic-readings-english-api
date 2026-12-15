@@ -13,7 +13,7 @@ import time
 from datetime import date, timedelta
 from functools import lru_cache
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Sequence, Tuple
+from typing import Any, Dict, List, NamedTuple, Optional, Sequence, Tuple
 from urllib.parse import urljoin
 from zoneinfo import ZoneInfo
 
@@ -40,15 +40,24 @@ RATE_LIMIT_BACKOFF_SECONDS = 5
 MAX_CONSECUTIVE_RATE_LIMITS = 5
 MAX_CONSECUTIVE_404 = 15
 
-# Maps Easter Vigil / regular reading slot (1..7) -> (reading, psalm, refrain, text) keys.
-READING_SLOTS: Dict[int, Tuple[str, str, str, str]] = {
-    1: ("firstReading", "psalm", "psalmRefrain", "psalmText"),
-    2: ("secondReading", "secondPsalm", "secondPsalmRefrain", "secondPsalmText"),
-    3: ("thirdReading", "thirdPsalm", "thirdPsalmRefrain", "thirdPsalmText"),
-    4: ("fourthReading", "fourthPsalm", "fourthPsalmRefrain", "fourthPsalmText"),
-    5: ("fifthReading", "fifthPsalm", "fifthPsalmRefrain", "fifthPsalmText"),
-    6: ("sixthReading", "sixthPsalm", "sixthPsalmRefrain", "sixthPsalmText"),
-    7: ("seventhReading", "seventhPsalm", "seventhPsalmRefrain", "seventhPsalmText"),
+
+class ReadingSlot(NamedTuple):
+    reading: str
+    reading_text: str
+    psalm: str
+    psalm_refrain: str
+    psalm_text: str
+
+
+# Maps Easter Vigil / regular reading slot (1..7) -> ReadingSlot keys.
+READING_SLOTS: Dict[int, ReadingSlot] = {
+    1: ReadingSlot("firstReading", "firstReadingText", "psalm", "psalmRefrain", "psalmText"),
+    2: ReadingSlot("secondReading", "secondReadingText", "secondPsalm", "secondPsalmRefrain", "secondPsalmText"),
+    3: ReadingSlot("thirdReading", "thirdReadingText", "thirdPsalm", "thirdPsalmRefrain", "thirdPsalmText"),
+    4: ReadingSlot("fourthReading", "fourthReadingText", "fourthPsalm", "fourthPsalmRefrain", "fourthPsalmText"),
+    5: ReadingSlot("fifthReading", "fifthReadingText", "fifthPsalm", "fifthPsalmRefrain", "fifthPsalmText"),
+    6: ReadingSlot("sixthReading", "sixthReadingText", "sixthPsalm", "sixthPsalmRefrain", "sixthPsalmText"),
+    7: ReadingSlot("seventhReading", "seventhReadingText", "seventhPsalm", "seventhPsalmRefrain", "seventhPsalmText"),
 }
 CITATION_FIELDS: Tuple[str, ...] = (
     "firstReading",
@@ -69,11 +78,16 @@ CITATION_FIELDS: Tuple[str, ...] = (
     "gospelAcclamation",
     "gospel",
 )
-PRIMARY_READING_KEYS: Tuple[str, ...] = READING_SLOTS[1] + ("secondReading",)
-ADDITIONAL_READING_KEYS: Tuple[str, ...] = (
-    READING_SLOTS[2][1:] + tuple(k for slot in range(3, 8) for k in READING_SLOTS[slot]) + ("epistle",)
+PRIMARY_READING_KEYS: Tuple[str, ...] = tuple(READING_SLOTS[1]) + (
+    READING_SLOTS[2].reading,
+    READING_SLOTS[2].reading_text,
 )
-CLOSING_READING_KEYS: Tuple[str, ...] = ("gospelAcclamation", "gospelAcclamationText", "gospel")
+ADDITIONAL_READING_KEYS: Tuple[str, ...] = (
+    (READING_SLOTS[2].psalm, READING_SLOTS[2].psalm_refrain, READING_SLOTS[2].psalm_text)
+    + tuple(k for slot in range(3, 8) for k in READING_SLOTS[slot])
+    + ("epistle", "epistleText")
+)
+CLOSING_READING_KEYS: Tuple[str, ...] = ("gospelAcclamation", "gospelAcclamationText", "gospel", "gospelText")
 ROMAN_TO_INT: Dict[str, int] = {
     "I": 1,
     "1": 1,
@@ -373,8 +387,47 @@ def _request_with_retry(
 # ---------------------------------------------------------------------------
 
 
+def _append_inline_segments(parts: Sequence[str], lines: List[str]) -> None:
+    for seg in "".join(parts).split("\n"):
+        cleaned = clean_line(seg)
+        if cleaned:
+            lines.append(cleaned)
+
+
 def _extract_node_lines(node: Tag) -> List[str]:
-    """Extract cleaned lines from a block tag, preserving `<br>` line breaks and inline spacing."""
+    """Extract cleaned lines from a block tag, preserving `<br>` line breaks and nested blocks."""
+    if node.find(BLOCK_TAGS) is not None:
+        lines: List[str] = []
+        inline_parts: List[str] = []
+        for child in node.children:
+            if isinstance(child, Comment):
+                continue
+            if isinstance(child, NavigableString):
+                inline_parts.append(str(child))
+                continue
+            if not isinstance(child, Tag) or child.name in ("script", "style", "audio"):
+                continue
+            if child.name in BLOCK_TAGS or child.find(BLOCK_TAGS) is not None:
+                if inline_parts:
+                    _append_inline_segments(inline_parts, lines)
+                    inline_parts.clear()
+                lines.extend(_extract_node_lines(child))
+            elif child.name == "br":
+                inline_parts.append("\n")
+            else:
+                for desc in child.descendants:
+                    if isinstance(desc, Comment):
+                        continue
+                    if isinstance(desc, Tag) and desc.name == "br":
+                        inline_parts.append("\n")
+                    elif isinstance(desc, NavigableString):
+                        if any(isinstance(p, Tag) and p.name in ("script", "style", "audio") for p in desc.parents):
+                            continue
+                        inline_parts.append(str(desc))
+        if inline_parts:
+            _append_inline_segments(inline_parts, lines)
+        return lines
+
     parts: List[str] = []
     for desc in node.descendants:
         if isinstance(desc, Comment):
@@ -382,15 +435,11 @@ def _extract_node_lines(node: Tag) -> List[str]:
         if isinstance(desc, Tag) and desc.name == "br":
             parts.append("\n")
         elif isinstance(desc, NavigableString):
-            parent = desc.parent
-            if isinstance(parent, Tag) and parent.name in ("script", "style", "audio"):
+            if any(isinstance(p, Tag) and p.name in ("script", "style", "audio") for p in desc.parents):
                 continue
             parts.append(str(desc))
-    lines: List[str] = []
-    for seg in "".join(parts).split("\n"):
-        cleaned = clean_line(seg)
-        if cleaned:
-            lines.append(cleaned)
+    lines = []
+    _append_inline_segments(parts, lines)
     return lines
 
 
@@ -479,6 +528,12 @@ def _extract_title_and_lectionary(soup: BeautifulSoup) -> Tuple[Optional[str], O
     return title, lectionary
 
 
+def _extract_body_text(header: Tag) -> Optional[str]:
+    """Return the cleaned, newline-joined body text following a reading `<header>`."""
+    body_lines = _extract_following_lines(header)
+    return "\n".join(body_lines).strip() or None
+
+
 def _parse_readings_from_soup(soup: BeautifulSoup) -> Dict[str, Any]:
     """Parse all `<header class="content-header">` reading sections in a USCCB page."""
     container = soup.select_one("div.b-verse") or soup
@@ -489,6 +544,13 @@ def _parse_readings_from_soup(soup: BeautifulSoup) -> Dict[str, Any]:
     fields: Dict[str, Any] = {}
     reading_slot = 1
     seen_epistle = False
+
+    def assign_reading(cit_key: str, text_key: str, cit: Optional[str], hdr: Tag) -> None:
+        if cit_key not in fields and text_key not in fields:
+            if cit:
+                fields[cit_key] = cit
+            if body_text := _extract_body_text(hdr):
+                fields[text_key] = body_text
 
     for hdr in headers:
         name_el = hdr.select_one(".name") or hdr.select_one("h3, h4, h2")
@@ -505,21 +567,19 @@ def _parse_readings_from_soup(soup: BeautifulSoup) -> Dict[str, Any]:
         if m := NUMBERED_READING_RE.search(name):
             token = (m.group(1) or m.group(2) or "").upper()
             reading_slot = ROMAN_TO_INT[token]
-            key = READING_SLOTS[reading_slot][0]
-            if key not in fields and cit:
-                fields[key] = cit
+            slot = READING_SLOTS[reading_slot]
+            assign_reading(slot.reading, slot.reading_text, cit, hdr)
             continue
 
         if BARE_READING_RE.match(name):
-            if "firstReading" not in fields and cit:
-                fields["firstReading"] = cit
             reading_slot = 1
+            slot = READING_SLOTS[1]
+            assign_reading(slot.reading, slot.reading_text, cit, hdr)
             continue
 
         if EPISTLE_RE.match(name):
             seen_epistle = True
-            if "epistle" not in fields and cit:
-                fields["epistle"] = cit
+            assign_reading("epistle", "epistleText", cit, hdr)
             continue
 
         if PSALM_HEADER_RE.match(name):
@@ -531,15 +591,15 @@ def _parse_readings_from_soup(soup: BeautifulSoup) -> Dict[str, Any]:
                     fields["gospelAcclamationText"] = "\n".join(body_lines).strip()
             else:
                 psalm_body, inline_accl_cit, inline_accl_lines = _split_inline_acclamation(body_lines)
-                _, p_key, r_key, t_key = READING_SLOTS[reading_slot]
-                if p_key not in fields and t_key not in fields:
+                slot = READING_SLOTS[reading_slot]
+                if slot.psalm not in fields and slot.psalm_text not in fields:
                     if cit:
-                        fields[p_key] = cit
+                        fields[slot.psalm] = cit
                     refrain, psalm_text = _parse_psalm_lines(psalm_body)
                     if refrain:
-                        fields[r_key] = refrain
+                        fields[slot.psalm_refrain] = refrain
                     if psalm_text:
-                        fields[t_key] = psalm_text
+                        fields[slot.psalm_text] = psalm_text
                 if inline_accl_cit and "gospelAcclamation" not in fields:
                     fields["gospelAcclamation"] = inline_accl_cit
                 if inline_accl_lines and "gospelAcclamationText" not in fields:
@@ -555,8 +615,7 @@ def _parse_readings_from_soup(soup: BeautifulSoup) -> Dict[str, Any]:
             continue
 
         if GOSPEL_HEADER_RE.match(name):
-            if "gospel" not in fields and cit:
-                fields["gospel"] = cit
+            assign_reading("gospel", "gospelText", cit, hdr)
             continue
 
     return _order_readings(fields)

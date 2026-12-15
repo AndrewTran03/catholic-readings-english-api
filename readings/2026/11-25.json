@@ -7,12 +7,14 @@
   "lectionary": "505",
   "readings": {
     "firstReading": "Revelation 15:1-4",
+    "firstReadingText": "I, John, saw in heaven another sign, great and awe-inspiring:\nseven angels with the seven last plagues,\nfor through them God’s fury is accomplished.\nThen I saw something like a sea of glass mingled with fire.\nOn the sea of glass were standing those\nwho had won the victory over the beast\nand its image and the number that signified its name.\nThey were holding God’s harps,\nand they sang the song of Moses, the servant of God,\nand the song of the Lamb:\n“Great and wonderful are your works,\nLord God almighty.\nJust and true are your ways,\nO king of the nations.\nWho will not fear you, Lord,\nor glorify your name?\nFor you alone are holy.\nAll the nations will come\nand worship before you,\nfor your righteous acts have been revealed.”",
     "psalm": "Psalm 98:1, 2-3ab, 7-8, 9",
     "psalmRefrain": "Great and wonderful are all your works, Lord, mighty God!",
     "psalmText": "R. (Rev. 15: 3b) Great and wonderful are all your works, Lord, mighty God!\nSing to the LORD a new song,\nfor he has done wondrous deeds;\nHis right hand has won victory for him,\nhis holy arm.\nR. Great and wonderful are all your works, Lord, mighty God!\nThe LORD has made his salvation known:\nin the sight of the nations he has revealed his justice.\nHe has remembered his kindness and his faithfulness\ntoward the house of Israel.\nR. Great and wonderful are all your works, Lord, mighty God!\nLet the sea and what fills it resound,\nthe world and those who dwell in it;\nLet the rivers clap their hands,\nthe mountains shout with them for joy.\nR. Great and wonderful are all your works, Lord, mighty God!\nBefore the LORD, for he comes,\nfor he comes to rule the earth;\nHe will rule the world with justice\nand the peoples with equity.\nR. Great and wonderful are all your works, Lord, mighty God!",
     "gospelAcclamation": "Revelation 2:10c",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nRemain faithful until death,\nand I will give you the crown of life.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 21:12-19"
+    "gospel": "Luke 21:12-19",
+    "gospelText": "Jesus said to the crowd:\n“They will seize and persecute you,\nthey will hand you over to the synagogues and to prisons,\nand they will have you led before kings and governors\nbecause of my name.\nIt will lead to your giving testimony.\nRemember, you are not to prepare your defense beforehand,\nfor I myself shall give you a wisdom in speaking\nthat all your adversaries will be powerless to resist or refute.\nYou will even be handed over by parents,\nbrothers, relatives, and friends,\nand they will put some of you to death.\nYou will be hated by all because of my name,\nbut not a hair on your head will be destroyed.\nBy your perseverance you will secure your lives.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/112526.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/11-25.json"

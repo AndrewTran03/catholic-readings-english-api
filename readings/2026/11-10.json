@@ -7,12 +7,14 @@
   "lectionary": "492",
   "readings": {
     "firstReading": "Titus 2:1-8, 11-14",
+    "firstReadingText": "Beloved:\nYou must say what is consistent with sound doctrine,\nnamely, that older men should be temperate, dignified,\nself-controlled, sound in faith, love, and endurance.\nSimilarly, older women should be reverent in their behavior,\nnot slanderers, not addicted to drink,\nteaching what is good, so that they may train younger women\nto love their husbands and children,\nto be self-controlled, chaste, good homemakers,\nunder the control of their husbands,\nso that the word of God may not be discredited.\nUrge the younger men, similarly, to control themselves,\nshowing yourself as a model of good deeds in every respect,\nwith integrity in your teaching, dignity, and sound speech\nthat cannot be criticized,\nso that the opponent will be put to shame\nwithout anything bad to say about us.\nFor the grace of God has appeared, saving all\nand training us to reject godless ways and worldly desires\nand to live temperately, justly, and devoutly in this age,\nas we await the blessed hope,\nthe appearance of the glory of the great God\nand of our savior Jesus Christ,\nwho gave himself for us to deliver us from all lawlessness\nand to cleanse for himself a people as his own,\neager to do what is good.",
     "psalm": "Psalm 37:3-4, 18 and 23, 27 and 29",
     "psalmRefrain": "The salvation of the just comes from the Lord.",
     "psalmText": "R. (39a) The salvation of the just comes from the Lord.\nTrust in the LORD and do good,\nthat you may dwell in the land and be fed in security.\nTake delight in the LORD,\nand he will grant you your heart’s requests.\nR. The salvation of the just comes from the Lord.\nThe LORD watches over the lives of the wholehearted;\ntheir inheritance lasts forever.\nBy the LORD are the steps of a man made firm,\nand he approves his way.\nR. The salvation of the just comes from the Lord.\nTurn from evil and do good,\nthat you may abide forever;\nThe just shall possess the land\nand dwell in it forever.\nR. The salvation of the just comes from the Lord.",
     "gospelAcclamation": "John 14:23",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever loves me will keep my word,\nand my Father will love him,\nand we will come to him.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 17:7-10"
+    "gospel": "Luke 17:7-10",
+    "gospelText": "Jesus said to the Apostles:\n“Who among you would say to your servant\nwho has just come in from plowing or tending sheep in the field,\n‘Come here immediately and take your place at table’?\nWould he not rather say to him,\n‘Prepare something for me to eat.\nPut on your apron and wait on me while I eat and drink.\nYou may eat and drink when I am finished’?\nIs he grateful to that servant because he did what was commanded?\nSo should it be with you.\nWhen you have done all you have been commanded, say,\n‘We are unprofitable servants;\nwe have done what we were obliged to do.’”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/111026.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/11-10.json"

@@ -7,12 +7,14 @@
   "lectionary": "462",
   "readings": {
     "firstReading": "Jonah 3:1-10",
+    "firstReadingText": "The word of the LORD came to Jonah a second time:\n\"Set out for the great city of Nineveh,\nand announce to it the message that I will tell you.\"\nSo Jonah made ready and went to Nineveh,\naccording to the LORD's bidding.\nNow Nineveh was an enormously large city;\nit took three days to go through it.\nJonah began his journey through the city,\nand had gone but a single day's walk announcing,\n\"Forty days more and Nineveh shall be destroyed,\"\nwhen the people of Nineveh believed God;\nthey proclaimed a fast and all of them, great and small,\nput on sackcloth.\nWhen the news reached the king of Nineveh,\nhe rose from his throne, laid aside his robe,\ncovered himself with sackcloth, and sat in the ashes.\nThen he had this proclaimed throughout Nineveh,\nby decree of the king and his nobles:\n\"Neither man nor beast, neither cattle nor sheep,\nshall taste anything;\nthey shall not eat, nor shall they drink water.\nMan and beast shall be covered with sackcloth\nand call loudly to God;\nevery man shall turn from his evil way\nand from the violence he has in hand.\nWho knows, God may relent and forgive,\nand withhold his blazing wrath,\nso that we shall not perish.\"\nWhen God saw by their actions how they turned from their evil way,\nhe repented of the evil that he had threatened to do to them;\nhe did not carry it out.",
     "psalm": "Psalm 130:1b-2, 3-4ab, 7-8",
     "psalmRefrain": "If you, O Lord, mark iniquities, who can stand?",
     "psalmText": "R. (3) If you, O Lord, mark iniquities, who can stand?\nOut of the depths I cry to you, O LORD\nLORD, hear my voice!\nLet your ears be attentive\nto my voice in supplication.\nR. If you, O Lord, mark iniquities, who can stand?\nIf you, O LORD, mark iniquities,\nLORD, who can stand?\nBut with you is forgiveness,\nthat you may be revered.\nR. If you, O Lord, mark iniquities, who can stand?\nLet Israel wait for the LORD,\nFor with the LORD is kindness\nand with him is plenteous redemption;\nAnd he will redeem Israel\nfrom all their iniquities.\nR. If you, O Lord, mark iniquities, who can stand?",
     "gospelAcclamation": "Luke 11:28",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are those who hear the word of God\nand observe it.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 10:38-42"
+    "gospel": "Luke 10:38-42",
+    "gospelText": "Jesus entered a village\nwhere a woman whose name was Martha welcomed him.\nShe had a sister named Mary\nwho sat beside the Lord at his feet listening to him speak.\nMartha, burdened with much serving, came to him and said,\n\"Lord, do you not care\nthat my sister has left me by myself to do the serving?\nTell her to help me.\"\nThe Lord said to her in reply,\n\"Martha, Martha, you are anxious and worried about many things.\nThere is need of only one thing.\nMary has chosen the better part\nand it will not be taken from her.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/100725.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-07.json"

@@ -7,11 +7,13 @@
   "lectionary": "444/639",
   "readings": {
     "firstReading": "1 Corinthians 12:12-14, 27-31a",
+    "firstReadingText": "Brothers and sisters:\nAs a body is one though it has many parts,\nand all the parts of the body, though many, are one body,\nso also Christ.\nFor in one Spirit we were all baptized into one Body,\nwhether Jews or Greeks, slaves or free persons,\nand we were all given to drink of one Spirit.\nNow the body is not a single part, but many.\nNow you are Christ’s Body, and individually parts of it.\nSome people God has designated in the Church\nto be, first, Apostles; second, prophets; third, teachers;\nthen, mighty deeds;\nthen gifts of healing, assistance, administration,\nand varieties of tongues.\nAre all Apostles? Are all prophets? Are all teachers?\nDo all work mighty deeds? Do all have gifts of healing?\nDo all speak in tongues? Do all interpret?\nStrive eagerly for the greatest spiritual gifts.",
     "psalm": "Psalm 100:1b-2, 3, 4, 5",
     "psalmRefrain": "We are his people: the sheep of his flock.",
     "psalmText": "R. (3) We are his people: the sheep of his flock.\nSing joyfully to the LORD, all you lands;\nserve the LORD with gladness;\ncome before him with joyful song.\nR. We are his people: the sheep of his flock.\nKnow that the LORD is God;\nhe made us, his we are;\nhis people, the flock he tends.\nR. We are his people: the sheep of his flock.\nEnter his gates with thanksgiving,\nhis courts with praise;\nGive thanks to him; bless his name.\nR. We are his people: the sheep of his flock.\nFor he is good, the LORD,\nwhose kindness endures forever,\nand his faithfulness, to all generations.\nR. We are his people: the sheep of his flock.",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, O Virgin Mary;\nwithout dying you won the Martyr’s crown\nbeneath the Cross of the Lord.\nR. Alleluia, alleluia.",
-    "gospel": "John 19:25-27"
+    "gospel": "John 19:25-27",
+    "gospelText": "Standing by the cross of Jesus were his mother\nand his mother’s sister, Mary the wife of Clopas,\nand Mary Magdalene.\nWhen Jesus saw his mother and the disciple there whom he loved\nhe said to his mother, “Woman, behold, your son.”\nThen he said to the disciple,\n“Behold, your mother.”\nAnd from that hour the disciple took her into his home.\nor\nLuke 2:33-35\nJesus’ father and mother were amazed at what was said about him;\nand Simeon blessed them and said to Mary his mother,\n“Behold, this child is destined\nfor the fall and rise of many in Israel,\nand to be a sign that will be contradicted\nand you yourself a sword will pierce\nso that the thoughts of many hearts may be revealed.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/091526.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-15.json"

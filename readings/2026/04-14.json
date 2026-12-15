@@ -7,12 +7,14 @@
   "lectionary": "268",
   "readings": {
     "firstReading": "Acts 4:32-37",
+    "firstReadingText": "The community of believers was of one heart and mind,\nand no one claimed that any of his possessions was his own,\nbut they had everything in common.\nWith great power the Apostles bore witness\nto the resurrection of the Lord Jesus,\nand great favor was accorded them all.\nThere was no needy person among them,\nfor those who owned property or houses would sell them,\nbring the proceeds of the sale,\nand put them at the feet of the Apostles,\nand they were distributed to each according to need.\nThus Joseph, also named by the Apostles Barnabas\n(which is translated\"son of encouragement\"),\na Levite, a Cypriot by birth,\nsold a piece of property that he owned,\nthen brought the money and put it at the feet of the Apostles.",
     "psalm": "Psalm 93:1ab, 1cd-2, 5",
     "psalmRefrain": "The Lord is king; he is robed in majesty.",
     "psalmText": "R. (1a) The Lord is king; he is robed in majesty.\nor:\nR. Alleluia.\nThe LORD is king, in splendor robed;\nrobed is the LORD and girt about with strength.\nR. The Lord is king; he is robed in majesty.\nor:\nR. Alleluia.\nAnd he has made the world firm,\nnot to be moved.\nYour throne stands firm from of old;\nfrom everlasting you are, O LORD.\nR. The Lord is king; he is robed in majesty.\nor:\nR. Alleluia.\nYour decrees are worthy of trust indeed:\nholiness befits your house,\nO LORD, for length of days.\nR. The Lord is king; he is robed in majesty.\nor:\nR. Alleluia.",
     "gospelAcclamation": "John 3:14-15",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Son of Man must be lifted up,\nso that everyone who believes in him\nmay have eternal life.\nR. Alleluia, alleluia.",
-    "gospel": "John 3:7b-15"
+    "gospel": "John 3:7b-15",
+    "gospelText": "Jesus said to Nicodemus:\n\"'You must be born from above.'\nThe wind blows where it wills, and you can hear the sound it makes,\nbut you do not know where it comes from or where it goes;\nso it is with everyone who is born of the Spirit.\"\nNicodemus answered and said to him,\n'How can this happen?\"\nJesus answered and said to him,\n\"You are the teacher of Israel and you do not understand this?\nAmen, amen, I say to you,\nwe speak of what we know and we testify to what we have seen,\nbut you people do not accept our testimony.\nIf I tell you about earthly things and you do not believe,\nhow will you believe if I tell you about heavenly things?\nNo one has gone up to heaven\nexcept the one who has come down from heaven, the Son of Man.\nAnd just as Moses lifted up the serpent in the desert,\nso must the Son of Man be lifted up,\nso that everyone who believes in him may have eternal life.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/041426.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/04-14.json"

@@ -7,12 +7,14 @@
   "lectionary": "697",
   "readings": {
     "firstReading": "1 John 1:1-4",
+    "firstReadingText": "Beloved:\nWhat was from the beginning,\nwhat we have heard,\nwhat we have seen with our eyes,\nwhat we looked upon\nand touched with our hands\nconcerns the Word of life —\nfor the life was made visible;\nwe have seen it and testify to it\nand proclaim to you the eternal life\nthat was with the Father and was made visible to us—\nwhat we have seen and heard\nwe proclaim now to you,\nso that you too may have fellowship with us;\nfor our fellowship is with the Father\nand with his Son, Jesus Christ.\nWe are writing this so that our joy may be complete.",
     "psalm": "Psalm 97:1-2, 5-6, 11-12",
     "psalmRefrain": "Rejoice in the Lord, you just!",
     "psalmText": "R. (12) Rejoice in the Lord, you just!\nThe LORD is king; let the earth rejoice;\nlet the many isles be glad.\nClouds and darkness are around him,\njustice and judgment are the foundation of his throne.\nR. Rejoice in the Lord, you just!\nThe mountains melt like wax before the LORD,\nbefore the LORD of all the earth.\nThe heavens proclaim his justice,\nand all peoples see his glory.\nR. Rejoice in the Lord, you just!\nLight dawns for the just;\nand gladness, for the upright of heart.\nBe glad in the LORD, you just,\nand give thanks to his holy name.\nR. Rejoice in the Lord, you just!",
     "gospelAcclamation": "See Te Deum",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nWe praise you, O God,\nwe acclaim you as Lord;\nthe glorious company of Apostles praise you.\nR. Alleluia, alleluia.",
-    "gospel": "John 20:1a and 2-8"
+    "gospel": "John 20:1a and 2-8",
+    "gospelText": "On the first day of the week,\nMary Magdalene ran and went to Simon Peter\nand to the other disciple whom Jesus loved, and told them,\n\"They have taken the Lord from the tomb,\nand we do not know where they put him.\"\nSo Peter and the other disciple went out and came to the tomb.\nThey both ran, but the other disciple ran faster than Peter\nand arrived at the tomb first;\nhe bent down and saw the burial cloths there, but did not go in.\nWhen Simon Peter arrived after him,\nhe went into the tomb and saw the burial cloths there,\nand the cloth that had covered his head,\nnot with the burial cloths but rolled up in a separate place.\nThen the other disciple also went in,\nthe one who had arrived at the tomb first,\nand he saw and believed."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/122725.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/12-27.json"

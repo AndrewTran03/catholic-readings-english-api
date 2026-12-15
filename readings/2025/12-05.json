@@ -7,11 +7,13 @@
   "lectionary": "179",
   "readings": {
     "firstReading": "Isaiah 29:17-24",
+    "firstReadingText": "Thus says the Lord GOD:\nBut a very little while,\nand Lebanon shall be changed into an orchard,\nand the orchard be regarded as a forest!\nOn that day the deaf shall hear\nthe words of a book;\nAnd out of gloom and darkness,\nthe eyes of the blind shall see.\nThe lowly will ever find joy in the LORD,\nand the poor rejoice in the Holy One of Israel.\nFor the tyrant will be no more\nand the arrogant will have gone;\nAll who are alert to do evil will be cut off,\nthose whose mere word condemns a man,\nWho ensnare his defender at the gate,\nand leave the just man with an empty claim.\nTherefore thus says the LORD,\nthe God of the house of Jacob,\nwho redeemed Abraham:\nNow Jacob shall have nothing to be ashamed of,\nnor shall his face grow pale.\nWhen his children see\nthe work of my hands in his midst,\nThey shall keep my name holy;\nthey shall reverence the Holy One of Jacob,\nand be in awe of the God of Israel.\nThose who err in spirit shall acquire understanding,\nand those who find fault shall receive instruction.",
     "psalm": "Psalm 27:1, 4, 13-14",
     "psalmRefrain": "The Lord is my light and my salvation.",
     "psalmText": "R. (1a) The Lord is my light and my salvation.\nThe LORD is my light and my salvation;\nwhom should I fear?\nThe LORD is my life's refuge;\nof whom should I be afraid?\nR. The Lord is my light and my salvation.\nOne thing I ask of the LORD;\nthis I seek:\nTo dwell in the house of the LORD\nall the days of my life,\nThat I may gaze on the loveliness of the LORD\nand contemplate his temple.\nR. The Lord is my light and my salvation.\nI believe that I shall see the bounty of the LORD\nin the land of the living.\nWait for the LORD with courage;\nbe stouthearted, and wait for the LORD.\nR. The Lord is my light and my salvation.",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nBehold, our Lord shall come with power;\nhe will enlighten the eyes of his servants.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 9:27-31"
+    "gospel": "Matthew 9:27-31",
+    "gospelText": "As Jesus passed by, two blind men followed him, crying out,\n\"Son of David, have pity on us!\"\nWhen he entered the house,\nthe blind men approached him and Jesus said to them,\n\"Do you believe that I can do this?\"\n\"Yes, Lord,\"they said to him.\nThen he touched their eyes and said,\n\"Let it be done for you according to your faith.\"\nAnd their eyes were opened.\nJesus warned them sternly,\n\"See that no one knows about this.\"\nBut they went out and spread word of him through all that land."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/120525.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/12-05.json"

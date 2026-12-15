@@ -7,13 +7,16 @@
   "lectionary": "21",
   "readings": {
     "firstReading": "Isaiah 42:1-4, 6-7",
+    "firstReadingText": "Thus says the LORD:\nHere is my servant whom I uphold,\nmy chosen one with whom I am pleased,\nupon whom I have put my spirit;\nhe shall bring forth justice to the nations,\nnot crying out, not shouting,\nnot making his voice heard in the street.\na bruised reed he shall not break,\nand a smoldering wick he shall not quench,\nuntil he establishes justice on the earth;\nthe coastlands will wait for his teaching.\nI, the LORD, have called you for the victory of justice,\nI have grasped you by the hand;\nI formed you, and set you\nas a covenant of the people,\na light for the nations,\nto open the eyes of the blind,\nto bring out prisoners from confinement,\nand from the dungeon, those who live in darkness.",
     "psalm": "Psalm 29:1-2, 3-4, 3, 9-10",
     "psalmRefrain": "The Lord will bless his people with peace.",
     "psalmText": "R. (11b) The Lord will bless his people with peace.\nGive to the LORD, you sons of God,\ngive to the LORD glory and praise,\nGive to the LORD the glory due his name;\nadore the LORD in holy attire.\nR. The Lord will bless his people with peace.\nThe voice of the LORD is over the waters,\nthe LORD, over vast waters.\nThe voice of the LORD is mighty;\nthe voice of the LORD is majestic.\nR. The Lord will bless his people with peace.\nThe God of glory thunders,\nand in his temple all say, “Glory!”\nThe LORD is enthroned above the flood;\nthe LORD is enthroned as king forever.\nR. The Lord will bless his people with peace.",
     "secondReading": "Acts 10:34-38",
+    "secondReadingText": "Peter proceeded to speak to those gathered\nin the house of Cornelius, saying:\n“In truth, I see that God shows no partiality.\nRather, in every nation whoever fears him and acts uprightly\nis acceptable to him.\nYou know the word that he sent to the Israelites\nas he proclaimed peace through Jesus Christ, who is Lord of all,\nwhat has happened all over Judea,\nbeginning in Galilee after the baptism\nthat John preached,\nhow God anointed Jesus of Nazareth\nwith the Holy Spirit and power.\nHe went about doing good\nand healing all those oppressed by the devil,\nfor God was with him.”",
     "gospelAcclamation": "Cf. Mark 9:7",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nThe heavens were opened and the voice of the Father thundered:\nThis is my beloved Son, listen to him.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 3:13-17"
+    "gospel": "Matthew 3:13-17",
+    "gospelText": "Jesus came from Galilee to John at the Jordan\nto be baptized by him.\nJohn tried to prevent him, saying,\n“I need to be baptized by you,\nand yet you are coming to me?”\nJesus said to him in reply,\n“Allow it now, for thus it is fitting for us\nto fulfill all righteousness.”\nThen he allowed him.\nAfter Jesus was baptized,\nhe came up from the water and behold,\nthe heavens were opened for him,\nand he saw the Spirit of God descending like a dove\nand coming upon him.\nAnd a voice came from the heavens, saying,\n“This is my beloved Son, with whom I am well pleased.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/011126.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-11.json"

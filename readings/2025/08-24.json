@@ -7,13 +7,16 @@
   "lectionary": "123",
   "readings": {
     "firstReading": "Isaiah 66:18-21",
+    "firstReadingText": "Thus says the LORD:\nI know their works and their thoughts,\nand I come to gather nations of every language;\nthey shall come and see my glory.\nI will set a sign among them;\nfrom them I will send fugitives to the nations:\nto Tarshish, Put and Lud, Mosoch, Tubal and Javan,\nto the distant coastlands\nthat have never heard of my fame, or seen my glory;\nand they shall proclaim my glory among the nations.\nThey shall bring all your brothers and sisters from all the nations\nas an offering to the LORD,\non horses and in chariots, in carts, upon mules and dromedaries,\nto Jerusalem, my holy mountain, says the LORD,\njust as the Israelites bring their offering\nto the house of the LORD in clean vessels.\nSome of these I will take as priests and Levites, says the LORD.",
     "psalm": "Psalm 117:1, 2",
-    "psalmRefrain": "Go out to all the world and tell the Good News.",
+    "psalmRefrain": "Alleluia.",
     "psalmText": "R.(Mk 16:15) Go out to all the world and tell the Good News.\nor:\nR. Alleluia.\nPraise the LORD, all you nations;\nglorify him, all you peoples!\nR. Go out to all the world and tell the Good News.\nor:\nR. Alleluia.\nFor steadfast is his kindness toward us,\nand the fidelity of the LORD endures forever.\nR. Go out to all the world and tell the Good News.\nor:\nR. Alleluia.",
     "secondReading": "Hebrews 12:5-7, 11-13",
+    "secondReadingText": "Brothers and sisters,\nYou have forgotten the exhortation addressed to you as children:\n\"My son, do not disdain the discipline of the Lord\nor lose heart when reproved by him;\nfor whom the Lord loves, he disciplines;\nhe scourges every son he acknowledges.\"\nEndure your trials as\"discipline\";\nGod treats you as sons.\nFor what\"son\"is there whom his father does not discipline?\nAt the time,\nall discipline seems a cause not for joy but for pain,\nyet later it brings the peaceful fruit of righteousness\nto those who are trained by it.\nSo strengthen your drooping hands and your weak knees.\nMake straight paths for your feet,\nthat what is lame may not be disjointed but healed.",
     "gospelAcclamation": "John 14:6",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the way, the truth and the life, says the Lord;\nno one comes to the Father, except through me.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 13:22-30"
+    "gospel": "Luke 13:22-30",
+    "gospelText": "Jesus passed through towns and villages,\nteaching as he went and making his way to Jerusalem.\nSomeone asked him,\n\"Lord, will only a few people be saved?\"\nHe answered them,\n\"Strive to enter through the narrow gate,\nfor many, I tell you, will attempt to enter\nbut will not be strong enough.\nAfter the master of the house has arisen and locked the door,\nthen will you stand outside knocking and saying,\n'Lord, open the door for us.'\nHe will say to you in reply,\n'I do not know where you are from.\nAnd you will say,\n'We ate and drank in your company and you taught in our streets.'\nThen he will say to you,\n'I do not know where you are from.\nDepart from me, all you evildoers!'\nAnd there will be wailing and grinding of teeth\nwhen you see Abraham, Isaac, and Jacob\nand all the prophets in the kingdom of God\nand you yourselves cast out.\nAnd people will come from the east and the west\nand from the north and the south\nand will recline at table in the kingdom of God.\nFor behold, some are last who will be first,\nand some are first who will be last.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/082425.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-24.json"
