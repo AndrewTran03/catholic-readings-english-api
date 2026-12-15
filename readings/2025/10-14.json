@@ -7,12 +7,14 @@
   "lectionary": "468",
   "readings": {
     "firstReading": "Romans 1:16-25",
+    "firstReadingText": "Brothers and sisters:\nI am not ashamed of the Gospel.\nIt is the power of God for the salvation of everyone who believes:\nfor Jew first, and then Greek.\nFor in it is revealed the righteousness of God from faith to faith;\nas it is written,\"The one who is righteous by faith will live.\"\nThe wrath of God is indeed being revealed from heaven\nagainst every impiety and wickedness\nof those who suppress the truth by their wickedness.\nFor what can be known about God is evident to them,\nbecause God made it evident to them.\nEver since the creation of the world,\nhis invisible attributes of eternal power and divinity\nhave been able to be understood and perceived in what he has made.\nAs a result, they have no excuse;\nfor although they knew God\nthey did not accord him glory as God or give him thanks.\nInstead, they became vain in their reasoning,\nand their senseless minds were darkened.\nWhile claiming to be wise, they became fools\nand exchanged the glory of the immortal God\nfor the likeness of an image of mortal man\nor of birds or of four-legged animals or of snakes.\nTherefore, God handed them over to impurity\nthrough the lusts of their hearts\nfor the mutual degradation of their bodies.\nThey exchanged the truth of God for a lie\nand revered and worshiped the creature rather than the creator,\nwho is blessed forever. Amen.",
     "psalm": "Psalm 19:2-3, 4-5",
     "psalmRefrain": "The heavens proclaim the glory of God.",
     "psalmText": "R. (2a) The heavens proclaim the glory of God.\nThe heavens declare the glory of God,\nand the firmament proclaims his handiwork.\nDay pours out the word to day,\nand night to night imparts knowledge.\nR. The heavens proclaim the glory of God.\nNot a word nor a discourse\nwhose voice is not heard;\nThrough all the earth their voice resounds,\nand to the ends of the world, their message.\nR. The heavens proclaim the glory of God.",
     "gospelAcclamation": "Hebrews 4:12",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nThe word of God is living and effective,\nable to discern reflections and thoughts of the heart.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 11:37-41"
+    "gospel": "Luke 11:37-41",
+    "gospelText": "After Jesus had spoken,\na Pharisee invited him to dine at his home.\nHe entered and reclined at table to eat.\nThe Pharisee was amazed to see\nthat he did not observe the prescribed washing before the meal.\nThe Lord said to him,\"Oh you Pharisees!\nAlthough you cleanse the outside of the cup and the dish,\ninside you are filled with plunder and evil.\nYou fools!\nDid not the maker of the outside also make the inside?\nBut as to what is within, give alms,\nand behold, everything will be clean for you.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/101425.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-14.json"

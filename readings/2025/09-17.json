@@ -7,12 +7,14 @@
   "lectionary": "445",
   "readings": {
     "firstReading": "1 Timothy 3:14-16",
+    "firstReadingText": "Beloved:\nI am writing you,\nalthough I hope to visit you soon.\nBut if I should be delayed,\nyou should know how to behave in the household of God,\nwhich is the Church of the living God,\nthe pillar and foundation of truth.\nUndeniably great is the mystery of devotion,\nWho was manifested in the flesh,\nvindicated in the spirit,\nseen by angels,\nproclaimed to the Gentiles,\nbelieved in throughout the world,\ntaken up in glory.",
     "psalm": "Psalm 111:1-2, 3-4, 5-6",
     "psalmRefrain": "How great are the works of the Lord!",
     "psalmText": "R.(2) How great are the works of the Lord!\nI will give thanks to the LORD with all my heart\nin the company and assembly of the just.\nGreat are the works of the LORD,\nexquisite in all their delights.\nR. How great are the works of the Lord!\nMajesty and glory are his work,\nand his justice endures forever.\nHe has won renown for his wondrous deeds;\ngracious and merciful is the LORD.\nR. How great are the works of the Lord!\nHe has given food to those who fear him;\nhe will forever be mindful of his covenant.\nHe has made known to his people the power of his works,\ngiving them the inheritance of the nations.\nR. How great are the works of the Lord!",
     "gospelAcclamation": "See John 6:63c, 68c",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nYour words, Lord, are Spirit and life,\nyou have the words of everlasting life.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 7:31-35"
+    "gospel": "Luke 7:31-35",
+    "gospelText": "Jesus said to the crowds:\n\"To what shall I compare the people of this generation?\nWhat are they like?\nThey are like children who sit in the marketplace and call to one another,\n'We played the flute for you, but you did not dance.\nWe sang a dirge, but you did not weep.'\nFor John the Baptist came neither eating food nor drinking wine,\nand you said, 'He is possessed by a demon.'\nThe Son of Man came eating and drinking and you said,\n'Look, he is a glutton and a drunkard,\na friend of tax collectors and sinners.'\nBut wisdom is vindicated by all her children.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/091725.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-17.json"

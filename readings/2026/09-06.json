@@ -7,13 +7,16 @@
   "lectionary": "127",
   "readings": {
     "firstReading": "Ezekiel 33:7-9",
+    "firstReadingText": "Thus says the LORD:\nYou, son of man, I have appointed watchman for the house of Israel;\nwhen you hear me say anything, you shall warn them for me.\nIf I tell the wicked,\"O wicked one, you shall surely die,\"\nand you do not speak out to dissuade the wicked from his way,\nthe wicked shall die for his guilt,\nbut I will hold you responsible for his death.\nBut if you warn the wicked,\ntrying to turn him from his way,\nand he refuses to turn from his way,\nhe shall die for his guilt,\nbut you shall save yourself.",
     "psalm": "Psalm 95:1-2, 6-7, 8-9",
     "psalmRefrain": "If today you hear his voice, harden not your hearts.",
     "psalmText": "R. (8) If today you hear his voice, harden not your hearts.\nCome, let us sing joyfully to the LORD;\nlet us acclaim the rock of our salvation.\nLet us come into his presence with thanksgiving;\nlet us joyfully sing psalms to him.\nR. If today you hear his voice, harden not your hearts.\nCome, let us bow down in worship;\nlet us kneel before the LORD who made us.\nFor he is our God,\nand we are the people he shepherds, the flock he guides.\nR. If today you hear his voice, harden not your hearts.\nOh, that today you would hear his voice:\n\"Harden not your hearts as at Meribah,\nas in the day of Massah in the desert,\nwhere your fathers tempted me;\nthey tested me though they had seen my works.\"\nR. If today you hear his voice, harden not your hearts.",
     "secondReading": "Romans 13:8-10",
+    "secondReadingText": "Brothers and sisters:\nOwe nothing to anyone, except to love one another;\nfor the one who loves another has fulfilled the law.\nThe commandments,\"You shall not commit adultery;\nyou shall not kill; you shall not steal; you shall not covet,\"\nand whatever other commandment there may be,\nare summed up in this saying, namely,\n\"You shall love your neighbor as yourself.\"\nLove does no evil to the neighbor;\nhence, love is the fulfillment of the law.",
     "gospelAcclamation": "2 Corinthians 5:19",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nGod was reconciling the world to himself in Christ\nand entrusting to us the message of reconciliation.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 18:15-20"
+    "gospel": "Matthew 18:15-20",
+    "gospelText": "Jesus said to his disciples:\n\"If your brother sins against you,\ngo and tell him his fault between you and him alone.\nIf he listens to you, you have won over your brother.\nIf he does not listen,\ntake one or two others along with you,\nso that 'every fact may be established\non the testimony of two or three witnesses.'\nIf he refuses to listen to them, tell the church.\nIf he refuses to listen even to the church,\nthen treat him as you would a Gentile or a tax collector.\nAmen, I say to you,\nwhatever you bind on earth shall be bound in heaven,\nand whatever you loose on earth shall be loosed in heaven.\nAgain, amen, I say to you,\nif two of you agree on earth\nabout anything for which they are to pray,\nit shall be granted to them by my heavenly Father.\nFor where two or three are gathered together in my name,\nthere am I in the midst of them.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/090626.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-06.json"

@@ -7,12 +7,14 @@
   "lectionary": "386",
   "readings": {
     "firstReading": "Hosea 11:1-4, 8e-9",
+    "firstReadingText": "Thus says the LORD:\nWhen Israel was a child I loved him,\nout of Egypt I called my son.\nThe more I called them,\nthe farther they went from me,\nSacrificing to the Baals\nand burning incense to idols.\nYet it was I who taught Ephraim to walk,\nwho took them in my arms;\nI drew them with human cords,\nwith bands of love;\nI fostered them like one\nwho raises an infant to his cheeks;\nYet, though I stooped to feed my child,\nthey did not know that I was their healer.\nMy heart is overwhelmed,\nmy pity is stirred.\nI will not give vent to my blazing anger,\nI will not destroy Ephraim again;\nFor I am God and not man,\nthe Holy One present among you;\nI will not let the flames consume you.",
     "psalm": "Psalm 80:2ac, 3b, 15-16",
     "psalmRefrain": "Let us see your face, Lord, and we shall be saved.",
     "psalmText": "R. (4b) Let us see your face, Lord, and we shall be saved.\nO shepherd of Israel, hearken.\nFrom your throne upon the cherubim, shine forth.\nRouse your power.\nR. Let us see your face, Lord, and we shall be saved.\nOnce again, O LORD of hosts,\nlook down from heaven, and see:\nTake care of this vine,\nand protect what your right hand has planted,\nthe son of man whom you yourself made strong.\nR. Let us see your face, Lord, and we shall be saved.",
     "gospelAcclamation": "Mark 1:15",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Kingdom of God is at hand:\nrepent and believe in the Gospel.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 10:7-15"
+    "gospel": "Matthew 10:7-15",
+    "gospelText": "Jesus said to his Apostles:\n“As you go, make this proclamation:\n‘The Kingdom of heaven is at hand.’\nCure the sick, raise the dead,\ncleanse the lepers, drive out demons.\nWithout cost you have received; without cost you are to give.\nDo not take gold or silver or copper for your belts;\nno sack for the journey, or a second tunic,\nor sandals, or walking stick.\nThe laborer deserves his keep.\nWhatever town or village you enter, look for a worthy person in it,\nand stay there until you leave.\nAs you enter a house, wish it peace.\nIf the house is worthy,\nlet your peace come upon it;\nif not, let your peace return to you.\nWhoever will not receive you or listen to your words--\ngo outside that house or town and shake the dust from your feet.\nAmen, I say to you, it will be more tolerable\nfor the land of Sodom and Gomorrah on the day of judgment\nthan for that town.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/070926.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-09.json"

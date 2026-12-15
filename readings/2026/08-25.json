@@ -7,12 +7,14 @@
   "lectionary": "426",
   "readings": {
     "firstReading": "2 Thessalonians 2:1-3a, 14-17",
+    "firstReadingText": "We ask you, brothers and sisters,\nwith regard to the coming of our Lord Jesus Christ\nand our assembling with him,\nnot to be shaken out of your minds suddenly,\nor to be alarmed either by a “spirit,” or by an oral statement,\nor by a letter allegedly from us\nto the effect that the day of the Lord is at hand.\nLet no one deceive you in any way.\nTo this end he has also called you through our Gospel\nto possess the glory of our Lord Jesus Christ.\nTherefore, brothers and sisters, stand firm\nand hold fast to the traditions that you were taught,\neither by an oral statement or by a letter of ours.\nMay our Lord Jesus Christ himself and God our Father,\nwho has loved us and given us everlasting encouragement\nand good hope through his grace,\nencourage your hearts and strengthen them\nin every good deed and word.",
     "psalm": "Psalm 96:10, 11-12, 13",
     "psalmRefrain": "The Lord comes to judge the earth.",
     "psalmText": "R. (13b) The Lord comes to judge the earth.\nSay among the nations: The LORD is king.\nHe has made the world firm, not to be moved;\nhe governs the peoples with equity.\nR. The Lord comes to judge the earth.\nLet the heavens be glad and the earth rejoice;\nlet the sea and what fills it resound;\nlet the plains be joyful and all that is in them!\nThen shall all the trees of the forest exult.\nR. The Lord comes to judge the earth.\nBefore the LORD, for he comes;\nfor he comes to rule the earth.\nHe shall rule the world with justice\nand the peoples with his constancy.\nR. The Lord comes to judge the earth.",
     "gospelAcclamation": "Hebrews 4:12",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nThe word of God is living and effective,\nable to discern reflections and thoughts of the heart.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 23:23-26"
+    "gospel": "Matthew 23:23-26",
+    "gospelText": "Jesus said:\n“Woe to you, scribes and Pharisees, you hypocrites.\nYou pay tithes of mint and dill and cummin,\nand have neglected the weightier things of the law:\njudgment and mercy and fidelity.\nBut these you should have done, without neglecting the others.\nBlind guides, who strain out the gnat and swallow the camel!“Woe to you, scribes and Pharisees, you hypocrites.\nYou cleanse the outside of cup and dish,\nbut inside they are full of plunder and self-indulgence.\nBlind Pharisee, cleanse first the inside of the cup,\nso that the outside also may be clean.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/082526.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-25.json"

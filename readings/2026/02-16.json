@@ -7,12 +7,14 @@
   "lectionary": "335",
   "readings": {
     "firstReading": "James 1:1-11",
+    "firstReadingText": "James, a servant of God and of the Lord Jesus Christ,\nto the twelve tribes in the dispersion, greetings.\nConsider it all joy, my brothers and sisters,\nwhen you encounter various trials,\nfor you know that the testing of your faith produces perseverance.\nAnd let perseverance be perfect,\nso that you may be perfect and complete, lacking in nothing.\nBut if any of you lacks wisdom,\nhe should ask God who gives to all generously and ungrudgingly,\nand he will be given it.\nBut he should ask in faith, not doubting,\nfor the one who doubts is like a wave of the sea\nthat is driven and tossed about by the wind.\nFor that person must not suppose that he will receive anything from the Lord,\nsince he is a man of two minds, unstable in all his ways.\nThe brother in lowly circumstances\nshould take pride in high standing,\nand the rich one in his lowliness,\nfor he will pass away\"like the flower of the field.\"\nFor the sun comes up with its scorching heat and dries up the grass,\nits flower droops, and the beauty of its appearance vanishes.\nSo will the rich person fade away in the midst of his pursuits.",
     "psalm": "Psalm 119:67, 68, 71, 72, 75, 76",
     "psalmRefrain": "Be kind to me, Lord, and I shall live.",
     "psalmText": "R. (77a) Be kind to me, Lord, and I shall live.\nBefore I was afflicted I went astray,\nbut now I hold to your promise.\nR. Be kind to me, Lord, and I shall live.\nYou are good and bountiful;\nteach me your statutes.\nR. Be kind to me, Lord, and I shall live.\nIt is good for me that I have been afflicted,\nthat I may learn your statutes.\nR. Be kind to me, Lord, and I shall live.\nThe law of your mouth is to me more precious\nthan thousands of gold and silver pieces.\nR. Be kind to me, Lord, and I shall live.\nI know, O LORD, that your ordinances are just,\nand in your faithfulness you have afflicted me.\nR. Be kind to me, Lord, and I shall live.\nLet your kindness comfort me\naccording to your promise to your servants.\nR. Be kind to me, Lord, and I shall live.",
     "gospelAcclamation": "John 14:6",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the way and the truth and the life, says the Lord;\nno one comes to the Father except through me.\nR. Alleluia, alleluia.",
-    "gospel": "Mark 8:11-13"
+    "gospel": "Mark 8:11-13",
+    "gospelText": "The Pharisees came forward and began to argue with Jesus,\nseeking from him a sign from heaven to test him.\nHe sighed from the depth of his spirit and said,\n\"Why does this generation seek a sign?\nAmen, I say to you, no sign will be given to this generation.\"\nThen he left them, got into the boat again,\nand went off to the other shore."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/021626.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/02-16.json"

@@ -7,12 +7,14 @@
   "lectionary": "427",
   "readings": {
     "firstReading": "1 Thessalonians 2:9-13",
+    "firstReadingText": "You recall, brothers and sisters, our toil and drudgery.\nWorking night and day in order not to burden any of you,\nwe proclaimed to you the Gospel of God.\nYou are witnesses, and so is God,\nhow devoutly and justly and blamelessly\nwe behaved toward you believers.\nAs you know, we treated each one of you as a father treats his children,\nexhorting and encouraging you and insisting\nthat you walk in a manner worthy of the God\nwho calls you into his Kingdom and glory.\nAnd for this reason we too give thanks to God unceasingly,\nthat, in receiving the word of God from hearing us,\nyou received it not as the word of men, but as it truly is, the word of God,\nwhich is now at work in you who believe.",
     "psalm": "Psalm 139:7-8, 9-10, 11-12ab",
     "psalmRefrain": "You have searched me and you know me, Lord.",
     "psalmText": "R. (1) You have searched me and you know me, Lord.\nWhere can I go from your spirit?\nFrom your presence where can I flee?\nIf I go up to the heavens, you are there;\nif I sink to the nether world, you are present there.\nR. You have searched me and you know me, Lord.\nIf I take the wings of the dawn,\nif I settle at the farthest limits of the sea,\nEven there your hand shall guide me,\nand your right hand hold me fast.\nR. You have searched me and you know me, Lord.\nIf I say,\"Surely the darkness shall hide me,\nand night shall be my light\"–\nFor you darkness itself is not dark,\nand night shines as the day.\nR. You have searched me and you know me, Lord.",
     "gospelAcclamation": "1 John 2:5",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever keeps the word of Christ,\nthe love of God is truly perfected in him.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 23:27-32"
+    "gospel": "Matthew 23:27-32",
+    "gospelText": "Jesus said,\n\"Woe to you, scribes and Pharisees, you hypocrites.\nYou are like whitewashed tombs, which appear beautiful on the outside,\nbut inside are full of dead men's bones and every kind of filth.\nEven so, on the outside you appear righteous,\nbut inside you are filled with hypocrisy and evildoing.\n\"Woe to you, scribes and Pharisees, you hypocrites.\nYou build the tombs of the prophets\nand adorn the memorials of the righteous,\nand you say, 'If we had lived in the days of our ancestors,\nwe would not have joined them in shedding the prophets' blood.'\nThus you bear witness against yourselves\nthat you are the children of those who murdered the prophets;\nnow fill up what your ancestors measured out!\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/082725.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-27.json"

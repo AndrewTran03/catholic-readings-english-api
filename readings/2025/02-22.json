@@ -7,12 +7,14 @@
   "lectionary": "535",
   "readings": {
     "firstReading": "1 Peter 5:1-4",
+    "firstReadingText": "Beloved:\nI exhort the presbyters among you,\nas a fellow presbyter and witness to the sufferings of Christ\nand one who has a share in the glory to be revealed.\nTend the flock of God in your midst,\noverseeing not by constraint but willingly,\nas God would have it, not for shameful profit but eagerly.\nDo not lord it over those assigned to you,\nbut be examples to the flock.\nAnd when the chief Shepherd is revealed,\nyou will receive the unfading crown of glory.",
     "psalm": "Psalm 23:1-3a, 4, 5, 6",
     "psalmRefrain": "The Lord is my shepherd; there is nothing I shall want.",
     "psalmText": "R. (1) The Lord is my shepherd; there is nothing I shall want.\nThe LORD is my shepherd; I shall not want.\nIn verdant pastures he gives me repose;\nBeside restful waters he leads me;\nhe refreshes my soul.\nR. The Lord is my shepherd; there is nothing I shall want.\nEven though I walk in the dark valley\nI fear no evil; for you are at my side\nWith your rod and your staff\nthat give me courage.\nR. The Lord is my shepherd; there is nothing I shall want.\nYou spread the table before me\nin the sight of my foes;\nYou anoint my head with oil;\nmy cup overflows.\nR. The Lord is my shepherd; there is nothing I shall want.\nOnly goodness and kindness follow me\nall the days of my life;\nAnd I shall dwell in the house of the LORD\nfor years to come.\nR. The Lord is my shepherd; there is nothing I shall want.",
     "gospelAcclamation": "Matthew 16:18",
     "gospelAcclamationText": "You are Peter, and upon this rock I will build my Church;\nthe gates of the netherworld shall not prevail against it.",
-    "gospel": "Matthew 16:13-19"
+    "gospel": "Matthew 16:13-19",
+    "gospelText": "When Jesus went into the region of Caesarea Philippi\nhe asked his disciples,\n“Who do people say that the Son of Man is?”\nThey replied, “Some say John the Baptist, others Elijah,\nstill others Jeremiah or one of the prophets.”\nHe said to them, “But who do you say that I am?”\nSimon Peter said in reply,\n“You are the Christ, the Son of the living God.”\nJesus said to him in reply, “Blessed are you, Simon son of Jonah.\nFor flesh and blood has not revealed this to you, but my heavenly Father.\nAnd so I say to you, you are Peter,\nand upon this rock I will build my Church,\nand the gates of the netherworld shall not prevail against it.\nI will give you the keys to the Kingdom of heaven.\nWhatever you bind on earth shall be bound in heaven;\nand whatever you loose on earth shall be loosed in heaven.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/022225.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/02-22.json"

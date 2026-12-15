@@ -7,12 +7,14 @@
   "lectionary": "629",
   "readings": {
     "firstReading": "Revelation 21:9b-14",
+    "firstReadingText": "The angel spoke to me, saying,\n\"Come here.\nI will show you the bride, the wife of the Lamb.\"\nHe took me in spirit to a great, high mountain\nand showed me the holy city Jerusalem\ncoming down out of heaven from God.\nIt gleamed with the splendor of God.\nIts radiance was like that of a precious stone,\nlike jasper, clear as crystal.\nIt had a massive, high wall,\nwith twelve gates where twelve angels were stationed\nand on which names were inscribed,\nthe names of the twelve tribes of the children of Israel.\nThere were three gates facing east,\nthree north, three south, and three west.\nThe wall of the city had twelve courses of stones as its foundation,\non which were inscribed the twelve names\nof the twelve Apostles of the Lamb.",
     "psalm": "Psalm 145:10-11, 12-13, 17-18",
     "psalmRefrain": "Your friends make known, O Lord, the glorious splendor of your Kingdom.",
     "psalmText": "R. (12) Your friends make known, O Lord, the glorious splendor of your Kingdom.\nLet all your works give you thanks, O LORD,\nand let your faithful ones bless you.\nLet them discourse of the glory of your Kingdom\nand speak of your might.\nR. Your friends make known, O Lord, the glorious splendor of your Kingdom.\nMaking known to men your might\nand the glorious splendor of your Kingdom.\nYour Kingdom is a Kingdom for all ages,\nand your dominion endures through all generations.\nR. Your friends make known, O Lord, the glorious splendor of your Kingdom.\nThe LORD is just in all his ways\nand holy in all his works.\nThe LORD is near to all who call upon him,\nto all who call upon him in truth.\nR. Your friends make known, O Lord, the glorious splendor of your Kingdom.",
     "gospelAcclamation": "John 1:49b",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nRabbi, you are the Son of God;\nyou are the King of Israel.\nR. Alleluia, alleluia.",
-    "gospel": "John 1:45-51"
+    "gospel": "John 1:45-51",
+    "gospelText": "Philip found Nathanael and told him,\n\"We have found the one about whom Moses wrote in the law,\nand also the prophets, Jesus son of Joseph, from Nazareth.\"\nBut Nathanael said to him,\n\"Can anything good come from Nazareth?\"\nPhilip said to him,\"Come and see.\"\nJesus saw Nathanael coming toward him and said of him,\n\"Here is a true child of Israel.\nThere is no duplicity in him.\"\nNathanael said to him,\"How do you know me?\"\nJesus answered and said to him,\n\"Before Philip called you, I saw you under the fig tree.\"\nNathanael answered him,\n\"Rabbi, you are the Son of God; you are the King of Israel.\"\nJesus answered and said to him,\n\"Do you believe\nbecause I told you that I saw you under the fig tree?\nYou will see greater things than this.\"\nAnd he said to him,\"Amen, amen, I say to you,\nyou will see heaven opened and the angels of God\nascending and descending on the Son of Man.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/082426.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-24.json"

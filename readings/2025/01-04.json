@@ -7,12 +7,14 @@
   "lectionary": "207",
   "readings": {
     "firstReading": "1 John 3:7-10",
+    "firstReadingText": "Children, let no one deceive you.\nThe person who acts in righteousness is righteous,\njust as he is righteous.\nWhoever sins belongs to the Devil,\nbecause the Devil has sinned from the beginning.\nIndeed, the Son of God was revealed to destroy the works of the Devil.\nNo one who is begotten by God commits sin,\nbecause God’s seed remains in him;\nhe cannot sin because he is begotten by God.\nIn this way,\nthe children of God and the children of the Devil are made plain;\nno one who fails to act in righteousness belongs to God,\nnor anyone who does not love his brother.",
     "psalm": "Psalm 98:1, 7-8, 9",
     "psalmRefrain": "All the ends of the earth have seen the saving power of God.",
     "psalmText": "R. (3cd) All the ends of the earth have seen the saving power of God.\nSing to the LORD a new song,\nfor he has done wondrous deeds;\nHis right hand has won victory for him,\nhis holy arm.\nR. All the ends of the earth have seen the saving power of God.\nLet the sea and what fills it resound,\nthe world and those who dwell in it;\nLet the rivers clap their hands,\nthe mountains shout with them for joy before the LORD.\nR. All the ends of the earth have seen the saving power of God.\nThe LORD comes;\nhe comes to rule the earth;\nHe will rule the world with justice\nand the peoples with equity.\nR. All the ends of the earth have seen the saving power of God.",
     "gospelAcclamation": "Hebrews 1:1-2",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nIn the past God spoke to our ancestors through the prophets:\nin these last days, he has spoken to us through the Son.\nR. Alleluia, alleluia.",
-    "gospel": "John 1:35-42"
+    "gospel": "John 1:35-42",
+    "gospelText": "John was standing with two of his disciples,\nand as he watched Jesus walk by, he said,\n“Behold, the Lamb of God.”\nThe two disciples heard what he said and followed Jesus.\nJesus turned and saw them following him and said to them,\n“What are you looking for?”\nThey said to him, “Rabbi” (which translated means Teacher),\n“where are you staying?”\nHe said to them, “Come, and you will see.”\nSo they went and saw where he was staying,\nand they stayed with him that day.\nIt was about four in the afternoon.\nAndrew, the brother of Simon Peter,\nwas one of the two who heard John and followed Jesus.\nHe first found his own brother Simon and told him,\n“We have found the Messiah,” which is translated Christ.\nThen he brought him to Jesus.\nJesus looked at him and said,\n“You are Simon the son of John;\nyou will be called Cephas,” which is translated Peter."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/010425.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-04.json"

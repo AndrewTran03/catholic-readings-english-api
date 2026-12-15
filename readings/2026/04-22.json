@@ -7,12 +7,14 @@
   "lectionary": "275",
   "readings": {
     "firstReading": "Acts 8:1b-8",
+    "firstReadingText": "There broke out a severe persecution of the Church in Jerusalem,\nand all were scattered\nthroughout the countryside of Judea and Samaria,\nexcept the Apostles.\nDevout men buried Stephen and made a loud lament over him.\nSaul, meanwhile, was trying to destroy the Church;\nentering house after house and dragging out men and women,\nhe handed them over for imprisonment.\nNow those who had been scattered went about preaching the word.\nThus Philip went down to the city of Samaria\nand proclaimed the Christ to them.\nWith one accord, the crowds paid attention to what was said by Philip\nwhen they heard it and saw the signs he was doing.\nFor unclean spirits, crying out in a loud voice,\ncame out of many possessed people,\nand many paralyzed and crippled people were cured.\nThere was great joy in that city.",
     "psalm": "Psalm 66:1-3a, 4-5, 6-7a",
     "psalmRefrain": "Let all the earth cry out to God with joy.",
     "psalmText": "R. (1) Let all the earth cry out to God with joy.\nor:\nR. Alleluia.\nShout joyfully to God, all the earth,\nsing praise to the glory of his name;\nproclaim his glorious praise.\nSay to God,\"How tremendous are your deeds!\"\nR. Let all the earth cry out to God with joy.\nor:\nR. Alleluia.\n\"Let all on earth worship and sing praise to you,\nsing praise to your name!\"\nCome and see the works of God,\nhis tremendous deeds among the children of Adam.\nR. Let all the earth cry out to God with joy.\nor:\nR. Alleluia.\nHe has changed the sea into dry land;\nthrough the river they passed on foot;\ntherefore let us rejoice in him.\nHe rules by his might forever.\nR. Let all the earth cry out to God with joy.\nor:\nR. Alleluia.",
     "gospelAcclamation": "See John 6:40",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nEveryone who believes in the Son has eternal life,\nand I shall raise him up on the last day, says the Lord.\nR. Alleluia, alleluia.",
-    "gospel": "John 6:35-40"
+    "gospel": "John 6:35-40",
+    "gospelText": "Jesus said to the crowds,\n\"I am the bread of life;\nwhoever comes to me will never hunger,\nand whoever believes in me will never thirst.\nBut I told you that although you have seen me,\nyou do not believe.\nEverything that the Father gives me will come to me,\nand I will not reject anyone who comes to me,\nbecause I came down from heaven not to do my own will\nbut the will of the one who sent me.\nAnd this is the will of the one who sent me,\nthat I should not lose anything of what he gave me,\nbut that I should raise it on the last day.\nFor this is the will of my Father,\nthat everyone who sees the Son and believes in him\nmay have eternal life,\nand I shall raise him on the last day.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/042226.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/04-22.json"

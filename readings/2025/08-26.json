@@ -7,12 +7,14 @@
   "lectionary": "426",
   "readings": {
     "firstReading": "1 Thessalonians 2:1-8",
+    "firstReadingText": "You yourselves know, brothers and sisters,\nthat our reception among you was not without effect.\nRather, after we had suffered and been insolently treated,\nas you know, in Philippi,\nwe drew courage through our God\nto speak to you the Gospel of God with much struggle.\nOur exhortation was not from delusion or impure motives,\nnor did it work through deception.\nBut as we were judged worthy by God to be entrusted with the Gospel,\nthat is how we speak,\nnot as trying to please men,\nbut rather God, who judges our hearts.\nNor, indeed, did we ever appear with flattering speech, as you know,\nor with a pretext for greed–God is witness–\nnor did we seek praise from men,\neither from you or from others,\nalthough we were able to impose our weight as Apostles of Christ.\nRather, we were gentle among you,\nas a nursing mother cares for her children.\nWith such affection for you, we were determined to share with you\nnot only the Gospel of God, but our very selves as well,\nso dearly beloved had you become to us.",
     "psalm": "Psalm 139:1-3, 4-6",
     "psalmRefrain": "You have searched me and you know me, Lord.",
     "psalmText": "R. (1) You have searched me and you know me, Lord.\nO LORD, you have probed me and you know me;\nyou know when I sit and when I stand;\nyou understand my thoughts from afar.\nMy journeys and my rest you scrutinize,\nwith all my ways you are familiar.\nR. You have searched me and you know me, Lord.\nEven before a word is on my tongue,\nbehold, O LORD, you know the whole of it.\nBehind me and before, you hem me in\nand rest your hand upon me.\nSuch knowledge is too wonderful for me;\ntoo lofty for me to attain.\nR. You have searched me and you know me, Lord.",
     "gospelAcclamation": "Hebrews 4:12",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nThe word of God is living and effective,\nable to discern reflections and thoughts of the heart.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 23:23-26"
+    "gospel": "Matthew 23:23-26",
+    "gospelText": "Jesus said:\n“Woe to you, scribes and Pharisees, you hypocrites.\nYou pay tithes of mint and dill and cummin,\nand have neglected the weightier things of the law:\njudgment and mercy and fidelity.\nBut these you should have done, without neglecting the others.\nBlind guides, who strain out the gnat and swallow the camel!\n“Woe to you, scribes and Pharisees, you hypocrites.\nYou cleanse the outside of cup and dish,\nbut inside they are full of plunder and self-indulgence.\nBlind Pharisee, cleanse first the inside of the cup,\nso that the outside also may be clean.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/082625.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-26.json"

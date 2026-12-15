@@ -7,12 +7,14 @@
   "lectionary": "474",
   "readings": {
     "firstReading": "Ephesians 2:12-22",
+    "firstReadingText": "Brothers and sisters:\nYou were at that time without Christ,\nalienated from the community of Israel\nand strangers to the covenants of promise,\nwithout hope and without God in the world.\nBut now in Christ Jesus you who once were far off\nhave become near by the Blood of Christ.\nFor he is our peace, he made both one\nand broke down the dividing wall of enmity, through his Flesh,\nabolishing the law with its commandments and legal claims,\nthat he might create in himself one new person in place of the two,\nthus establishing peace,\nand might reconcile both with God,\nin one Body, through the cross,\nputting that enmity to death by it.\nHe came and preached peace to you who were far off\nand peace to those who were near,\nfor through him we both have access in one Spirit to the Father.\nSo then you are no longer strangers and sojourners,\nbut you are fellow citizens with the holy ones\nand members of the household of God,\nbuilt upon the foundation of the Apostles and prophets,\nwith Christ Jesus himself as the capstone.\nThrough him the whole structure is held together\nand grows into a temple sacred in the Lord;\nin him you also are being built together\ninto a dwelling place of God in the Spirit.",
     "psalm": "Psalm 85:9ab-10, 11-12, 13-14",
     "psalmRefrain": "The Lord speaks of peace to his people.",
     "psalmText": "R. (see 9) The Lord speaks of peace to his people.\nI will hear what God proclaims;\nthe LORD–for he proclaims peace.\nNear indeed is his salvation to those who fear him,\nglory dwelling in our land.\nR. The Lord speaks of peace to his people.\nKindness and truth shall meet;\njustice and peace shall kiss.\nTruth shall spring out of the earth,\nand justice shall look down from heaven.\nR. The Lord speaks of peace to his people.\nThe LORD himself will give his benefits;\nour land shall yield its increase.\nJustice shall walk before him,\nand salvation, along the way of his steps.\nR. The Lord speaks of peace to his people.",
     "gospelAcclamation": "Luke 21:36",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nBe vigilant at all times and pray\nthat you may have the strength to stand before the Son of Man.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 12:35-38"
+    "gospel": "Luke 12:35-38",
+    "gospelText": "Jesus said to his disciples:\n“Gird your loins and light your lamps\nand be like servants who await their master’s return from a wedding,\nready to open immediately when he comes and knocks.\nBlessed are those servants\nwhom the master finds vigilant on his arrival.\nAmen, I say to you, he will gird himself,\nhave them recline at table, and proceed to wait on them.\nAnd should he come in the second or third watch\nand find them prepared in this way,\nblessed are those servants.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/102026.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-20.json"

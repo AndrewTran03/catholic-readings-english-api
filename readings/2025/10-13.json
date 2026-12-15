@@ -7,12 +7,14 @@
   "lectionary": "467",
   "readings": {
     "firstReading": "Romans 1:1-7",
+    "firstReadingText": "Paul, a slave of Christ Jesus,\ncalled to be an Apostle and set apart for the Gospel of God,\nwhich he promised previously through his prophets in the holy Scriptures,\nthe Gospel about his Son, descended from David according to the flesh,\nbut established as Son of God in power\naccording to the Spirit of holiness\nthrough resurrection from the dead, Jesus Christ our Lord.\nThrough him we have received the grace of apostleship,\nto bring about the obedience of faith,\nfor the sake of his name, among all the Gentiles,\namong whom are you also, who are called to belong to Jesus Christ;\nto all the beloved of God in Rome, called to be holy.\nGrace to you and peace from God our Father\nand the Lord Jesus Christ.",
     "psalm": "Psalm 98:1bcde, 2-3ab, 3cd-4",
     "psalmRefrain": "The Lord has made known his salvation.",
     "psalmText": "R. (2a) The Lord has made known his salvation.\nSing to the LORD a new song,\nfor he has done wondrous deeds;\nHis right hand has won victory for him,\nhis holy arm.\nR. The Lord has made known his salvation.\nThe LORD has made his salvation known:\nin the sight of the nations he has revealed his justice.\nHe has remembered his kindness and his faithfulness\ntoward the house of Israel.\nR. The Lord has made known his salvation.\nAll the ends of the earth have seen\nthe salvation by our God.\nSing joyfully to the LORD, all you lands;\nbreak into song; sing praise.\nR. The Lord has made known his salvation.",
     "gospelAcclamation": "Psalm 95:8",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nIf today you hear his voice,\nharden not your hearts.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 11:29-32"
+    "gospel": "Luke 11:29-32",
+    "gospelText": "While still more people gathered in the crowd, Jesus said to them,\n\"This generation is an evil generation;\nit seeks a sign, but no sign will be given it,\nexcept the sign of Jonah.\nJust as Jonah became a sign to the Ninevites,\nso will the Son of Man be to this generation.\nAt the judgment\nthe queen of the south will rise with the men of this generation\nand she will condemn them,\nbecause she came from the ends of the earth\nto hear the wisdom of Solomon,\nand there is something greater than Solomon here.\nAt the judgment the men of Nineveh will arise with this generation\nand condemn it,\nbecause at the preaching of Jonah they repented,\nand there is something greater than Jonah here.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/101325.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-13.json"

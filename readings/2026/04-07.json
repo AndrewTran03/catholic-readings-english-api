@@ -7,12 +7,14 @@
   "lectionary": "262",
   "readings": {
     "firstReading": "Acts 2:36-41",
+    "firstReadingText": "On the day of Pentecost, Peter said to the Jewish people,\n“Let the whole house of Israel know for certain\nthat God has made him both Lord and Christ,\nthis Jesus whom you crucified.”\nNow when they heard this, they were cut to the heart,\nand they asked Peter and the other Apostles,\n“What are we to do, my brothers?”\nPeter said to them,\n“Repent and be baptized, every one of you,\nin the name of Jesus Christ, for the forgiveness of your sins;\nand you will receive the gift of the Holy Spirit.\nFor the promise is made to you and to your children\nand to all those far off,\nwhomever the Lord our God will call.”\nHe testified with many other arguments, and was exhorting them,\n“Save yourselves from this corrupt generation.”\nThose who accepted his message were baptized,\nand about three thousand persons were added that day.",
     "psalm": "Psalm 33:4-5, 18-19, 20 and 22",
-    "psalmRefrain": "The earth is full of the goodness of the Lord.",
+    "psalmRefrain": "Alleluia.",
     "psalmText": "R.(5b) The earth is full of the goodness of the Lord.\nor:\nR. Alleluia.\nUpright is the word of the LORD,\nand all his works are trustworthy.\nHe loves justice and right;\nof the kindness of the LORD the earth is full.\nR. The earth is full of the goodness of the Lord.\nor:\nR. Alleluia.\nSee, the eyes of the LORD are upon those who fear him,\nupon those who hope for his kindness,\nTo deliver them from death\nand preserve them in spite of famine.\nR. The earth is full of the goodness of the Lord.\nor:\nR. Alleluia.\nOur soul waits for the LORD,\nwho is our help and our shield.\nMay your kindness, O LORD, be upon us\nwho have put our hope in you.\nR. The earth is full of the goodness of the Lord.\nor:\nR. Alleluia.",
     "gospelAcclamation": "Psalm 118:24",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nThis is the day the LORD has made;\nlet us be glad and rejoice in it.\nR. Alleluia, alleluia.",
-    "gospel": "John 20:11-18"
+    "gospel": "John 20:11-18",
+    "gospelText": "Mary Magdalene stayed outside the tomb weeping.\nAnd as she wept, she bent over into the tomb\nand saw two angels in white sitting there,\none at the head and one at the feet\nwhere the Body of Jesus had been.\nAnd they said to her, “Woman, why are you weeping?”\nShe said to them, “They have taken my Lord,\nand I don’t know where they laid him.”\nWhen she had said this, she turned around and saw Jesus there,\nbut did not know it was Jesus.\nJesus said to her, “Woman, why are you weeping?\nWhom are you looking for?”\nShe thought it was the gardener and said to him,\n“Sir, if you carried him away,\ntell me where you laid him,\nand I will take him.”\nJesus said to her, “Mary!”\nShe turned and said to him in Hebrew, “Rabbouni,”\nwhich means Teacher.\nJesus said to her, “Stop holding on to me,\nfor I have not yet ascended to the Father.\nBut go to my brothers and tell them,\n‘I am going to my Father and your Father,\nto my God and your God.’”\nMary went and announced to the disciples,\n“I have seen the Lord,”\nand then reported what he had told her."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/040726.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/04-07.json"

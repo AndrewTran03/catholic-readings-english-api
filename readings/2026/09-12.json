@@ -7,12 +7,14 @@
   "lectionary": "442",
   "readings": {
     "firstReading": "1 Corinthians 10:14-22",
+    "firstReadingText": "My beloved ones, avoid idolatry.\nI am speaking as to sensible people;\njudge for yourselves what I am saying.\nThe cup of blessing that we bless,\nis it not a participation in the Blood of Christ?\nThe bread that we break,\nis it not a participation in the Body of Christ?\nBecause the loaf of bread is one,\nwe, though many, are one Body,\nfor we all partake of the one loaf.\nLook at Israel according to the flesh;\nare not those who eat the sacrifices participants in the altar?\nSo what am I saying?\nThat meat sacrificed to idols is anything?\nOr that an idol is anything?\nNo, I mean that what they sacrifice,\nthey sacrifice to demons, not to God,\nand I do not want you to become participants with demons.\nYou cannot drink the cup of the Lord and also the cup of demons.\nYou cannot partake of the table of the Lord and of the table of demons.\nOr are we provoking the Lord to jealous anger?\nAre we stronger than him?",
     "psalm": "Psalm 116:12-13, 17-18",
     "psalmRefrain": "To you, Lord, I will offer a sacrifice of praise.",
     "psalmText": "R. (17) To you, Lord, I will offer a sacrifice of praise.\nHow shall I make a return to the LORD\nfor all the good he has done for me?\nThe cup of salvation I will take up,\nand I will call upon the name of the LORD.\nR. To you, Lord, I will offer a sacrifice of praise.\nTo you will I offer sacrifice of thanksgiving,\nand I will call upon the name of the LORD.\nMy vows to the LORD I will pay\nin the presence of all his people.\nR. To you, Lord, I will offer a sacrifice of praise.",
     "gospelAcclamation": "John 14:23",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever loves me will keep my word,\nand my Father will love him,\nand we will come to him.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 6:43-49"
+    "gospel": "Luke 6:43-49",
+    "gospelText": "Jesus said to his disciples:\n“A good tree does not bear rotten fruit,\nnor does a rotten tree bear good fruit.\nFor every tree is known by its own fruit.\nFor people do not pick figs from thornbushes,\nnor do they gather grapes from brambles.\nA good person out of the store of goodness in his heart produces good,\nbut an evil person out of a store of evil produces evil;\nfor from the fullness of the heart the mouth speaks.\n“Why do you call me, ‘Lord, Lord,’ but not do what I command?\nI will show you what someone is like who comes to me,\nlistens to my words, and acts on them.\nThat one is like a man building a house,\nwho dug deeply and laid the foundation on rock;\nwhen the flood came, the river burst against that house\nbut could not shake it because it had been well built.\nBut the one who listens and does not act\nis like a person who built a house on the ground\nwithout a foundation.\nWhen the river burst against it,\nit collapsed at once and was completely destroyed.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/091226.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-12.json"

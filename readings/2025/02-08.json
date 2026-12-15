@@ -7,12 +7,14 @@
   "lectionary": "328",
   "readings": {
     "firstReading": "Hebrews 13:15-17, 20-21",
+    "firstReadingText": "Brothers and sisters:\nThrough Jesus, let us continually offer God a sacrifice of praise,\nthat is, the fruit of lips that confess his name.\nDo not neglect to do good and to share what you have;\nGod is pleased by sacrifices of that kind.\nObey your leaders and defer to them,\nfor they keep watch over you and will have to give an account,\nthat they may fulfill their task with joy and not with sorrow,\nfor that would be of no advantage to you.\nMay the God of peace, who brought up from the dead\nthe great shepherd of the sheep\nby the Blood of the eternal covenant,\nfurnish you with all that is good, that you may do his will.\nMay he carry out in you what is pleasing to him through Jesus Christ,\nto whom be glory forever and ever. Amen.",
     "psalm": "Psalm 23:1-3a, 3b-4, 5, 6",
     "psalmRefrain": "The Lord is my shepherd; there is nothing I shall want.",
     "psalmText": "R. (1) The Lord is my shepherd; there is nothing I shall want.\nThe LORD is my shepherd; I shall not want.\nIn verdant pastures he gives me repose.\nBeside restful waters he leads me;\nhe refreshes my soul.\nR. The Lord is my shepherd; there is nothing I shall want.\nHe guides me in right paths\nfor his name's sake.\nEven though I walk in the dark valley\nI fear no evil; for you are at my side\nWith your rod and your staff\nthat give me courage.\nR. The Lord is my shepherd; there is nothing I shall want.\nYou spread the table before me\nin the sight of my foes;\nYou anoint my head with oil;\nmy cup overflows.\nR. The Lord is my shepherd; there is nothing I shall want.\nOnly goodness and kindness follow me\nall the days of my life;\nAnd I shall dwell in the house of the LORD\nfor years to come.\nR. The Lord is my shepherd; there is nothing I shall want.",
     "gospelAcclamation": "John 10:27",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
-    "gospel": "Mark 6:30-34"
+    "gospel": "Mark 6:30-34",
+    "gospelText": "The Apostles gathered together with Jesus\nand reported all they had done and taught.\nHe said to them,\n\"Come away by yourselves to a deserted place and rest a while.\"\nPeople were coming and going in great numbers,\nand they had no opportunity even to eat.\nSo they went off in the boat by themselves to a deserted place.\nPeople saw them leaving and many came to know about it.\nThey hastened there on foot from all the towns\nand arrived at the place before them.\nWhen Jesus disembarked and saw the vast crowd,\nhis heart was moved with pity for them,\nfor they were like sheep without a shepherd;\nand he began to teach them many things."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/020825.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/02-08.json"

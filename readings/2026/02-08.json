@@ -7,13 +7,16 @@
   "lectionary": "73",
   "readings": {
     "firstReading": "Isaiah 58:7-10",
+    "firstReadingText": "Thus says the LORD:\nShare your bread with the hungry,\nshelter the oppressed and the homeless;\nclothe the naked when you see them,\nand do not turn your back on your own.\nThen your light shall break forth like the dawn,\nand your wound shall quickly be healed;\nyour vindication shall go before you,\nand the glory of the LORD shall be your rear guard.\nThen you shall call, and the LORD will answer,\nyou shall cry for help, and he will say: Here I am!\nIf you remove from your midst\noppression, false accusation and malicious speech;\nif you bestow your bread on the hungry\nand satisfy the afflicted;\nthen light shall rise for you in the darkness,\nand the gloom shall become for you like midday.",
     "psalm": "Psalm 112:4-5, 6-7, 8-9",
     "psalmRefrain": "The just man is a light in darkness to the upright.",
     "psalmText": "R. (4a) The just man is a light in darkness to the upright.\nor:\nR. Alleluia.\nLight shines through the darkness for the upright;\nhe is gracious and merciful and just.\nWell for the man who is gracious and lends,\nwho conducts his affairs with justice.\nR. The just man is a light in darkness to the upright.\nor:\nR. Alleluia.\nHe shall never be moved;\nthe just one shall be in everlasting remembrance.\nAn evil report he shall not fear;\nhis heart is firm, trusting in the LORD.\nR. The just man is a light in darkness to the upright.\nor:\nR. Alleluia.\nHis heart is steadfast; he shall not fear.\nLavishly he gives to the poor;\nHis justice shall endure forever;\nhis horn shall be exalted in glory.\nR. The just man is a light in darkness to the upright.\nor:\nR. Alleluia.",
     "secondReading": "1 Corinthians 2:1-5",
+    "secondReadingText": "When I came to you, brothers and sisters,\nproclaiming the mystery of God,\nI did not come with sublimity of words or of wisdom.\nFor I resolved to know nothing while I was with you\nexcept Jesus Christ, and him crucified.\nI came to you in weakness and fear and much trembling,\nand my message and my proclamation\nwere not with persuasive words of wisdom,\nbut with a demonstration of Spirit and power,\nso that your faith might rest not on human wisdom\nbut on the power of God.",
     "gospelAcclamation": "John 8:12",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the light of the world, says the Lord;\nwhoever follows me will have the light of life.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 5:13-16"
+    "gospel": "Matthew 5:13-16",
+    "gospelText": "Jesus said to his disciples:\n\"You are the salt of the earth.\nBut if salt loses its taste, with what can it be seasoned?\nIt is no longer good for anything\nbut to be thrown out and trampled underfoot.\nYou are the light of the world.\nA city set on a mountain cannot be hidden.\nNor do they light a lamp and then put it under a bushel basket;\nit is set on a lampstand,\nwhere it gives light to all in the house.\nJust so, your light must shine before others,\nthat they may see your good deeds\nand glorify your heavenly Father.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/020826.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/02-08.json"

@@ -7,12 +7,14 @@
   "lectionary": "404",
   "readings": {
     "firstReading": "Jeremiah 18:1-6",
+    "firstReadingText": "This word came to Jeremiah from the LORD:\nRise up, be off to the potter’s house;\nthere I will give you my message.\nI went down to the potter’s house and there he was,\nworking at the wheel.\nWhenever the object of clay which he was making\nturned out badly in his hand,\nhe tried again,\nmaking of the clay another object of whatever sort he pleased.\nThen the word of the LORD came to me:\nCan I not do to you, house of Israel,\nas this potter has done? says the LORD.\nIndeed, like clay in the hand of the potter,\nso are you in my hand, house of Israel.",
     "psalm": "Psalm 146:1B-2, 3-4, 5-6ab",
     "psalmRefrain": "Blessed is he whose help is the God of Jacob.",
     "psalmText": "R. (5a) Blessed is he whose help is the God of Jacob.\nor:\nR. Alleluia.\nPraise the LORD, O my soul;\nI will praise the LORD all my life;\nI will sing praise to my God while I live.\nR. Blessed is he whose help is the God of Jacob.\nor:\nR. Alleluia.\nPut not your trust in princes,\nin the sons of men, in whom there is no salvation.\nWhen his spirit departs he returns to his earth;\non that day his plans perish.\nR. Blessed is he whose help is the God of Jacob.\nor:\nR. Alleluia.\nBlessed he whose help is the God of Jacob,\nwhose hope is in the LORD, his God.\nWho made heaven and earth,\nthe sea and all that is in them.\nR. Blessed is he whose help is the God of Jacob.\nor:\nR. Alleluia.",
     "gospelAcclamation": "Acts 16:14",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nOpen our heart, O Lord,\nto listen to the words of your Son.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 13:47-53"
+    "gospel": "Matthew 13:47-53",
+    "gospelText": "Jesus said to the disciples:\n“The Kingdom of heaven is like a net thrown into the sea,\nwhich collects fish of every kind.\nWhen it is full they haul it ashore\nand sit down to put what is good into buckets.\nWhat is bad they throw away.\nThus it will be at the end of the age.\nThe angels will go out and separate the wicked from the righteous\nand throw them into the fiery furnace,\nwhere there will be wailing and grinding of teeth.”\n“Do you understand all these things?”\nThey answered, “Yes.”\nAnd he replied,\n“Then every scribe who has been instructed in the Kingdom of heaven\nis like the head of a household who brings from his storeroom\nboth the new and the old.”\nWhen Jesus finished these parables, he went away from there."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/073026.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-30.json"

@@ -7,12 +7,14 @@
   "lectionary": "384",
   "readings": {
     "firstReading": "Hosea 8:4-7, 11-13",
+    "firstReadingText": "Thus says the LORD:\nThey made kings in Israel, but not by my authority;\nthey established princes, but without my approval.\nWith their silver and gold they made\nidols for themselves, to their own destruction.\nCast away your calf, O Samaria!\nmy wrath is kindled against them;\nHow long will they be unable to attain\ninnocence in Israel?\nThe work of an artisan,\nno god at all,\nDestined for the flames—\nsuch is the calf of Samaria!\nWhen they sow the wind,\nthey shall reap the whirlwind;\nThe stalk of grain that forms no ear\ncan yield no flour;\nEven if it could,\nstrangers would swallow it.\nWhen Ephraim made many altars to expiate sin,\nhis altars became occasions of sin.\nThough I write for him my many ordinances,\nthey are considered as a stranger’s.\nThough they offer sacrifice,\nimmolate flesh and eat it,\nthe LORD is not pleased with them.\nHe shall still remember their guilt\nand punish their sins;\nthey shall return to Egypt.",
     "psalm": "Psalm 115:3-4, 5-6, 7ab-8, 9-10",
     "psalmRefrain": "The house of Israel trusts in the Lord.",
     "psalmText": "R. (9a) The house of Israel trusts in the Lord.\nor:\nR. Alleluia.\nOur God is in heaven;\nwhatever he wills, he does.\nTheir idols are silver and gold,\nthe handiwork of men.\nR. The house of Israel trusts in the Lord.\nor:\nR. Alleluia.\nThey have mouths but speak not;\nthey have eyes but see not;\nThey have ears but hear not;\nthey have noses but smell not.\nR. The house of Israel trusts in the Lord.\nor:\nR. Alleluia.\nThey have hands but feel not;\nthey have feet but walk not.\nTheir makers shall be like them,\neveryone that trusts in them.\nR. The house of Israel trusts in the Lord.\nor:\nR. Alleluia.",
     "gospelAcclamation": "John 10:14",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the good shepherd, says the Lord;\nI know my sheep, and mine know me.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 9:32-38"
+    "gospel": "Matthew 9:32-38",
+    "gospelText": "A demoniac who could not speak was brought to Jesus,\nand when the demon was driven out the mute man spoke.\nThe crowds were amazed and said,\n“Nothing like this has ever been seen in Israel.”\nBut the Pharisees said,\n“He drives out demons by the prince of demons.”\nJesus went around to all the towns and villages,\nteaching in their synagogues,\nproclaiming the Gospel of the Kingdom,\nand curing every disease and illness.\nAt the sight of the crowds, his heart was moved with pity for them\nbecause they were troubled and abandoned,\nlike sheep without a shepherd.\nThen he said to his disciples,\n“The harvest is abundant but the laborers are few;\nso ask the master of the harvest\nto send out laborers for his harvest.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/070726.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-07.json"

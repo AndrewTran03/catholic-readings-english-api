@@ -7,12 +7,14 @@
   "lectionary": "394",
   "readings": {
     "firstReading": "Exodus 12:37-42",
+    "firstReadingText": "The children of Israel set out from Rameses for Succoth,\nabout six hundred thousand men on foot,\nnot counting the little ones.\nA crowd of mixed ancestry also went up with them,\nbesides their livestock, very numerous flocks and herds.\nSince the dough they had brought out of Egypt was not leavened,\nthey baked it into unleavened loaves.\nThey had rushed out of Egypt and had no opportunity\neven to prepare food for the journey.\nThe time the children of Israel had stayed in Egypt\nwas four hundred and thirty years.\nAt the end of four hundred and thirty years,\nall the hosts of the LORD left the land of Egypt on this very date.\nThis was a night of vigil for the LORD,\nas he led them out of the land of Egypt;\nso on this same night\nall the children of Israel must keep a vigil for the LORD\nthroughout their generations.",
     "psalm": "Psalm 136:1 and 23-24, 10-12, 13-15",
     "psalmRefrain": "His mercy endures forever.",
     "psalmText": "R. His mercy endures forever.\nor:\nR. Alleluia.\nGive thanks to the LORD, for he is good,\nfor his mercy endures forever;\nWho remembered us in our abjection,\nfor his mercy endures forever;\nAnd freed us from our foes,\nfor his mercy endures forever.\nR. His mercy endures forever.\nor:\nR. Alleluia.\nWho smote the Egyptians in their first-born,\nfor his mercy endures forever;\nAnd brought out Israel from their midst,\nfor his mercy endures forever;\nWith a mighty hand and an outstretched arm,\nfor his mercy endures forever.\nR. His mercy endures forever.\nor:\nR. Alleluia.\nWho split the Red Sea in twain,\nfor his mercy endures forever;\nAnd led Israel through its midst,\nfor his mercy endures forever;\nBut swept Pharaoh and his army into the Red Sea,\nfor his mercy endures forever.\nR. His mercy endures forever.\nor:\nR. Alleluia.",
     "gospelAcclamation": "2 Corinthians 5:19",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nGod was reconciling the world to himself in Christ,\nand entrusting to us the message of reconciliation.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 12:14-21"
+    "gospel": "Matthew 12:14-21",
+    "gospelText": "The Pharisees went out and took counsel against Jesus\nto put him to death.\nWhen Jesus realized this, he withdrew from that place.\nMany people followed him, and he cured them all,\nbut he warned them not to make him known.\nThis was to fulfill what had been spoken through Isaiah the prophet:\nBehold, my servant whom I have chosen,\nmy beloved in whom I delight;\nI shall place my Spirit upon him,\nand he will proclaim justice to the Gentiles.\nHe will not contend or cry out,\nnor will anyone hear his voice in the streets.\nA bruised reed he will not break,\na smoldering wick he will not quench,\nuntil he brings justice to victory.\nAnd in his name the Gentiles will hope."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/071925.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-19.json"

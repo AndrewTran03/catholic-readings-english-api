@@ -7,12 +7,14 @@
   "lectionary": "480",
   "readings": {
     "firstReading": "Ephesians 5:21-33",
+    "firstReadingText": "Brothers and sisters:\nBe subordinate to one another out of reverence for Christ.\nWives should be subordinate to their husbands as to the Lord.\nFor the husband is head of his wife\njust as Christ is head of the Church,\nhe himself the savior of the Body.\nAs the Church is subordinate to Christ,\nso wives should be subordinate to their husbands in everything.\nHusbands, love your wives,\neven as Christ loved the Church\nand handed himself over for her to sanctify her,\ncleansing her by the bath of water with the word,\nthat he might present to himself the Church in splendor,\nwithout spot or wrinkle or any such thing,\nthat she might be holy and without blemish.\nSo also husbands should love their wives as their own bodies.\nHe who loves his wife loves himself.\nFor no one hates his own flesh\nbut rather nourishes and cherishes it,\neven as Christ does the Church,\nbecause we are members of his Body.\nFor this reason a man shall leave his father and his mother\nand be joined to his wife,\nand the two shall become one flesh.\nThis is a great mystery,\nbut I speak in reference to Christ and the Church.\nIn any case, each one of you should love his wife as himself,\nand the wife should respect her husband.",
     "psalm": "Psalm 128:1-2, 3, 4-5",
     "psalmRefrain": "Blessed are those who fear the Lord.",
     "psalmText": "R. (1a) Blessed are those who fear the Lord.\nBlessed are you who fear the LORD,\nwho walk in his ways!\nFor you shall eat the fruit of your handiwork;\nblessed shall you be, and favored.\nR. Blessed are those who fear the Lord.\nYour wife shall be like a fruitful vine\nin the recesses of your home;\nYour children like olive plants\naround your table.\nR. Blessed are those who fear the Lord.\nBehold, thus is the man blessed\nwho fears the LORD.\nThe LORD bless you from Zion:\nmay you see the prosperity of Jerusalem\nall the days of your life.\nR. Blessed are those who fear the Lord.",
     "gospelAcclamation": "See Matthew 11:25",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, Father, Lord of heaven and earth;\nYou have revealed to little ones the mysteries of the Kingdom.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 13:18-21"
+    "gospel": "Luke 13:18-21",
+    "gospelText": "Jesus said, “What is the Kingdom of God like?\nTo what can I compare it?\nIt is like a mustard seed that a man took and planted in the garden.\nWhen it was fully grown, it became a large bush\nand the birds of the sky dwelt in its branches.”\nAgain he said, “To what shall I compare the Kingdom of God?\nIt is like yeast that a woman took\nand mixed in with three measures of wheat flour\nuntil the whole batch of dough was leavened.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/102726.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-27.json"

@@ -7,12 +7,14 @@
   "lectionary": "501",
   "readings": {
     "firstReading": "Revelation 10:8-11",
+    "firstReadingText": "I, John, heard a voice from heaven speak to me.\nThen the voice spoke to me and said:\n“Go, take the scroll that lies open in the hand of the angel\nwho is standing on the sea and on the land.”\nSo I went up to the angel and told him to give me the small scroll.\nHe said to me, “Take and swallow it.\nIt will turn your stomach sour,\nbut in your mouth it will taste as sweet as honey.”\nI took the small scroll from the angel’s hand and swallowed it.\nIn my mouth it was like sweet honey,\nbut when I had eaten it, my stomach turned sour.\nThen someone said to me, “You must prophesy again\nabout many peoples, nations, tongues, and kings.”",
     "psalm": "Psalm 119:14, 24, 72, 103, 111, 131",
     "psalmRefrain": "How sweet to my taste is your promise!",
     "psalmText": "R. (103a) How sweet to my taste is your promise!\nIn the way of your decrees I rejoice,\nas much as in all riches.\nR. How sweet to my taste is your promise!\nYes, your decrees are my delight;\nthey are my counselors.\nR. How sweet to my taste is your promise!\nThe law of your mouth is to me more precious\nthan thousands of gold and silver pieces.\nR. How sweet to my taste is your promise!\nHow sweet to my palate are your promises,\nsweeter than honey to my mouth!\nR. How sweet to my taste is your promise!\nYour decrees are my inheritance forever;\nthe joy of my heart they are.\nR. How sweet to my taste is your promise!\nI gasp with open mouth\nin my yearning for your commands.\nR. How sweet to my taste is your promise!",
     "gospelAcclamation": "John 10:27",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 19:45-48"
+    "gospel": "Luke 19:45-48",
+    "gospelText": "Jesus entered the temple area and proceeded to drive out\nthose who were selling things, saying to them,\n“It is written,\nMy house shall be a house of prayer,\nbut you have made it a den of thieves.”\nAnd every day he was teaching in the temple area.\nThe chief priests, the scribes, and the leaders of the people, meanwhile,\nwere seeking to put him to death,\nbut they could find no way to accomplish their purpose\nbecause all the people were hanging on his words."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/112026.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/11-20.json"

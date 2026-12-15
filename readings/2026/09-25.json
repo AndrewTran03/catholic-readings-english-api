@@ -7,12 +7,14 @@
   "lectionary": "453",
   "readings": {
     "firstReading": "Ecclesiastes 3:1-11",
+    "firstReadingText": "There is an appointed time for everything,\nand a time for every thing under the heavens.\nA time to be born, and a time to die;\na time to plant, and a time to uproot the plant.\nA time to kill, and a time to heal;\na time to tear down, and a time to build.\nA time to weep, and a time to laugh;\na time to mourn, and a time to dance.\nA time to scatter stones, and a time to gather them;\na time to embrace, and a time to be far from embraces.\nA time to seek, and a time to lose;\na time to keep, and a time to cast away.\nA time to rend, and a time to sew;\na time to be silent, and a time to speak.\nA time to love, and a time to hate;\na time of war, and a time of peace.\nWhat advantage has the worker from his toil?\nI have considered the task that God has appointed\nfor the sons of men to be busied about.\nHe has made everything appropriate to its time,\nand has put the timeless into their hearts,\nwithout man’s ever discovering,\nfrom beginning to end, the work which God has done.",
     "psalm": "Psalm 144:1b and 2abc, 3-4",
     "psalmRefrain": "Blessed be the Lord, my Rock!",
     "psalmText": "R. (1) Blessed be the Lord, my Rock!\nBlessed be the LORD, my rock,\nmy mercy and my fortress,\nmy stronghold, my deliverer,\nMy shield, in whom I trust.\nR. Blessed be the Lord, my Rock!\nLORD, what is man, that you notice him;\nthe son of man, that you take thought of him?\nMan is like a breath;\nhis days, like a passing shadow.\nR. Blessed be the Lord, my Rock!",
     "gospelAcclamation": "Mark 10:45",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Son of Man came to serve\nand to give his life as a ransom for many.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 9:18-22"
+    "gospel": "Luke 9:18-22",
+    "gospelText": "Once when Jesus was praying in solitude,\nand the disciples were with him,\nhe asked them, “Who do the crowds say that I am?”\nThey said in reply, “John the Baptist; others, Elijah;\nstill others, ‘One of the ancient prophets has arisen.’”\nThen he said to them, “But who do you say that I am?”\nPeter said in reply, “The Christ of God.”\nHe rebuked them and directed them not to tell this to anyone.\nHe said, “The Son of Man must suffer greatly\nand be rejected by the elders, the chief priests, and the scribes,\nand be killed and on the third day be raised.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/092526.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-25.json"

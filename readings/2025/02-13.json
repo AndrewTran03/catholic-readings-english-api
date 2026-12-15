@@ -7,12 +7,14 @@
   "lectionary": "332",
   "readings": {
     "firstReading": "Genesis 2:18-25",
+    "firstReadingText": "The LORD God said:\n\"It is not good for the man to be alone.\nI will make a suitable partner for him.\"\nSo the LORD God formed out of the ground\nvarious wild animals and various birds of the air,\nand he brought them to the man to see what he would call them;\nwhatever the man called each of them would be its name.\nThe man gave names to all the cattle,\nall the birds of the air, and all the wild animals;\nbut none proved to be the suitable partner for the man.\nSo the LORD God cast a deep sleep on the man,\nand while he was asleep, he took out one of his ribs\nand closed up its place with flesh.\nThe LORD God then built up into a woman\nthe rib that he had taken from the man.\nWhen he brought her to the man, the man said:\n\"This one, at last, is bone of my bones\nand flesh of my flesh;\nthis one shall be called 'woman,'\nfor out of 'her man' this one has been taken.\"\nThat is why a man leaves his father and mother\nand clings to his wife,\nand the two of them become one flesh.\nThe man and his wife were both naked, yet they felt no shame.",
     "psalm": "Psalm 128:1-2, 3, 4-5",
     "psalmRefrain": "Blessed are those who fear the Lord.",
     "psalmText": "R. (see 1a) Blessed are those who fear the Lord.\nBlessed are you who fear the LORD,\nwho walk in his ways!\nFor you shall eat the fruit of your handiwork;\nblessed shall you be, and favored.\nR. Blessed are those who fear the Lord.\nYour wife shall be like a fruitful vine\nin the recesses of your home;\nYour children like olive plants\naround your table.\nR. Blessed are those who fear the Lord.\nBehold, thus is the man blessed\nwho fears the LORD.\nThe LORD bless you from Zion:\nmay you see the prosperity of Jerusalem\nall the days of your life.\nR. Blessed are those who fear the Lord.",
     "gospelAcclamation": "James 1:21bc",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nHumbly welcome the word that has been planted in you\nand is able to save your souls.\nR. Alleluia, alleluia.",
-    "gospel": "Mark 7:24-30"
+    "gospel": "Mark 7:24-30",
+    "gospelText": "Jesus went to the district of Tyre.\nHe entered a house and wanted no one to know about it,\nbut he could not escape notice.\nSoon a woman whose daughter had an unclean spirit heard about him.\nShe came and fell at his feet.\nThe woman was a Greek, a Syrophoenician by birth,\nand she begged him to drive the demon out of her daughter.\nHe said to her,\"Let the children be fed first.\nFor it is not right to take the food of the children\nand throw it to the dogs.\"\nShe replied and said to him,\n\"Lord, even the dogs under the table eat the children's scraps.\"\nThen he said to her,\"For saying this, you may go.\nThe demon has gone out of your daughter.\"\nWhen the woman went home, she found the child lying in bed\nand the demon gone."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/021325.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/02-13.json"

@@ -7,12 +7,14 @@
   "lectionary": "437",
   "readings": {
     "firstReading": "1 Corinthians 5:1-8",
+    "firstReadingText": "Brothers and sisters:\nIt is widely reported that there is immorality among you,\nand immorality of a kind not found even among pagans–\na man living with his father’s wife.\nAnd you are inflated with pride.\nShould you not rather have been sorrowful?\nThe one who did this deed should be expelled from your midst.\nI, for my part, although absent in body but present in spirit,\nhave already, as if present,\npronounced judgment on the one who has committed this deed,\nin the name of our Lord Jesus:\nwhen you have gathered together and I am with you in spirit\nwith the power of the Lord Jesus,\nyou are to deliver this man to Satan\nfor the destruction of his flesh,\nso that his spirit may be saved on the day of the Lord.\nYour boasting is not appropriate.\nDo you not know that a little yeast leavens all the dough?\nClear out the old yeast, so that you may become a fresh batch of dough,\ninasmuch as you are unleavened.\nFor our Paschal Lamb, Christ, has been sacrificed.\nTherefore, let us celebrate the feast,\nnot with the old yeast, the yeast of malice and wickedness,\nbut with the unleavened bread of sincerity and truth.",
     "psalm": "Psalm 5:5-6, 7, 12",
     "psalmRefrain": "Lead me in your justice, Lord.",
     "psalmText": "R. Lead me in your justice, Lord.\nFor you, O God, delight not in wickedness;\nno evil man remains with you;\nthe arrogant may not stand in your sight.\nYou hate all evildoers.\nR. Lead me in your justice, Lord.\nYou destroy all who speak falsehood;\nThe bloodthirsty and the deceitful\nthe LORD abhors.\nR. Lead me in your justice, Lord.\nBut let all who take refuge in you\nbe glad and exult forever.\nProtect them, that you may be the joy\nof those who love your name.\nR. Lead me in your justice, Lord.",
     "gospelAcclamation": "John 10:27",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 6:6-11"
+    "gospel": "Luke 6:6-11",
+    "gospelText": "On a certain sabbath Jesus went into the synagogue and taught,\nand there was a man there whose right hand was withered.\nThe scribes and the Pharisees watched him closely\nto see if he would cure on the sabbath\nso that they might discover a reason to accuse him.\nBut he realized their intentions\nand said to the man with the withered hand,\n\"Come up and stand before us.\"\nAnd he rose and stood there.\nThen Jesus said to them,\n\"I ask you, is it lawful to do good on the sabbath\nrather than to do evil,\nto save life rather than to destroy it?\"\nLooking around at them all, he then said to him,\n\"Stretch out your hand.\"\nHe did so and his hand was restored.\nBut they became enraged\nand discussed together what they might do to Jesus."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/090726.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-07.json"

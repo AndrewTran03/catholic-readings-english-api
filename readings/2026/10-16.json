@@ -7,12 +7,14 @@
   "lectionary": "471",
   "readings": {
     "firstReading": "Ephesians 1:11-14",
+    "firstReadingText": "Brothers and sisters:\nIn Christ we were also chosen,\ndestined in accord with the purpose of the One\nwho accomplishes all things according to the intention of his will,\nso that we might exist for the praise of his glory,\nwe who first hoped in Christ.\nIn him you also, who have heard the word of truth,\nthe Gospel of your salvation, and have believed in him,\nwere sealed with the promised Holy Spirit,\nwhich is the first installment of our inheritance\ntoward redemption as God’s possession, to the praise of his glory.",
     "psalm": "Psalm 33:1-2, 4-5, 12-13",
     "psalmRefrain": "Blessed the people the Lord has chosen to be his own.",
     "psalmText": "R. (12) Blessed the people the Lord has chosen to be his own.\nExult, you just, in the LORD;\npraise from the upright is fitting.\nGive thanks to the LORD on the harp;\nwith the ten-stringed lyre chant his praises.\nR. Blessed the people the Lord has chosen to be his own.\nFor upright is the word of the LORD,\nand all his works are trustworthy.\nHe loves justice and right;\nof the kindness of the LORD the earth is full.\nR. Blessed the people the Lord has chosen to be his own.\nBlessed the nation whose God is the LORD,\nthe people he has chosen for his own inheritance.\nFrom heaven the LORD looks down;\nhe sees all mankind.\nR. Blessed the people the Lord has chosen to be his own.",
     "gospelAcclamation": "Psalm 33:22",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nMay your kindness, LORD, be upon us;\nwho have put our hope in you.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 12:1-7"
+    "gospel": "Luke 12:1-7",
+    "gospelText": "At that time:\nSo many people were crowding together\nthat they were trampling one another underfoot.\nJesus began to speak, first to his disciples,\n“Beware of the leaven–that is, the hypocrisy–of the Pharisees.\n“There is nothing concealed that will not be revealed,\nnor secret that will not be known.\nTherefore whatever you have said in the darkness\nwill be heard in the light,\nand what you have whispered behind closed doors\nwill be proclaimed on the housetops.\nI tell you, my friends,\ndo not be afraid of those who kill the body\nbut after that can do no more.\nI shall show you whom to fear.\nBe afraid of the one who after killing\nhas the power to cast into Gehenna;\nyes, I tell you, be afraid of that one.\nAre not five sparrows sold for two small coins?\nYet not one of them has escaped the notice of God.\nEven the hairs of your head have all been counted.\nDo not be afraid.\nYou are worth more than many sparrows.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/101626.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-16.json"

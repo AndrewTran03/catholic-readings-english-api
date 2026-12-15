@@ -7,12 +7,14 @@
   "lectionary": "364",
   "readings": {
     "firstReading": "1 Kings 19:19-21",
+    "firstReadingText": "Elijah set out, and came upon Elisha, son of Shaphat,\nas he was plowing with twelve yoke of oxen;\nhe was following the twelfth.\nElijah went over to him and threw his cloak over him.\nElisha left the oxen, ran after Elijah, and said,\n\"Please, let me kiss my father and mother goodbye,\nand I will follow you.\"\nElijah answered,\"Go back!\nHave I done anything to you?\"\nElisha left him and, taking the yoke of oxen, slaughtered them;\nhe used the plowing equipment for fuel to boil their flesh,\nand gave it to his people to eat.\nThen he left and followed Elijah as his attendant.",
     "psalm": "Psalm 16:1b-2a and 5, 7-8, 9-10",
     "psalmRefrain": "You are my inheritance, O Lord.",
     "psalmText": "R. (see 5a) You are my inheritance, O Lord.\nKeep me, O God, for in you I take refuge;\nI say to the LORD,\"My Lord are you.\"\nO LORD, my allotted portion and my cup,\nyou it is who hold fast my lot.\nR. You are my inheritance, O Lord.\nI bless the LORD who counsels me;\neven in the night my heart exhorts me.\nI set the LORD ever before me;\nwith him at my right hand I shall not be disturbed.\nR. You are my inheritance, O Lord.\nTherefore my heart is glad and my soul rejoices,\nmy body, too, abides in confidence;\nBecause you will not abandon my soul to the nether world,\nnor will you suffer your faithful one to undergo corruption.\nR. You are my inheritance, O Lord.",
     "gospelAcclamation": "Psalm 119:36a, 29b",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nIncline my heart, O God, to your decrees;\nand favor me with your law.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 5:33-37"
+    "gospel": "Matthew 5:33-37",
+    "gospelText": "Jesus said to his disciples:\n\"You have heard that it was said to your ancestors,\nDo not take a false oath,\nbut make good to the Lord all that you vow.\nBut I say to you, do not swear at all;\nnot by heaven, for it is God's throne;\nnor by the earth, for it is his footstool;\nnor by Jerusalem, for it is the city of the great King.\nDo not swear by your head,\nfor you cannot make a single hair white or black.\nLet your 'Yes' mean 'Yes,' and your 'No' mean 'No.'\nAnything more is from the Evil One.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/061326.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-13.json"

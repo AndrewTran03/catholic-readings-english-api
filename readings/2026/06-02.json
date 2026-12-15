@@ -7,12 +7,14 @@
   "lectionary": "354",
   "readings": {
     "firstReading": "2 Peter 3:12-15a, 17-18",
+    "firstReadingText": "Beloved:\nWait for and hasten the coming of the day of God,\nbecause of which the heavens will be dissolved in flames\nand the elements melted by fire.\nBut according to his promise\nwe await new heavens and a new earth\nin which righteousness dwells.\nTherefore, beloved, since you await these things,\nbe eager to be found without spot or blemish before him, at peace.\nAnd consider the patience of our Lord as salvation.\nTherefore, beloved, since you are forewarned,\nbe on your guard not to be led into the error of the unprincipled\nand to fall from your own stability.\nBut grow in grace\nand in the knowledge of our Lord and savior Jesus Christ.\nTo him be glory now and to the day of eternity. Amen.",
     "psalm": "Psalm 90:2, 3-4, 10, 14 and 16",
     "psalmRefrain": "In every age, O Lord, you have been our refuge.",
     "psalmText": "R. (1) In every age, O Lord, you have been our refuge.\nBefore the mountains were begotten\nand the earth and the world were brought forth,\nfrom everlasting to everlasting you are God.\nR. In every age, O Lord, you have been our refuge.\nYou turn man back to dust,\nsaying, “Return, O children of men.”\nFor a thousand years in your sight\nare as yesterday, now that it is past,\nor as a watch of the night.\nR. In every age, O Lord, you have been our refuge.\nSeventy is the sum of our years,\nor eighty, if we are strong,\nAnd most of them are fruitless toil,\nfor they pass quickly and we drift away.\nR. In every age, O Lord, you have been our refuge.\nFill us at daybreak with your kindness,\nthat we may shout for joy and gladness all our days.\nLet your work be seen by your servants\nand your glory by their children.\nR. In every age, O Lord, you have been our refuge.",
     "gospelAcclamation": "Ephesians 1:17-18",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nMay the Father of our Lord Jesus Christ\nenlighten the eyes of our hearts,\nthat we may know what is the hope\nthat belongs to his call.\nR. Alleluia, alleluia.",
-    "gospel": "Mark 12:13-17"
+    "gospel": "Mark 12:13-17",
+    "gospelText": "Some Pharisees and Herodians were sent\nto Jesus to ensnare him in his speech.\nThey came and said to him,\n“Teacher, we know that you are a truthful man\nand that you are not concerned with anyone’s opinion.\nYou do not regard a person’s status\nbut teach the way of God in accordance with the truth.\nIs it lawful to pay the census tax to Caesar or not?\nShould we pay or should we not pay?”\nKnowing their hypocrisy he said to them,\n“Why are you testing me?\nBring me a denarius to look at.”\nThey brought one to him and he said to them,\n“Whose image and inscription is this?”\nThey replied to him, “Caesar’s.”\nSo Jesus said to them,\n“Repay to Caesar what belongs to Caesar\nand to God what belongs to God.”\nThey were utterly amazed at him."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/060226.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-02.json"

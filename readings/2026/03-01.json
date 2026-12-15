@@ -7,13 +7,16 @@
   "lectionary": "25",
   "readings": {
     "firstReading": "Genesis 12:1-4a",
+    "firstReadingText": "The LORD said to Abram:\n“Go forth from the land of your kinsfolk\nand from your father’s house to a land that I will show you.\n“I will make of you a great nation,\nand I will bless you;\nI will make your name great,\nso that you will be a blessing.\nI will bless those who bless you\nand curse those who curse you.\nAll the communities of the earth\nshall find blessing in you.”\nAbram went as the LORD directed him.",
     "psalm": "Psalm 33:4-5, 18-19, 20, 22.",
     "psalmRefrain": "Lord, let your mercy be on us, as we place our trust in you.",
     "psalmText": "R. (22) Lord, let your mercy be on us, as we place our trust in you.\nUpright is the word of the LORD,\nand all his works are trustworthy.\nHe loves justice and right;\nof the kindness of the LORD the earth is full.\nR. Lord, let your mercy be on us, as we place our trust in you.\nSee, the eyes of the LORD are upon those who fear him,\nupon those who hope for his kindness,\nTo deliver them from death\nand preserve them in spite of famine.\nR. Lord, let your mercy be on us, as we place our trust in you.\nOur soul waits for the LORD,\nwho is our help and our shield.\nMay your kindness, O LORD, be upon us\nwho have put our hope in you.\nR. Lord, let your mercy be on us, as we place our trust in you.",
     "secondReading": "2 Timothy 1:8b-10",
+    "secondReadingText": "Beloved:\nBear your share of hardship for the gospel\nwith the strength that comes from God.\nHe saved us and called us to a holy life,\nnot according to our works\nbut according to his own design\nand the grace bestowed on us in Christ Jesus before time began,\nbut now made manifest\nthrough the appearance of our savior Christ Jesus,\nwho destroyed death and brought life and immortality\nto light through the gospel.",
     "gospelAcclamation": "Matthew 17:5",
     "gospelAcclamationText": "From the shining cloud the Father’s voice is heard:\nThis is my beloved Son, hear him.",
-    "gospel": "Matthew 17:1-9"
+    "gospel": "Matthew 17:1-9",
+    "gospelText": "Jesus took Peter, James, and John his brother,\nand led them up a high mountain by themselves.\nAnd he was transfigured before them;\nhis face shone like the sun\nand his clothes became white as light.\nAnd behold, Moses and Elijah appeared to them,\nconversing with him.\nThen Peter said to Jesus in reply,\n“Lord, it is good that we are here.\nIf you wish, I will make three tents here,\none for you, one for Moses, and one for Elijah.”\nWhile he was still speaking, behold,\na bright cloud cast a shadow over them,\nthen from the cloud came a voice that said,\n“This is my beloved Son, with whom I am well pleased;\nlisten to him.”\nWhen the disciples heard this, they fell prostrate\nand were very much afraid.\nBut Jesus came and touched them, saying,\n“Rise, and do not be afraid.”\nAnd when the disciples raised their eyes,\nthey saw no one else but Jesus alone.\nAs they were coming down from the mountain,\nJesus charged them,\n“Do not tell the vision to anyone\nuntil the Son of Man has been raised from the dead.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/030126.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/03-01.json"

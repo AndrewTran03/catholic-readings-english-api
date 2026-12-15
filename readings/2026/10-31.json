@@ -7,12 +7,14 @@
   "lectionary": "484",
   "readings": {
     "firstReading": "Philippians 1:18b-26",
+    "firstReadingText": "Brothers and sisters:\nAs long as in every way, whether in pretense or in truth,\nChrist is being proclaimed, and in that I rejoice.\nIndeed I shall continue to rejoice,\nfor I know that this will result in deliverance for me\nthrough your prayers and support from the Spirit of Jesus Christ.\nMy eager expectation and hope\nis that I shall not be put to shame in any way,\nbut that with all boldness, now as always,\nChrist will be magnified in my body,\nwhether by life or by death.\nFor to me life is Christ, and death is gain.\nIf I go on living in the flesh, that means fruitful labor for me.\nAnd I do not know which I shall choose.\nI am caught between the two.\nI long to depart this life and be with Christ,\nfor that is far better.\nYet that I remain in the flesh is more necessary for your benefit.\nAnd this I know with confidence,\nthat I shall remain and continue in the service of all of you\nfor your progress and joy in the faith,\nso that your boasting in Christ Jesus may abound on account of me\nwhen I come to you again.",
     "psalm": "Psalm 42:2, 3, 5cdef",
     "psalmRefrain": "My soul is thirsting for the living God.",
     "psalmText": "R. My soul is thirsting for the living God.\nAs the hind longs for the running waters,\nso my soul longs for you, O God.\nR. My soul is thirsting for the living God.\nAthirst is my soul for God, the living God.\nWhen shall I go and behold the face of God?\nR. My soul is thirsting for the living God.\nI went with the throng\nand led them in procession to the house of God.\nAmid loud cries of joy and thanksgiving,\nwith the multitude keeping festival.\nR. My soul is thirsting for the living God.",
     "gospelAcclamation": "Matthew 11:29ab",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nTake my yoke upon you and learn from me,\nfor I am meek and humble of heart.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 14:1, 7-11"
+    "gospel": "Luke 14:1, 7-11",
+    "gospelText": "On a sabbath Jesus went to dine\nat the home of one of the leading Pharisees,\nand the people there were observing him carefully.\nHe told a parable to those who had been invited,\nnoticing how they were choosing the places of honor at the table.\n“When you are invited by someone to a wedding banquet,\ndo not recline at table in the place of honor.\nA more distinguished guest than you may have been invited by him,\nand the host who invited both of you may approach you and say,\n‘Give your place to this man,’\nand then you would proceed with embarrassment\nto take the lowest place.\nRather, when you are invited,\ngo and take the lowest place\nso that when the host comes to you he may say,\n‘My friend, move up to a higher position.’\nThen you will enjoy the esteem of your companions at the table.\nFor everyone who exalts himself will be humbled,\nbut the one who humbles himself will be exalted.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/103126.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-31.json"

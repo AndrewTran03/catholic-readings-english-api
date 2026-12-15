@@ -7,12 +7,14 @@
   "lectionary": "451",
   "readings": {
     "firstReading": "Proverbs 30:5-9",
+    "firstReadingText": "Every word of God is tested;\nhe is a shield to those who take refuge in him.\nAdd nothing to his words,\nlest he reprove you, and you will be exposed as a deceiver.\nTwo things I ask of you,\ndeny them not to me before I die:\nPut falsehood and lying far from me,\ngive me neither poverty nor riches;\nprovide me only with the food I need;\nLest, being full, I deny you,\nsaying,\"Who is the LORD?\"\nOr, being in want, I steal,\nand profane the name of my God.",
     "psalm": "Psalm 119:29, 72, 89, 101, 104, 163",
     "psalmRefrain": "Your word, O Lord, is a lamp for my feet.",
     "psalmText": "R. (105) Your word, O Lord, is a lamp for my feet.\nRemove from me the way of falsehood,\nand favor me with your law.\nR. Your word, O Lord, is a lamp for my feet.\nThe law of your mouth is to me more precious\nthan thousands of gold and silver pieces.\nR. Your word, O Lord, is a lamp for my feet.\nYour word, O LORD, endures forever;\nit is firm as the heavens.\nR. Your word, O Lord, is a lamp for my feet.\nFrom every evil way I withhold my feet,\nthat I may keep your words.\nR. Your word, O Lord, is a lamp for my feet.\nThrough your precepts I gain discernment;\ntherefore I hate every false way.\nR. Your word, O Lord, is a lamp for my feet.\nFalsehood I hate and abhor;\nyour law I love.\nR. Your word, O Lord, is a lamp for my feet.",
     "gospelAcclamation": "Mark 1:15",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Kingdom of God is at hand;\nrepent and believe in the Gospel.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 9:1-6"
+    "gospel": "Luke 9:1-6",
+    "gospelText": "Jesus summoned the Twelve and gave them power and authority\nover all demons and to cure diseases,\nand he sent them to proclaim the Kingdom of God\nand to heal the sick.\nHe said to them,\"Take nothing for the journey,\nneither walking stick, nor sack, nor food, nor money,\nand let no one take a second tunic.\nWhatever house you enter, stay there and leave from there.\nAnd as for those who do not welcome you,\nwhen you leave that town,\nshake the dust from your feet in testimony against them.\"\nThen they set out and went from village to village\nproclaiming the Good News and curing diseases everywhere."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/092326.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-23.json"

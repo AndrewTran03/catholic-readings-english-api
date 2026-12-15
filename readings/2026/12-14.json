@@ -7,12 +7,14 @@
   "lectionary": "187",
   "readings": {
     "firstReading": "Numbers 24:2-7, 15-17a",
+    "firstReadingText": "When Balaam raised his eyes and saw Israel encamped, tribe by tribe,\nthe spirit of God came upon him,\nand he gave voice to his oracle:\nThe utterance of Balaam, son of Beor,\nthe utterance of a man whose eye is true,\nThe utterance of one who hears what God says,\nand knows what the Most High knows,\nOf one who sees what the Almighty sees,\nenraptured, and with eyes unveiled:\nHow goodly are your tents, O Jacob;\nyour encampments, O Israel!\nThey are like gardens beside a stream,\nlike the cedars planted by the LORD.\nHis wells shall yield free-flowing waters,\nhe shall have the sea within reach;\nHis king shall rise higher,\nand his royalty shall be exalted.\nThen Balaam gave voice to his oracle:\nThe utterance of Balaam, son of Beor,\nthe utterance of the man whose eye is true,\nThe utterance of one who hears what God says,\nand knows what the Most High knows,\nOf one who sees what the Almighty sees,\nenraptured, and with eyes unveiled.\nI see him, though not now;\nI behold him, though not near:\nA star shall advance from Jacob,\nand a staff shall rise from Israel.",
     "psalm": "Psalm 25:4-5ab, 6 and 7bc, 8-9",
     "psalmRefrain": "Teach me your ways, O Lord.",
     "psalmText": "R.(4) Teach me your ways, O Lord.\nYour ways, O LORD, make known to me;\nteach me your paths,\nGuide me in your truth and teach me,\nfor you are God my savior.\nR. Teach me your ways, O Lord.\nRemember that your compassion, O LORD,\nand your kindness are from of old.\nIn your kindness remember me,\nbecause of your goodness, O LORD.\nR. Teach me your ways, O Lord.\nGood and upright is the LORD;\nthus he shows sinners the way.\nHe guides the humble to justice,\nhe teaches the humble his way.\nR. Teach me your ways, O Lord.",
     "gospelAcclamation": "Psalm 85:8",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nShow us, LORD, your love,\nand grant us your salvation.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 21:23-27"
+    "gospel": "Matthew 21:23-27",
+    "gospelText": "When Jesus had come into the temple area,\nthe chief priests and the elders of the people approached him\nas he was teaching and said,\n\"By what authority are you doing these things?\nAnd who gave you this authority?\"\nJesus said to them in reply,\n\"I shall ask you one question, and if you answer it for me,\nthen I shall tell you by what authority I do these things.\nWhere was John's baptism from?\nWas it of heavenly or of human origin?\"\nThey discussed this among themselves and said,\n\"If we say 'Of heavenly origin,' he will say to us,\n'Then why did you not believe him?'\nBut if we say, 'Of human origin,' we fear the crowd,\nfor they all regard John as a prophet.\"\nSo they said to Jesus in reply,\"We do not know.\"\nHe himself said to them,\n\"Neither shall I tell you by what authority I do these things.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/121426.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/12-14.json"

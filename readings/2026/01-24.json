@@ -7,12 +7,14 @@
   "lectionary": "316",
   "readings": {
     "firstReading": "2 Samuel 1:1-4, 11-12, 19, 23-27",
+    "firstReadingText": "David returned from his defeat of the Amalekites\nand spent two days in Ziklag.\nOn the third day a man came from Saul’s camp,\nwith his clothes torn and dirt on his head.\nGoing to David, he fell to the ground in homage.\nDavid asked him, “Where do you come from?”\nHe replied, “I have escaped from the camp of the children of Israel.”\n“Tell me what happened,” David bade him.\nHe answered that many of the soldiers had fled the battle\nand that many of them had fallen and were dead,\namong them Saul and his son Jonathan.\nDavid seized his garments and rent them,\nand all the men who were with him did likewise.\nThey mourned and wept and fasted until evening\nfor Saul and his son Jonathan,\nand for the soldiers of the LORD of the clans of Israel,\nbecause they had fallen by the sword.\n“Alas! the glory of Israel, Saul,\nslain upon your heights;\nhow can the warriors have fallen!\n“Saul and Jonathan, beloved and cherished,\nseparated neither in life nor in death,\nswifter than eagles, stronger than lions!\nWomen of Israel, weep over Saul,\nwho clothed you in scarlet and in finery,\nwho decked your attire with ornaments of gold.\n“How can the warriors have fallen–\nin the thick of the battle,\nslain upon your heights!\n“I grieve for you, Jonathan my brother!\nmost dear have you been to me;\nmore precious have I held love for you than love for women.\n“How can the warriors have fallen,\nthe weapons of war have perished!”",
     "psalm": "Psalm 80:2-3, 5-7",
     "psalmRefrain": "Let us see your face, Lord, and we shall be saved.",
     "psalmText": "R. (4b) Let us see your face, Lord, and we shall be saved.\nO shepherd of Israel, hearken,\nO guide of the flock of Joseph!\nFrom your throne upon the cherubim, shine forth\nbefore Ephraim, Benjamin and Manasseh.\nRouse your power,\nand come to save us.\nR. Let us see your face, Lord, and we shall be saved.\nO LORD of hosts, how long will you burn with anger\nwhile your people pray?\nYou have fed them with the bread of tears\nand given them tears to drink in ample measure.\nYou have left us to be fought over by our neighbors,\nand our enemies mock us.\nR. Let us see your face, Lord, and we shall be saved.",
     "gospelAcclamation": "See Acts 16:14b",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nOpen our hearts, O Lord,\nto listen to the words of your Son.\nR. Alleluia, alleluia.",
-    "gospel": "Mark 3:20-21"
+    "gospel": "Mark 3:20-21",
+    "gospelText": "Jesus came with his disciples into the house.\nAgain the crowd gathered,\nmaking it impossible for them even to eat.\nWhen his relatives heard of this they set out to seize him,\nfor they said, “He is out of his mind.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/012426.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-24.json"

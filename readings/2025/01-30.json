@@ -7,12 +7,14 @@
   "lectionary": "320",
   "readings": {
     "firstReading": "Hebrews 10:19-25",
+    "firstReadingText": "Brothers and sisters:\nSince through the Blood of Jesus\nwe have confidence of entrance into the sanctuary\nby the new and living way he opened for us through the veil,\nthat is, his flesh,\nand since we have “a great priest over the house of God,”\nlet us approach with a sincere heart and in absolute trust,\nwith our hearts sprinkled clean from an evil conscience\nand our bodies washed in pure water.\nLet us hold unwaveringly to our confession that gives us hope,\nfor he who made the promise is trustworthy.\nWe must consider how to rouse one another to love and good works.\nWe should not stay away from our assembly,\nas is the custom of some, but encourage one another,\nand this all the more as you see the day drawing near.",
     "psalm": "Psalm 24:1-2, 3-4ab, 5-6",
     "psalmRefrain": "Lord, this is the people that longs to see your face.",
     "psalmText": "R. (see 6) Lord, this is the people that longs to see your face.\nThe LORD’s are the earth and its fullness;\nthe world and those who dwell in it.\nFor he founded it upon the seas\nand established it upon the rivers.\nR. Lord, this is the people that longs to see your face.\nWho can ascend the mountain of the LORD?\nor who may stand in his holy place?\nHe whose hands are sinless, whose heart is clean,\nwho desires not what is vain.\nR. Lord, this is the people that longs to see your face.\nHe shall receive a blessing from the LORD,\na reward from God his savior.\nSuch is the race that seeks for him,\nthat seeks the face of the God of Jacob.\nR. Lord, this is the people that longs to see your face.",
     "gospelAcclamation": "Psalm 119:105",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nA lamp to my feet is your word,\na light to my path.\nR. Alleluia, alleluia.",
-    "gospel": "Mark 4:21-25"
+    "gospel": "Mark 4:21-25",
+    "gospelText": "Jesus said to his disciples,\n“Is a lamp brought in to be placed under a bushel basket\nor under a bed,\nand not to be placed on a lampstand?\nFor there is nothing hidden except to be made visible;\nnothing is secret except to come to light.\nAnyone who has ears to hear ought to hear.”\nHe also told them, “Take care what you hear.\nThe measure with which you measure will be measured out to you,\nand still more will be given to you.\nTo the one who has, more will be given;\nfrom the one who has not, even what he has will be taken away.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/013025.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-30.json"

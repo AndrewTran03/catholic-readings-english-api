@@ -7,12 +7,14 @@
   "lectionary": "696",
   "readings": {
     "firstReading": "Acts 6:8-10; 7:54-59",
+    "firstReadingText": "Stephen, filled with grace and power,\nwas working great wonders and signs among the people.\nCertain members of the so-called Synagogue of Freedmen,\nCyrenians, and Alexandrians,\nand people from Cilicia and Asia,\ncame forward and debated with Stephen,\nbut they could not withstand the wisdom and the spirit with which he spoke.\nWhen they heard this, they were infuriated,\nand they ground their teeth at him.\nBut he, filled with the Holy Spirit,\nlooked up intently to heaven\nand saw the glory of God and Jesus standing at the right hand of God,\nand he said,\n\"Behold, I see the heavens opened and the Son of Man\nstanding at the right hand of God.\"\nBut they cried out in a loud voice, covered their ears,\nand rushed upon him together.\nThey threw him out of the city, and began to stone him.\nThe witnesses laid down their cloaks\nat the feet of a young man named Saul.\nAs they were stoning Stephen, he called out\n\"Lord Jesus, receive my spirit.\"",
     "psalm": "Psalm 31:3cd-4, 6 and 8ab, 16bc and 17",
     "psalmRefrain": "Into your hands, O Lord, I commend my spirit.",
     "psalmText": "R. (6) Into your hands, O Lord, I commend my spirit.\nBe my rock of refuge,\na stronghold to give me safety.\nYou are my rock and my fortress;\nfor your name's sake you will lead and guide me.\nR. Into your hands, O Lord, I commend my spirit.\nInto your hands I commend my spirit;\nyou will redeem me, O LORD, O faithful God.\nI will rejoice and be glad because of your mercy.\nR. Into your hands, O Lord, I commend my spirit.\nRescue me from the clutches of my enemies and my persecutors.\nLet your face shine upon your servant;\nsave me in your kindness.\nR. Into your hands, O Lord, I commend my spirit.",
     "gospelAcclamation": "Psalm 118:26a, 27a",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed is he who comes in the name of the LORD:\nthe LORD is God and has given us light.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 10:17-22"
+    "gospel": "Matthew 10:17-22",
+    "gospelText": "Jesus said to his disciples:\n\"Beware of men, for they will hand you over to courts\nand scourge you in their synagogues,\nand you will be led before governors and kings for my sake\nas a witness before them and the pagans.\nWhen they hand you over,\ndo not worry about how you are to speak\nor what you are to say.\nYou will be given at that moment what you are to say.\nFor it will not be you who speak\nbut the Spirit of your Father speaking through you.\nBrother will hand over brother to death,\nand the father his child;\nchildren will rise up against parents and have them put to death.\nYou will be hated by all because of my name,\nbut whoever endures to the end will be saved.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/122625.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/12-26.json"

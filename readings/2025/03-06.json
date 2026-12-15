@@ -7,12 +7,14 @@
   "lectionary": "220",
   "readings": {
     "firstReading": "Deuteronomy 30:15-20",
+    "firstReadingText": "Moses said to the people:\n\"Today I have set before you\nlife and prosperity, death and doom.\nIf you obey the commandments of the LORD, your God,\nwhich I enjoin on you today,\nloving him, and walking in his ways,\nand keeping his commandments, statutes and decrees,\nyou will live and grow numerous,\nand the LORD, your God,\nwill bless you in the land you are entering to occupy.\nIf, however, you turn away your hearts and will not listen,\nbut are led astray and adore and serve other gods,\nI tell you now that you will certainly perish;\nyou will not have a long life\non the land that you are crossing the Jordan to enter and occupy.\nI call heaven and earth today to witness against you:\nI have set before you life and death,\nthe blessing and the curse.\nChoose life, then,\nthat you and your descendants may live, by loving the LORD, your God,\nheeding his voice, and holding fast to him.\nFor that will mean life for you,\na long life for you to live on the land that the LORD swore\nhe would give to your fathers Abraham, Isaac and Jacob.\"",
     "psalm": "Psalm 1:1-2, 3, 4 and 6",
     "psalmRefrain": "Blessed are they who hope in the Lord.",
     "psalmText": "R. (40:5a) Blessed are they who hope in the Lord.\nBlessed the man who follows not\nthe counsel of the wicked\nNor walks in the way of sinners,\nnor sits in the company of the insolent,\nBut delights in the law of the LORD\nand meditates on his law day and night.\nR. Blessed are they who hope in the Lord.\nHe is like a tree\nplanted near running water,\nThat yields its fruit in due season,\nand whose leaves never fade.\nWhatever he does, prospers.\nR. Blessed are they who hope in the Lord.\nNot so the wicked, not so;\nthey are like chaff which the wind drives away.\nFor the LORD watches over the way of the just,\nbut the way of the wicked vanishes.\nR. Blessed are they who hope in the Lord.",
     "gospelAcclamation": "Matthew 4:17",
     "gospelAcclamationText": "Repent, says the Lord;\nthe Kingdom of heaven is at hand.",
-    "gospel": "Luke 9:22-25"
+    "gospel": "Luke 9:22-25",
+    "gospelText": "Jesus said to his disciples:\n\"The Son of Man must suffer greatly and be rejected\nby the elders, the chief priests, and the scribes,\nand be killed and on the third day be raised.\"\nThen he said to all,\n\"If anyone wishes to come after me, he must deny himself\nand take up his cross daily and follow me.\nFor whoever wishes to save his life will lose it,\nbut whoever loses his life for my sake will save it.\nWhat profit is there for one to gain the whole world\nyet lose or forfeit himself?\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/030625.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/03-06.json"

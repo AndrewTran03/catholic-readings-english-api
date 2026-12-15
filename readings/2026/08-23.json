@@ -7,13 +7,16 @@
   "lectionary": "121",
   "readings": {
     "firstReading": "Isaiah 22:19-23",
+    "firstReadingText": "Thus says the LORD to Shebna, master of the palace:\n\"I will thrust you from your office\nand pull you down from your station.\nOn that day I will summon my servant\nEliakim, son of Hilkiah;\nI will clothe him with your robe,\nand gird him with your sash,\nand give over to him your authority.\nHe shall be a father to the inhabitants of Jerusalem,\nand to the house of Judah.\nI will place the key of the House of David on Eliakim's shoulder;\nwhen he opens, no one shall shut,\nwhen he shuts, no one shall open.\nI will fix him like a peg in a sure spot,\nto be a place of honor for his family.\"",
     "psalm": "Psalm 138:1-2, 2-3, 6, 8",
     "psalmRefrain": "Lord, your love is eternal; do not forsake the work of your hands.",
     "psalmText": "R. (8bc) Lord, your love is eternal; do not forsake the work of your hands.\nI will give thanks to you, O LORD, with all my heart,\nfor you have heard the words of my mouth;\nin the presence of the angels I will sing your praise;\nI will worship at your holy temple.\nR. Lord, your love is eternal; do not forsake the work of your hands.\nI will give thanks to your name,\nbecause of your kindness and your truth:\nWhen I called, you answered me;\nyou built up strength within me.\nR. Lord, your love is eternal; do not forsake the work of your hands.\nThe LORD is exalted, yet the lowly he sees,\nand the proud he knows from afar.\nYour kindness, O LORD, endures forever;\nforsake not the work of your hands.\nR. Lord, your love is eternal; do not forsake the work of your hands.",
     "secondReading": "Romans 11:33-36",
+    "secondReadingText": "Oh, the depth of the riches and wisdom and knowledge of God!\nHow inscrutable are his judgments and how unsearchable his ways!\nFor who has known the mind of the Lord\nor who has been his counselor?\nOr who has given the Lord anything\nthat he may be repaid?\nFor from him and through him and for him are all things.\nTo him be glory forever. Amen.",
     "gospelAcclamation": "Matthew 16:18",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nYou are Peter and upon this rock I will build my Church\nand the gates of the netherworld shall not prevail against it.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 16:13-20"
+    "gospel": "Matthew 16:13-20",
+    "gospelText": "Jesus went into the region of Caesarea Philippi and\nhe asked his disciples,\n\"Who do people say that the Son of Man is?\"\nThey replied,\"Some say John the Baptist, others Elijah,\nstill others Jeremiah or one of the prophets.\"\nHe said to them,\"But who do you say that I am?\"\nSimon Peter said in reply,\n\"You are the Christ, the Son of the living God.\"\nJesus said to him in reply,\n\"Blessed are you, Simon son of Jonah.\nFor flesh and blood has not revealed this to you, but my heavenly Father.\nAnd so I say to you, you are Peter,\nand upon this rock I will build my church,\nand the gates of the netherworld shall not prevail against it.\nI will give you the keys to the kingdom of heaven.\nWhatever you bind on earth shall be bound in heaven;\nand whatever you loose on earth shall be loosed in heaven.\"\nThen he strictly ordered his disciples\nto tell no one that he was the Christ."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/082326.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-23.json"

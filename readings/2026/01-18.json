@@ -7,13 +7,16 @@
   "lectionary": "64",
   "readings": {
     "firstReading": "Isaiah 49:3, 5-6",
+    "firstReadingText": "The LORD said to me: You are my servant,\nIsrael, through whom I show my glory.\nNow the LORD has spoken\nwho formed me as his servant from the womb,\nthat Jacob may be brought back to him\nand Israel gathered to him;\nand I am made glorious in the sight of the LORD,\nand my God is now my strength!\nIt is too little, the LORD says, for you to be my servant,\nto raise up the tribes of Jacob,\nand restore the survivors of Israel;\nI will make you a light to the nations,\nthat my salvation may reach to the ends of the earth.",
     "psalm": "Psalm 40:2, 4, 7-8, 8-9, 10",
     "psalmRefrain": "Here am I, Lord; I come to do your will.",
     "psalmText": "R/ (8a and 9a) Here am I, Lord; I come to do your will.\nI have waited, waited for the LORD,\nand he stooped toward me and heard my cry.\nAnd he put a new song into my mouth,\na hymn to our God.\nR/ Here am I, Lord; I come to do your will.\nSacrifice or offering you wished not,\nbut ears open to obedience you gave me.\nHolocausts or sin-offerings you sought not;\nthen said I, “Behold I come.”\nR/ Here am I, Lord; I come to do your will.\n“In the written scroll it is prescribed for me,\nto do your will, O my God, is my delight,\nand your law is within my heart!”\nR/ Here am I, Lord; I come to do your will.\nI announced your justice in the vast assembly;\nI did not restrain my lips, as you, O LORD, know.\nR/ Here am I, Lord; I come to do your will.",
     "secondReading": "1 Corinthians 1:1-3",
+    "secondReadingText": "Paul, called to be an apostle of Christ Jesus by the will of God,\nand Sosthenes our brother,\nto the church of God that is in Corinth,\nto you who have been sanctified in Christ Jesus, called to be holy,\nwith all those everywhere who call upon the name of our Lord Jesus Christ, their Lord and ours.\nGrace to you and peace from God our Father\nand the Lord Jesus Christ.",
     "gospelAcclamation": "John 1:14a, 12a",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Word of God became flesh and dwelt among us.\nTo those who accepted him,\nhe gave power to become children of God.\nR. Alleluia, alleluia.",
-    "gospel": "John 1:29-34"
+    "gospel": "John 1:29-34",
+    "gospelText": "John the Baptist saw Jesus coming toward him and said,\n“Behold, the Lamb of God, who takes away the sin of the world.\nHe is the one of whom I said,\n‘A man is coming after me who ranks ahead of me\nbecause he existed before me.’\nI did not know him,\nbut the reason why I came baptizing with water\nwas that he might be made known to Israel.”\nJohn testified further, saying,\n“I saw the Spirit come down like a dove from heaven\nand remain upon him.\nI did not know him,\nbut the one who sent me to baptize with water told me,\n‘On whomever you see the Spirit come down and remain,\nhe is the one who will baptize with the Holy Spirit.’\nNow I have seen and testified that he is the Son of God.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/011826.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-18.json"

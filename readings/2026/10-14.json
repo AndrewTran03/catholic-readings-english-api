@@ -7,12 +7,14 @@
   "lectionary": "469",
   "readings": {
     "firstReading": "Galatians 5:18-25",
+    "firstReadingText": "Brothers and sisters:\nIf you are guided by the Spirit, you are not under the law.\nNow the works of the flesh are obvious:\nimmorality, impurity, licentiousness, idolatry,\nsorcery, hatreds, rivalry, jealousy,\noutbursts of fury, acts of selfishness,\ndissensions, factions, occasions of envy,\ndrinking bouts, orgies, and the like.\nI warn you, as I warned you before,\nthat those who do such things will not inherit the Kingdom of God.\nIn contrast, the fruit of the Spirit is love, joy, peace,\npatience, kindness, generosity,\nfaithfulness, gentleness, self-control.\nAgainst such there is no law.\nNow those who belong to Christ Jesus have crucified their flesh\nwith its passions and desires.\nIf we live in the Spirit, let us also follow the Spirit.",
     "psalm": "Psalm 1:1-2, 3, 4, 6",
     "psalmRefrain": "Those who follow you, Lord, will have the light of life.",
     "psalmText": "R. (see Jn 8:12) Those who follow you, Lord, will have the light of life.\nBlessed the man who follows not\nthe counsel of the wicked\nNor walks in the way of sinners,\nnor sits in the company of the insolent,\nBut delights in the law of the LORD\nand meditates on his law day and night.\nR. Those who follow you, Lord, will have the light of life.\nHe is like a tree\nplanted near running water,\nThat yields its fruit in due season,\nand whose leaves never fade.\nWhatever he does, prospers.\nR. Those who follow you, Lord, will have the light of life.\nNot so the wicked, not so;\nthey are like chaff which the wind drives away.\nFor the LORD watches over the way of the just,\nbut the way of the wicked vanishes.\nR. Those who follow you, Lord, will have the light of life.",
     "gospelAcclamation": "John 10:27",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 11:42-46"
+    "gospel": "Luke 11:42-46",
+    "gospelText": "The Lord said:\n“Woe to you Pharisees!\nYou pay tithes of mint and of rue and of every garden herb,\nbut you pay no attention to judgment and to love for God.\nThese you should have done, without overlooking the others.\nWoe to you Pharisees!\nYou love the seat of honor in synagogues\nand greetings in marketplaces.\nWoe to you!\nYou are like unseen graves over which people unknowingly walk.”\nThen one of the scholars of the law said to him in reply,\n“Teacher, by saying this you are insulting us too.”\nAnd he said, “Woe also to you scholars of the law!\nYou impose on people burdens hard to carry,\nbut you yourselves do not lift one finger to touch them.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/101426.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-14.json"

@@ -7,12 +7,14 @@
   "lectionary": "450",
   "readings": {
     "firstReading": "Proverbs 21:1-6, 10-13",
+    "firstReadingText": "Like a stream is the king’s heart in the hand of the LORD;\nwherever it pleases him, he directs it.\nAll the ways of a man may be right in his own eyes,\nbut it is the LORD who proves hearts.\nTo do what is right and just\nis more acceptable to the LORD than sacrifice.\nHaughty eyes and a proud heart–\nthe tillage of the wicked is sin.\nThe plans of the diligent are sure of profit,\nbut all rash haste leads certainly to poverty.\nWhoever makes a fortune by a lying tongue\nis chasing a bubble over deadly snares.\nThe soul of the wicked man desires evil;\nhis neighbor finds no pity in his eyes.\nWhen the arrogant man is punished, the simple are the wiser;\nwhen the wise man is instructed, he gains knowledge.\nThe just man appraises the house of the wicked:\nthere is one who brings down the wicked to ruin.\nHe who shuts his ear to the cry of the poor\nwill himself also call and not be heard.",
     "psalm": "Psalm 119:1, 27, 30, 34, 35, 44",
     "psalmRefrain": "Guide me, Lord, in the way of your commands.",
     "psalmText": "R. (35) Guide me, Lord, in the way of your commands.\nBlessed are they whose way is blameless,\nwho walk in the law of the LORD.\nR. Guide me, Lord, in the way of your commands.\nMake me understand the way of your precepts,\nand I will meditate on your wondrous deeds.\nR. Guide me, Lord, in the way of your commands.\nThe way of truth I have chosen;\nI have set your ordinances before me.\nR. Guide me, Lord, in the way of your commands.\nGive me discernment, that I may observe your law\nand keep it with all my heart.\nR. Guide me, Lord, in the way of your commands.\nLead me in the path of your commands,\nfor in it I delight.\nR. Guide me, Lord, in the way of your commands.\nAnd I will keep your law continually,\nforever and ever.\nR. Guide me, Lord, in the way of your commands.",
     "gospelAcclamation": "Luke 11:28",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are those who hear the word of God\nand observe it.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 8:19-21"
+    "gospel": "Luke 8:19-21",
+    "gospelText": "The mother of Jesus and his brothers came to him\nbut were unable to join him because of the crowd.\nHe was told, “Your mother and your brothers are standing outside\nand they wish to see you.”\nHe said to them in reply, “My mother and my brothers\nare those who hear the word of God and act on it.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/092226.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-22.json"

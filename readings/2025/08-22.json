@@ -7,12 +7,14 @@
   "lectionary": "423",
   "readings": {
     "firstReading": "Ruth 1:1, 3-6, 14b-16, 22",
+    "firstReadingText": "Once in the time of the judges there was a famine in the land;\nso a man from Bethlehem of Judah\ndeparted with his wife and two sons\nto reside on the plateau of Moab.\nElimelech, the husband of Naomi, died,\nand she was left with her two sons, who married Moabite women,\none named Orpah, the other Ruth.\nWhen they had lived there about ten years,\nboth Mahlon and Chilion died also,\nand the woman was left with neither her two sons nor her husband.\nShe then made ready to go back from the plateau of Moab\nbecause word reached her there\nthat the LORD had visited his people and given them food.\nOrpah kissed her mother-in-law good-bye, but Ruth stayed with her.\nNaomi said,\"See now!\nYour sister-in-law has gone back to her people and her god.\nGo back after your sister-in-law!\"\nBut Ruth said,\"Do not ask me to abandon or forsake you!\nFor wherever you go, I will go, wherever you lodge I will lodge,\nyour people shall be my people, and your God my God.\"\nThus it was that Naomi returned\nwith the Moabite daughter-in-law, Ruth,\nwho accompanied her back from the plateau of Moab.\nThey arrived in Bethlehem at the beginning of the barley harvest.",
     "psalm": "Psalm 146:5-6ab, 6c-7, 8-9a, 9bc-10",
     "psalmRefrain": "Praise the Lord, my soul!",
     "psalmText": "R. (1b) Praise the Lord, my soul!\nBlessed is he whose help is the God of Jacob,\nwhose hope is in the LORD, his God,\nWho made heaven and earth,\nthe sea and all that is in them.\nR. Praise the Lord, my soul!\nThe LORD keeps faith forever,\nsecures justice for the oppressed,\ngives food to the hungry.\nThe LORD sets captives free.\nR. Praise the Lord, my soul!\nThe LORD gives sight to the blind.\nThe LORD raises up those who were bowed down;\nThe LORD loves the just.\nThe LORD protects strangers.\nR. Praise the Lord, my soul!\nThe fatherless and the widow he sustains,\nbut the way of the wicked he thwarts.\nThe LORD shall reign forever;\nyour God, O Zion, through all generations. Alleluia.\nR. Praise the Lord, my soul!",
     "gospelAcclamation": "Psalm 25:4b, 5a",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nTeach me your paths, my God,\nguide me in your truth.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 22:34-40"
+    "gospel": "Matthew 22:34-40",
+    "gospelText": "When the Pharisees heard that Jesus had silenced the Sadducees,\nthey gathered together, and one of them,\na scholar of the law, tested him by asking,\n\"Teacher, which commandment in the law is the greatest?\"\nHe said to him,\n\"You shall love the Lord, your God, with all your heart,\nwith all your soul, and with all your mind.\nThis is the greatest and the first commandment.\nThe second is like it:\nYou shall love your neighbor as yourself.\nThe whole law and the prophets depend on these two commandments.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/082225.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-22.json"

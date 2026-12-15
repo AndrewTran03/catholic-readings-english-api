@@ -7,12 +7,14 @@
   "lectionary": "473",
   "readings": {
     "firstReading": "Romans 4:20-25",
+    "firstReadingText": "Brothers and sisters:\nAbraham did not doubt God's promise in unbelief;\nrather, he was empowered by faith and gave glory to God\nand was fully convinced that what God had promised\nhe was also able to do.\nThat is why it was credited to him as righteousness.\nBut it was not for him alone that it was written\nthat it was credited to him;\nit was also for us, to whom it will be credited,\nwho believe in the one who raised Jesus our Lord from the dead,\nwho was handed over for our transgressions\nand was raised for our justification.",
     "psalm": "Luke 1:69-70, 71-72, 73-75",
     "psalmRefrain": "Blessed be the Lord, the God of Israel; he has come to his people.",
     "psalmText": "R. (see 68) Blessed be the Lord, the God of Israel; he has come to his people.\nHe has come to his people and set them free.\nHe has raised up for us a mighty savior,\nborn of the house of his servant David.\nR. Blessed be the Lord, the God of Israel; he has come to his people.\nThrough his holy prophets he promised of old\nthat he would save us from our enemies,\nfrom the hands of all who hate us.\nHe promised to show mercy to our fathers\nand to remember his holy covenant.\nR. Blessed be the Lord, the God of Israel; he has come to his people.\nThis was the oath he swore to our father Abraham:\nto set us free from the hands of our enemies,\nfree to worship him without fear,\nholy and righteous in his sight all the days of our life.\nR. Blessed be the Lord, the God of Israel; he has come to his people.",
     "gospelAcclamation": "Matthew 5:3",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are the poor in spirit;\nfor theirs is the Kingdom of heaven.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 12:13-21"
+    "gospel": "Luke 12:13-21",
+    "gospelText": "Someone in the crowd said to Jesus,\n\"Teacher, tell my brother to share the inheritance with me.\"\nHe replied to him,\n\"Friend, who appointed me as your judge and arbitrator?\"\nThen he said to the crowd,\n\"Take care to guard against all greed,\nfor though one may be rich,\none's life does not consist of possessions.\"\nThen he told them a parable.\n\"There was a rich man whose land produced a bountiful harvest.\nHe asked himself, 'What shall I do,\nfor I do not have space to store my harvest?'\nAnd he said, 'This is what I shall do:\nI shall tear down my barns and build larger ones.\nThere I shall store all my grain and other goods\nand I shall say to myself,\"Now as for you,\nyou have so many good things stored up for many years,\nrest, eat, drink, be merry!\"'\nBut God said to him,\n'You fool, this night your life will be demanded of you;\nand the things you have prepared, to whom will they belong?'\nThus will it be for the one who stores up treasure for himself\nbut is not rich in what matters to God.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/102025.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-20.json"

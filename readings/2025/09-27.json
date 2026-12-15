@@ -7,12 +7,14 @@
   "lectionary": "454",
   "readings": {
     "firstReading": "Zechariah 2:5-9, 14-15a",
+    "firstReadingText": "I, Zechariah, raised my eyes and looked:\nthere was a man with a measuring line in his hand.\nI asked,\"Where are you going?\"\nHe answered,\"To measure Jerusalem,\nto see how great is its width and how great its length.\"\nThen the angel who spoke with me advanced,\nand another angel came out to meet him and said to him,\n\"Run, tell this to that young man:\nPeople will live in Jerusalem as though in open country,\nbecause of the multitude of men and beasts in her midst.\nBut I will be for her an encircling wall of fire, says the LORD,\nand I will be the glory in her midst.\"\nSing and rejoice, O daughter Zion!\nSee, I am coming to dwell among you, says the LORD.\nMany nations shall join themselves to the LORD on that day,\nand they shall be his people and he will dwell among you.",
     "psalm": "Jeremiah 31:10, 11-12ab, 13",
     "psalmRefrain": "The Lord will guard us as a shepherd guards his flock.",
     "psalmText": "R. (see 10d) The Lord will guard us as a shepherd guards his flock.\nHear the word of the LORD, O nations,\nproclaim it on distant isles, and say:\nHe who scattered Israel, now gathers them together,\nhe guards them as a shepherd guards his flock.\nR. The Lord will guard us as a shepherd guards his flock.\nThe LORD shall ransom Jacob,\nhe shall redeem him from the hand of his conqueror.\nShouting, they shall mount the heights of Zion,\nthey shall come streaming to the LORD's blessings.\nR. The Lord will guard us as a shepherd guards his flock.\nThen the virgins shall make merry and dance,\nand young men and old as well.\nI will turn their mourning into joy,\nI will console and gladden them after their sorrows.\nR. The Lord will guard us as a shepherd guards his flock.",
     "gospelAcclamation": "See 2 Timothy 1:10",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nOur Savior Christ Jesus destroyed death\nand brought life to light through the Gospel.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 9:43b-45"
+    "gospel": "Luke 9:43b-45",
+    "gospelText": "While they were all amazed at his every deed,\nJesus said to his disciples,\n\"Pay attention to what I am telling you.\nThe Son of Man is to be handed over to men.\"\nBut they did not understand this saying;\nits meaning was hidden from them\nso that they should not understand it,\nand they were afraid to ask him about this saying."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/092725.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-27.json"

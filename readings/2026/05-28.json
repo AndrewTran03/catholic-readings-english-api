@@ -7,12 +7,14 @@
   "lectionary": "350",
   "readings": {
     "firstReading": "1 Peter 2:2-5, 9-12",
+    "firstReadingText": "Beloved:\nLike newborn infants, long for pure spiritual milk\nso that through it you may grow into salvation,\nfor you have tasted that the Lord is good.\nCome to him, a living stone, rejected by human beings\nbut chosen and precious in the sight of God,\nand, like living stones,\nlet yourselves be built into a spiritual house\nto be a holy priesthood to offer spiritual sacrifices\nacceptable to God through Jesus Christ.\nYou are a chosen race, a royal priesthood,\na holy nation, a people of his own,\nso that you may announce the praises of him\nwho called you out of darkness into his wonderful light.\nOnce you were no people\nbut now you are God’s people;\nyou had not received mercy\nbut now you have received mercy.\nBeloved, I urge you as aliens and sojourners\nto keep away from worldly desires that wage war against the soul.\nMaintain good conduct among the Gentiles,\nso that if they speak of you as evildoers,\nthey may observe your good works\nand glorify God on the day of visitation.",
     "psalm": "Psalm 100:2, 3, 4, 5",
     "psalmRefrain": "Come with joy into the presence of the Lord.",
     "psalmText": "R. (2c) Come with joy into the presence of the Lord.\nSing joyfully to the LORD, all you lands;\nserve the LORD with gladness;\ncome before him with joyful song.\nR. Come with joy into the presence of the Lord.\nKnow that the LORD is God;\nhe made us, his we are;\nhis people, the flock he tends.\nR. Come with joy into the presence of the Lord.\nEnter his gates with thanksgiving,\nhis courts with praise;\nGive thanks to him;\nbless his name.\nR. Come with joy into the presence of the Lord.\nThe LORD is good:\nhis kindness endures forever,\nand his faithfulness, to all generations.\nR. Come with joy into the presence of the Lord.",
     "gospelAcclamation": "John 8:12",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the light of the world, says the Lord;\nwhoever follows me will have the light of life.\nR. Alleluia, alleluia.",
-    "gospel": "Mark 10:46-52"
+    "gospel": "Mark 10:46-52",
+    "gospelText": "As Jesus was leaving Jericho with his disciples and a sizable crowd,\nBartimaeus, a blind man, the son of Timaeus,\nsat by the roadside begging.\nOn hearing that it was Jesus of Nazareth,\nhe began to cry out and say,\n“Jesus, son of David, have pity on me.”\nAnd many rebuked him, telling him to be silent.\nBut he kept calling out all the more, “Son of David, have pity on me.”\nJesus stopped and said, “Call him.”\nSo they called the blind man, saying to him,\n“Take courage; get up, Jesus is calling you.”\nHe threw aside his cloak, sprang up, and came to Jesus.\nJesus said to him in reply, “What do you want me to do for you?”\nThe blind man replied to him, “Master, I want to see.”\nJesus told him, “Go your way; your faith has saved you.”\nImmediately he received his sight\nand followed him on the way."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/052826.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/05-28.json"

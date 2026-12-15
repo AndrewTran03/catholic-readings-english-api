@@ -7,12 +7,14 @@
   "lectionary": "452",
   "readings": {
     "firstReading": "Ecclesiastes 1:2-11",
+    "firstReadingText": "Vanity of vanities, says Qoheleth,\nvanity of vanities! All things are vanity!\nWhat profit has man from all the labor\nwhich he toils at under the sun?\nOne generation passes and another comes,\nbut the world forever stays.\nThe sun rises and the sun goes down;\nthen it presses on to the place where it rises.\nBlowing now toward the south, then toward the north,\nthe wind turns again and again, resuming its rounds.\nAll rivers go to the sea,\nyet never does the sea become full.\nTo the place where they go,\nthe rivers keep on going.\nAll speech is labored;\nthere is nothing one can say.\nThe eye is not satisfied with seeing\nnor is the ear satisfied with hearing.\nWhat has been, that will be;\nwhat has been done, that will be done.\nNothing is new under the sun.\nEven the thing of which we say, “See, this is new!”\nhas already existed in the ages that preceded us.\nThere is no remembrance of the men of old;\nnor of those to come will there be any remembrance\namong those who come after them.",
     "psalm": "Psalm 90:3-4, 5-6, 12-13, 14, 17bc",
     "psalmRefrain": "In every age, O Lord, you have been our refuge.",
     "psalmText": "R. (1) In every age, O Lord, you have been our refuge.\nYou turn man back to dust,\nsaying, “Return, O children of men.”\nFor a thousand years in your sight\nare as yesterday, now that it is past,\nor as a watch of the night.\nR. In every age, O Lord, you have been our refuge.\nYou make an end of them in their sleep;\nthe next morning they are like the changing grass,\nWhich at dawn springs up anew,\nbut by evening wilts and fades.\nR. In every age, O Lord, you have been our refuge.\nTeach us to number our days aright,\nthat we may gain wisdom of heart.\nReturn, O LORD! How long?\nHave pity on your servants!\nR. In every age, O Lord, you have been our refuge.\nFill us at daybreak with your kindness,\nthat we may shout for joy and gladness all our days.\nProsper the work of our hands for us!\nProsper the work of our hands!\nR. In every age, O Lord, you have been our refuge.",
     "gospelAcclamation": "John 14:6",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the way and the truth and the life, says the Lord;\nno one comes to the Father except through me.\nR. Alleluia, alleluia.",
-    "gospel": "Luke 9:7-9"
+    "gospel": "Luke 9:7-9",
+    "gospelText": "Herod the tetrarch heard about all that was happening,\nand he was greatly perplexed because some were saying,\n“John has been raised from the dead”;\nothers were saying, “Elijah has appeared”;\nstill others, “One of the ancient prophets has arisen.”\nBut Herod said, “John I beheaded.\nWho then is this about whom I hear such things?”\nAnd he kept trying to see him."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/092426.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-24.json"

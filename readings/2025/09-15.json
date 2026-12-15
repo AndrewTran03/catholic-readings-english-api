@@ -7,11 +7,13 @@
   "lectionary": "443/639",
   "readings": {
     "firstReading": "1 Timothy 2:1-8",
+    "firstReadingText": "Beloved:\nFirst of all, I ask that supplications, prayers,\npetitions, and thanksgivings be offered for everyone,\nfor kings and for all in authority,\nthat we may lead a quiet and tranquil life\nin all devotion and dignity.\nThis is good and pleasing to God our savior,\nwho wills everyone to be saved\nand to come to knowledge of the truth.\nFor there is one God.\nThere is also one mediator between God and men,\nthe man Christ Jesus,\nwho gave himself as ransom for all.\nThis was the testimony at the proper time.\nFor this I was appointed preacher and Apostle\n(I am speaking the truth, I am not lying),\nteacher of the Gentiles in faith and truth.\nIt is my wish, then, that in every place the men should pray,\nlifting up holy hands, without anger or argument.",
     "psalm": "Psalm 28:2, 7, 8-9",
     "psalmRefrain": "Blessed be the Lord, for he has heard my prayer.",
     "psalmText": "R. (6) Blessed be the Lord, for he has heard my prayer.\nHear the sound of my pleading, when I cry to you,\nlifting up my hands toward your holy shrine.\nR. Blessed be the Lord, for he has heard my prayer.\nThe LORD is my strength and my shield.\nIn him my heart trusts, and I find help;\nthen my heart exults, and with my song I give him thanks.\nR. Blessed be the Lord, for he has heard my prayer.\nThe LORD is the strength of his people,\nthe saving refuge of his anointed.\nSave your people, and bless your inheritance;\nfeed them, and carry them forever!\nR. Blessed be the Lord, for he has heard my prayer.",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, O Virgin Mary;\nwithout dying you won the martyr's crown\nbeneath the Cross of the Lord.\nR. Alleluia, alleluia.",
-    "gospel": "John 19:25-27"
+    "gospel": "John 19:25-27",
+    "gospelText": "Standing by the cross of Jesus were his mother\nand his mother's sister, Mary the wife of Clopas,\nand Mary Magdalene.\nWhen Jesus saw his mother and the disciple there whom he loved\nhe said to his mother,\"Woman, behold, your son.\"\nThen he said to the disciple,\n\"Behold, your mother.\"\nAnd from that hour the disciple took her into his home."
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/091525.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-15.json"

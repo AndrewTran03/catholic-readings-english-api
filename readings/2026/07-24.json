@@ -7,12 +7,14 @@
   "lectionary": "399",
   "readings": {
     "firstReading": "Jeremiah 3:14-17",
+    "firstReadingText": "Return, rebellious children, says the LORD,\nfor I am your Master;\nI will take you, one from a city, two from a clan,\nand bring you to Zion.\nI will appoint over you shepherds after my own heart,\nwho will shepherd you wisely and prudently.\nWhen you multiply and become fruitful in the land,\nsays the LORD,\nThey will in those days no longer say,\n“The ark of the covenant of the LORD!”\nThey will no longer think of it, or remember it,\nor miss it, or make another.\nAt that time they will call Jerusalem the LORD’s throne;\nthere all nations will be gathered together\nto honor the name of the LORD at Jerusalem,\nand they will walk no longer in their hardhearted wickedness.",
     "psalm": "Jeremiah 31:10, 11-12abcd, 13",
     "psalmRefrain": "The Lord will guard us as a shepherd guards his flock.",
     "psalmText": "R. (see 10d) The Lord will guard us as a shepherd guards his flock.\nHear the word of the LORD, O nations,\nproclaim it on distant isles, and say:\nHe who scattered Israel, now gathers them together,\nhe guards them as a shepherd his flock.\nR. The Lord will guard us as a shepherd guards his flock.\nThe LORD shall ransom Jacob,\nhe shall redeem him from the hand of his conqueror.\nShouting, they shall mount the heights of Zion,\nthey shall come streaming to the LORD’s blessings:\nThe grain, the wine, and the oil,\nthe sheep and the oxen.\nR. The Lord will guard us as a shepherd guards his flock.\nThen the virgins shall make merry and dance,\nand young men and old as well.\nI will turn their mourning into joy,\nI will console and gladden them after their sorrows.\nR. The Lord will guard us as a shepherd guards his flock.",
     "gospelAcclamation": "Luke 8:15",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are they who have kept the word with a generous heart\nand yield a harvest through perseverance.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 13:18-23"
+    "gospel": "Matthew 13:18-23",
+    "gospelText": "Jesus said to his disciples:\n“Hear the parable of the sower.\nThe seed sown on the path is the one who hears the word of the Kingdom\nwithout understanding it,\nand the Evil One comes and steals away\nwhat was sown in his heart.\nThe seed sown on rocky ground\nis the one who hears the word and receives it at once with joy.\nBut he has no root and lasts only for a time.\nWhen some tribulation or persecution comes because of the word,\nhe immediately falls away.\nThe seed sown among thorns is the one who hears the word,\nbut then worldly anxiety and the lure of riches choke the word\nand it bears no fruit.\nBut the seed sown on rich soil\nis the one who hears the word and understands it,\nwho indeed bears fruit and yields a hundred or sixty or thirtyfold.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/072426.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-24.json"

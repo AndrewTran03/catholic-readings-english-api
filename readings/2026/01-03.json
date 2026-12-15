@@ -7,12 +7,14 @@
   "lectionary": "206",
   "readings": {
     "firstReading": "1 John 2:29–3:6",
+    "firstReadingText": "If you consider that God is righteous,\nyou also know that everyone who acts in righteousness\nis begotten by him.\nSee what love the Father has bestowed on us\nthat we may be called the children of God.\nYet so we are.\nThe reason the world does not know us is that it did not know him.\nBeloved, we are God’s children now;\nwhat we shall be has not yet been revealed.\nWe do know that when it is revealed we shall be like him,\nfor we shall see him as he is.\nEveryone who has this hope based on him makes himself pure,\nas he is pure.\nEveryone who commits sin commits lawlessness,\nfor sin is lawlessness.\nYou know that he was revealed to take away sins,\nand in him there is no sin.\nNo one who remains in him sins;\nno one who sins has seen him or known him.",
     "psalm": "Psalm 98:1, 3cd-4, 5-6",
     "psalmRefrain": "All the ends of the earth have seen the saving power of God.",
     "psalmText": "R. (3cd) All the ends of the earth have seen the saving power of God.\nSing to the LORD a new song,\nfor he has done wondrous deeds;\nHis right hand has won victory for him,\nhis holy arm.\nR. All the ends of the earth have seen the saving power of God.\nAll the ends of the earth have seen\nthe salvation by our God.\nSing joyfully to the LORD, all you lands;\nbreak into song; sing praise.\nR. All the ends of the earth have seen the saving power of God.\nSing praise to the LORD with the harp,\nwith the harp and melodious song.\nWith trumpets and the sound of the horn\nsing joyfully before the King, the LORD.\nR. All the ends of the earth have seen the saving power of God.",
     "gospelAcclamation": "John 1:14a, 12a",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Word of God became flesh and dwelt among us.\nTo those who accepted him\nhe gave power to become the children of God.\nR. Alleluia, alleluia.",
-    "gospel": "John 1:29-34"
+    "gospel": "John 1:29-34",
+    "gospelText": "John the Baptist saw Jesus coming toward him and said,\n\"Behold, the Lamb of God, who takes away the sin of the world.\nHe is the one of whom I said,\n'A man is coming after me who ranks ahead of me\nbecause he existed before me.'\nI did not know him,\nbut the reason why I came baptizing with water\nwas that he might be made known to Israel.\"\nJohn testified further, saying,\n\"I saw the Spirit come down like a dove from the sky\nand remain upon him.\nI did not know him,\nbut the one who sent me to baptize with water told me,\n'On whomever you see the Spirit come down and remain,\nhe is the one who will baptize with the Holy Spirit.'\nNow I have seen and testified that he is the Son of God.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/010326.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-03.json"

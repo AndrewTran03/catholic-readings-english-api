@@ -7,12 +7,14 @@
   "lectionary": "283",
   "readings": {
     "firstReading": "Acts 13:26-33",
+    "firstReadingText": "When Paul came to Antioch in Pisidia, he said in the synagogue:\n\"My brothers, children of the family of Abraham,\nand those others among you who are God-fearing,\nto us this word of salvation has been sent.\nThe inhabitants of Jerusalem and their leaders failed to recognize him,\nand by condemning him they fulfilled the oracles of the prophets\nthat are read sabbath after sabbath.\nFor even though they found no grounds for a death sentence,\nthey asked Pilate to have him put to death,\nand when they had accomplished all that was written about him,\nthey took him down from the tree and placed him in a tomb.\nBut God raised him from the dead,\nand for many days he appeared to those\nwho had come up with him from Galilee to Jerusalem.\nThese are now his witnesses before the people.\nWe ourselves are proclaiming this good news to you\nthat what God promised our fathers\nhe has brought to fulfillment for us, their children, by raising up Jesus,\nas it is written in the second psalm,\nYou are my Son; this day I have begotten you.\"",
     "psalm": "Psalm 2:6-7, 8-9, 10-11ab",
-    "psalmRefrain": "You are my Son; this day I have begotten you.",
+    "psalmRefrain": "Alleluia.",
     "psalmText": "R.(7bc) You are my Son; this day I have begotten you.\nor:\nR. Alleluia.\n\"I myself have set up my king\non Zion, my holy mountain.\"\nI will proclaim the decree of the LORD:\nThe LORD said to me,\"You are my Son;\nthis day I have begotten you.\"\nR. You are my Son; this day I have begotten you.\nor:\nR. Alleluia.\n\"Ask of me and I will give you\nthe nations for an inheritance\nand the ends of the earth for your possession.\nYou shall rule them with an iron rod;\nyou shall shatter them like an earthen dish.\"\nR. You are my Son; this day I have begotten you.\nor:\nR. Alleluia.\nAnd now, O kings, give heed;\ntake warning, you rulers of the earth.\nServe the LORD with fear, and rejoice before him;\nwith trembling rejoice.\nR. You are my Son; this day I have begotten you.\nor:\nR. Alleluia.",
     "gospelAcclamation": "John 14:6",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the way and the truth and the life, says the Lord;\nno one comes to the Father except through me.\nR. Alleluia, alleluia.",
-    "gospel": "John 14:1-6"
+    "gospel": "John 14:1-6",
+    "gospelText": "Jesus said to his disciples:\n\"Do not let your hearts be troubled.\nYou have faith in God; have faith also in me.\nIn my Father's house there are many dwelling places.\nIf there were not,\nwould I have told you that I am going to prepare a place for you?\nAnd if I go and prepare a place for you,\nI will come back again and take you to myself,\nso that where I am you also may be.\nWhere I am going you know the way.\"\nThomas said to him,\n\"Master, we do not know where you are going;\nhow can we know the way?\"\nJesus said to him,\"I am the way and the truth and the life.\nNo one comes to the Father except through me.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/051625.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/05-16.json"

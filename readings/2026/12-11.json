@@ -7,11 +7,13 @@
   "lectionary": "185",
   "readings": {
     "firstReading": "Isaiah 48:17-19",
+    "firstReadingText": "Thus says the LORD, your redeemer,\nthe Holy One of Israel:\nI, the LORD, your God,\nteach you what is for your good,\nand lead you on the way you should go.\nIf you would hearken to my commandments,\nyour prosperity would be like a river,\nand your vindication like the waves of the sea;\nYour descendants would be like the sand,\nand those born of your stock like its grains,\nTheir name never cut off\nor blotted out from my presence.",
     "psalm": "Psalm 1:1-2, 3, 4 and 6",
     "psalmRefrain": "Those who follow you, Lord, will have the light of life.",
     "psalmText": "R. (see John 8:12) Those who follow you, Lord, will have the light of life.\nBlessed the man who follows not\nthe counsel of the wicked\nNor walks in the way of sinners,\nnor sits in the company of the insolent,\nBut delights in the law of the LORD\nand meditates on his law day and night.\nR. Those who follow you, Lord, will have the light of life.\nHe is like a tree\nplanted near running water,\nThat yields its fruit in due season,\nand whose leaves never fade.\nWhatever he does, prospers.\nR. Those who follow you, Lord, will have the light of life.\nNot so the wicked, not so;\nthey are like chaff which the wind drives away.\nFor the LORD watches over the way of the just,\nbut the way of the wicked vanishes.\nR. Those who follow you, Lord, will have the light of life.",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Lord will come; go out to meet him!\nHe is the prince of peace.\nR. Alleluia, alleluia.",
-    "gospel": "Matthew 11:16-19"
+    "gospel": "Matthew 11:16-19",
+    "gospelText": "Jesus said to the crowds:\n\"To what shall I compare this generation?\nIt is like children who sit in marketplaces and call to one another,\n'We played the flute for you, but you did not dance,\nwe sang a dirge but you did not mourn.'\nFor John came neither eating nor drinking, and they said,\n'He is possessed by a demon.'\nThe Son of Man came eating and drinking and they said,\n'Look, he is a glutton and a drunkard,\na friend of tax collectors and sinners.'\nBut wisdom is vindicated by her works.\""
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/121126.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/12-11.json"

@@ -7,12 +7,14 @@
   "lectionary": "318",
   "readings": {
     "firstReading": "Hebrews 10:1-10",
+    "firstReadingText": "Brothers and sisters:\nSince the law has only a shadow of the good things to come,\nand not the very image of them, it can never make perfect\nthose who come to worship by the same sacrifices\nthat they offer continually each year.\nOtherwise, would not the sacrifices have ceased to be offered,\nsince the worshipers, once cleansed, would no longer\nhave had any consciousness of sins?\nBut in those sacrifices there is only a yearly remembrance of sins,\nfor it is impossible that the blood of bulls and goats\ntake away sins.\nFor this reason, when he came into the world, he said:\nSacrifice and offering you did not desire,\nbut a body you prepared for me;\nin burnt offerings and sin offerings you took no delight.\nThen I said, As is written of me in the scroll,\nBehold, I come to do your will, O God.\nFirst he says, Sacrifices and offerings,\nburnt offerings and sin offerings,\nyou neither desired nor delighted in.\nThese are offered according to the law.\nThen he says, Behold, I come to do your will.\nHe takes away the first to establish the second.\nBy this\"will,\"we have been consecrated\nthrough the offering of the Body of Jesus Christ once for all.",
     "psalm": "Psalm 40:2, 4ab, 7-8a, 10, 11",
     "psalmRefrain": "Here am I Lord; I come to do your will.",
     "psalmText": "R. (8a and 9a) Here am I Lord; I come to do your will.\nI have waited, waited for the LORD,\nand he stooped toward me.\nAnd he put a new song into my mouth,\na hymn to our God.\nR. Here am I Lord; I come to do your will.\nSacrifice or oblation you wished not,\nbut ears open to obedience you gave me.\nBurnt offerings or sin-offerings you sought not;\nthen said I,\"Behold I come.\"\nR. Here am I Lord; I come to do your will.\nI announced your justice in the vast assembly;\nI did not restrain my lips, as you, O LORD, know.\nR. Here am I Lord; I come to do your will.\nYour justice I kept not hid within my heart;\nyour faithfulness and your salvation I have spoken of;\nI have made no secret of your kindness and your truth\nin the vast assembly.\nR. Here am I Lord; I come to do your will.",
     "gospelAcclamation": "Matthew 11:25",
     "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, Father, Lord of heaven and earth;\nyou have revealed to little ones the mysteries of the Kingdom.\nR. Alleluia, alleluia.",
-    "gospel": "Mark 3:31-35"
+    "gospel": "Mark 3:31-35",
+    "gospelText": "The mother of Jesus and his brothers arrived at the house.\nStanding outside, they sent word to Jesus and called him.\nA crowd seated around him told him,\n“Your mother and your brothers and your sisters\nare outside asking for you.”\nBut he said to them in reply,\n“Who are my mother and my brothers?”\nAnd looking around at those seated in the circle he said,\n“Here are my mother and my brothers.\nFor whoever does the will of God\nis my brother and sister and mother.”"
   },
   "sourceLink": "https://bible.usccb.org/bible/readings/012825.cfm",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-28.json"
