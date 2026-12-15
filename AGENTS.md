@@ -10,16 +10,16 @@ The repository is organized into five main areas:
 
 - **`src/`** — Python scraping, parsing, normalization, validation, yearly generator entrypoints, citation/URL overrides, and `pytest` unit tests (with sanitized HTML fixtures).
 - **`mappings/`** — Canonical 73-book Catholic Bible metadata (`bible_books.json`) mapping USCCB book names/aliases to USFM codes and Psalm numbering metadata.
-- **`readings/`** — Generated static JSON API payloads organized by year and date, plus an auto-generated coverage manifest (`index.json`).
-- **`static/` & `index.html`** — Static GitHub Pages landing page and Live API Explorer powered by `readings/index.json` and daily JSON endpoints.
+- **`readings/`** — Generated static JSON API payloads organized by year and date, plus an auto-generated coverage manifest (`index.json`). Each daily reading payload includes citations plus `\n`-delimited full text fields (`firstReadingText`, `secondReadingText`, `psalmText`, `gospelAcclamationText`, `gospelText`, and `additionalReadings` fields `thirdReadingText`–`seventhReadingText`, `epistleText`, and `secondPsalmText`–`seventhPsalmText` on multi-reading days like the Easter Vigil).
+- **`static/` & `index.html`** — Static GitHub Pages landing page and Live API Explorer powered by `readings/index.json` and daily JSON endpoints (including collapsible reading texts, `additionalReadings`, and `additionalMasses`).
 - **`.github/workflows/`** — GitHub Actions pipelines for staged CI checks, automated post-merge semantic version releases, and scheduled weekly reading syncs.
 
 ## Key Paths
 
 | Path | Purpose |
 |------|---------|
-| `src/scraper.py` | Core USCCB scraper, HTML parser, season calculator, and manifest builder |
-| `src/validate.py` | Validates `bible_books.json`, `readings/index.json`, and all daily JSONs |
+| `src/scraper.py` | Core USCCB scraper, `ReadingSlot` schema ordering, HTML/reading-text parser, season calculator, and manifest builder |
+| `src/validate.py` | Validates `bible_books.json`, `readings/index.json`, and all daily JSONs (including nesting and reading-text checks) |
 | `src/overrides.json` | Declarative upstream USCCB citation and URL overrides |
 | `src/generate_<YYYY>_readings.py` | Yearly generator CLI scripts (with year-specific URL overrides) |
 | `src/tests/` | Unit tests (`test_scraper.py`) and sanitized USCCB HTML fixtures |

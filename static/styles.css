@@ -125,7 +125,8 @@ header p {
   margin: 0.4rem 0;
 }
 
-.psalm-block {
+.psalm-block,
+.reading-block {
   white-space: pre-line;
   background: #ffffff;
   border-left: 3px solid #991b1b;
@@ -133,6 +134,33 @@ header p {
   margin: 0.5rem 0 0.75rem;
   border-radius: 4px;
   font-size: 0.94rem;
+}
+
+.reading-details {
+  margin: 0.35rem 0 0.75rem;
+}
+
+.reading-details summary {
+  cursor: pointer;
+  color: #991b1b;
+  font-weight: 600;
+  font-size: 0.9rem;
+  user-select: none;
+}
+
+.reading-details summary:hover {
+  text-decoration: underline;
+}
+
+.additional-mass {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.additional-mass-body {
+  margin-top: 0.5rem;
+  padding-left: 0.75rem;
 }
 
 pre {

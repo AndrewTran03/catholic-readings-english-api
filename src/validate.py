@@ -71,9 +71,11 @@ def _validate_readings_block(
     for req in ("firstReading", "psalm", "gospel"):
         if not readings.get(req):
             errors.append(f"Missing {prefix}{req}")
-    for opt in ("psalmRefrain", "psalmText", "gospelAcclamationText"):
+    for opt in ("firstReadingText", "psalmRefrain", "psalmText", "gospelAcclamationText", "gospelText"):
         if not readings.get(opt):
             warnings.append(f"Missing {prefix}{opt}")
+    if readings.get("secondReading") and not readings.get("secondReadingText"):
+        warnings.append(f"Missing {prefix}secondReadingText")
 
     for field in ADDITIONAL_READING_KEYS:
         if field in readings:
@@ -90,13 +92,17 @@ def _validate_readings_block(
         add_prefix = f"{prefix}additionalReadings."
         add_citation_fields = tuple(f for f in CITATION_FIELDS if f in ADDITIONAL_READING_KEYS)
         _validate_citations(additional, add_citation_fields, source, add_prefix, errors)
-        for slot in range(3, 8):
-            r_key, p_key, ref_key, txt_key = READING_SLOTS[slot]
-            if additional.get(r_key):
-                if not additional.get(p_key):
-                    errors.append(f"Missing {add_prefix}{p_key} for {r_key}")
-                if not additional.get(ref_key) or not additional.get(txt_key):
-                    warnings.append(f"Missing refrain/text for {add_prefix}{r_key}")
+        for slot_idx in range(3, 8):
+            slot = READING_SLOTS[slot_idx]
+            if additional.get(slot.reading):
+                if not additional.get(slot.reading_text):
+                    warnings.append(f"Missing text for {add_prefix}{slot.reading}")
+                if not additional.get(slot.psalm):
+                    errors.append(f"Missing {add_prefix}{slot.psalm} for {slot.reading}")
+                if not additional.get(slot.psalm_refrain) or not additional.get(slot.psalm_text):
+                    warnings.append(f"Missing refrain/text for {add_prefix}{slot.reading}")
+        if additional.get("epistle") and not additional.get("epistleText"):
+            warnings.append(f"Missing text for {add_prefix}epistle")
 
 
 def validate_file(year: int, path: Path) -> Tuple[List[str], List[str]]:
