@@ -1,30 +1,173 @@
-name: CI
+name: CI & Release Pipeline
 
 on:
-  push:
-    branches: [main]
   pull_request:
     branches: [main]
+  push:
+    branches: [main]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
+permissions:
+  contents: read
+
+env:
+  PYTHON_VERSION: "3.12"
 
 jobs:
-  check:
+  # ============================================================
+  # Stage 1: code-style (Branch & Post-Merge)
+  # ============================================================
+  fmt-check:
+    name: Code Style — Format Check
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
-      - name: Set up Python 3.12
-        uses: actions/setup-python@v5
+      - name: Set up Python ${{ env.PYTHON_VERSION }}
+        uses: actions/setup-python@v6
         with:
-          python-version: "3.12"
+          python-version: ${{ env.PYTHON_VERSION }}
           cache: "pip"
 
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Format, lint, test, and validate
+      - name: Check formatting
+        run: make fmt-check
+
+  lint-check:
+    name: Code Style — Lint Check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python ${{ env.PYTHON_VERSION }}
+        uses: actions/setup-python@v6
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check linting
+        run: make lint-check
+
+  # ============================================================
+  # Stage 2: test (Branch / PR only)
+  # ============================================================
+  unit-test:
+    name: Test — Unit Tests
+    needs: [fmt-check, lint-check]
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python ${{ env.PYTHON_VERSION }}
+        uses: actions/setup-python@v6
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run unit tests
+        run: make test
+
+      - name: Validate mappings and readings
+        run: make validate
+
+  # ============================================================
+  # Stage 3: promote (Post-Merge on main only)
+  # ============================================================
+  detect-changes:
+    name: Promote — Detect Changes
+    needs: [fmt-check, lint-check]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.filter.outputs.changed }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Check changed files
+        id: filter
+        shell: bash
         run: |
-          ruff format --line-length=120 --no-cache --check
-          ruff check
-          PYTHONPATH=. pytest -v
-          PYTHONPATH=. python src/validate.py
+          BEFORE="${{ github.event.before }}"
+          if [ -z "$BEFORE" ] || [[ "$BEFORE" =~ ^0+$ ]] || ! git cat-file -e "${BEFORE}^{commit}" 2>/dev/null; then
+            CHANGED=$(git -c core.quotePath=false diff-tree --no-commit-id --name-only -r HEAD)
+          else
+            CHANGED=$(git -c core.quotePath=false diff --name-only "$BEFORE" "${{ github.sha }}")
+          fi
+
+          echo "Changed files:"
+          echo "$CHANGED"
+
+          # Note: In Bash [[ "$file" == $pattern ]], '*' already matches across '/' boundaries,
+          # whereas '**/' requires at least one subdirectory and would miss direct children
+          # like readings/index.json, mappings/bible_books.json, src/scraper.py, and static/app.js.
+          PATTERNS=(
+            "readings/*.json"
+            "mappings/*.*"
+            "src/*.*"
+            "static/*.*"
+            "index.html"
+            "AGENTS.md"
+            "DEVELOPMENT.md"
+            "README.md"
+            "pyproject.toml"
+            "requirements.txt"
+          )
+
+          SHOULD_PROMOTE="false"
+
+          while IFS= read -r file; do
+            [ -z "$file" ] && continue
+            for pattern in "${PATTERNS[@]}"; do
+              if [[ "$file" == $pattern ]]; then
+                SHOULD_PROMOTE="true"
+                break 2
+              fi
+            done
+          done <<< "$CHANGED"
+
+          echo "changed=$SHOULD_PROMOTE" >> "$GITHUB_OUTPUT"
+          echo "Detected releasable changes -> changed=$SHOULD_PROMOTE"
+
+  promote:
+    name: Promote — Release
+    needs: [detect-changes]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.detect-changes.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository (full history & tags)
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Install tools
+        run: make tools
+
+      - name: Bump version tag and create GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          make promote
+          TAG=$(.bin/gitversion --prefix v show)
+          echo "Publishing tag: $TAG"
+          git push origin "$TAG"
+          gh release create "$TAG" --title "$TAG" --generate-notes
