@@ -1,0 +1,18 @@
+{
+  "date": "2026-04-18",
+  "monthDay": "4/18",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Saturday of the Second Week of Easter",
+  "lectionary": "272",
+  "readings": {
+    "firstReading": "Acts 6:1-7",
+    "psalm": "Psalm 33:1-2, 4-5, 18-19",
+    "psalmRefrain": "Lord, let your mercy be on us, as we place our trust in you.",
+    "psalmText": "R. (22) Lord, let your mercy be on us, as we place our trust in you.\nor:\nR. Alleluia.\nExult, you just, in the LORD;\npraise from the upright is fitting.\nGive thanks to the LORD on the harp;\nwith the ten-stringed lyre chant his praises.\nR. Lord, let your mercy be on us, as we place our trust in you.\nor:\nR. Alleluia.\nUpright is the word of the LORD,\nand all his works are trustworthy.\nHe loves justice and right;\nof the kindness of the LORD the earth is full.\nR. Lord, let your mercy be on us, as we place our trust in you.\nor:\nR. Alleluia.\nSee, the eyes of the LORD are upon those who fear him,\nupon those who hope for his kindness,\nTo deliver them from death\nand preserve them in spite of famine.\nR. Lord, let your mercy be on us, as we place our trust in you.\nor:\nR. Alleluia.",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nChrist is risen, who made all things;\nhe has shown mercy on all people.\nR. Alleluia, alleluia.",
+    "gospel": "John 6:16-21"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/041826.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/04-18.json"
+}

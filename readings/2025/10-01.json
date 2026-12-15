@@ -1,0 +1,19 @@
+{
+  "date": "2025-10-01",
+  "monthDay": "10/1",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Thérèse of the Child Jesus, Virgin and Doctor of the Church",
+  "lectionary": "457",
+  "readings": {
+    "firstReading": "Nehemiah 2:1-8",
+    "psalm": "Psalm 137:1-2, 3, 4-5, 6",
+    "psalmRefrain": "Let my tongue be silenced if I ever forget you!",
+    "psalmText": "R. (6ab) Let my tongue be silenced if I ever forget you!\nBy the streams of Babylon\nwe sat and wept\nwhen we remembered Zion.\nOn the aspens of that land\nwe hung up our harps.\nR. Let my tongue be silenced if I ever forget you!\nThough there our captors asked of us\nthe lyrics of our songs,\nAnd our despoilers urged us to be joyous:\n\"Sing for us the songs of Zion!\"\nR. Let my tongue be silenced if I ever forget you!\nHow could we sing a song of the LORD\nin a foreign land?\nIf I forget you, Jerusalem,\nmay my right hand be forgotten!\nR. Let my tongue be silenced if I ever forget you!\nMay my tongue cleave to my palate\nif I remember you not,\nIf I place not Jerusalem\nahead of my joy.\nR. Let my tongue be silenced if I ever forget you!",
+    "gospelAcclamation": "Philippians 3:8-9",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI consider all things so much rubbish\nthat I may gain Christ and be found in him.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 9:57-62"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/100125.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-01.json"
+}

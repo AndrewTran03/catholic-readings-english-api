@@ -1,0 +1,19 @@
+{
+  "date": "2026-04-06",
+  "monthDay": "4/6",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Monday in the Octave of Easter",
+  "lectionary": "261",
+  "readings": {
+    "firstReading": "Acts 2:14, 22-33",
+    "psalm": "Psalm 16:1-2a and 5, 7-8, 9-10, 11",
+    "psalmRefrain": "Keep me safe, O God; you are my hope.",
+    "psalmText": "R. (1) Keep me safe, O God; you are my hope.\nor:\nR. Alleluia.\nKeep me, O God, for in you I take refuge;\nI say to the LORD, “My Lord are you.”\nO LORD, my allotted portion and my cup,\nyou it is who hold fast my lot.\nR. Keep me safe, O God; you are my hope.\nor:\nR. Alleluia.\nI bless the LORD who counsels me;\neven in the night my heart exhorts me.\nI set the LORD ever before me;\nwith him at my right hand I shall not be disturbed.\nR. Keep me safe, O God; you are my hope.\nor:\nR. Alleluia.\nTherefore my heart is glad and my soul rejoices,\nmy body, too, abides in confidence;\nBecause you will not abandon my soul to the nether world,\nnor will you suffer your faithful one to undergo corruption.\nR. Keep me safe, O God; you are my hope.\nor:\nR. Alleluia.\nYou will show me the path to life,\nfullness of joys in your presence,\nthe delights at your right hand forever.\nR. Keep me safe, O God; you are my hope.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "Psalm 118:24",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThis is the day the LORD has made;\nlet us be glad and rejoice in it.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 28:8-15"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/040626.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/04-06.json"
+}

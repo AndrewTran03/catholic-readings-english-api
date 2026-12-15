@@ -1,0 +1,19 @@
+{
+  "date": "2025-11-04",
+  "monthDay": "11/4",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Charles Borromeo, Bishop",
+  "lectionary": "486",
+  "readings": {
+    "firstReading": "Romans 12:5-16ab",
+    "psalm": "Psalm 131:1bcde, 2, 3",
+    "psalmRefrain": "In you, O Lord, I have found my peace.",
+    "psalmText": "R. In you, O Lord, I have found my peace.\nO LORD, my heart is not proud,\nnor are my eyes haughty;\nI busy not myself with great things,\nnor with things too sublime for me.\nR. In you, O Lord, I have found my peace.\nNay rather, I have stilled and quieted\nmy soul like a weaned child.\nLike a weaned child on its mother's lap,\nso is my soul within me.\nR. In you, O Lord, I have found my peace.\nO Israel, hope in the LORD,\nboth now and forever.\nR. In you, O Lord, I have found my peace.",
+    "gospelAcclamation": "Matthew 11:28",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nCome to me, all you who labor and are burdened,\nand I will give you rest, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 14:15-24"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/110425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-04.json"
+}

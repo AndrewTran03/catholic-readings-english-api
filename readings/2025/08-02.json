@@ -1,0 +1,19 @@
+{
+  "date": "2025-08-02",
+  "monthDay": "8/2",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Seventeenth Week in Ordinary Time",
+  "lectionary": "406",
+  "readings": {
+    "firstReading": "Leviticus 25:1, 8-17",
+    "psalm": "Psalm 67:2-3, 5, 7-8",
+    "psalmRefrain": "O God, let all the nations praise you!",
+    "psalmText": "R. (4) O God, let all the nations praise you!\nMay God have pity on us and bless us;\nmay he let his face shine upon us.\nSo may your way be known upon earth;\namong all nations, your salvation.\nR. O God, let all the nations praise you!\nMay the nations be glad and exult\nbecause you rule the peoples in equity;\nthe nations on the earth you guide.\nR. O God, let all the nations praise you!\nThe earth has yielded its fruits;\nGod, our God, has blessed us.\nMay God bless us,\nand may all the ends of the earth fear him!\nR. O God, let all the nations praise you!",
+    "gospelAcclamation": "Matthew 5:10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are they who are persecuted for the sake of righteousness\nfor theirs is the Kingdom of heaven.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 14:1-12"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/080225.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-02.json"
+}

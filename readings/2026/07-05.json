@@ -1,0 +1,20 @@
+{
+  "date": "2026-07-05",
+  "monthDay": "7/5",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Fourteenth Sunday in Ordinary Time",
+  "lectionary": "100",
+  "readings": {
+    "firstReading": "Zechariah 9:9-10",
+    "psalm": "Psalm 145:1-2, 8-9, 10-11, 13-14",
+    "psalmRefrain": "I will praise your name for ever, my king and my God.",
+    "psalmText": "R. (cf. 1) I will praise your name for ever, my king and my God.\nor:\nR. Alleluia.\nI will extol you, O my God and King,\nand I will bless your name forever and ever.\nEvery day will I bless you,\nand I will praise your name forever and ever.\nR. I will praise your name for ever, my king and my God.\nor:\nR. Alleluia.\nThe LORD is gracious and merciful,\nslow to anger and of great kindness.\nThe LORD is good to all\nand compassionate toward all his works.\nR. I will praise your name for ever, my king and my God.\nor:\nR. Alleluia.\nLet all your works give you thanks, O LORD,\nand let your faithful ones bless you.\nLet them discourse of the glory of your kingdom\nand speak of your might.\nR. I will praise your name for ever, my king and my God.\nor:\nR. Alleluia.\nThe LORD is faithful in all his words\nand holy in all his works.\nThe LORD lifts up all who are falling\nand raises up all who are bowed down.\nR. I will praise your name for ever, my king and my God.\nor:\nR. Alleluia.",
+    "secondReading": "Romans 8:9, 11-13",
+    "gospelAcclamation": "Cf. Matthew 11:25",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, Father, Lord of heaven and earth;\nyou have revealed to little ones the mysteries of the kingdom.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 11:25-30"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/070526.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-05.json"
+}

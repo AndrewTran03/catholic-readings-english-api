@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-07",
+  "monthDay": "9/7",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Twenty-third Week in Ordinary Time",
+  "lectionary": "437",
+  "readings": {
+    "firstReading": "1 Corinthians 5:1-8",
+    "psalm": "Psalm 5:5-6, 7, 12",
+    "psalmRefrain": "Lead me in your justice, Lord.",
+    "psalmText": "R. Lead me in your justice, Lord.\nFor you, O God, delight not in wickedness;\nno evil man remains with you;\nthe arrogant may not stand in your sight.\nYou hate all evildoers.\nR. Lead me in your justice, Lord.\nYou destroy all who speak falsehood;\nThe bloodthirsty and the deceitful\nthe LORD abhors.\nR. Lead me in your justice, Lord.\nBut let all who take refuge in you\nbe glad and exult forever.\nProtect them, that you may be the joy\nof those who love your name.\nR. Lead me in your justice, Lord.",
+    "gospelAcclamation": "John 10:27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 6:6-11"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/090726.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-07.json"
+}

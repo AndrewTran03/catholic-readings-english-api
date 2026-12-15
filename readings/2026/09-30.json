@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-30",
+  "monthDay": "9/30",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Jerome, Priest and Doctor of the Church",
+  "lectionary": "457",
+  "readings": {
+    "firstReading": "Job 9:1-12, 14-16",
+    "psalm": "Psalm 88:10bc-11, 12-13, 14-15",
+    "psalmRefrain": "Let my prayer come before you, Lord.",
+    "psalmText": "R. (3) Let my prayer come before you, Lord.\nDaily I call upon you, O LORD;\nto you I stretch out my hands.\nWill you work wonders for the dead?\nWill the shades arise to give you thanks?\nR. Let my prayer come before you, Lord.\nDo they declare your mercy in the grave,\nyour faithfulness among those who have perished?\nAre your wonders made known in the darkness,\nor your justice in the land of oblivion?\nR. Let my prayer come before you, Lord.\nBut I, O LORD, cry out to you;\nwith my morning prayer I wait upon you.\nWhy, O LORD, do you reject me;\nwhy hide from me your face?\nR. Let my prayer come before you, Lord.",
+    "gospelAcclamation": "Philippians 3:8-9",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI consider all things so much rubbish\nthat I may gain Christ and be found in him.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 9:57-62"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/093026.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-30.json"
+}

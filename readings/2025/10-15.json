@@ -1,0 +1,19 @@
+{
+  "date": "2025-10-15",
+  "monthDay": "10/15",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Teresa of Jesus, Virgin and Doctor of the Church",
+  "lectionary": "469",
+  "readings": {
+    "firstReading": "Romans 2:1-11",
+    "psalm": "Psalm 62:2-3, 6-7, 9",
+    "psalmRefrain": "Lord, you give back to everyone according to his works.",
+    "psalmText": "R. (13b) Lord, you give back to everyone according to his works.\nOnly in God is my soul at rest;\nfrom him comes my salvation.\nHe only is my rock and my salvation,\nmy stronghold; I shall not be disturbed at all.\nR. Lord, you give back to everyone according to his works.\nOnly in God be at rest, my soul,\nfor from him comes my hope.\nHe only is my rock and my salvation,\nmy stronghold; I shall not be disturbed.\nR. Lord, you give back to everyone according to his works.\nTrust in him at all times, O my people!\nPour out your hearts before him;\nGod is our refuge!\nR. Lord, you give back to everyone according to his works.",
+    "gospelAcclamation": "John 10:27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 11:42-46"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/101525.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-15.json"
+}

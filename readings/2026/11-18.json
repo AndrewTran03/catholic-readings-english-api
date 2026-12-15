@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-18",
+  "monthDay": "11/18",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Thirty-third Week in Ordinary Time",
+  "lectionary": "499",
+  "readings": {
+    "firstReading": "Revelation 4:1-11",
+    "psalm": "Psalm 150:1b-2, 3-4, 5-6",
+    "psalmRefrain": "Holy, holy, holy Lord, mighty God!",
+    "psalmText": "R. (1b) Holy, holy, holy Lord, mighty God!\nPraise the LORD in his sanctuary,\npraise him in the firmament of his strength.\nPraise him for his mighty deeds,\npraise him for his sovereign majesty.\nR. Holy, holy, holy Lord, mighty God!\nPraise him with the blast of the trumpet,\npraise him with lyre and harp,\nPraise him with timbrel and dance,\npraise him with strings and pipe.\nR. Holy, holy, holy Lord, mighty God!\nPraise him with sounding cymbals,\npraise him with clanging cymbals.\nLet everything that has breath\npraise the LORD! Alleluia.\nR. Holy, holy, holy Lord, mighty God!",
+    "gospelAcclamation": "See John 15:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI chose you from the world,\nto go and bear fruit that will last, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 19:11-28"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/111826.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/11-18.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-05-02",
+  "monthDay": "5/2",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Memorial of Saint Athanasius, Bishop and Doctor of the Church",
+  "lectionary": "284",
+  "readings": {
+    "firstReading": "Acts 13:44-52",
+    "psalm": "Psalm 98:1, 2-3ab, 3cd-4",
+    "psalmRefrain": "All the ends of the earth have seen the saving power of God.",
+    "psalmText": "R. (3cd) All the ends of the earth have seen the saving power of God.\nor:\nR. Alleluia.\nSing to the LORD a new song,\nfor he has done wondrous deeds;\nHis right hand has won victory for him,\nhis holy arm.\nR. All the ends of the earth have seen the saving power of God.\nor:\nR. Alleluia.\nThe LORD has made his salvation known:\nin the sight of the nations he has revealed his justice.\nHe has remembered his kindness and his faithfulness\ntoward the house of Israel.\nR. All the ends of the earth have seen the saving power of God.\nor:\nR. Alleluia.\nAll the ends of the earth have seen\nthe salvation by our God.\nSing joyfully to the LORD, all you lands;\nbreak into song; sing praise.\nR. All the ends of the earth have seen the saving power of God.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 8:31b-32",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIf you remain in my word, you will truly be my disciples,\nand you will know the truth, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "John 14:7-14"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/050226.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/05-02.json"
+}

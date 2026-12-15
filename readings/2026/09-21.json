@@ -1,0 +1,18 @@
+{
+  "date": "2026-09-21",
+  "monthDay": "9/21",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Feast of Saint Matthew, Apostle and evangelist",
+  "lectionary": "643",
+  "readings": {
+    "firstReading": "Ephesians 4:1-7, 11-13",
+    "psalm": "Psalm 19:2-3, 4-5",
+    "psalmRefrain": "Their message goes out through all the earth.",
+    "psalmText": "R. (5) Their message goes out through all the earth.\nThe heavens declare the glory of God;\nand the firmament proclaims his handiwork.\nDay pours out the word to day,\nand night to night imparts knowledge.\nR. Their message goes out through all the earth.\nNot a word nor a discourse\nwhose voice is not heard;\nThrough all the earth their voice resounds,\nand to the ends of the world, their message.\nR. Their message goes out through all the earth.",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWe praise you, O God,\nwe acclaim you as Lord;\nthe glorious company of Apostles praise you.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 9:9-13"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/092126.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-21.json"
+}

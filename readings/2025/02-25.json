@@ -1,0 +1,19 @@
+{
+  "date": "2025-02-25",
+  "monthDay": "2/25",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Seventh Week in Ordinary Time",
+  "lectionary": "342",
+  "readings": {
+    "firstReading": "Sirach 2:1-11",
+    "psalm": "Psalm 37:3-4, 18-19, 27-28, 39-40",
+    "psalmRefrain": "Commit your life to the Lord, and he will help you.",
+    "psalmText": "R. (see 5) Commit your life to the Lord, and he will help you.\nTrust in the LORD and do good,\nthat you may dwell in the land and be fed in security.\nTake delight in the LORD,\nand he will grant you your heart's requests.\nR. Commit your life to the Lord, and he will help you.\nThe LORD watches over the lives of the wholehearted;\ntheir inheritance lasts forever.\nThey are not put to shame in an evil time;\nin days of famine they have plenty.\nR. Commit your life to the Lord, and he will help you.\nTurn from evil and do good,\nthat you may abide forever;\nFor the LORD loves what is right,\nand forsakes not his faithful ones.\nR. Commit your life to the Lord, and he will help you.\nThe salvation of the just is from the LORD;\nhe is their refuge in time of distress.\nAnd the LORD helps them and delivers them;\nhe delivers them from the wicked and saves them,\nbecause they take refuge in him.\nR. Commit your life to the Lord, and he will help you.",
+    "gospelAcclamation": "Galatians 6:14",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMay I never boast except in the Cross of our Lord Jesus Christ,\nthrough which the world has been crucified to me and I to the world.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 9:30-37"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/022525.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/02-25.json"
+}

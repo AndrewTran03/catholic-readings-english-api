@@ -1,0 +1,19 @@
+{
+  "date": "2025-05-09",
+  "monthDay": "5/9",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Friday of the Third Week of Easter",
+  "lectionary": "277",
+  "readings": {
+    "firstReading": "Acts 9:1-20",
+    "psalm": "Psalm 117:1bc, 2",
+    "psalmRefrain": "Go out to all the world and tell the Good News.",
+    "psalmText": "R. (Mark 16:15) Go out to all the world and tell the Good News.\nor:\nR. Alleluia.\nPraise the LORD, all you nations;\nglorify him, all you peoples!\nR. Go out to all the world and tell the Good News.\nor:\nR. Alleluia.\nFor steadfast is his kindness toward us,\nand the fidelity of the LORD endures forever.\nR. Go out to all the world and tell the Good News.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 6:56",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever eats my Flesh and drinks my Blood,\nremains in me and I in him, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "John 6:52-59"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/050925.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/05-09.json"
+}

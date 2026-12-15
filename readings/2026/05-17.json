@@ -1,0 +1,35 @@
+{
+  "date": "2026-05-17",
+  "monthDay": "5/17",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "The Ascension of the Lord - Ascension",
+  "lectionary": "58",
+  "readings": {
+    "firstReading": "Acts 1:1-11",
+    "psalm": "Psalm 47:2-3, 6-7, 8-9",
+    "psalmRefrain": "God mounts his throne to shouts of joy: a blare of trumpets for the Lord.",
+    "psalmText": "R. (6) God mounts his throne to shouts of joy: a blare of trumpets for the Lord.\nor:\nR. Alleluia.\nAll you peoples, clap your hands,\nshout to God with cries of gladness,\nFor the LORD, the Most High, the awesome,\nis the great king over all the earth.\nR. God mounts his throne to shouts of joy: a blare of trumpets for the Lord.\nor:\nR. Alleluia.\nGod mounts his throne amid shouts of joy;\nthe LORD, amid trumpet blasts.\nSing praise to God, sing praise;\nsing praise to our king, sing praise.\nR. God mounts his throne to shouts of joy: a blare of trumpets for the Lord.\nor:\nR. Alleluia.\nFor king of all the earth is God;\nsing hymns of praise.\nGod reigns over the nations,\nGod sits upon his holy throne.\nR. God mounts his throne to shouts of joy: a blare of trumpets for the Lord.\nor:\nR. Alleluia.",
+    "secondReading": "Ephesians 1:17-23",
+    "gospelAcclamation": "Matthew 28:19a, 20b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nGo and teach all nations, says the Lord;\nI am with you always, until the end of the world.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 28:16-20"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/051726-Ascension",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/05-17.json",
+  "additionalMasses": [
+    {
+      "name": "Seventh Sunday of Easter",
+      "readings": {
+        "firstReading": "Acts 1:12-14",
+        "psalm": "Psalm 27:1, 4, 7-8",
+        "psalmRefrain": "I believe that I shall see the good things of the Lord in the land of the living.",
+        "psalmText": "R. (13) I believe that I shall see the good things of the Lord in the land of the living.\nor:\nR. Alleluia.\nThe LORD is my light and my salvation;\nwhom should I fear?\nThe LORD is my life’s refuge;\nof whom should I be afraid?\nR. I believe that I shall see the good things of the Lord in the land of the living.\nor:\nR. Alleluia.\nOne thing I ask of the LORD;\nthis I seek:\nTo dwell in the house of the LORD\nall the days of my life,\nThat I may gaze on the loveliness of the LORD\nand contemplate his temple.\nR. I believe that I shall see the good things of the Lord in the land of the living.\nor:\nR. Alleluia.\nHear, O Lord, the sound of my call;\nhave pity on me, and answer me.\nOf you my heart speaks; you my glance seeks.\nR. I believe that I shall see the good things of the Lord in the land of the living.\nor:\nR. Alleluia.",
+        "secondReading": "1 Peter 4:13-16",
+        "gospelAcclamation": "John 14:18",
+        "gospelAcclamationText": "R. Alleluia, alleluia.\nI will not leave you orphans, says the Lord.\nI will come back to you, and your hearts will rejoice.\nR. Alleluia, alleluia.",
+        "gospel": "John 17:1-11a"
+      }
+    }
+  ]
+}

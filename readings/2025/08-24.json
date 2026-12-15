@@ -1,0 +1,20 @@
+{
+  "date": "2025-08-24",
+  "monthDay": "8/24",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Twenty-first Sunday in Ordinary Time",
+  "lectionary": "123",
+  "readings": {
+    "firstReading": "Isaiah 66:18-21",
+    "psalm": "Psalm 117:1, 2",
+    "psalmRefrain": "Go out to all the world and tell the Good News.",
+    "psalmText": "R.(Mk 16:15) Go out to all the world and tell the Good News.\nor:\nR. Alleluia.\nPraise the LORD, all you nations;\nglorify him, all you peoples!\nR. Go out to all the world and tell the Good News.\nor:\nR. Alleluia.\nFor steadfast is his kindness toward us,\nand the fidelity of the LORD endures forever.\nR. Go out to all the world and tell the Good News.\nor:\nR. Alleluia.",
+    "secondReading": "Hebrews 12:5-7, 11-13",
+    "gospelAcclamation": "John 14:6",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the way, the truth and the life, says the Lord;\nno one comes to the Father, except through me.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 13:22-30"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/082425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-24.json"
+}

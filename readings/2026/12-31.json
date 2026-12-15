@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-31",
+  "monthDay": "12/31",
+  "season": "Christmas",
+  "source": "usccb",
+  "title": "The Seventh Day in the Octave of Christmas",
+  "lectionary": "204",
+  "readings": {
+    "firstReading": "1 John 2:18-21",
+    "psalm": "Psalm 96:1-2, 11-12, 13",
+    "psalmRefrain": "Let the heavens be glad and the earth rejoice!",
+    "psalmText": "R. (11a) Let the heavens be glad and the earth rejoice!\nSing to the LORD a new song;\nsing to the LORD, all you lands.\nSing to the LORD; bless his name;\nannounce his salvation, day after day.\nR. Let the heavens be glad and the earth rejoice!\nLet the heavens be glad and the earth rejoice;\nlet the sea and what fills it resound;\nlet the plains be joyful and all that is in them!\nThen shall all the trees of the forest exult before the LORD.\nR. Let the heavens be glad and the earth rejoice!\nThe LORD comes,\nhe comes to rule the earth.\nHe shall rule the world with justice\nand the peoples with his constancy.\nR. Let the heavens be glad and the earth rejoice!",
+    "gospelAcclamation": "John 1:14a, 12a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Word of God became flesh and dwelt among us.\nTo those who accepted him\nhe gave power to become the children of God.\nR. Alleluia, alleluia.",
+    "gospel": "John 1:1-18"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/123126.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/12-31.json"
+}

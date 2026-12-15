@@ -1,0 +1,19 @@
+{
+  "date": "2025-06-18",
+  "monthDay": "6/18",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Eleventh Week in Ordinary Time",
+  "lectionary": "367",
+  "readings": {
+    "firstReading": "2 Corinthians 9:6-11",
+    "psalm": "Psalm 112:1bc-2, 3-4, 9",
+    "psalmRefrain": "Blessed the man who fears the Lord.",
+    "psalmText": "R. (1b) Blessed the man who fears the Lord.\nor:\nR. Alleluia.\nBlessed the man who fears the LORD,\nwho greatly delights in his commands.\nHis posterity shall be mighty upon the earth;\nthe upright generation shall be blessed.\nR. Blessed the man who fears the Lord.\nor:\nR. Alleluia.\nWealth and riches shall be in his house;\nhis generosity shall endure forever.\nLight shines through the darkness for the upright;\nhe is gracious and merciful and just.\nR. Blessed the man who fears the Lord.\nor:\nR. Alleluia.\nLavishly he gives to the poor;\nhis generosity shall endure forever;\nhis horn shall be exalted in glory.\nR. Blessed the man who fears the Lord.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 14:23",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever loves me will keep my word,\nand my Father will love him\nand we will come to him.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 6:1-6, 16-18"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/061825.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-18.json"
+}

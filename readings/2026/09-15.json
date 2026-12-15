@@ -1,0 +1,18 @@
+{
+  "date": "2026-09-15",
+  "monthDay": "9/15",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Our Lady of Sorrows",
+  "lectionary": "444/639",
+  "readings": {
+    "firstReading": "1 Corinthians 12:12-14, 27-31a",
+    "psalm": "Psalm 100:1b-2, 3, 4, 5",
+    "psalmRefrain": "We are his people: the sheep of his flock.",
+    "psalmText": "R. (3) We are his people: the sheep of his flock.\nSing joyfully to the LORD, all you lands;\nserve the LORD with gladness;\ncome before him with joyful song.\nR. We are his people: the sheep of his flock.\nKnow that the LORD is God;\nhe made us, his we are;\nhis people, the flock he tends.\nR. We are his people: the sheep of his flock.\nEnter his gates with thanksgiving,\nhis courts with praise;\nGive thanks to him; bless his name.\nR. We are his people: the sheep of his flock.\nFor he is good, the LORD,\nwhose kindness endures forever,\nand his faithfulness, to all generations.\nR. We are his people: the sheep of his flock.",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, O Virgin Mary;\nwithout dying you won the Martyr’s crown\nbeneath the Cross of the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "John 19:25-27"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/091526.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-15.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-03-27",
+  "monthDay": "3/27",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Friday of the Fifth Week of Lent",
+  "lectionary": "255",
+  "readings": {
+    "firstReading": "Jeremiah 20:10-13",
+    "psalm": "Psalm 18:2-3a, 3bc-4, 5-6, 7",
+    "psalmRefrain": "In my distress I called upon the Lord, and he heard my voice.",
+    "psalmText": "R. (see 7) In my distress I called upon the Lord, and he heard my voice.\nI love you, O LORD, my strength,\nO LORD, my rock, my fortress, my deliverer.\nR. In my distress I called upon the Lord, and he heard my voice.\nMy God, my rock of refuge,\nmy shield, the horn of my salvation, my stronghold!\nPraised be the LORD, I exclaim,\nand I am safe from my enemies.\nR. In my distress I called upon the Lord, and he heard my voice.\nThe breakers of death surged round about me,\nthe destroying floods overwhelmed me;\nThe cords of the nether world enmeshed me,\nthe snares of death overtook me.\nR. In my distress I called upon the Lord, and he heard my voice.\nIn my distress I called upon the LORD\nand cried out to my God;\nFrom his temple he heard my voice,\nand my cry to him reached his ears.\nR. In my distress I called upon the Lord, and he heard my voice.",
+    "gospelAcclamation": "John 6:63c, 68c",
+    "gospelAcclamationText": "Your words, Lord, are Spirit and life;\nyou have the words of everlasting life.",
+    "gospel": "John 10:31-42"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/032726.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/03-27.json"
+}

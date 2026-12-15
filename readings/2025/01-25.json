@@ -1,0 +1,19 @@
+{
+  "date": "2025-01-25",
+  "monthDay": "1/25",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Feast of the Conversion of Saint Paul, Apostle",
+  "lectionary": "519",
+  "readings": {
+    "firstReading": "Acts 22:3-16",
+    "psalm": "Psalm 117:1bc, 2",
+    "psalmRefrain": "Go out to all the world, and tell the Good News.",
+    "psalmText": "R. (Mark 16:15) Go out to all the world, and tell the Good News.\nor:\nR. Alleluia, alleluia.\nPraise the LORD, all you nations;\nglorify him, all you peoples!\nR. Go out to all the world, and tell the Good News.\nor:\nR. Alleluia, alleluia.\nFor steadfast is his kindness toward us,\nand the fidelity of the LORD endures forever.\nR. Go out to all the world, and tell the Good News.\nor:\nR. Alleluia, alleluia.",
+    "gospelAcclamation": "John 15:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI chose you from the world,\nto go and bear fruit that will last, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 16:15-18"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/012525.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-25.json"
+}

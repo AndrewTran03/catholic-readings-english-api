@@ -1,0 +1,20 @@
+{
+  "date": "2026-06-21",
+  "monthDay": "6/21",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Twelfth Sunday in Ordinary Time",
+  "lectionary": "94",
+  "readings": {
+    "firstReading": "Jeremiah 20:10-13",
+    "psalm": "Psalm 69:8-10, 14, 17, 33-35",
+    "psalmRefrain": "Lord, in your great love, answer me.",
+    "psalmText": "R. (14c) Lord, in your great love, answer me.\nFor your sake I bear insult,\nand shame covers my face.\nI have become an outcast to my brothers,\na stranger to my mother's children,\nBecause zeal for your house consumes me,\nand the insults of those who blaspheme you fall upon me.\nR. Lord, in your great love, answer me.\nI pray to you, O LORD,\nfor the time of your favor, O God!\nIn your great kindness answer me\nwith your constant help.\nAnswer me, O LORD, for bounteous is your kindness;\nin your great mercy turn toward me.\nR. Lord, in your great love, answer me.\n\"See, you lowly ones, and be glad;\nyou who seek God, may your hearts revive!\nFor the LORD hears the poor,\nand his own who are in bonds he spurns not.\nLet the heavens and the earth praise him,\nthe seas and whatever moves in them!''\nR. Lord, in your great love, answer me.",
+    "secondReading": "Romans 5:12-15",
+    "gospelAcclamation": "John 15:26b, 27a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Spirit of truth will testify to me, says the Lord;\nand you also will testify.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 10:26-33"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/062126.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-21.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-22",
+  "monthDay": "6/22",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Twelfth Week in Ordinary Time",
+  "lectionary": "371",
+  "readings": {
+    "firstReading": "2 Kings 17:5-8, 13-15a, 18",
+    "psalm": "Psalm 60:3, 4-5, 12-13",
+    "psalmRefrain": "Help us with your right hand, O Lord, and answer us.",
+    "psalmText": "R. (7b) Help us with your right hand, O Lord, and answer us.\nO God, you have rejected us and broken our defenses;\nyou have been angry; rally us!\nR. Help us with your right hand, O Lord, and answer us.\nYou have rocked the country and split it open;\nrepair the cracks in it, for it is tottering.\nYou have made your people feel hardships;\nyou have given us stupefying wine.\nR. Help us with your right hand, O Lord, and answer us.\nHave not you, O God, rejected us,\nso that you go not forth, O God, with our armies?\nGive us aid against the foe,\nfor worthless is the help of men.\nR. Help us with your right hand, O Lord, and answer us.",
+    "gospelAcclamation": "Hebrews 4:12",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe word of God is living and effective,\nable to discern reflections and thoughts of the heart.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 7:1-5"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/062226.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-22.json"
+}

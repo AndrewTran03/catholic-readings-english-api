@@ -1,0 +1,19 @@
+{
+  "date": "2026-08-05",
+  "monthDay": "8/5",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Eighteenth Week in Ordinary Time",
+  "lectionary": "409",
+  "readings": {
+    "firstReading": "Jeremiah 31:1-7",
+    "psalm": "Jeremiah 31:10, 11-12ab, 13",
+    "psalmRefrain": "The Lord will guard us as a shepherd guards his flock.",
+    "psalmText": "R. (see 10d) The Lord will guard us as a shepherd guards his flock.\nHear the word of the LORD, O nations,\nproclaim it on distant isles, and say:\nHe who scattered Israel, now gathers them together,\nhe guards them as a shepherd his flock.\nR. The Lord will guard us as a shepherd guards his flock.\nThe LORD shall ransom Jacob,\nhe shall redeem him from the hand of his conqueror.\nShouting, they shall mount the heights of Zion,\nthey shall come streaming to the LORD’s blessings.\nR. The Lord will guard us as a shepherd guards his flock.\nThen the virgins shall make merry and dance,\nand young men and old as well.\nI will turn their mourning into joy.\nI will console and gladden them after their sorrows.\nR. The Lord will guard us as a shepherd guards his flock.",
+    "gospelAcclamation": "Luke 7:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nA great prophet has arisen in our midst\nand God has visited his people.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 15:21-28"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/080526.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-05.json"
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-11",
+  "monthDay": "10/11",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Twenty-eighth Sunday in Ordinary Time",
+  "lectionary": "142",
+  "readings": {
+    "firstReading": "Isaiah 25:6-10a",
+    "psalm": "Psalm 23:1-3a, 3b-4, 5, 6",
+    "psalmRefrain": "I shall live in the house of the Lord all the days of my life.",
+    "psalmText": "R. (6cd) I shall live in the house of the Lord all the days of my life.\nThe LORD is my shepherd; I shall not want.\nIn verdant pastures he gives me repose;\nbeside restful waters he leads me;\nhe refreshes my soul.\nR. I shall live in the house of the Lord all the days of my life.\nHe guides me in right paths\nfor his name's sake.\nEven though I walk in the dark valley\nI fear no evil; for you are at my side\nwith your rod and your staff\nthat give me courage.\nR. I shall live in the house of the Lord all the days of my life.\nYou spread the table before me\nin the sight of my foes;\nyou anoint my head with oil;\nmy cup overflows.\nR. I shall live in the house of the Lord all the days of my life.\nOnly goodness and kindness follow me\nall the days of my life;\nand I shall dwell in the house of the LORD\nfor years to come.\nR. I shall live in the house of the Lord all the days of my life.",
+    "secondReading": "Philippians 4:12-14, 19-20",
+    "gospelAcclamation": "Cf. Ephesians 1:17-18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMay the Father of our Lord Jesus Christ\nenlighten the eyes of our hearts,\nso that we may know what is the hope\nthat belongs to our call.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 22:1-14"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/101126.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-11.json"
+}

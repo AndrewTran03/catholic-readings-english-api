@@ -1,0 +1,19 @@
+{
+  "date": "2025-03-20",
+  "monthDay": "3/20",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Thursday of the Second Week of Lent",
+  "lectionary": "233",
+  "readings": {
+    "firstReading": "Jeremiah 17:5-10",
+    "psalm": "Psalm 1:1-2, 3, 4 and 6",
+    "psalmRefrain": "Blessed are they who hope in the Lord.",
+    "psalmText": "R. (40:5a)Blessed are they who hope in the Lord.\nBlessed the man who follows not\nthe counsel of the wicked\nNor walks in the way of sinners,\nnor sits in the company of the insolent,\nBut delights in the law of the LORD\nand meditates on his law day and night.\nR. Blessed are they who hope in the Lord.\nHe is like a tree\nplanted near running water,\nThat yields its fruit in due season,\nand whose leaves never fade.\nWhatever he does, prospers.\nR. Blessed are they who hope in the Lord.\nNot so, the wicked, not so;\nthey are like chaff which the wind drives away.\nFor the LORD watches over the way of the just,\nbut the way of the wicked vanishes.\nR. Blessed are they who hope in the Lord.",
+    "gospelAcclamation": "Luke 8:15",
+    "gospelAcclamationText": "Blessed are they who have kept the word with a generous heart\nand yield a harvest through perseverance.",
+    "gospel": "Luke 16:19-31"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/032025.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/03-20.json"
+}

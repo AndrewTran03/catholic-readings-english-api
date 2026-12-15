@@ -1,0 +1,19 @@
+{
+  "date": "2025-11-18",
+  "monthDay": "11/18",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Thirty-third Week in Ordinary Time",
+  "lectionary": "498",
+  "readings": {
+    "firstReading": "2 Maccabees 6:18-31",
+    "psalm": "Psalm 3:2-3, 4-5, 6-7",
+    "psalmRefrain": "The Lord upholds me.",
+    "psalmText": "R. (6b) The Lord upholds me.\nO LORD, how many are my adversaries!\nMany rise up against me!\nMany are saying of me,\n“There is no salvation for him in God.”\nR. The Lord upholds me.\nBut you, O LORD, are my shield;\nmy glory, you lift up my head!\nWhen I call out to the LORD,\nhe answers me from his holy mountain.\nR. The Lord upholds me.\nWhen I lie down in sleep,\nI wake again, for the LORD sustains me.\nI fear not the myriads of people\narrayed against me on every side.\nR. The Lord upholds me.",
+    "gospelAcclamation": "1 John 4:10b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nGod loved us, and sent his Son\nas expiation for our sins.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 19:1-10"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/111825.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-18.json"
+}

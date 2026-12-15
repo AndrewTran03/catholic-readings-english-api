@@ -1,0 +1,19 @@
+{
+  "date": "2026-08-21",
+  "monthDay": "8/21",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Pius X, Pope",
+  "lectionary": "423",
+  "readings": {
+    "firstReading": "Ezekiel 37:1-14",
+    "psalm": "Psalm 107:2-3, 4-5, 6-7, 8-9",
+    "psalmRefrain": "Give thanks to the Lord; his love is everlasting.",
+    "psalmText": "R. (1) Give thanks to the Lord; his love is everlasting.\nLet the redeemed of the LORD say,\nthose whom he has redeemed from the hand of the foe\nAnd gathered from the lands,\nfrom the east and the west, from the north and the south.\nR. Give thanks to the Lord; his love is everlasting.\nThey went astray in the desert wilderness;\nthe way to an inhabited city they did not find.\nHungry and thirsty,\ntheir life was wasting away within them.\nR. Give thanks to the Lord; his love is everlasting.\nThey cried to the LORD in their distress;\nfrom their straits he rescued them.\nAnd he led them by a direct way\nto reach an inhabited city.\nR. Give thanks to the Lord; his love is everlasting.\nLet them give thanks to the LORD for his mercy\nand his wondrous deeds to the children of men,\nBecause he satisfied the longing soul\nand filled the hungry soul with good things.\nR. Give thanks to the Lord; his love is everlasting.",
+    "gospelAcclamation": "Psalm 25:4b, 5a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nTeach me your paths, my God,\nguide me in your truth.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 22:34-40"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/082126.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-21.json"
+}

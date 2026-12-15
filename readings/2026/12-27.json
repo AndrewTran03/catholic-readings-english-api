@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-27",
+  "monthDay": "12/27",
+  "season": "Christmas",
+  "source": "usccb",
+  "title": "The Holy Family of Jesus, Mary and Joseph",
+  "lectionary": "17",
+  "readings": {
+    "firstReading": "Sirach 3:2-6, 12-14",
+    "psalm": "Psalm 128:1-2, 3, 4-5.",
+    "psalmRefrain": "Blessed are those who fear the Lord and walk in his ways.",
+    "psalmText": "R. (cf. 1) Blessed are those who fear the Lord and walk in his ways.\nBlessed is everyone who fears the LORD,\nwho walks in his ways!\nFor you shall eat the fruit of your handiwork;\nblessed shall you be, and favored.\nR. Blessed are those who fear the Lord and walk in his ways.\nYour wife shall be like a fruitful vine\nin the recesses of your home;\nyour children like olive plants\naround your table.\nR. Blessed are those who fear the Lord and walk in his ways.\nBehold, thus is the man blessed\nwho fears the LORD.\nThe LORD bless you from Zion:\nmay you see the prosperity of Jerusalem\nall the days of your life.\nR. Blessed are those who fear the Lord and walk in his ways.\nor\nPsalm 105:1-2, 3-4, 5-6, 8-9\nR. (7a, 8a) The Lord remembers his covenant for ever.\nGive thanks to the LORD, invoke his name;\nmake known among the nations his deeds.\nSing to him, sing his praise,\nproclaim all his wondrous deeds.\nR. The Lord remembers his covenant for ever.\nGlory in his holy name;\nrejoice, O hearts that seek the LORD!\nLook to the LORD in his strength;\nconstantly seek his face.\nR. The Lord remembers his covenant for ever.\nYou descendants of Abraham, his servants,\nsons of Jacob, his chosen ones!\nHe, the LORD, is our God;\nthroughout the earth his judgments prevail.\nR. The Lord remembers his covenant for ever.\nHe remembers forever his covenant\nwhich he made binding for a thousand generations\nwhich he entered into with Abraham\nand by his oath to Isaac.\nR. The Lord remembers his covenant for ever.",
+    "secondReading": "Colossians 3:12-21",
+    "gospelAcclamation": "Colossians 3:15a, 16a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nLet the peace of Christ control your hearts;\nlet the word of Christ dwell in you richly.\nR. Alleluia, alleluia.\nOr\nHebrews 1:1-2\nR. Alleluia, alleluia.\nIn the past God spoke to our ancestors through the prophets;\nin these last days, he has spoken to us through the Son.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 2:22-40"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/122726.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/12-27.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2025-05-20",
+  "monthDay": "5/20",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Tuesday of Fifth Week of Easter",
+  "lectionary": "286",
+  "readings": {
+    "firstReading": "Acts 14:19-28",
+    "psalm": "Psalm 145:10-11, 12-13ab, 21",
+    "psalmRefrain": "Your friends make known, O Lord, the glorious splendor of your kingdom.",
+    "psalmText": "R.(see 12) Your friends make known, O Lord, the glorious splendor of your kingdom.\nor:\nR. Alleluia.\nLet all your works give you thanks, O LORD,\nand let your faithful ones bless you.\nLet them discourse of the glory of your kingdom\nand speak of your might.\nR. Your friends make known, O Lord, the glorious splendor of your kingdom.\nor:\nR. Alleluia.\nMaking known to men your might\nand the glorious splendor of your kingdom.\nYour kingdom is a kingdom for all ages,\nand your dominion endures through all generations.\nR. Your friends make known, O Lord, the glorious splendor of your kingdom.\nor:\nR. Alleluia.\nMay my mouth speak the praise of the LORD,\nand may all flesh bless his holy name forever and ever.\nR. Your friends make known, O Lord, the glorious splendor of your kingdom.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "See Luke 24:46, 26",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nChrist had to suffer and to rise from the dead,\nand so enter into his glory.\nR. Alleluia, alleluia.",
+    "gospel": "John 14:27-31a"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/052025.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/05-20.json"
+}

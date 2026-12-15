@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-14",
+  "monthDay": "11/14",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Thirty-second Week in Ordinary Time",
+  "lectionary": "496",
+  "readings": {
+    "firstReading": "3 John 5-8",
+    "psalm": "Psalm 112:1-2, 3-4, 5-6",
+    "psalmRefrain": "Blessed the man who fears the Lord.",
+    "psalmText": "R. Blessed the man who fears the Lord.\nor:\nR. Alleluia.\nBlessed the man who fears the LORD,\nwho greatly delights in his commands.\nHis posterity shall be mighty upon the earth;\nthe upright generation shall be blessed.\nR. Blessed the man who fears the Lord.\nor:\nR. Alleluia.\nWealth and riches shall be in his house;\nhis generosity shall endure forever.\nLight shines through the darkness for the upright;\nhe is gracious and merciful and just.\nR. Blessed the man who fears the Lord.\nor:\nR. Alleluia.\nWell for the man who is gracious and lends,\nwho conducts his affairs with justice;\nHe shall never be moved;\nthe just one shall be in everlasting remembrance.\nR. Blessed the man who fears the Lord.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "See 2 Thessalonians 2:14",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nGod has called us through the Gospel,\nto possess the glory of our Lord Jesus Christ.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 18:1-8"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/111426.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/11-14.json"
+}

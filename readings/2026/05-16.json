@@ -1,0 +1,19 @@
+{
+  "date": "2026-05-16",
+  "monthDay": "5/16",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Saturday of the Sixth Week of Easter",
+  "lectionary": "296",
+  "readings": {
+    "firstReading": "Acts 18:23-28",
+    "psalm": "Psalm 47:2-3, 8-9, 10",
+    "psalmRefrain": "God is king of all the earth.",
+    "psalmText": "R. (8a) God is king of all the earth.\nor:\nR. Alleluia.\nAll you peoples, clap your hands;\nshout to God with cries of gladness.\nFor the LORD, the Most High, the awesome,\nis the great king over all the earth.\nR. God is king of all the earth.\nor:\nR. Alleluia.\nFor king of all the earth is God;\nsing hymns of praise.\nGod reigns over the nations,\nGod sits upon his holy throne.\nR. God is king of all the earth.\nor:\nR. Alleluia.\nThe princes of the peoples are gathered together\nwith the people of the God of Abraham.\nFor God’s are the guardians of the earth;\nhe is supreme.\nR. God is king of all the earth.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 16:28",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI came from the Father and have come into the world;\nnow I am leaving the world and going back to the Father.\nR. Alleluia, alleluia.",
+    "gospel": "John 16:23b-28"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/051626.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/05-16.json"
+}

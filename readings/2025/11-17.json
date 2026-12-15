@@ -1,0 +1,19 @@
+{
+  "date": "2025-11-17",
+  "monthDay": "11/17",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Elizabeth of Hungary, Religious",
+  "lectionary": "497",
+  "readings": {
+    "firstReading": "1 Maccabees 1:10-15, 41-43, 54-57, 62-63",
+    "psalm": "Psalm 119:53, 61, 134, 150, 155, 158",
+    "psalmRefrain": "Give me life, O Lord, and I will do your commands.",
+    "psalmText": "R. (see 88) Give me life, O Lord, and I will do your commands.\nIndignation seizes me because of the wicked\nwho forsake your law.\nR. Give me life, O Lord, and I will do your commands.\nThough the snares of the wicked are twined about me,\nyour law I have not forgotten.\nR. Give me life, O Lord, and I will do your commands.\nRedeem me from the oppression of men,\nthat I may keep your precepts.\nR. Give me life, O Lord, and I will do your commands.\nI am attacked by malicious persecutors\nwho are far from your law.\nR. Give me life, O Lord, and I will do your commands.\nFar from sinners is salvation,\nbecause they seek not your statutes.\nR. Give me life, O Lord, and I will do your commands.\nI beheld the apostates with loathing,\nbecause they kept not to your promise.\nR. Give me life, O Lord, and I will do your commands.",
+    "gospelAcclamation": "John 8:12",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the light of the world, says the Lord;\nwhoever follows me will have the light of life.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 18:35-43"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/111725.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-17.json"
+}

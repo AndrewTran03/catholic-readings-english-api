@@ -1,0 +1,19 @@
+{
+  "date": "2025-11-21",
+  "monthDay": "11/21",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of the Presentation of the Blessed Virgin Mary",
+  "lectionary": "501",
+  "readings": {
+    "firstReading": "1 Maccabees 4:36-37, 52-59",
+    "psalm": "1 Chronicles 29:10bcd, 11abc, 11d-12a, 12bcd",
+    "psalmRefrain": "We praise your glorious name, O mighty God.",
+    "psalmText": "R. (13b) We praise your glorious name, O mighty God.\n“Blessed may you be, O LORD,\nGod of Israel our father,\nfrom eternity to eternity.”\nR. We praise your glorious name, O mighty God.\n“Yours, O LORD, are grandeur and power,\nmajesty, splendor, and glory.\nFor all in heaven and on earth is yours.”\nR. We praise your glorious name, O mighty God.\n“Yours, O LORD, is the sovereignty;\nyou are exalted as head over all.\nRiches and honor are from you.”\nR. We praise your glorious name, O mighty God.\n“You have dominion over all,\nIn your hand are power and might;\nit is yours to give grandeur and strength to all.”\nR. We praise your glorious name, O mighty God.",
+    "gospelAcclamation": "John 10:27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 19:45-48"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/112125.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-21.json"
+}

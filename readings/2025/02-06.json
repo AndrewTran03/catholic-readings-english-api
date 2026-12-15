@@ -1,0 +1,19 @@
+{
+  "date": "2025-02-06",
+  "monthDay": "2/6",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Paul Miki and Companions, Martyrs",
+  "lectionary": "326",
+  "readings": {
+    "firstReading": "Hebrews 12:18-19, 21-24",
+    "psalm": "Psalm 48:2-3ab, 3cd-4, 9, 10-11",
+    "psalmRefrain": "O God, we ponder your mercy within your temple.",
+    "psalmText": "R. (see 10) O God, we ponder your mercy within your temple.\nGreat is the LORD and wholly to be praised\nin the city of our God.\nHis holy mountain, fairest of heights,\nis the joy of all the earth.\nR. O God, we ponder your mercy within your temple.\nMount Zion, “the recesses of the North,”\nthe city of the great King.\nGod is with her castles;\nrenowned is he as a stronghold.\nR. O God, we ponder your mercy within your temple.\nAs we had heard, so have we seen\nin the city of the LORD of hosts,\nIn the city of our God;\nGod makes it firm forever.\nR. O God, we ponder your mercy within your temple.\nO God, we ponder your mercy\nwithin your temple.\nAs your name, O God, so also your praise\nreaches to the ends of the earth.\nOf justice your right hand is full.\nR. O God, we ponder your mercy within your temple.",
+    "gospelAcclamation": "Mark 1:15",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Kingdom of God is at hand;\nrepent and believe in the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 6:7-13"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/020625.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/02-06.json"
+}

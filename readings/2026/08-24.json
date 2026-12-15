@@ -1,0 +1,19 @@
+{
+  "date": "2026-08-24",
+  "monthDay": "8/24",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Feast of Saint Bartholomew, Apostle",
+  "lectionary": "629",
+  "readings": {
+    "firstReading": "Revelation 21:9b-14",
+    "psalm": "Psalm 145:10-11, 12-13, 17-18",
+    "psalmRefrain": "Your friends make known, O Lord, the glorious splendor of your Kingdom.",
+    "psalmText": "R. (12) Your friends make known, O Lord, the glorious splendor of your Kingdom.\nLet all your works give you thanks, O LORD,\nand let your faithful ones bless you.\nLet them discourse of the glory of your Kingdom\nand speak of your might.\nR. Your friends make known, O Lord, the glorious splendor of your Kingdom.\nMaking known to men your might\nand the glorious splendor of your Kingdom.\nYour Kingdom is a Kingdom for all ages,\nand your dominion endures through all generations.\nR. Your friends make known, O Lord, the glorious splendor of your Kingdom.\nThe LORD is just in all his ways\nand holy in all his works.\nThe LORD is near to all who call upon him,\nto all who call upon him in truth.\nR. Your friends make known, O Lord, the glorious splendor of your Kingdom.",
+    "gospelAcclamation": "John 1:49b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nRabbi, you are the Son of God;\nyou are the King of Israel.\nR. Alleluia, alleluia.",
+    "gospel": "John 1:45-51"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/082426.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-24.json"
+}

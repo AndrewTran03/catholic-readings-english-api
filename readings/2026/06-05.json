@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-05",
+  "monthDay": "6/5",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Boniface, Bishop and Martyr",
+  "lectionary": "357",
+  "readings": {
+    "firstReading": "2 Timothy 3:10-17",
+    "psalm": "Psalm 119:157, 160, 161, 165, 166, 168",
+    "psalmRefrain": "O Lord, great peace have they who love your law.",
+    "psalmText": "R. (165a) O Lord, great peace have they who love your law.\nThough my persecutors and my foes are many,\nI turn not away from your decrees.\nR. O Lord, great peace have they who love your law.\nPermanence is your word’s chief trait;\neach of your just ordinances is everlasting.\nR. O Lord, great peace have they who love your law.\nPrinces persecute me without cause\nbut my heart stands in awe of your word.\nR. O Lord, great peace have they who love your law.\nThose who love your law have great peace,\nand for them there is no stumbling block.\nR. O Lord, great peace have they who love your law.\nI wait for your salvation, O Lord,\nand your commands I fulfill.\nR. O Lord, great peace have they who love your law.\nI keep your precepts and your decrees,\nfor all my ways are before you.\nR. O Lord, great peace have they who love your law.",
+    "gospelAcclamation": "John 14:23",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever loves me will keep my word,\nand my Father will love him\nand we will come to him.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 12:35-37"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/060526.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-05.json"
+}

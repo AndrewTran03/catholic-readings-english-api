@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-10",
+  "monthDay": "6/10",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Tenth Week in Ordinary Time",
+  "lectionary": "361",
+  "readings": {
+    "firstReading": "1 Kings 18:20-39",
+    "psalm": "Psalm 16:1b-2ab, 4, 5ab and 8, 11",
+    "psalmRefrain": "Keep me safe, O God; you are my hope.",
+    "psalmText": "R. (1b) Keep me safe, O God; you are my hope.\nKeep me, O God, for in you I take refuge;\nI say to the LORD,\"My Lord are you.\"\nR. Keep me safe, O God; you are my hope.\nThey multiply their sorrows\nwho court other gods.\nBlood libations to them I will not pour out,\nnor will I take their names upon my lips.\nR. Keep me safe, O God; you are my hope.\nO LORD, my allotted portion and cup,\nyou it is who hold fast my lot.\nI set the LORD ever before me;\nwith him at my right hand I shall not be disturbed.\nR. Keep me safe, O God; you are my hope.\nYou will show me the path to life,\nfullness of joys in your presence,\nthe delights at your right hand forever.\nR. Keep me safe, O God; you are my hope.",
+    "gospelAcclamation": "Psalm 25:4b, 5a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nTeach me your paths, my God,\nand guide me in your truth.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 5:17-19"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/061026.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-10.json"
+}

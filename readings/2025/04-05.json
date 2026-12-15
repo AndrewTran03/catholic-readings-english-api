@@ -1,0 +1,19 @@
+{
+  "date": "2025-04-05",
+  "monthDay": "4/5",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Saturday of the Fourth Week of Lent",
+  "lectionary": "249",
+  "readings": {
+    "firstReading": "Jeremiah 11:18-20",
+    "psalm": "Psalm 7:2-3, 9bc-10, 11-12",
+    "psalmRefrain": "O Lord, my God, in you I take refuge.",
+    "psalmText": "R. (2a) O Lord, my God, in you I take refuge.\nO LORD, my God, in you I take refuge;\nsave me from all my pursuers and rescue me,\nLest I become like the lion's prey,\nto be torn to pieces, with no one to rescue me.\nR. O Lord, my God, in you I take refuge.\nDo me justice, O LORD, because I am just,\nand because of the innocence that is mine.\nLet the malice of the wicked come to an end,\nbut sustain the just,\nO searcher of heart and soul, O just God.\nR. O Lord, my God, in you I take refuge.\nA shield before me is God,\nwho saves the upright of heart;\nA just judge is God,\na God who punishes day by day.\nR. O Lord, my God, in you I take refuge.",
+    "gospelAcclamation": "See Luke 8:15",
+    "gospelAcclamationText": "Blessed are they who have kept the word with a generous heart\nand yield a harvest through perseverance.",
+    "gospel": "John 7:40-53"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/040525.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/04-05.json"
+}

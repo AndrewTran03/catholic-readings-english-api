@@ -1,0 +1,20 @@
+{
+  "date": "2025-08-17",
+  "monthDay": "8/17",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Twentieth Sunday in Ordinary Time",
+  "lectionary": "120",
+  "readings": {
+    "firstReading": "Jeremiah 38:4-6, 8-10",
+    "psalm": "Psalm 40:2, 3, 4, 18",
+    "psalmRefrain": "Lord, come to my aid!",
+    "psalmText": "R. (14b) Lord, come to my aid!\nI have waited, waited for the LORD,\nand he stooped toward me.\nR. Lord, come to my aid!\nThe LORD heard my cry.\nHe drew me out of the pit of destruction,\nout of the mud of the swamp;\nhe set my feet upon a crag;\nhe made firm my steps.\nR. Lord, come to my aid!\nAnd he put a new song into my mouth,\na hymn to our God.\nMany shall look on in awe\nand trust in the LORD.\nR. Lord, come to my aid!\nThough I am afflicted and poor,\nyet the LORD thinks of me.\nYou are my help and my deliverer;\nO my God, hold not back!\nR. Lord, come to my aid!",
+    "secondReading": "Hebrews 12:1-4",
+    "gospelAcclamation": "John 10:27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 12:49-53"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/081725.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-17.json"
+}

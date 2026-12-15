@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-04",
+  "monthDay": "7/4",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Thirteenth Week in Ordinary Time",
+  "lectionary": "381",
+  "readings": {
+    "firstReading": "Genesis 23:1-4, 19; 24:1-8, 62-67",
+    "psalm": "Psalm 106:1b-2, 3-4a, 4b-5",
+    "psalmRefrain": "Give thanks to the Lord, for he is good.",
+    "psalmText": "R. (1b) Give thanks to the Lord, for he is good.\nGive thanks to the LORD, for he is good,\nfor his mercy endures forever.\nWho can tell the mighty deeds of the LORD,\nor proclaim all his praises?\nR. Give thanks to the Lord, for he is good.\nBlessed are they who observe what is right,\nwho do always what is just.\nRemember us, O LORD, as you favor your people.\nR. Give thanks to the Lord, for he is good.\nVisit me with your saving help,\nThat I may see the prosperity of your chosen ones,\nrejoice in the joy of your people,\nand glory with your inheritance.\nR. Give thanks to the Lord, for he is good.",
+    "gospelAcclamation": "Matthew 11:28",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nCome to me, all you who labor and are burdened,\nand I will give you rest, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 9:9-13"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/070425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-04.json"
+}

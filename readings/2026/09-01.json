@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-01",
+  "monthDay": "9/1",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Twenty-second Week in Ordinary Time",
+  "lectionary": "432",
+  "readings": {
+    "firstReading": "1 Corinthians 2:10b-16",
+    "psalm": "Psalm 145:8-9, 10-11, 12-13ab, 13cd-14",
+    "psalmRefrain": "The Lord is just in all his ways.",
+    "psalmText": "R. (17) The Lord is just in all his ways.\nThe LORD is gracious and merciful,\nslow to anger and of great kindness.\nThe LORD is good to all\nand compassionate toward all his works.\nR. The Lord is just in all his ways.\nLet all your works give you thanks, O LORD,\nand let your faithful ones bless you.\nLet them discourse of the glory of your Kingdom\nand speak of your might.\nR. The Lord is just in all his ways.\nMaking known to men your might\nand the glorious splendor of your Kingdom.\nYour Kingdom is a Kingdom for all ages,\nand your dominion endures through all generations.\nR. The Lord is just in all his ways.\nThe LORD is faithful in all his words\nand holy in all his works.\nThe LORD lifts up all who are falling\nand raises up all who are bowed down.\nR. The Lord is just in all his ways.",
+    "gospelAcclamation": "Luke 7:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nA great prophet has arisen in our midst\nand God has visited his people.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 4:31-37"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/090126.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-01.json"
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2026-04-03",
+  "monthDay": "4/3",
+  "season": "Holy Week",
+  "source": "usccb",
+  "title": "Good Friday of the Lord’s Passion",
+  "lectionary": "40",
+  "readings": {
+    "firstReading": "Isaiah 52:13—53:12",
+    "psalm": "Psalm 31:2, 6, 12-13, 15-16, 17, 25",
+    "psalmRefrain": "Father, into your hands I commend my spirit.",
+    "psalmText": "R (Lk 23:46) Father, into your hands I commend my spirit.\nIn you, O LORD, I take refuge;\nlet me never be put to shame.\nIn your justice rescue me.\nInto your hands I commend my spirit;\nyou will redeem me, O LORD, O faithful God.\nR Father, into your hands I commend my spirit.\nFor all my foes I am an object of reproach,\na laughingstock to my neighbors, and a dread to my friends;\nthey who see me abroad flee from me.\nI am forgotten like the unremembered dead;\nI am like a dish that is broken.\nR Father, into your hands I commend my spirit.\nBut my trust is in you, O LORD;\nI say, “You are my God.\nIn your hands is my destiny; rescue me\nfrom the clutches of my enemies and my persecutors.”\nR Father, into your hands I commend my spirit.\nLet your face shine upon your servant;\nsave me in your kindness.\nTake courage and be stouthearted,\nall you who hope in the LORD.\nR Father, into your hands I commend my spirit.",
+    "secondReading": "Hebrews 4:14-16; 5:7-9",
+    "gospelAcclamation": "Philippians 2:8-9",
+    "gospelAcclamationText": "Christ became obedient to the point of death,\neven death on a cross.\nBecause of this, God greatly exalted him\nand bestowed on him the name which is above every other name.",
+    "gospel": "John 18:1—19:42"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/040326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/04-03.json"
+}

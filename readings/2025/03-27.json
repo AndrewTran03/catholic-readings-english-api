@@ -1,0 +1,19 @@
+{
+  "date": "2025-03-27",
+  "monthDay": "3/27",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Thursday of the Third Week of Lent",
+  "lectionary": "240",
+  "readings": {
+    "firstReading": "Jeremiah 7:23-28",
+    "psalm": "Psalm 95:1-2, 6-7, 8-9",
+    "psalmRefrain": "If today you hear his voice, harden not your hearts.",
+    "psalmText": "R. (8) If today you hear his voice, harden not your hearts.\nCome, let us sing joyfully to the LORD;\nlet us acclaim the Rock of our salvation.\nLet us come into his presence with thanksgiving;\nlet us joyfully sing psalms to him.\nR. If today you hear his voice, harden not your hearts.\nCome, let us bow down in worship;\nlet us kneel before the LORD who made us.\nFor he is our God,\nand we are the people he shepherds, the flock he guides.\nR. If today you hear his voice, harden not your hearts.\nOh, that today you would hear his voice:\n\"Harden not your hearts as at Meribah,\nas in the day of Massah in the desert,\nWhere your fathers tempted me;\nthey tested me though they had seen my works.\"\nR. If today you hear his voice, harden not your hearts.",
+    "gospelAcclamation": "Joel 2:12-13",
+    "gospelAcclamationText": "Even now, says the LORD,\nreturn to me with your whole heart,\nfor I am gracious and merciful.",
+    "gospel": "Luke 11:14-23"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/032725.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/03-27.json"
+}

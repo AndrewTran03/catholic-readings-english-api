@@ -1,0 +1,19 @@
+{
+  "date": "2025-09-10",
+  "monthDay": "9/10",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Twenty-third Week in Ordinary Time",
+  "lectionary": "439",
+  "readings": {
+    "firstReading": "Colossians 3:1-11",
+    "psalm": "Psalm 145:2-3, 10-11, 12-13ab",
+    "psalmRefrain": "The Lord is compassionate toward all his works.",
+    "psalmText": "R. (9) The Lord is compassionate toward all his works.\nEvery day will I bless you,\nand I will praise your name forever and ever.\nGreat is the LORD and highly to be praised;\nhis greatness is unsearchable.\nR. The Lord is compassionate toward all his works.\nLet all your works give you thanks, O LORD,\nand let your faithful ones bless you.\nLet them discourse of the glory of your Kingdom\nand speak of your might.\nR. The Lord is compassionate toward all his works.\nMaking known to men your might\nand the glorious splendor of your Kingdom.\nYour Kingdom is a Kingdom for all ages,\nand your dominion endures through all generations.\nR. The Lord is compassionate toward all his works.",
+    "gospelAcclamation": "Luke 6:23ab",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nRejoice and leap for joy!\nYour reward will be great in heaven.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 6:20-26"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/091025.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-10.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-13",
+  "monthDay": "6/13",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Tenth Week in Ordinary Time",
+  "lectionary": "364",
+  "readings": {
+    "firstReading": "1 Kings 19:19-21",
+    "psalm": "Psalm 16:1b-2a and 5, 7-8, 9-10",
+    "psalmRefrain": "You are my inheritance, O Lord.",
+    "psalmText": "R. (see 5a) You are my inheritance, O Lord.\nKeep me, O God, for in you I take refuge;\nI say to the LORD,\"My Lord are you.\"\nO LORD, my allotted portion and my cup,\nyou it is who hold fast my lot.\nR. You are my inheritance, O Lord.\nI bless the LORD who counsels me;\neven in the night my heart exhorts me.\nI set the LORD ever before me;\nwith him at my right hand I shall not be disturbed.\nR. You are my inheritance, O Lord.\nTherefore my heart is glad and my soul rejoices,\nmy body, too, abides in confidence;\nBecause you will not abandon my soul to the nether world,\nnor will you suffer your faithful one to undergo corruption.\nR. You are my inheritance, O Lord.",
+    "gospelAcclamation": "Psalm 119:36a, 29b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIncline my heart, O God, to your decrees;\nand favor me with your law.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 5:33-37"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/061326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-13.json"
+}

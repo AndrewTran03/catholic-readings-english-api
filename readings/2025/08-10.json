@@ -1,0 +1,20 @@
+{
+  "date": "2025-08-10",
+  "monthDay": "8/10",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Nineteenth Sunday in Ordinary Time",
+  "lectionary": "117",
+  "readings": {
+    "firstReading": "Wisdom 18:6-9",
+    "psalm": "Psalm 33:1, 12, 18-19, 20-22",
+    "psalmRefrain": "Blessed the people the Lord has chosen to be his own.",
+    "psalmText": "R. (12b) Blessed the people the Lord has chosen to be his own.\nExult, you just, in the LORD;\npraise from the upright is fitting.\nBlessed the nation whose God is the LORD,\nthe people he has chosen for his own inheritance.\nR. Blessed the people the Lord has chosen to be his own.\nSee, the eyes of the LORD are upon those who fear him,\nupon those who hope for his kindness,\nTo deliver them from death\nand preserve them in spite of famine.\nR. Blessed the people the Lord has chosen to be his own.\nOur soul waits for the LORD,\nwho is our help and our shield.\nMay your kindness, O LORD, be upon us\nwho have put our hope in you.\nR. Blessed the people the Lord has chosen to be his own.",
+    "secondReading": "Hebrews 11:1-2, 8-19",
+    "gospelAcclamation": "Matthew 24;42a, 44",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nStay awake and be ready!\nFor you do not know on what day your Lord will come.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 12:32-48"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/081025.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-10.json"
+}

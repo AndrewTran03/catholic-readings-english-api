@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-20",
+  "monthDay": "12/20",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Fourth Sunday of Advent",
+  "lectionary": "11",
+  "readings": {
+    "firstReading": "2 Samuel 7:1-5, 8b-12, 14a, 16",
+    "psalm": "Psalm 89:2-3, 4-5, 27, 29",
+    "psalmRefrain": "For ever I will sing the goodness of the Lord.",
+    "psalmText": "R. (2a) For ever I will sing the goodness of the Lord.\nThe promises of the LORD I will sing forever;\nthrough all generations my mouth shall proclaim your faithfulness.\nFor you have said,\"My kindness is established forever\";\nin heaven you have confirmed your faithfulness.\nR. For ever I will sing the goodness of the Lord.\n\"I have made a covenant with my chosen one,\nI have sworn to David my servant:\nForever will I confirm your posterity\nand establish your throne for all generations.\"\nR. For ever I will sing the goodness of the Lord.\n\"He shall say of me, 'You are my father,\nmy God, the Rock, my savior.'\nForever I will maintain my kindness toward him,\nand my covenant with him stands firm.\"\nR. For ever I will sing the goodness of the Lord.",
+    "secondReading": "Romans 16:25-27",
+    "gospelAcclamation": "Luke 1:38",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBehold, I am the handmaid of the Lord.\nMay it be done to me according to your word.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 1:26-38"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/122026.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/12-20.json"
+}

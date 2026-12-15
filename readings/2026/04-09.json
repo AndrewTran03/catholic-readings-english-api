@@ -1,0 +1,19 @@
+{
+  "date": "2026-04-09",
+  "monthDay": "4/9",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Thursday in the Octave of Easter",
+  "lectionary": "264",
+  "readings": {
+    "firstReading": "Acts 3:11-26",
+    "psalm": "Psalm 8:2ab and 5, 6-7, 8-9",
+    "psalmRefrain": "O Lord, our God, how wonderful your name in all the earth!",
+    "psalmText": "R.(2ab) O Lord, our God, how wonderful your name in all the earth!\nor:\nR. Alleluia.\nO LORD, our Lord,\nhow glorious is your name over all the earth!\nWhat is man that you should be mindful of him,\nor the son of man that you should care for him?\nR. O Lord, our God, how wonderful your name in all the earth!\nor:\nR. Alleluia.\nYou have made him little less than the angels,\nand crowned him with glory and honor.\nYou have given him rule over the works of your hands,\nputting all things under his feet.\nR. O Lord, our God, how wonderful your name in all the earth!\nor:\nR. Alleluia.\nAll sheep and oxen,\nyes, and the beasts of the field,\nThe birds of the air, the fishes of the sea,\nand whatever swims the paths of the seas.\nR. O Lord, our God, how wonderful your name in all the earth!\nor:\nR. Alleluia.",
+    "gospelAcclamation": "Psalm 118:24",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThis is the day the LORD has made;\nlet us be glad and rejoice in it.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 24:35-48"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/040926.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/04-09.json"
+}

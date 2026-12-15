@@ -1,0 +1,19 @@
+{
+  "date": "2025-09-14",
+  "monthDay": "9/14",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Feast of the Exaltation of the Holy Cross",
+  "lectionary": "638",
+  "readings": {
+    "firstReading": "Numbers 21:4b-9",
+    "psalm": "Psalm 78:1bc-2, 34-35, 36-37, 38",
+    "psalmRefrain": "Do not forget the works of the Lord!",
+    "psalmText": "R. (see 7b) Do not forget the works of the Lord!\nHearken, my people, to my teaching;\nincline your ears to the words of my mouth.\nI will open my mouth in a parable,\nI will utter mysteries from of old.\nR. Do not forget the works of the Lord!\nWhile he slew them they sought him\nand inquired after God again,\nRemembering that God was their rock\nand the Most High God, their redeemer.\nR. Do not forget the works of the Lord!\nBut they flattered him with their mouths\nand lied to him with their tongues,\nThough their hearts were not steadfast toward him,\nnor were they faithful to his covenant.\nR. Do not forget the works of the Lord!\nBut he, being merciful, forgave their sin\nand destroyed them not;\nOften he turned back his anger\nand let none of his wrath be roused.\nR. Do not forget the works of the Lord!",
+    "secondReading": "Philippians 2:6-11",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWe adore you, O Christ, and we bless you,\nbecause by your Cross you have redeemed the world.\nR. Alleluia, alleluia.",
+    "gospel": "John 3:13-17"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/091425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-14.json"
+}

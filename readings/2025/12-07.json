@@ -1,0 +1,20 @@
+{
+  "date": "2025-12-07",
+  "monthDay": "12/7",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Second Sunday of Advent",
+  "lectionary": "4",
+  "readings": {
+    "firstReading": "Isaiah 11:1-10",
+    "psalm": "Psalm 72:1-2, 7-8, 12-13, 17",
+    "psalmRefrain": "Justice shall flourish in his time, and fullness of peace for ever.",
+    "psalmText": "R. (cf. 7) Justice shall flourish in his time, and fullness of peace for ever.\nO God, with your judgment endow the king,\nand with your justice, the king's son;\nhe shall govern your people with justice\nand your afflicted ones with judgment.\nR. Justice shall flourish in his time, and fullness of peace for ever.\nJustice shall flower in his days,\nand profound peace, till the moon be no more.\nMay he rule from sea to sea,\nand from the River to the ends of the earth.\nR. Justice shall flourish in his time, and fullness of peace for ever.\nFor he shall rescue the poor when he cries out,\nand the afflicted when he has no one to help him.\nHe shall have pity for the lowly and the poor;\nthe lives of the poor he shall save.\nR. Justice shall flourish in his time, and fullness of peace for ever.\nMay his name be blessed forever;\nas long as the sun his name shall remain.\nIn him shall all the tribes of the earth be blessed;\nall the nations shall proclaim his happiness.\nR. Justice shall flourish in his time, and fullness of peace for ever.",
+    "secondReading": "Romans 15:4-9",
+    "gospelAcclamation": "Luke 3:4, 6",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nPrepare the way of the Lord, make straight his paths:\nall flesh shall see the salvation of God.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 3:1-12"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/120725.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/12-07.json"
+}

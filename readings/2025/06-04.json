@@ -1,0 +1,19 @@
+{
+  "date": "2025-06-04",
+  "monthDay": "6/4",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Wednesday of the Seventh Week of Easter",
+  "lectionary": "299",
+  "readings": {
+    "firstReading": "Acts 20:28-38",
+    "psalm": "Psalm 68:29-30, 33-35a, 35bc-36ab",
+    "psalmRefrain": "Sing to God, O kingdoms of the earth.",
+    "psalmText": "R. (33a) Sing to God, O kingdoms of the earth.\nor:\nR. Alleluia.\nShow forth, O God, your power,\nthe power, O God, with which you took our part;\nFor your temple in Jerusalem\nlet the kings bring you gifts.\nR. Sing to God, O Kingdoms of the earth.\nor:\nR. Alleluia.\nYou kingdoms of the earth, sing to God,\nchant praise to the Lord\nwho rides on the heights of the ancient heavens.\nBehold, his voice resounds, the voice of power:\n“Confess the power of God!”\nR. Sing to God, O kingdoms of the earth.\nor:\nR. Alleluia.\nOver Israel is his majesty;\nhis power is in the skies.\nAwesome in his sanctuary is God, the God of Israel;\nhe gives power and strength to his people.\nR. Sing to God, O kingdoms of the earth.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "See John 17:17b, 17a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYour word, O Lord, is truth;\nconsecrate us in the truth.\nR. Alleluia, alleluia.",
+    "gospel": "John 17:11b-19"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/060425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-04.json"
+}

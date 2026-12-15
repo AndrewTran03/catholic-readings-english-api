@@ -1,0 +1,18 @@
+{
+  "date": "2026-03-24",
+  "monthDay": "3/24",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Tuesday of the Fifth Week of Lent",
+  "lectionary": "252",
+  "readings": {
+    "firstReading": "Numbers 21:4-9",
+    "psalm": "Psalm 102:2-3, 16-18, 19-21",
+    "psalmRefrain": "O Lord, hear my prayer, and let my cry come to you.",
+    "psalmText": "R. (2) O Lord, hear my prayer, and let my cry come to you.\nO LORD, hear my prayer,\nand let my cry come to you.\nHide not your face from me\nin the day of my distress.\nIncline your ear to me;\nin the day when I call, answer me speedily.\nR. O Lord, hear my prayer, and let my cry come to you.\nThe nations shall revere your name, O LORD,\nand all the kings of the earth your glory,\nWhen the LORD has rebuilt Zion\nand appeared in his glory;\nWhen he has regarded the prayer of the destitute,\nand not despised their prayer.\nR. O Lord, hear my prayer, and let my cry come to you.\nLet this be written for the generation to come,\nand let his future creatures praise the LORD:\n“The LORD looked down from his holy height,\nfrom heaven he beheld the earth,\nTo hear the groaning of the prisoners,\nto release those doomed to die.”\nR. O Lord, hear my prayer, and let my cry come to you.",
+    "gospelAcclamationText": "The seed is the word of God, Christ is the sower;\nall who come to him will live for ever.",
+    "gospel": "John 8:21-30"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/032426.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/03-24.json"
+}

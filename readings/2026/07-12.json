@@ -1,0 +1,19 @@
+{
+  "date": "2026-07-12",
+  "monthDay": "7/12",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Fifteenth Sunday in Ordinary Time",
+  "lectionary": "103",
+  "readings": {
+    "firstReading": "Isaiah 55:10-11",
+    "psalm": "Psalm 65:10, 11, 12-13, 14",
+    "psalmRefrain": "The seed that falls on good ground will yield a fruitful harvest.",
+    "psalmText": "R. (Lk 8:8) The seed that falls on good ground will yield a fruitful harvest.\nYou have visited the land and watered it;\ngreatly have you enriched it.\nGod's watercourses are filled;\nyou have prepared the grain.\nR. The seed that falls on good ground will yield a fruitful harvest.\nThus have you prepared the land: drenching its furrows,\nbreaking up its clods,\nSoftening it with showers,\nblessing its yield.\nR. The seed that falls on good ground will yield a fruitful harvest.\nYou have crowned the year with your bounty,\nand your paths overflow with a rich harvest;\nThe untilled meadows overflow with it,\nand rejoicing clothes the hills.\nR. The seed that falls on good ground will yield a fruitful harvest.\nThe fields are garmented with flocks\nand the valleys blanketed with grain.\nThey shout and sing for joy.\nR. The seed that falls on good ground will yield a fruitful harvest.",
+    "secondReading": "Romans 8:18-23",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe seed is the word of God, Christ is the sower.\nAll who come to him will have life forever.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 13:1-23"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/071226.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-12.json"
+}

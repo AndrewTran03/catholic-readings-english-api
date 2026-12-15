@@ -1,0 +1,19 @@
+{
+  "date": "2026-02-11",
+  "monthDay": "2/11",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Fifth Week in Ordinary Time",
+  "lectionary": "331",
+  "readings": {
+    "firstReading": "1 Kings 10:1-10",
+    "psalm": "Psalm 37:5-6, 30-31, 39-40",
+    "psalmRefrain": "The mouth of the just murmurs wisdom.",
+    "psalmText": "R. (30a) The mouth of the just murmurs wisdom.\nCommit to the LORD your way;\ntrust in him, and he will act.\nHe will make justice dawn for you like the light;\nbright as the noonday shall be your vindication.\nR. The mouth of the just murmurs wisdom.\nThe mouth of the just man tells of wisdom\nand his tongue utters what is right.\nThe law of his God is in his heart,\nand his steps do not falter.\nR. The mouth of the just murmurs wisdom.\nThe salvation of the just is from the LORD;\nhe is their refuge in time of distress.\nAnd the LORD helps them and delivers them;\nhe delivers them from the wicked and saves them,\nbecause they take refuge in him.\nR. The mouth of the just murmurs wisdom.",
+    "gospelAcclamation": "See John 17:17b, 17a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYour word, O Lord, is truth:\nconsecrate us in the truth.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 7:14-23"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/021126.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/02-11.json"
+}

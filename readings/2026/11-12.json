@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-12",
+  "monthDay": "11/12",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Josaphat, Bishop and Martyr",
+  "lectionary": "494",
+  "readings": {
+    "firstReading": "Philemon 7-20",
+    "psalm": "Psalm 146:7, 8-9a, 9bc-10",
+    "psalmRefrain": "Blessed is he whose help is the God of Jacob.",
+    "psalmText": "R. (5a) Blessed is he whose help is the God of Jacob.\nor:\nR. Alleluia.\nThe LORD secures justice for the oppressed,\ngives food to the hungry.\nThe LORD sets captives free.\nR. Blessed is he whose help is the God of Jacob.\nor:\nR. Alleluia.\nThe LORD gives sight to the blind.\nThe LORD raises up those who were bowed down;\nthe LORD loves the just.\nThe LORD protects strangers.\nR. Blessed is he whose help is the God of Jacob.\nor:\nR. Alleluia.\nThe fatherless and the widow he sustains,\nbut the way of the wicked he thwarts.\nThe LORD shall reign forever;\nyour God, O Zion, through all generations. Alleluia.\nR. Blessed is he whose help is the God of Jacob.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 15:5",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the vine, you are the branches, says the Lord:\nwhoever remains in me and I in him will bear much fruit.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 17:20-25"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/111226.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/11-12.json"
+}

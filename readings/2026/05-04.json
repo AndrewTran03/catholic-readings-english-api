@@ -1,0 +1,19 @@
+{
+  "date": "2026-05-04",
+  "monthDay": "5/4",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Monday of the Fifth Week of Easter",
+  "lectionary": "285",
+  "readings": {
+    "firstReading": "Acts 14:5-18",
+    "psalm": "Psalm 115:1-2, 3-4, 15-16",
+    "psalmRefrain": "Not to us, O Lord, but to your name give the glory.",
+    "psalmText": "R. (1ab) Not to us, O Lord, but to your name give the glory.\nor:\nR. Alleluia.\nNot to us, O LORD, not to us\nbut to your name give glory\nbecause of your mercy, because of your truth.\nWhy should the pagans say,\n“Where is their God?”\nR. Not to us, O Lord, but to your name give the glory.\nor:\nR. Alleluia.\nOur God is in heaven;\nwhatever he wills, he does.\nTheir idols are silver and gold,\nthe handiwork of men.\nR. Not to us, O Lord, but to your name give the glory.\nor:\nR. Alleluia.\nMay you be blessed by the LORD,\nwho made heaven and earth.\nHeaven is the heaven of the LORD,\nbut the earth he has given to the children of men.\nR. Not to us, O Lord, but to your name give the glory.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 14:26",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Holy Spirit will teach you everything\nand remind you of all I told you.\nR. Alleluia, alleluia.",
+    "gospel": "John 14:21-26"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/050426.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/05-04.json"
+}

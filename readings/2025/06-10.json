@@ -1,0 +1,19 @@
+{
+  "date": "2025-06-10",
+  "monthDay": "6/10",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Tenth Week in Ordinary Time",
+  "lectionary": "360",
+  "readings": {
+    "firstReading": "2 Corinthians 1:18-22",
+    "psalm": "Psalm 119:129, 130, 131, 132, 133, 135",
+    "psalmRefrain": "Lord, let your face shine on me.",
+    "psalmText": "R. (135a) Lord, let your face shine on me.\nWonderful are your decrees;\ntherefore I observe them.\nR. Lord, let your face shine on me.\nThe revelation of your words sheds light,\ngives understanding to the simple.\nR. Lord, let your face shine on me.\nI gasp with open mouth\nin my yearning for your commands.\nR. Lord, let your face shine on me.\nTurn to me in pity\nas you turn to those who love your name.\nR. Lord, let your face shine on me.\nSteady my footsteps according to your promise,\nand let no iniquity rule over me.\nR. Lord, let your face shine on me.\nLet your countenance shine upon your servant,\nand teach me your statutes.\nR. Lord, let your face shine on me.",
+    "gospelAcclamation": "Matthew 5:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nLet your light shine before others\nthat they may see your good deeds and glorify your heavenly Father.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 5:13-16"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/061025.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-10.json"
+}

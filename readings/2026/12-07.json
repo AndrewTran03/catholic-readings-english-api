@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-07",
+  "monthDay": "12/7",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Memorial of Saint Ambrose, Bishop and Doctor of the Church",
+  "lectionary": "181",
+  "readings": {
+    "firstReading": "Isaiah 35:1-10",
+    "psalm": "Psalm 85:9ab and 10, 11-12, 13-14",
+    "psalmRefrain": "Our God will come to save us!",
+    "psalmText": "R. (Isaiah 35:4f) Our God will come to save us!\nI will hear what God proclaims;\nthe LORD –for he proclaims peace to his people.\nNear indeed is his salvation to those who fear him,\nglory dwelling in our land.\nR. Our God will come to save us!\nKindness and truth shall meet;\njustice and peace shall kiss.\nTruth shall spring out of the earth,\nand justice shall look down from heaven.\nR. Our God will come to save us!\nThe LORD himself will give his benefits;\nour land shall yield its increase.\nJustice shall walk before him,\nand salvation, along the way of his steps.\nR. Our God will come to save us!",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBehold the king will come, the Lord of the earth,\nand he himself will lift the yoke of our captivity.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 5:17-26"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/120726.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/12-07.json"
+}

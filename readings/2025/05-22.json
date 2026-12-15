@@ -1,0 +1,19 @@
+{
+  "date": "2025-05-22",
+  "monthDay": "5/22",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Thursday of the Fifth Week of Easter",
+  "lectionary": "288",
+  "readings": {
+    "firstReading": "Acts 15:7-21",
+    "psalm": "Psalm 96:1-2a, 2b-3, 10",
+    "psalmRefrain": "Proclaim God's marvelous deeds to all the nations.",
+    "psalmText": "R.(3) Proclaim God's marvelous deeds to all the nations.\nor:\nR. Alleluia.\nSing to the LORD a new song;\nsing to the LORD, all you lands.\nSing to the LORD; bless his name.\nR. Proclaim God's marvelous deeds to all the nations.\nor:\nR. Alleluia.\nAnnounce his salvation, day after day.\nTell his glory among the nations;\namong all peoples, his wondrous deeds.\nR. Proclaim God's marvelous deeds to all the nations.\nor:\nR. Alleluia.\nSay among the nations: The LORD is king.\nHe has made the world firm, not to be moved;\nhe governs the peoples with equity.\nR. Proclaim God's marvelous deeds to all the nations.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 10:27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
+    "gospel": "John 15:9-11"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/052225.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/05-22.json"
+}

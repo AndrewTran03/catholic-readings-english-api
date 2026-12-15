@@ -1,0 +1,19 @@
+{
+  "date": "2026-01-09",
+  "monthDay": "1/9",
+  "season": "Christmas",
+  "source": "usccb",
+  "title": "Friday after Epiphany",
+  "lectionary": "216",
+  "readings": {
+    "firstReading": "1 John 5:5-13",
+    "psalm": "Psalm 147:12-13, 14-15, 19-20",
+    "psalmRefrain": "Praise the Lord, Jerusalem.",
+    "psalmText": "R. (12a) Praise the Lord, Jerusalem.\nor:\nR. Alleluia.\nGlorify the LORD, O Jerusalem;\npraise your God, O Zion.\nFor he has strengthened the bars of your gates;\nhe has blessed your children within you.\nR. Praise the Lord, Jerusalem.\nor:\nR. Alleluia.\nHe has granted peace in your borders;\nwith the best of wheat he fills you.\nHe sends forth his command to the earth;\nswiftly runs his word!\nR. Praise the Lord, Jerusalem.\nor:\nR. Alleluia.\nHe has proclaimed his word to Jacob,\nhis statutes and his ordinances to Israel.\nHe has not done thus for any other nation;\nhis ordinances he has not made known to them. Alleluia.\nR. Praise the Lord, Jerusalem.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "See Matthew 4:23",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nJesus proclaimed the Gospel of the Kingdom\nand cured every disease among the people.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 5:12-16"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/010926.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-09.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-20",
+  "monthDay": "11/20",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Thirty-third Week in Ordinary Time",
+  "lectionary": "501",
+  "readings": {
+    "firstReading": "Revelation 10:8-11",
+    "psalm": "Psalm 119:14, 24, 72, 103, 111, 131",
+    "psalmRefrain": "How sweet to my taste is your promise!",
+    "psalmText": "R. (103a) How sweet to my taste is your promise!\nIn the way of your decrees I rejoice,\nas much as in all riches.\nR. How sweet to my taste is your promise!\nYes, your decrees are my delight;\nthey are my counselors.\nR. How sweet to my taste is your promise!\nThe law of your mouth is to me more precious\nthan thousands of gold and silver pieces.\nR. How sweet to my taste is your promise!\nHow sweet to my palate are your promises,\nsweeter than honey to my mouth!\nR. How sweet to my taste is your promise!\nYour decrees are my inheritance forever;\nthe joy of my heart they are.\nR. How sweet to my taste is your promise!\nI gasp with open mouth\nin my yearning for your commands.\nR. How sweet to my taste is your promise!",
+    "gospelAcclamation": "John 10:27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 19:45-48"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/112026.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/11-20.json"
+}

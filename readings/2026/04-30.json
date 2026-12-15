@@ -1,0 +1,19 @@
+{
+  "date": "2026-04-30",
+  "monthDay": "4/30",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Thursday of the Fourth Week of Easter",
+  "lectionary": "282",
+  "readings": {
+    "firstReading": "Acts 13:13-25",
+    "psalm": "Psalm 89:2-3, 21-22, 25 and 27",
+    "psalmRefrain": "For ever I will sing the goodness of the Lord.",
+    "psalmText": "R. (2) For ever I will sing the goodness of the Lord.\nor:\nR. Alleluia.\nThe favors of the LORD I will sing forever;\nthrough all generations my mouth shall proclaim your faithfulness.\nFor you have said, “My kindness is established forever”;\nin heaven you have confirmed your faithfulness.\nR. For ever I will sing the goodness of the Lord.\nor:\nR. Alleluia.\n“I have found David, my servant;\nwith my holy oil I have anointed him,\nThat my hand may be always with him,\nand that my arm may make him strong.”\nR. For ever I will sing the goodness of the Lord.\nor:\nR. Alleluia.\n“My faithfulness and my mercy shall be with him,\nand through my name shall his horn be exalted.\nHe shall say of me, ‘You are my father,\nmy God, the Rock, my savior.’”\nR. For ever I will sing the goodness of the Lord.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "See Revelation 1:5ab",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nJesus Christ, you are the faithful witness,\nthe firstborn of the dead,\nyou have loved us and freed us from our sins by your Blood.\nR. Alleluia, alleluia.",
+    "gospel": "John 13:16-20"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/043026.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/04-30.json"
+}

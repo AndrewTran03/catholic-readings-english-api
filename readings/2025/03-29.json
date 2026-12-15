@@ -1,0 +1,19 @@
+{
+  "date": "2025-03-29",
+  "monthDay": "3/29",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Saturday of the Third Week of Lent",
+  "lectionary": "242",
+  "readings": {
+    "firstReading": "Hosea 6:1-6",
+    "psalm": "Psalm 51:3-4, 18-19, 20-21ab",
+    "psalmRefrain": "It is mercy I desire, and not sacrifice.",
+    "psalmText": "R. (see Hosea 6:6) It is mercy I desire, and not sacrifice.\nHave mercy on me, O God, in your goodness;\nin the greatness of your compassion wipe out my offense.\nThoroughly wash me from my guilt\nand of my sin cleanse me.\nR. It is mercy I desire, and not sacrifice.\nFor you are not pleased with sacrifices;\nshould I offer a burnt offering, you would not accept it.\nMy sacrifice, O God, is a contrite spirit;\na heart contrite and humbled, O God, you will not spurn.\nR. It is mercy I desire, and not sacrifice.\nBe bountiful, O LORD, to Zion in your kindness\nby rebuilding the walls of Jerusalem;\nThen shall you be pleased with due sacrifices,\nburnt offerings and holocausts.\nR. It is mercy I desire, and not sacrifice.",
+    "gospelAcclamation": "Psalm 95:8",
+    "gospelAcclamationText": "If today you hear his voice,\nharden not your hearts.",
+    "gospel": "Luke 18:9-14"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/032925.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/03-29.json"
+}

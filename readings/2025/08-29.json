@@ -1,0 +1,19 @@
+{
+  "date": "2025-08-29",
+  "monthDay": "8/29",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of the Passion of Saint John the Baptist",
+  "lectionary": "429/634",
+  "readings": {
+    "firstReading": "1 Thessalonians 4:1-8",
+    "psalm": "Psalm 97:1 and 2b, 5-6, 10, 11-12",
+    "psalmRefrain": "Rejoice in the Lord, you just!",
+    "psalmText": "R. (12a) Rejoice in the Lord, you just!\nThe LORD is king; let the earth rejoice;\nlet the many isles be glad.\nJustice and judgment are the foundation of his throne.\nR. Rejoice in the Lord, you just!\nThe mountains melt like wax before the LORD,\nbefore the LORD of all the earth.\nThe heavens proclaim his justice,\nand all peoples see his glory.\nR. Rejoice in the Lord, you just!\nThe LORD loves those who hate evil;\nhe guards the lives of his faithful ones;\nfrom the hand of the wicked he delivers them.\nR. Rejoice in the Lord, you just!\nLight dawns for the just;\nand gladness, for the upright of heart.\nBe glad in the LORD, you just,\nand give thanks to his holy name.\nR. Rejoice in the Lord, you just!",
+    "gospelAcclamation": "Matthew 5:10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are those who are persecuted for the sake of righteousness,\nfor theirs is the Kingdom of heaven.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 6:17-29"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/082925.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-29.json"
+}

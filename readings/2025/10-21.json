@@ -1,0 +1,19 @@
+{
+  "date": "2025-10-21",
+  "monthDay": "10/21",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Twenty-ninth Week in Ordinary Time",
+  "lectionary": "474",
+  "readings": {
+    "firstReading": "Romans 5:12, 15b, 17-19, 20b-21",
+    "psalm": "Psalm 40:7-8a, 8b-9, 10, 17",
+    "psalmRefrain": "Here I am, Lord; I come to do your will.",
+    "psalmText": "R. (8a and 9a) Here I am, Lord; I come to do your will.\nSacrifice or oblation you wished not,\nbut ears open to obedience you gave me.\nBurnt offerings or sin offerings you sought not;\nthen said I,\"Behold I come.\"\nR. Here I am, Lord; I come to do your will.\n\"In the written scroll it is prescribed for me,\nTo do your will, O my God, is my delight,\nand your law is within my heart!\"\nR. Here I am, Lord; I come to do your will.\nI announced your justice in the vast assembly;\nI did not restrain my lips, as you, O LORD, know.\nR. Here I am, Lord; I come to do your will.\nMay all who seek you\nexult and be glad in you,\nAnd may those who love your salvation\nsay ever,\"The LORD be glorified.\"\nR. Here I am, Lord; I come to do your will.",
+    "gospelAcclamation": "Luke 21:36",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBe vigilant at all times and pray\nthat you may have the strength to stand before the Son of Man.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 12:35-38"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/102125.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-21.json"
+}

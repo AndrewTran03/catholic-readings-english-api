@@ -1,0 +1,19 @@
+{
+  "date": "2025-01-31",
+  "monthDay": "1/31",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint John Bosco, Priest",
+  "lectionary": "321",
+  "readings": {
+    "firstReading": "Hebrews 10:32-39",
+    "psalm": "Psalm 37:3-4, 5-6, 23-24, 39-40",
+    "psalmRefrain": "The salvation of the just comes from the Lord.",
+    "psalmText": "R. (39a) The salvation of the just comes from the Lord.\nTrust in the LORD and do good,\nthat you may dwell in the land and be fed in security.\nTake delight in the LORD,\nand he will grant you your heart’s requests.\nR. The salvation of the just comes from the Lord.\nCommit to the LORD your way;\ntrust in him, and he will act.\nHe will make justice dawn for you like the light;\nbright as the noonday shall be your vindication.\nR. The salvation of the just comes from the Lord.\nBy the LORD are the steps of a man made firm,\nand he approves his way.\nThough he fall, he does not lie prostrate,\nfor the hand of the LORD sustains him.\nR. The salvation of the just comes from the Lord.\nThe salvation of the just is from the LORD;\nhe is their refuge in time of distress.\nAnd the LORD helps them and delivers them;\nhe delivers them from the wicked and saves them,\nbecause they take refuge in him.\nR. The salvation of the just comes from the Lord.",
+    "gospelAcclamation": "Matthew 11:25",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, Father, Lord of heaven and earth;\nyou have revealed to little ones the mysteries of the Kingdom.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 4:26-34"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/013125.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-31.json"
+}

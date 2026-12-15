@@ -1,0 +1,19 @@
+{
+  "date": "2026-01-27",
+  "monthDay": "1/27",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Third Week in Ordinary Time",
+  "lectionary": "318",
+  "readings": {
+    "firstReading": "2 Samuel 6:12b-15, 17-19",
+    "psalm": "Psalm 24:7, 8, 9, 10",
+    "psalmRefrain": "Who is this king of glory? It is the Lord!",
+    "psalmText": "R. (8) Who is this king of glory? It is the Lord!\nLift up, O gates, your lintels;\nreach up, you ancient portals,\nthat the king of glory may come in!\nR. Who is this king of glory? It is the Lord!\nWho is this king of glory?\nThe LORD, strong and mighty,\nthe LORD, mighty in battle.\nR. Who is this king of glory? It is the Lord!\nLift up, O gates, your lintels;\nreach up, you ancient portals,\nthat the king of glory may come in!\nR. Who is this king of glory? It is the Lord!\nWho is this king of glory?\nThe LORD of hosts; he is the king of glory.\nR. Who is this king of glory? It is the Lord!",
+    "gospelAcclamation": "See Matthew 11:25",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, Father, Lord of heaven and earth;\nyou have revealed to little ones the mysteries of the Kingdom.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 3:31-35"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/012726.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-27.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-11",
+  "monthDay": "7/11",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Benedict, Abbot",
+  "lectionary": "387",
+  "readings": {
+    "firstReading": "Genesis 46:1-7, 28-30",
+    "psalm": "Psalm 37:3-4, 18-19, 27-28, 39-40",
+    "psalmRefrain": "The salvation of the just comes from the Lord.",
+    "psalmText": "R. (39a) The salvation of the just comes from the Lord.\nTrust in the LORD and do good,\nthat you may dwell in the land and be fed in security.\nTake delight in the LORD,\nand he will grant you your heart's requests.\nR. The salvation of the just comes from the Lord.\nThe LORD watches over the lives of the wholehearted;\ntheir inheritance lasts forever.\nThey are not put to shame in an evil time;\nin days of famine they have plenty.\nR. The salvation of the just comes from the Lord.\nTurn from evil and do good,\nthat you may abide forever;\nFor the LORD loves what is right,\nand forsakes not his faithful ones.\nR. The salvation of the just comes from the Lord.\nThe salvation of the just is from the LORD;\nhe is their refuge in time of distress.\nAnd the LORD helps them and delivers them;\nhe delivers them from the wicked and saves them,\nbecause they take refuge in him.\nR. The salvation of the just comes from the Lord.",
+    "gospelAcclamation": "John 16:13a, 14:26d",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWhen the Spirit of truth comes,\nhe will guide you to all truth\nand remind you of all I told you.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 10:16-23"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/071125.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-11.json"
+}

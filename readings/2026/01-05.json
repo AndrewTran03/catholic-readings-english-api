@@ -1,0 +1,19 @@
+{
+  "date": "2026-01-05",
+  "monthDay": "1/5",
+  "season": "Christmas",
+  "source": "usccb",
+  "title": "Memorial of St. John Neumann, Bishop",
+  "lectionary": "212",
+  "readings": {
+    "firstReading": "1 John 3:22–4:6",
+    "psalm": "Psalm 2:7bc-8, 10-12a",
+    "psalmRefrain": "I will give you all the nations for an inheritance.",
+    "psalmText": "R. (8ab) I will give you all the nations for an inheritance.\nThe LORD said to me, “you are my Son;\nthis day I have begotten you.\nAsk of me and I will give you\nthe nations for an inheritance\nand the ends of the earth for your possession.”\nR. I will give you all the nations for an inheritance.\nAnd now, O kings, give heed;\ntake warning, you rulers of the earth.\nServe the LORD with fear, and rejoice before him;\nwith trembling rejoice.\nR. I will give you all the nations for an inheritance.",
+    "gospelAcclamation": "See Matthew 4:23",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nJesus proclaimed the Gospel of the Kingdom\nand cured every disease among the people.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 4:12-17, 23-25"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/010526.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-05.json"
+}

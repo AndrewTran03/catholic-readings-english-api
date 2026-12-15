@@ -1,0 +1,19 @@
+{
+  "date": "2025-04-22",
+  "monthDay": "4/22",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Tuesday in the Octave of Easter",
+  "lectionary": "262",
+  "readings": {
+    "firstReading": "Acts 2:36-41",
+    "psalm": "Psalm 33:4-5, 18-19, 20 and 22",
+    "psalmRefrain": "The earth is full of the goodness of the Lord.",
+    "psalmText": "R.(5b) The earth is full of the goodness of the Lord.\nor:\nR. Alleluia.\nUpright is the word of the LORD,\nand all his works are trustworthy.\nHe loves justice and right;\nof the kindness of the LORD the earth is full.\nR. The earth is full of the goodness of the Lord.\nor:\nR. Alleluia.\nSee, the eyes of the LORD are upon those who fear him,\nupon those who hope for his kindness,\nTo deliver them from death\nand preserve them in spite of famine.\nR. The earth is full of the goodness of the Lord.\nor:\nR. Alleluia.\nOur soul waits for the LORD,\nwho is our help and our shield.\nMay your kindness, O LORD, be upon us\nwho have put our hope in you.\nR. The earth is full of the goodness of the Lord.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "Psalm 118:24",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThis is the day the LORD has made;\nlet us be glad and rejoice in it.\nR. Alleluia, alleluia.",
+    "gospel": "John 20:11-18"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/042225.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/04-22.json"
+}

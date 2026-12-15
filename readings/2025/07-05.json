@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-05",
+  "monthDay": "7/5",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Thirteenth Week in Ordinary Time",
+  "lectionary": "382",
+  "readings": {
+    "firstReading": "Genesis 27:1-5, 15-29",
+    "psalm": "Psalm 135:1b-2, 3-4, 5-6",
+    "psalmRefrain": "Praise the Lord for the Lord is good!",
+    "psalmText": "R.(3a) Praise the Lord for the Lord is good!\nor:\nR. Alleluia.\nPraise the name of the LORD;\nPraise, you servants of the LORD\nWho stand in the house of the LORD,\nin the courts of the house of our God.\nR. Praise the Lord for the Lord is good!\nor:\nR. Alleluia.\nPraise the LORD, for the LORD is good;\nsing praise to his name, which we love;\nFor the LORD has chosen Jacob for himself,\nIsrael for his own possession.\nR. Praise the Lord for the Lord is good!\nor:\nR. Alleluia.\nFor I know that the LORD is great;\nour LORD is greater than all gods.\nAll that the LORD wills he does\nin heaven and on earth,\nin the seas and in all the deeps.\nR. Praise the Lord for the Lord is good!\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 10:27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 9:14-17"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/070525.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-05.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-01-13",
+  "monthDay": "1/13",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the First Week in Ordinary Time",
+  "lectionary": "306",
+  "readings": {
+    "firstReading": "1 Samuel 1:9-20",
+    "psalm": "1 Samuel 2:1, 4-5, 6-7, 8abcd",
+    "psalmRefrain": "My heart exults in the Lord, my Savior.",
+    "psalmText": "R. (see 1) My heart exults in the Lord, my Savior.\n“My heart exults in the LORD,\nmy horn is exalted in my God.\nI have swallowed up my enemies;\nI rejoice in my victory.”\nR. My heart exults in the Lord, my Savior.\n“The bows of the mighty are broken,\nwhile the tottering gird on strength.\nThe well-fed hire themselves out for bread,\nwhile the hungry batten on spoil.\nThe barren wife bears seven sons,\nwhile the mother of many languishes.”\nR. My heart exults in the Lord, my Savior.\n“The LORD puts to death and gives life;\nhe casts down to the nether world;\nhe raises up again.\nThe LORD makes poor and makes rich;\nhe humbles, he also exalts.”\nR. My heart exults in the Lord, my Savior.\n“He raises the needy from the dust;\nfrom the dung heap he lifts up the poor,\nTo seat them with nobles\nand make a glorious throne their heritage.”\nR. My heart exults in the Lord, my Savior.",
+    "gospelAcclamation": "See 1 Thessalonians 2:13",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nReceive the word of God, not as the word of men,\nbut as it truly is, the word of God.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 1:21-28"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/011326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-13.json"
+}

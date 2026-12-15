@@ -1,0 +1,19 @@
+{
+  "date": "2025-09-02",
+  "monthDay": "9/2",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Twenty-second Week in Ordinary Time",
+  "lectionary": "432",
+  "readings": {
+    "firstReading": "1 Thessalonians 5:1-6, 9-11",
+    "psalm": "Psalm 27:1, 4, 13-14",
+    "psalmRefrain": "I believe that I shall see the good things of the Lord in the land of the living.",
+    "psalmText": "R. (13) I believe that I shall see the good things of the Lord in the land of the living.\nThe LORD is my light and my salvation;\nwhom should I fear?\nThe LORD is my life's refuge;\nof whom should I be afraid?\nR. I believe that I shall see the good things of the Lord in the land of the living.\nOne thing I ask of the LORD;\nthis I seek:\nTo dwell in the house of the LORD\nall the days of my life,\nThat I may gaze on the loveliness of the LORD\nand contemplate his temple.\nR. I believe that I shall see the good things of the Lord in the land of the living.\nI believe that I shall see the bounty of the LORD\nin the land of the living.\nWait for the LORD with courage;\nbe stouthearted, and wait for the LORD.\nR. I believe that I shall see the good things of the Lord in the land of the living.",
+    "gospelAcclamation": "Luke 7:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nA great prophet has arisen in our midst\nand God has visited his people.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 4:31-37"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/090225.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-02.json"
+}

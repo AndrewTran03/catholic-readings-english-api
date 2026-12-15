@@ -1,0 +1,19 @@
+{
+  "date": "2026-02-07",
+  "monthDay": "2/7",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Fourth Week in Ordinary Time",
+  "lectionary": "328",
+  "readings": {
+    "firstReading": "1 Kings 3:4-13",
+    "psalm": "Psalm 119:9, 10, 11, 12, 13, 14",
+    "psalmRefrain": "Lord, teach me your statutes.",
+    "psalmText": "R. (12b) Lord, teach me your statutes.\nHow shall a young man be faultless in his way?\nBy keeping to your words.\nR. Lord, teach me your statutes.\nWith all my heart I seek you;\nlet me not stray from your commands.\nR. Lord, teach me your statutes.\nWithin my heart I treasure your promise,\nthat I may not sin against you.\nR. Lord, teach me your statutes.\nBlessed are you, O LORD;\nteach me your statutes.\nR. Lord, teach me your statutes.\nWith my lips I declare\nall the ordinances of your mouth.\nR. Lord, teach me your statutes.\nIn the way of your decrees I rejoice,\nas much as in all riches.\nR. Lord, teach me your statutes.",
+    "gospelAcclamation": "John 10:27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 6:30-34"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/020726.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/02-07.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-04",
+  "monthDay": "9/4",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Twenty-second Week in Ordinary Time",
+  "lectionary": "435",
+  "readings": {
+    "firstReading": "1 Corinthians 4:1-5",
+    "psalm": "Psalm 37:3-4, 5-6, 27-28, 39-40",
+    "psalmRefrain": "The salvation of the just comes from the Lord.",
+    "psalmText": "R. (39a) The salvation of the just comes from the Lord.\nTrust in the LORD and do good,\nthat you may dwell in the land and be fed in security.\nTake delight in the LORD,\nand he will grant you your heart’s requests.\nR. The salvation of the just comes from the Lord.\nCommit to the LORD your way;\ntrust in him, and he will act.\nHe will make justice dawn for you like the light;\nbright as the noonday shall be your vindication.\nR. The salvation of the just comes from the Lord.\nTurn from evil and do good,\nthat you may abide forever;\nFor the LORD loves what is right,\nand forsakes not his faithful ones.\nCriminals are destroyed\nand the posterity of the wicked is cut off.\nR. The salvation of the just comes from the Lord.\nThe salvation of the just is from the LORD;\nhe is their refuge in time of distress.\nAnd the LORD helps them and delivers them;\nhe delivers them from the wicked and saves them,\nbecause they take refuge in him.\nR. The salvation of the just comes from the Lord.",
+    "gospelAcclamation": "John 8:12",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the light of the world, says the Lord;\nwhoever follows me will have the light of life.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 5:33-39"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/090426.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-04.json"
+}

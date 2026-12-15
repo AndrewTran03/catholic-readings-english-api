@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-12",
+  "monthDay": "9/12",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Twenty-Third Week in Ordinary Time",
+  "lectionary": "442",
+  "readings": {
+    "firstReading": "1 Corinthians 10:14-22",
+    "psalm": "Psalm 116:12-13, 17-18",
+    "psalmRefrain": "To you, Lord, I will offer a sacrifice of praise.",
+    "psalmText": "R. (17) To you, Lord, I will offer a sacrifice of praise.\nHow shall I make a return to the LORD\nfor all the good he has done for me?\nThe cup of salvation I will take up,\nand I will call upon the name of the LORD.\nR. To you, Lord, I will offer a sacrifice of praise.\nTo you will I offer sacrifice of thanksgiving,\nand I will call upon the name of the LORD.\nMy vows to the LORD I will pay\nin the presence of all his people.\nR. To you, Lord, I will offer a sacrifice of praise.",
+    "gospelAcclamation": "John 14:23",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever loves me will keep my word,\nand my Father will love him,\nand we will come to him.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 6:43-49"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/091226.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-12.json"
+}

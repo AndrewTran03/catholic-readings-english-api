@@ -1,0 +1,20 @@
+{
+  "date": "2025-06-22",
+  "monthDay": "6/22",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "The Solemnity of the Most Holy Body and Blood of Christ",
+  "lectionary": "169",
+  "readings": {
+    "firstReading": "Genesis 14:18-20",
+    "psalm": "Psalm 110:1, 2, 3, 4",
+    "psalmRefrain": "You are a priest for ever, in the line of Melchizedek.",
+    "psalmText": "R (4b) You are a priest for ever, in the line of Melchizedek.\nThe LORD said to my Lord:\"Sit at my right hand\ntill I make your enemies your footstool.\"\nR You are a priest for ever, in the line of Melchizedek.\nThe scepter of your power the LORD will stretch forth from Zion:\n\"Rule in the midst of your enemies.\"\nR You are a priest for ever, in the line of Melchizedek.\n\"Yours is princely power in the day of your birth, in holy splendor;\nbefore the daystar, like the dew, I have begotten you.\"\nR You are a priest for ever, in the line of Melchizedek.\nThe LORD has sworn, and he will not repent:\n\"You are a priest forever, according to the order of Melchizedek.\"\nR You are a priest for ever, in the line of Melchizedek.",
+    "secondReading": "1 Corinthians 11:23-26",
+    "gospelAcclamation": "John 6:51",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the living bread that came down from heaven, says the Lord;\nwhoever eats this bread will live forever.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 9:11b-17"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/062225.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-22.json"
+}

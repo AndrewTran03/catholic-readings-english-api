@@ -1,0 +1,19 @@
+{
+  "date": "2025-11-05",
+  "monthDay": "11/5",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Thirty-first Week in Ordinary Time",
+  "lectionary": "487",
+  "readings": {
+    "firstReading": "Romans 13:8-10",
+    "psalm": "Psalm 112:1b-2, 4-5, 9",
+    "psalmRefrain": "Blessed the man who is gracious and lends to those in need.",
+    "psalmText": "R. (5a) Blessed the man who is gracious and lends to those in need.\nor:\nR. Alleluia.\nBlessed the man who fears the LORD,\nwho greatly delights in his commands.\nHis posterity shall be mighty upon the earth;\nthe upright generation shall be blessed.\nR. Blessed the man who is gracious and lends to those in need.\nor:\nR. Alleluia.\nHe dawns through the darkness, a light for the upright;\nhe is gracious and merciful and just.\nWell for the man who is gracious and lends,\nwho conducts his affairs with justice.\nR. Blessed the man who is gracious and lends to those in need.\nor:\nR. Alleluia.\nLavishly he gives to the poor;\nhis generosity shall endure forever;\nhis horn shall be exalted in glory.\nR. Blessed the man who is gracious and lends to those in need.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "1 Peter 4:14",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIf you are insulted for the name of Christ, blessed are you,\nfor the Spirit of God rests upon you.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 14:25-33"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/110525.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-05.json"
+}

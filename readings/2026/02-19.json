@@ -1,0 +1,19 @@
+{
+  "date": "2026-02-19",
+  "monthDay": "2/19",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Thursday after Ash Wednesday",
+  "lectionary": "220",
+  "readings": {
+    "firstReading": "Deuteronomy 30:15-20",
+    "psalm": "Psalm 1:1-2, 3, 4 and 6",
+    "psalmRefrain": "Blessed are they who hope in the Lord.",
+    "psalmText": "R. (40:5a) Blessed are they who hope in the Lord.\nBlessed the man who follows not\nthe counsel of the wicked\nNor walks in the way of sinners,\nnor sits in the company of the insolent,\nBut delights in the law of the LORD\nand meditates on his law day and night.\nR. Blessed are they who hope in the Lord.\nHe is like a tree\nplanted near running water,\nThat yields its fruit in due season,\nand whose leaves never fade.\nWhatever he does, prospers.\nR. Blessed are they who hope in the Lord.\nNot so the wicked, not so;\nthey are like chaff which the wind drives away.\nFor the LORD watches over the way of the just,\nbut the way of the wicked vanishes.\nR. Blessed are they who hope in the Lord.",
+    "gospelAcclamation": "Matthew 4:17",
+    "gospelAcclamationText": "Repent, says the Lord;\nthe Kingdom of heaven is at hand.",
+    "gospel": "Luke 9:22-25"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/021926.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/02-19.json"
+}

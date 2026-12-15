@@ -1,0 +1,20 @@
+{
+  "date": "2026-08-06",
+  "monthDay": "8/6",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Feast of the Transfiguration of the Lord",
+  "lectionary": "614",
+  "readings": {
+    "firstReading": "Daniel 7:9-10, 13-14",
+    "psalm": "Psalm 97:1-2, 5-6, 9",
+    "psalmRefrain": "The Lord is king, the Most High over all the earth.",
+    "psalmText": "R. (1a and 9a) The Lord is king, the Most High over all the earth.\nThe LORD is king; let the earth rejoice;\nlet the many islands be glad.\nClouds and darkness are round about him,\njustice and judgment are the foundation of his throne.\nR. The Lord is king, the Most High over all the earth.\nThe mountains melt like wax before the LORD,\nbefore the LORD of all the earth.\nThe heavens proclaim his justice,\nand all peoples see his glory.\nR. The Lord is king, the Most High over all the earth.\nBecause you, O LORD, are the Most High over all the earth,\nexalted far above all gods.\nR. The Lord is king, the Most High over all the earth.",
+    "secondReading": "2 Peter 1:16-19",
+    "gospelAcclamation": "Matthew 17:5",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThis is my beloved Son, with whom I am well pleased;\nlisten to him.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 17:1-9"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/080626.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-06.json"
+}

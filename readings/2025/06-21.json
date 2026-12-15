@@ -1,0 +1,19 @@
+{
+  "date": "2025-06-21",
+  "monthDay": "6/21",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Aloysius Gonzaga, Religious",
+  "lectionary": "370",
+  "readings": {
+    "firstReading": "2 Corinthians 12:1-10",
+    "psalm": "Psalm 34:8-9, 10-11, 12-13",
+    "psalmRefrain": "Taste and see the goodness of the Lord.",
+    "psalmText": "R. (9a) Taste and see the goodness of the Lord.\nThe angel of the LORD encamps\naround those who fear him, and delivers them.\nTaste and see how good the LORD is;\nblessed the man who takes refuge in him.\nR. Taste and see the goodness of the Lord.\nFear the LORD, you his holy ones,\nfor nought is lacking to those who fear him.\nThe great grow poor and hungry;\nbut those who seek the LORD want for no good thing.\nR. Taste and see the goodness of the Lord.\nCome, children, hear me;\nI will teach you the fear of the LORD.\nWhich of you desires life,\nand takes delight in prosperous days?\nR. Taste and see the goodness of the Lord.",
+    "gospelAcclamation": "2 Corinthians 8:9",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nJesus Christ became poor although he was rich,\nso that by his poverty you might become rich.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 6:24-34"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/062125.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-21.json"
+}

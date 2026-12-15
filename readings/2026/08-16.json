@@ -1,0 +1,20 @@
+{
+  "date": "2026-08-16",
+  "monthDay": "8/16",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Twentieth Sunday in Ordinary Time",
+  "lectionary": "118",
+  "readings": {
+    "firstReading": "Isaiah 56:1, 6-7",
+    "psalm": "Psalm 67:2-3, 5, 6, 8",
+    "psalmRefrain": "O God, let all the nations praise you!",
+    "psalmText": "R. (4) O God, let all the nations praise you!\nMay God have pity on us and bless us;\nmay he let his face shine upon us.\nSo may your way be known upon earth;\namong all nations, your salvation.\nR. O God, let all the nations praise you!\nMay the nations be glad and exult\nbecause you rule the peoples in equity;\nthe nations on the earth you guide.\nR. O God, let all the nations praise you!\nMay the peoples praise you, O God;\nmay all the peoples praise you!\nMay God bless us,\nand may all the ends of the earth fear him!\nR. O God, let all the nations praise you!",
+    "secondReading": "Romans 11:13-15, 29-32",
+    "gospelAcclamation": "Cf. Matthew 4:23",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nJesus proclaimed the Gospel of the kingdom\nand cured every disease among the people.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 15:21-28"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/081626.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-16.json"
+}

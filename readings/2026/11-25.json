@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-25",
+  "monthDay": "11/25",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Thirty-fourth Week in Ordinary Time",
+  "lectionary": "505",
+  "readings": {
+    "firstReading": "Revelation 15:1-4",
+    "psalm": "Psalm 98:1, 2-3ab, 7-8, 9",
+    "psalmRefrain": "Great and wonderful are all your works, Lord, mighty God!",
+    "psalmText": "R. (Rev. 15: 3b) Great and wonderful are all your works, Lord, mighty God!\nSing to the LORD a new song,\nfor he has done wondrous deeds;\nHis right hand has won victory for him,\nhis holy arm.\nR. Great and wonderful are all your works, Lord, mighty God!\nThe LORD has made his salvation known:\nin the sight of the nations he has revealed his justice.\nHe has remembered his kindness and his faithfulness\ntoward the house of Israel.\nR. Great and wonderful are all your works, Lord, mighty God!\nLet the sea and what fills it resound,\nthe world and those who dwell in it;\nLet the rivers clap their hands,\nthe mountains shout with them for joy.\nR. Great and wonderful are all your works, Lord, mighty God!\nBefore the LORD, for he comes,\nfor he comes to rule the earth;\nHe will rule the world with justice\nand the peoples with equity.\nR. Great and wonderful are all your works, Lord, mighty God!",
+    "gospelAcclamation": "Revelation 2:10c",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nRemain faithful until death,\nand I will give you the crown of life.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 21:12-19"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/112526.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/11-25.json"
+}

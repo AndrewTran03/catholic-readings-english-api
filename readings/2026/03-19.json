@@ -1,0 +1,20 @@
+{
+  "date": "2026-03-19",
+  "monthDay": "3/19",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Solemnity of Saint Joseph, Spouse of the Blessed Virgin Mary",
+  "lectionary": "543",
+  "readings": {
+    "firstReading": "2 Samuel 7:4-5a, 12-14a, 16",
+    "psalm": "Psalm 89:2-3, 4-5, 27 and 29",
+    "psalmRefrain": "The son of David will live for ever.",
+    "psalmText": "R. (37) The son of David will live for ever.\nThe promises of the LORD I will sing forever;\nthrough all generations my mouth shall proclaim your faithfulness,\nFor you have said,\"My kindness is established forever\";\nin heaven you have confirmed your faithfulness.\nR. The son of David will live for ever.\n\"I have made a covenant with my chosen one,\nI have sworn to David my servant:\nForever will I confirm your posterity\nand establish your throne for all generations.\"\nR. The son of David will live for ever.\n\"He shall say of me, 'You are my father,\nmy God, the Rock, my savior.'\nForever I will maintain my kindness toward him,\nand my covenant with him stands firm.\"\nR. The son of David will live for ever.",
+    "secondReading": "Romans 4:13, 16-18, 22",
+    "gospelAcclamation": "Psalm 84:5",
+    "gospelAcclamationText": "Blessed are those who dwell in your house, O Lord;\nthey never cease to praise you.",
+    "gospel": "Matthew 1:16, 18-21, 24a"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/031926.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/03-19.json"
+}

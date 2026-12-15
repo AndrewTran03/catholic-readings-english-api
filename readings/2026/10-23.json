@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-23",
+  "monthDay": "10/23",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Twenty-ninth Week in Ordinary Time",
+  "lectionary": "477",
+  "readings": {
+    "firstReading": "Ephesians 4:1-6",
+    "psalm": "Psalm 24:1-2, 3-4ab, 5-6",
+    "psalmRefrain": "Lord, this is the people that longs to see your face.",
+    "psalmText": "R. (see 6) Lord, this is the people that longs to see your face.\nThe LORD’s are the earth and its fullness;\nthe world and those who dwell in it.\nFor he founded it upon the seas\nand established it upon the rivers.\nR. Lord, this is the people that longs to see your face.\nWho can ascend the mountain of the LORD?\nor who may stand in his holy place?\nHe whose hands are sinless, whose heart is clean,\nwho desires not what is vain.\nR. Lord, this is the people that longs to see your face.\nHe shall receive a blessing from the LORD,\na reward from God his savior.\nSuch is the race that seeks for him,\nthat seeks the face of the God of Jacob.\nR. Lord, this is the people that longs to see your face.",
+    "gospelAcclamation": "See Matthew 11:25",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, Father, Lord of heaven and earth;\nyou have revealed to little ones the mysteries of the Kingdom.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 12:54-59"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/102326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-23.json"
+}

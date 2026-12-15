@@ -1,0 +1,19 @@
+{
+  "date": "2025-10-27",
+  "monthDay": "10/27",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Thirtieth Week in Ordinary Time",
+  "lectionary": "479",
+  "readings": {
+    "firstReading": "Romans 8:12-17",
+    "psalm": "Psalm 68:2 and 4, 6-7ab, 20-21",
+    "psalmRefrain": "Our God is the God of salvation.",
+    "psalmText": "R. (21a) Our God is the God of salvation.\nGod arises; his enemies are scattered,\nand those who hate him flee before him.\nBut the just rejoice and exult before God;\nthey are glad and rejoice.\nR. Our God is the God of salvation.\nThe father of orphans and the defender of widows\nis God in his holy dwelling.\nGod gives a home to the forsaken;\nhe leads forth prisoners to prosperity.\nR. Our God is the God of salvation.\nBlessed day by day be the Lord,\nwho bears our burdens; God, who is our salvation.\nGod is a saving God for us;\nthe LORD, my Lord, controls the passageways of death.\nR. Our God is the God of salvation.",
+    "gospelAcclamation": "John 17:17b, 17a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYour word, O Lord, is truth;\nconsecrate us in the truth.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 13:10-17"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/102725.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-27.json"
+}

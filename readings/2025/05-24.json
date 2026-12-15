@@ -1,0 +1,19 @@
+{
+  "date": "2025-05-24",
+  "monthDay": "5/24",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Saturday of the Fifth Week of Easter",
+  "lectionary": "290",
+  "readings": {
+    "firstReading": "Acts 16:1-10",
+    "psalm": "Psalm 100:1b-2, 3, 5",
+    "psalmRefrain": "Let all the earth cry out to God with joy.",
+    "psalmText": "R. (2a) Let all the earth cry out to God with joy.\nor:\nR. Alleluia.\nSing joyfully to the LORD, all you lands;\nserve the LORD with gladness;\ncome before him with joyful song.\nR. Let all the earth cry out to God with joy.\nor:\nR. Alleluia.\nKnow that the LORD is God;\nhe made us, his we are;\nhis people, the flock he tends.\nR. Let all the earth cry out to God with joy.\nor:\nR. Alleluia.\nThe LORD is good:\nhis kindness endures forever,\nand his faithfulness, to all generations.\nR. Let all the earth cry out to God with joy.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "Colossians 3:1",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIf then you were raised with Christ,\nseek what is above,\nwhere Christ is seated at the right hand of God.\nR. Alleluia, alleluia.",
+    "gospel": "John 15:18-21"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/052425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/05-24.json"
+}

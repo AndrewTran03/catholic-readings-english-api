@@ -1,0 +1,19 @@
+{
+  "date": "2025-05-12",
+  "monthDay": "5/12",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Monday of the Fourth Week of Easter",
+  "lectionary": "279",
+  "readings": {
+    "firstReading": "Acts 11:1-18",
+    "psalm": "Psalm 42:2-3; 43:3, 4",
+    "psalmRefrain": "Athirst is my soul for the living God.",
+    "psalmText": "R. (see 3a) Athirst is my soul for the living God.\nor:\nR. Alleluia.\nAs the hind longs for the running waters,\nso my soul longs for you, O God.\nAthirst is my soul for God, the living God.\nWhen shall I go and behold the face of God?\nR. Athirst is my soul for the living God.\nor:\nR. Alleluia.\nSend forth your light and your fidelity;\nthey shall lead me on\nAnd bring me to your holy mountain,\nto your dwelling-place.\nR. Athirst is my soul for the living God.\nor:\nR. Alleluia.\nThen will I go in to the altar of God,\nthe God of my gladness and joy;\nThen will I give you thanks upon the harp,\nO God, my God!\nR. Athirst is my soul for the living God.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 10:14",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the good shepherd, says the Lord;\nI know my sheep, and mine know me.\nR. Alleluia, alleluia.",
+    "gospel": "John 10:1-10"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/051225.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/05-12.json"
+}

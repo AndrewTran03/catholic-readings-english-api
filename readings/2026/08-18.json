@@ -1,0 +1,19 @@
+{
+  "date": "2026-08-18",
+  "monthDay": "8/18",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Twentieth Week in Ordinary Time",
+  "lectionary": "420",
+  "readings": {
+    "firstReading": "Ezekiel 28:1-10",
+    "psalm": "Deuteronomy 32:26-27ab, 27cd-28, 30, 35cd-36ab",
+    "psalmRefrain": "It is I who deal death and give life.",
+    "psalmText": "R. (39c) It is I who deal death and give life.\n“I would have said, ‘I will make an end of them\nand blot out their name from men’s memories,’\nHad I not feared the insolence of their enemies,\nfeared that these foes would mistakenly boast.”\nR. It is I who deal death and give life.\n“‘Our own hand won the victory;\nthe LORD had nothing to do with it.’”\nFor they are a people devoid of reason,\nhaving no understanding.\nR. It is I who deal death and give life.\n“How could one man rout a thousand,\nor two men put ten thousand to flight,\nUnless it was because their Rock sold them\nand the LORD delivered them up?”\nR. It is I who deal death and give life.\nClose at hand is the day of their disaster,\nand their doom is rushing upon them!\nSurely, the LORD shall do justice for his people;\non his servants he shall have pity.\nR. It is I who deal death and give life.",
+    "gospelAcclamation": "2 Corinthians 8:9",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nJesus Christ became poor although he was rich\nSo that by his poverty you might become rich.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 19:23-30"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/081826.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-18.json"
+}

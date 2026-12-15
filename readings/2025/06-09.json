@@ -1,0 +1,18 @@
+{
+  "date": "2025-06-09",
+  "monthDay": "6/9",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of the Blessed Virgin Mary, Mother of the Church",
+  "lectionary": "572A",
+  "readings": {
+    "firstReading": "Genesis 3:9-15, 20",
+    "psalm": "Psalm 87:1-2, 3 and 5, 6-7",
+    "psalmRefrain": "Glorious things are said of you, O city of God!",
+    "psalmText": "R. (3) Glorious things are said of you, O city of God!\nHis foundation upon the holy mountains\nthe LORD loves:\nThe gates of Zion,\nmore than any dwelling of Jacob.\nR. Glorious things are said of you, O city of God!\nGlorious things are said of you,\nO city of God!\nAnd of Zion they shall say:\n“One and all were born in her;\nAnd he who has established her\nis the Most High LORD.”\nR. Glorious things are said of you, O city of God!\nThey shall note, when the peoples are enrolled:\n“This man was born there.”\nAnd all shall sing, in their festive dance:\n“My home is within you.”\nR. Glorious things are said of you, O city of God!",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nO joyful Virgin, who gave birth to the Lord;\nO blessed Mother of the Church,\nwho nurture in us the Spirit\nof your Son Jesus Christ!\nR. Alleluia, alleluia.",
+    "gospel": "John 19:25-34"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/060925.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-09.json"
+}

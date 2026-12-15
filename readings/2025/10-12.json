@@ -1,0 +1,20 @@
+{
+  "date": "2025-10-12",
+  "monthDay": "10/12",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Twenty-eighth Sunday in Ordinary Time",
+  "lectionary": "144",
+  "readings": {
+    "firstReading": "2 Kings 5:14-17",
+    "psalm": "Psalm 98:1, 2-3, 3-4",
+    "psalmRefrain": "The Lord has revealed to the nations his saving power.",
+    "psalmText": "R. (cf. 2b) The Lord has revealed to the nations his saving power.\nSing to the LORD a new song,\nfor he has done wondrous deeds;\nhis right hand has won victory for him,\nhis holy arm.\nR. The Lord has revealed to the nations his saving power.\nThe LORD has made his salvation known:\nin the sight of the nations he has revealed his justice.\nHe has remembered his kindness and his faithfulness\ntoward the house of Israel.\nR. The Lord has revealed to the nations his saving power.\nAll the ends of the earth have seen\nthe salvation by our God.\nSing joyfully to the LORD, all you lands:\nbreak into song; sing praise.\nR. The Lord has revealed to the nations his saving power.",
+    "secondReading": "2 Timothy 2:8-13",
+    "gospelAcclamation": "1 Thessalonians 5:18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIn all circumstances, give thanks,\nfor this is the will of God for you in Christ Jesus.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 17:11-19"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/101225.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-12.json"
+}

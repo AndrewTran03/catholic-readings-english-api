@@ -1,0 +1,19 @@
+{
+  "date": "2025-09-05",
+  "monthDay": "9/5",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Twenty-second Week in Ordinary Time",
+  "lectionary": "435",
+  "readings": {
+    "firstReading": "Colossians 1:15-20",
+    "psalm": "Psalm 100:1b-2, 3, 4, 5",
+    "psalmRefrain": "Come with joy into the presence of the Lord.",
+    "psalmText": "R. (2b) Come with joy into the presence of the Lord.\nSing joyfully to the LORD, all you lands;\nserve the LORD with gladness;\ncome before him with joyful song.\nR. Come with joy into the presence of the Lord.\nKnow that the LORD is God;\nhe made us, his we are;\nhis people, the flock he tends.\nR. Come with joy into the presence of the Lord.\nEnter his gates with thanksgiving,\nhis courts with praise;\nGive thanks to him; bless his name.\nR. Come with joy into the presence of the Lord.\nFor he is good,\nthe LORD, whose kindness endures forever,\nand his faithfulness, to all generations.\nR. Come with joy into the presence of the Lord.",
+    "gospelAcclamation": "John 8:12",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the light of the world, says the Lord;\nwhoever follows me will have the light of life.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 5:33-39"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/090525.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-05.json"
+}

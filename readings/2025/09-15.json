@@ -1,0 +1,18 @@
+{
+  "date": "2025-09-15",
+  "monthDay": "9/15",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Our Lady of Sorrows",
+  "lectionary": "443/639",
+  "readings": {
+    "firstReading": "1 Timothy 2:1-8",
+    "psalm": "Psalm 28:2, 7, 8-9",
+    "psalmRefrain": "Blessed be the Lord, for he has heard my prayer.",
+    "psalmText": "R. (6) Blessed be the Lord, for he has heard my prayer.\nHear the sound of my pleading, when I cry to you,\nlifting up my hands toward your holy shrine.\nR. Blessed be the Lord, for he has heard my prayer.\nThe LORD is my strength and my shield.\nIn him my heart trusts, and I find help;\nthen my heart exults, and with my song I give him thanks.\nR. Blessed be the Lord, for he has heard my prayer.\nThe LORD is the strength of his people,\nthe saving refuge of his anointed.\nSave your people, and bless your inheritance;\nfeed them, and carry them forever!\nR. Blessed be the Lord, for he has heard my prayer.",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, O Virgin Mary;\nwithout dying you won the martyr's crown\nbeneath the Cross of the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "John 19:25-27"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/091525.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-15.json"
+}

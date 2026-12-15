@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-22",
+  "monthDay": "10/22",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Twenty-ninth Week in Ordinary Time",
+  "lectionary": "476",
+  "readings": {
+    "firstReading": "Ephesians 3:14-21",
+    "psalm": "Psalm 33:1-2, 4-5, 11-12, 18-19",
+    "psalmRefrain": "The earth is full of the goodness of the Lord.",
+    "psalmText": "R. (5b) The earth is full of the goodness of the Lord.\nExult, you just, in the LORD;\npraise from the upright is fitting.\nGive thanks to the LORD on the harp;\nwith the ten-stringed lyre chant his praises.\nR. The earth is full of the goodness of the Lord.\nFor upright is the word of the LORD,\nand all his works are trustworthy.\nHe loves justice and right;\nof the kindness of the LORD the earth is full.\nR. The earth is full of the goodness of the Lord.\nBut the plan of the LORD stands forever;\nthe design of his heart, through all generations.\nBlessed the nation whose God is the LORD,\nthe people he has chosen for his own inheritance.\nR. The earth is full of the goodness of the Lord.\nBut see, the eyes of the LORD are upon those who fear him,\nupon those who hope for his kindness,\nTo deliver them from death\nand preserve them in spite of famine.\nR. The earth is full of the goodness of the Lord.",
+    "gospelAcclamation": "Philippians 3:8-9",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI consider all things so much rubbish\nthat I may gain Christ and be found in him.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 12:49-53"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/102226.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-22.json"
+}

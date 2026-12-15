@@ -1,0 +1,20 @@
+{
+  "date": "2026-04-02",
+  "monthDay": "4/2",
+  "season": "Holy Week",
+  "source": "usccb",
+  "title": "Holy Thursday-Evening Mass of the Lord’s Supper",
+  "lectionary": "39",
+  "readings": {
+    "firstReading": "Exodus 12:1-8, 11-14",
+    "psalm": "Psalm 116:12-13, 15-16bc, 17-18.",
+    "psalmRefrain": "Our blessing-cup is a communion with the Blood of Christ.",
+    "psalmText": "R. (cf. 1 Cor 10:16) Our blessing-cup is a communion with the Blood of Christ.\nHow shall I make a return to the LORD\nfor all the good he has done for me?\nThe cup of salvation I will take up,\nand I will call upon the name of the LORD.\nR. Our blessing-cup is a communion with the Blood of Christ.\nPrecious in the eyes of the LORD\nis the death of his faithful ones.\nI am your servant, the son of your handmaid;\nyou have loosed my bonds.\nR. Our blessing-cup is a communion with the Blood of Christ.\nTo you will I offer sacrifice of thanksgiving,\nand I will call upon the name of the LORD.\nMy vows to the LORD I will pay\nin the presence of all his people.\nR. Our blessing-cup is a communion with the Blood of Christ.",
+    "secondReading": "1 Corinthians 11:23-26",
+    "gospelAcclamation": "John 13:34",
+    "gospelAcclamationText": "I give you a new commandment, says the Lord:\nlove one another as I have loved you.",
+    "gospel": "John 13:1-15"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/040226-Supper.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/04-02.json"
+}

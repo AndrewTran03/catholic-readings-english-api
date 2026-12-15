@@ -1,0 +1,19 @@
+{
+  "date": "2026-02-12",
+  "monthDay": "2/12",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Fifth Week in Ordinary Time",
+  "lectionary": "332",
+  "readings": {
+    "firstReading": "1 Kings 11:4-13",
+    "psalm": "Psalm 106:3-4, 35-36, 37 and 40",
+    "psalmRefrain": "Remember us, O Lord, as you favor your people.",
+    "psalmText": "R. (4a) Remember us, O Lord, as you favor your people.\nBlessed are they who observe what is right,\nwho do always what is just.\nRemember us, O LORD, as you favor your people;\nvisit us with your saving help.\nR. Remember us, O Lord, as you favor your people.\nBut they mingled with the nations\nand learned their works.\nThey served their idols,\nwhich became a snare for them.\nR. Remember us, O Lord, as you favor your people.\nThey sacrificed their sons\nand their daughters to demons.\nAnd the LORD grew angry with his people,\nand abhorred his inheritance.\nR. Remember us, O Lord, as you favor your people.",
+    "gospelAcclamation": "James 1:21bc",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nHumbly welcome the word that has been planted in you\nand is able to save your souls.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 7:24-30"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/021226.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/02-12.json"
+}

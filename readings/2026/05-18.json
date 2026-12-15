@@ -1,0 +1,19 @@
+{
+  "date": "2026-05-18",
+  "monthDay": "5/18",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Monday of the Seventh Week of Easter",
+  "lectionary": "297",
+  "readings": {
+    "firstReading": "Acts 19:1-8",
+    "psalm": "Psalm 68:2-3ab, 4-5acd, 6-7ab",
+    "psalmRefrain": "Sing to God, O kingdoms of the earth.",
+    "psalmText": "R. (33a) Sing to God, O kingdoms of the earth.\nor:\nR. Alleluia.\nGod arises; his enemies are scattered,\nand those who hate him flee before him.\nAs smoke is driven away, so are they driven;\nas wax melts before the fire.\nR. Sing to God, O kingdoms of the earth.\nor:\nR. Alleluia.\nBut the just rejoice and exult before God;\nthey are glad and rejoice.\nSing to God, chant praise to his name;\nwhose name is the LORD.\nR. Sing to God, O kingdoms of the earth.\nor:\nR. Alleluia.\nThe father of orphans and the defender of widows\nis God in his holy dwelling.\nGod gives a home to the forsaken;\nhe leads forth prisoners to prosperity.\nR. Sing to God, O kingdoms of the earth.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "Colossians 3:1",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIf then you were raised with Christ,\nseek what is above,\nwhere Christ is seated at the right hand of God.\nR. Alleluia, alleluia.",
+    "gospel": "John 16:29-33"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/051826.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/05-18.json"
+}

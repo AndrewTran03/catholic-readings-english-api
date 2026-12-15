@@ -1,0 +1,19 @@
+{
+  "date": "2026-07-06",
+  "monthDay": "7/6",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Fourteenth Week in Ordinary Time",
+  "lectionary": "383",
+  "readings": {
+    "firstReading": "Hosea 2:16, 17c-18, 21-22",
+    "psalm": "Psalm 145:2-3, 4-5, 6-7, 8-9",
+    "psalmRefrain": "The Lord is gracious and merciful.",
+    "psalmText": "R. (8a) The Lord is gracious and merciful.\nEvery day will I bless you,\nand I will praise your name forever and ever.\nGreat is the LORD and highly to be praised;\nhis greatness is unsearchable.\nR. The Lord is gracious and merciful.\nGeneration after generation praises your works\nand proclaims your might.\nThey speak of the splendor of your glorious majesty\nand tell of your wondrous works.\nR. The Lord is gracious and merciful.\nThey discourse of the power of your terrible deeds\nand declare your greatness.\nThey publish the fame of your abundant goodness\nand joyfully sing of your justice.\nR. The Lord is gracious and merciful.\nThe LORD is gracious and merciful,\nslow to anger and of great kindness.\nThe LORD is good to all\nand compassionate toward all his works.\nR. The Lord is gracious and merciful.",
+    "gospelAcclamation": "See 2 Timothy 1:10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOur Savior Jesus Christ has destroyed death\nand brought life to light through the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 9:18-26"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/070626.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-06.json"
+}

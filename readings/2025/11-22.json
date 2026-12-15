@@ -1,0 +1,19 @@
+{
+  "date": "2025-11-22",
+  "monthDay": "11/22",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Cecilia, Virgin and Martyr",
+  "lectionary": "502",
+  "readings": {
+    "firstReading": "1 Maccabees 6:1-13",
+    "psalm": "Psalm 9:2-3, 4 and 6, 16 and 19",
+    "psalmRefrain": "I will rejoice in your salvation, O Lord.",
+    "psalmText": "R. (see 16a) I will rejoice in your salvation, O Lord.\nI will give thanks to you, O LORD, with all my heart;\nI will declare all your wondrous deeds.\nI will be glad and exult in you;\nI will sing praise to your name, Most High.\nR. I will rejoice in your salvation, O Lord.\nBecause my enemies are turned back,\noverthrown and destroyed before you.\nYou rebuked the nations and destroyed the wicked;\ntheir name you blotted out forever and ever.\nR. I will rejoice in your salvation, O Lord.\nThe nations are sunk in the pit they have made;\nin the snare they set, their foot is caught.\nFor the needy shall not always be forgotten,\nnor shall the hope of the afflicted forever perish.\nR. I will rejoice in your salvation, O Lord.",
+    "gospelAcclamation": "See 2 Timothy 1:10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOur Savior Jesus Christ has destroyed death\nand brought life to light through the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 20:27-40"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/112225.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-22.json"
+}

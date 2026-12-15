@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-04",
+  "monthDay": "10/4",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Twenty-seventh Sunday in Ordinary Time",
+  "lectionary": "139",
+  "readings": {
+    "firstReading": "Isaiah 5:1-7",
+    "psalm": "Psalm 80:9, 12, 13-14, 15-16, 19-20",
+    "psalmRefrain": "The vineyard of the Lord is the house of Israel.",
+    "psalmText": "R. (Is 5:7a) The vineyard of the Lord is the house of Israel.\nA vine from Egypt you transplanted;\nyou drove away the nations and planted it.\nIt put forth its foliage to the Sea,\nits shoots as far as the River.\nR. The vineyard of the Lord is the house of Israel.\nWhy have you broken down its walls,\nso that every passer-by plucks its fruit,\nThe boar from the forest lays it waste,\nand the beasts of the field feed upon it?\nR. The vineyard of the Lord is the house of Israel.\nOnce again, O LORD of hosts,\nlook down from heaven, and see;\ntake care of this vine,\nand protect what your right hand has planted,\nthe son of man whom you yourself made strong.\nR. The vineyard of the Lord is the house of Israel.\nThen we will no more withdraw from you;\ngive us new life, and we will call upon your name.\nO LORD, God of hosts, restore us;\nif your face shine upon us, then we shall be saved.\nR. The vineyard of the Lord is the house of Israel.",
+    "secondReading": "Philippians 4:6-9",
+    "gospelAcclamation": "Cf. John 15:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI have chosen you from the world, says the Lord,\nto go and bear fruit that will remain.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 21:33-43"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/100426.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-04.json"
+}

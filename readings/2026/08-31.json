@@ -1,0 +1,19 @@
+{
+  "date": "2026-08-31",
+  "monthDay": "8/31",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Twenty-second Week in Ordinary Time",
+  "lectionary": "431",
+  "readings": {
+    "firstReading": "1 Corinthians 2:1-5",
+    "psalm": "Psalm 119:97, 98, 99, 100, 101, 102",
+    "psalmRefrain": "Lord, I love your commands.",
+    "psalmText": "R. (97) Lord, I love your commands.\nHow I love your law, O LORD!\nIt is my meditation all the day.\nR. Lord, I love your commands.\nYour command has made me wiser than my enemies,\nfor it is ever with me.\nR. Lord, I love your commands.\nI have more understanding than all my teachers\nwhen your decrees are my meditation.\nR. Lord, I love your commands.\nI have more discernment than the elders,\nbecause I observe your precepts.\nR. Lord, I love your commands.\nFrom every evil way I withhold my feet,\nthat I may keep your words.\nR. Lord, I love your commands.\nFrom your ordinances I turn not away,\nfor you have instructed me.\nR. Lord, I love your commands.",
+    "gospelAcclamation": "Luke 4:18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Spirit of the Lord is upon me;\nhe has sent me to bring glad tidings to the poor.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 4:16-30"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/083126.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-31.json"
+}

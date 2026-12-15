@@ -1,0 +1,18 @@
+{
+  "date": "2025-12-19",
+  "monthDay": "12/19",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Friday of the Third Week of Advent",
+  "lectionary": "195",
+  "readings": {
+    "firstReading": "Judges 13:2-7, 24-25a",
+    "psalm": "Psalm 71:3-4a, 5-6ab, 16-17",
+    "psalmRefrain": "My mouth shall be filled with your praise, and I will sing your glory!",
+    "psalmText": "R. (see 8) My mouth shall be filled with your praise, and I will sing your glory!\nBe my rock of refuge,\na stronghold to give me safety,\nfor you are my rock and my fortress.\nO my God, rescue me from the hand of the wicked.\nR. My mouth shall be filled with your praise, and I will sing your glory!\nFor you are my hope, O LORD;\nmy trust, O God, from my youth.\nOn you I depend from birth;\nfrom my mother’s womb you are my strength.\nR. My mouth shall be filled with your praise, and I will sing your glory!\nI will treat of the mighty works of the LORD;\nO God, I will tell of your singular justice.\nO God, you have taught me from my youth,\nand till the present I proclaim your wondrous deeds.\nR. My mouth shall be filled with your praise, and I will sing your glory!",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nO Root of Jesse's stem,\nsign of God's love for all his people:\ncome to save us without delay!\nR. Alleluia, alleluia.",
+    "gospel": "Luke 1:5-25"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/121925.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/12-19.json"
+}

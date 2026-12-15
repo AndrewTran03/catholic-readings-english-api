@@ -1,0 +1,19 @@
+{
+  "date": "2025-04-10",
+  "monthDay": "4/10",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Thursday of the Fifth Week of Lent",
+  "lectionary": "254",
+  "readings": {
+    "firstReading": "Genesis 17:3-9",
+    "psalm": "Psalm 105:4-5, 6-7, 8-9",
+    "psalmRefrain": "The Lord remembers his covenant for ever.",
+    "psalmText": "R. (8a) The Lord remembers his covenant for ever.\nLook to the LORD in his strength;\nseek to serve him constantly.\nRecall the wondrous deeds that he has wrought,\nhis portents, and the judgments he has uttered.\nR. The Lord remembers his covenant for ever.\nYou descendants of Abraham, his servants,\nsons of Jacob, his chosen ones!\nHe, the LORD, is our God;\nthroughout the earth his judgments prevail.\nR. The Lord remembers his covenant for ever.\nHe remembers forever his covenant\nwhich he made binding for a thousand generations –\nWhich he entered into with Abraham\nand by his oath to Isaac.\nR. The Lord remembers his covenant for ever.",
+    "gospelAcclamation": "Psalm 95:8",
+    "gospelAcclamationText": "If today you hear his voice,\nharden not your hearts.",
+    "gospel": "John 8:51-59"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/041025.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/04-10.json"
+}

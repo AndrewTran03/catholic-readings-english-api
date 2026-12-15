@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-25",
+  "monthDay": "10/25",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thirtieth Sunday in Ordinary Time",
+  "lectionary": "148",
+  "readings": {
+    "firstReading": "Exodus 22:20-26",
+    "psalm": "Psalm 18:2-3, 3-4, 47, 51",
+    "psalmRefrain": "I love you, Lord, my strength.",
+    "psalmText": "R. (2) I love you, Lord, my strength.\nI love you, O LORD, my strength,\nO LORD, my rock, my fortress, my deliverer.\nR. I love you, Lord, my strength.\nMy God, my rock of refuge,\nmy shield, the horn of my salvation, my stronghold!\nPraised be the LORD, I exclaim,\nand I am safe from my enemies.\nR. I love you, Lord, my strength.\nThe LORD lives and blessed be my rock!\nExtolled be God my savior.\nYou who gave great victories to your king\nand showed kindness to your anointed.\nR. I love you, Lord, my strength.",
+    "secondReading": "1 Thessalonians 1:5c-10",
+    "gospelAcclamation": "John 14:23",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever loves me will keep my word, says the Lord,\nand my Father will love him and we will come to him.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 22:34-40"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/102526.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-25.json"
+}

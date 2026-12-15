@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-03",
+  "monthDay": "9/3",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Gregory the Great, Pope and Doctor of the Church",
+  "lectionary": "434",
+  "readings": {
+    "firstReading": "1 Corinthians 3:18-23",
+    "psalm": "Psalm 24:1bc-2, 3-4ab, 5-6",
+    "psalmRefrain": "To the Lord belongs the earth and all that fills it.",
+    "psalmText": "R. (1) To the Lord belongs the earth and all that fills it.\nThe LORD's are the earth and its fullness;\nthe world and those who dwell in it.\nFor he founded it upon the seas\nand established it upon the rivers.\nR. To the Lord belongs the earth and all that fills it.\nWho can ascend the mountain of the LORD?\nor who may stand in his holy place?\nHe whose hands are sinless, whose heart is clean,\nwho desires not what is vain.\nR. To the Lord belongs the earth and all that fills it.\nHe shall receive a blessing from the LORD,\na reward from God his savior.\nSuch is the race that seeks for him,\nthat seeks the face of the God of Jacob.\nR. To the Lord belongs the earth and all that fills it.",
+    "gospelAcclamation": "Matthew 4:19",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nCome after me, says the Lord,\nand I will make you fishers of men.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 5:1-11"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/090326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-03.json"
+}

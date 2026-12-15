@@ -1,0 +1,19 @@
+{
+  "date": "2025-03-08",
+  "monthDay": "3/8",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Saturday after Ash Wednesday",
+  "lectionary": "222",
+  "readings": {
+    "firstReading": "Isaiah 58:9b-14",
+    "psalm": "Psalm 86:1-2, 3-4, 5-6",
+    "psalmRefrain": "Teach me your way, O Lord, that I may walk in your truth.",
+    "psalmText": "R. (11ab) Teach me your way, O Lord, that I may walk in your truth.\nIncline your ear, O LORD; answer me,\nfor I am afflicted and poor.\nKeep my life, for I am devoted to you;\nsave your servant who trusts in you.\nYou are my God.\nR. Teach me your way, O Lord, that I may walk in your truth.\nHave mercy on me, O Lord,\nfor to you I call all the day.\nGladden the soul of your servant,\nfor to you, O Lord, I lift up my soul.\nR. Teach me your way, O Lord, that I may walk in your truth.\nFor you, O Lord, are good and forgiving,\nabounding in kindness to all who call upon you.\nHearken, O LORD, to my prayer\nand attend to the sound of my pleading.\nR. Teach me your way, O Lord, that I may walk in your truth.",
+    "gospelAcclamation": "Ezekiel 33:11",
+    "gospelAcclamationText": "I take no pleasure in the death of the wicked man, says the Lord,\nbut rather in his conversion, that he may live.",
+    "gospel": "Luke 5:27-32"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/030825.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/03-08.json"
+}

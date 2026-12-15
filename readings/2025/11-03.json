@@ -1,0 +1,19 @@
+{
+  "date": "2025-11-03",
+  "monthDay": "11/3",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Thirty-first Week in Ordinary Time",
+  "lectionary": "485",
+  "readings": {
+    "firstReading": "Romans 11:29-36",
+    "psalm": "Psalm 69:30-31, 33-34, 36",
+    "psalmRefrain": "Lord, in your great love, answer me.",
+    "psalmText": "R. (14c) Lord, in your great love, answer me.\nBut I am afflicted and in pain;\nlet your saving help, O God, protect me.\nI will praise the name of God in song,\nand I will glorify him with thanksgiving.\nR. Lord, in your great love, answer me.\n\"See, you lowly ones, and be glad;\nyou who seek God, may your hearts revive!\nFor the LORD hears the poor,\nand his own who are in bonds he spurns not.\"\nR. Lord, in your great love, answer me.\nFor God will save Zion\nand rebuild the cities of Judah.\nThey shall dwell in the land and own it,\nand the descendants of his servants shall inherit it,\nand those who love his name shall inhabit it.\nR. Lord, in your great love, answer me.",
+    "gospelAcclamation": "John 8:31b-32",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIf you remain in my word, you will truly be my disciples,\nand you will know the truth, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 14:12-14"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/110325.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-03.json"
+}

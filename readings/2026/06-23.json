@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-23",
+  "monthDay": "6/23",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Twelfth Week in Ordinary Time",
+  "lectionary": "372",
+  "readings": {
+    "firstReading": "2 Kings 19:9b-11, 14-21, 31-35a, 36",
+    "psalm": "Psalm 48:2-3Ab, 3cd-4, 10-11",
+    "psalmRefrain": "God upholds his city for ever.",
+    "psalmText": "R. (see 9d) God upholds his city for ever.\nGreat is the LORD and wholly to be praised\nin the city of our God.\nHis holy mountain, fairest of heights,\nis the joy of all the earth.\nR. God upholds his city for ever.\nMount Zion, “the recesses of the North,”\nis the city of the great King.\nGod is with her castles;\nrenowned is he as a stronghold.\nR. God upholds his city for ever.\nO God, we ponder your mercy\nwithin your temple.\nAs your name, O God, so also your praise\nreaches to the ends of the earth.\nOf justice your right hand is full.\nR. God upholds his city for ever.",
+    "gospelAcclamation": "John 8:12",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the light of the world, says the Lord;\nwhoever follows me will have the light of life.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 7:6, 12-14"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/062326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-23.json"
+}

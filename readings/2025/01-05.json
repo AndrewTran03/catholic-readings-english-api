@@ -1,0 +1,20 @@
+{
+  "date": "2025-01-05",
+  "monthDay": "1/5",
+  "season": "Christmas",
+  "source": "usccb",
+  "title": "The Epiphany of the Lord",
+  "lectionary": "20",
+  "readings": {
+    "firstReading": "Isaiah 60:1-6",
+    "psalm": "Psalm 72:1-2, 7-8, 10-11, 12-13.",
+    "psalmRefrain": "Lord, every nation on earth will adore you.",
+    "psalmText": "R. (cf. 11) Lord, every nation on earth will adore you.\nO God, with your judgment endow the king,\nand with your justice, the king’s son;\nHe shall govern your people with justice\nand your afflicted ones with judgment.\nR. Lord, every nation on earth will adore you.\nJustice shall flower in his days,\nand profound peace, till the moon be no more.\nMay he rule from sea to sea,\nand from the River to the ends of the earth.\nR. Lord, every nation on earth will adore you.\nThe kings of Tarshish and the Isles shall offer gifts;\nthe kings of Arabia and Seba shall bring tribute.\nAll kings shall pay him homage,\nall nations shall serve him.\nR. Lord, every nation on earth will adore you.\nFor he shall rescue the poor when he cries out,\nand the afflicted when he has no one to help him.\nHe shall have pity for the lowly and the poor;\nthe lives of the poor he shall save.\nR. Lord, every nation on earth will adore you.",
+    "secondReading": "Ephesians 3:2-3a, 5-6",
+    "gospelAcclamation": "Matthew 2:2",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWe saw his star at its rising\nand have come to do him homage.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 2:1-12"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/010525.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-05.json"
+}

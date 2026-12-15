@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catholic Readings English API - Free Static REST API</title>
+    <meta
+      name="description"
+      content="Free, open-source static REST API providing daily English Catholic Mass readings, responsorial psalms, and gospel acclamations from USCCB via GitHub Pages."
+    />
+  </head>
+
+  <body>
+    <header>
+      <div class="container">
+        <h1>Catholic Readings English API</h1>
+        <p>
+          Free, static JSON REST API for daily English Catholic Mass readings,
+          responsorial psalms, and Gospel acclamations sourced from USCCB
+          (bible.usccb.org).
+        </p>
+        <div class="badges">
+          <span class="badge">GitHub Pages</span>
+          <span class="badge">CORS Enabled</span>
+          <span class="badge">Python Powered</span>
+          <span class="badge">Auto-Synced Weekly</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="section">
+        <h2>API Endpoint</h2>
+        <p>Fetch any available day using <code>{YYYY}/{MM-DD}.json</code>:</p>
+        <div class="endpoint">
+          GET
+          https://andrewtran03.github.io/catholic-readings-english-api/readings/{YYYY}/{MM-DD}.json
+        </div>
+        <p>
+          You can also fetch the coverage manifest at
+          <code>./readings/index.json</code> and the 73-book mapping at
+          <code>./mappings/bible_books.json</code>.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Live API Explorer</h2>
+        <p>
+          Select a date to fetch the live JSON directly from this static API:
+        </p>
+        <div class="controls">
+          <input id="reading-date" type="date" />
+          <button id="fetch-btn" type="button">Fetch Readings</button>
+        </div>
+        <div class="controls">
+          <h3>
+            Note: Supported date range:
+            <b><u id="date-range">Loading...</u></b>
+          </h3>
+        </div>
+        <div id="status"></div>
+        <div id="rendered-card" class="preview-card" hidden></div>
+        <pre><code id="raw-json">Select a date and click "Fetch Readings".</code></pre>
+      </section>
+
+      <section class="section">
+        <h2>Quick Start (Python)</h2>
+        <pre><code>import requests
+
+url = "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-01.json"
+data = requests.get(url, timeout=10).json()
+print(data["date"], data["season"], "-", data.get("title", ""))
+print("Reading I:", data["readings"]["firstReading"])
+print("Responsorial Psalm:", data["readings"]["psalm"])
+print("Gospel:", data["readings"]["gospel"])</code></pre>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>
+          Source code on
+          <a
+            href="https://github.com/AndrewTran03/catholic-readings-english-api"
+            target="_blank"
+            rel="noopener"
+            >GitHub</a
+          >
+          &middot; Readings sourced from
+          <a href="https://bible.usccb.org/" target="_blank" rel="noopener"
+            >USCCB</a
+          >
+          &middot; Inspired by
+          <a
+            href="https://github.com/cpbjr/catholic-readings-api"
+            target="_blank"
+            rel="noopener"
+            >cpbjr/catholic-readings-api</a
+          >
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

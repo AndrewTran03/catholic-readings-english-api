@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-08",
+  "monthDay": "11/8",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thirty-second Sunday in Ordinary Time",
+  "lectionary": "154",
+  "readings": {
+    "firstReading": "Wisdom 6:12-16",
+    "psalm": "Psalm 63:2, 3-4, 5-6, 7-8",
+    "psalmRefrain": "My soul is thirsting for you, O Lord my God.",
+    "psalmText": "R. (2b) My soul is thirsting for you, O Lord my God.\nO God, you are my God whom I seek;\nfor you my flesh pines and my soul thirsts\nlike the earth, parched, lifeless and without water.\nR. My soul is thirsting for you, O Lord my God.\nThus have I gazed toward you in the sanctuary\nto see your power and your glory,\nFor your kindness is a greater good than life;\nmy lips shall glorify you.\nR. My soul is thirsting for you, O Lord my God.\nThus will I bless you while I live;\nlifting up my hands, I will call upon your name.\nAs with the riches of a banquet shall my soul be satisfied,\nand with exultant lips my mouth shall praise you.\nR. My soul is thirsting for you, O Lord my God.\nI will remember you upon my couch,\nand through the night-watches I will meditate on you:\nYou are my help,\nand in the shadow of your wings I shout for joy.\nR. My soul is thirsting for you, O Lord my God.",
+    "secondReading": "1 Thessalonians 4:13-18",
+    "gospelAcclamation": "Matthew 24:42a, 44",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nStay awake and be ready!\nFor you do not know on what day your Lord will come.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 25:1-13"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/110826.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/11-08.json"
+}

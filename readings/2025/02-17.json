@@ -1,0 +1,19 @@
+{
+  "date": "2025-02-17",
+  "monthDay": "2/17",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Sixth Week in Ordinary Time",
+  "lectionary": "335",
+  "readings": {
+    "firstReading": "Genesis 4:1-15, 25",
+    "psalm": "Psalm 50:1,8, 16bc-17, 20-21",
+    "psalmRefrain": "Offer to God a sacrifice of praise.",
+    "psalmText": "R. (14a) Offer to God a sacrifice of praise.\nGod the LORD has spoken and summoned the earth,\nfrom the rising of the sun to its setting.\n“Not for your sacrifices do I rebuke you,\nfor your burnt offerings are before me always.”\nR. Offer to God a sacrifice of praise.\n“Why do you recite my statutes,\nand profess my covenant with your mouth\nThough you hate discipline\nand cast my words behind you?”\nR. Offer to God a sacrifice of praise.\n“You sit speaking against your brother;\nagainst your mother’s son you spread rumors.\nWhen you do these things, shall I be deaf to it?\nOr do you think that I am like yourself?\nI will correct you by drawing them up before your eyes.”\nR. Offer to God a sacrifice of praise.",
+    "gospelAcclamation": "John 14:6",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the way and the truth and the life, says the Lord;\nno one comes to the Father except through me.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 8:11-13"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/021725.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/02-17.json"
+}

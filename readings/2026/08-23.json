@@ -1,0 +1,20 @@
+{
+  "date": "2026-08-23",
+  "monthDay": "8/23",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Twenty-first Sunday in Ordinary Time",
+  "lectionary": "121",
+  "readings": {
+    "firstReading": "Isaiah 22:19-23",
+    "psalm": "Psalm 138:1-2, 2-3, 6, 8",
+    "psalmRefrain": "Lord, your love is eternal; do not forsake the work of your hands.",
+    "psalmText": "R. (8bc) Lord, your love is eternal; do not forsake the work of your hands.\nI will give thanks to you, O LORD, with all my heart,\nfor you have heard the words of my mouth;\nin the presence of the angels I will sing your praise;\nI will worship at your holy temple.\nR. Lord, your love is eternal; do not forsake the work of your hands.\nI will give thanks to your name,\nbecause of your kindness and your truth:\nWhen I called, you answered me;\nyou built up strength within me.\nR. Lord, your love is eternal; do not forsake the work of your hands.\nThe LORD is exalted, yet the lowly he sees,\nand the proud he knows from afar.\nYour kindness, O LORD, endures forever;\nforsake not the work of your hands.\nR. Lord, your love is eternal; do not forsake the work of your hands.",
+    "secondReading": "Romans 11:33-36",
+    "gospelAcclamation": "Matthew 16:18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYou are Peter and upon this rock I will build my Church\nand the gates of the netherworld shall not prevail against it.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 16:13-20"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/082326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-23.json"
+}

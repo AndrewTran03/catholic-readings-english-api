@@ -1,0 +1,34 @@
+{
+  "date": "2026-05-14",
+  "monthDay": "5/14",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Feast of Saint Matthias, Apostle",
+  "lectionary": "564",
+  "readings": {
+    "firstReading": "Acts 1:15-17, 20-26",
+    "psalm": "Psalm 113:1-2, 3-4, 5-6, 7-8",
+    "psalmRefrain": "The Lord will give him a seat with the leaders of his people.",
+    "psalmText": "R. (8) The Lord will give him a seat with the leaders of his people.\nor:\nR. Alleluia.\nPraise, you servants of the LORD,\npraise the name of the LORD.\nBlessed be the name of the LORD\nboth now and forever.\nR. The Lord will give him a seat with the leaders of his people.\nor:\nR. Alleluia.\nFrom the rising to the setting of the sun\nis the name of the LORD to be praised.\nHigh above all nations is the LORD;\nabove the heavens is his glory.\nR. The Lord will give him a seat with the leaders of his people.\nor:\nR. Alleluia.\nWho is like the LORD, our God, who is enthroned on high\nand looks upon the heavens and the earth below?\nR. The Lord will give him a seat with the leaders of his people.\nor:\nR. Alleluia.\nHe raises up the lowly from the dust;\nfrom the dunghill he lifts up the poor\nTo seat them with princes,\nwith the princes of his own people.\nR. The Lord will give him a seat with the leaders of his people.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "See John 15:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI chose you from the world,\nto go and bear fruit that will last, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "John 15:9-17"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/051426-Thursday",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/05-14.json",
+  "additionalMasses": [
+    {
+      "name": "Ascension",
+      "readings": {
+        "firstReading": "Acts 1:1-11",
+        "psalm": "Psalm 47:2-3, 6-7, 8-9",
+        "psalmRefrain": "God mounts his throne to shouts of joy: a blare of trumpets for the Lord.",
+        "psalmText": "R. (6) God mounts his throne to shouts of joy: a blare of trumpets for the Lord.\nor:\nR. Alleluia.\nAll you peoples, clap your hands,\nshout to God with cries of gladness,\nFor the LORD, the Most High, the awesome,\nis the great king over all the earth.\nR. God mounts his throne to shouts of joy: a blare of trumpets for the Lord.\nor:\nR. Alleluia.\nGod mounts his throne amid shouts of joy;\nthe LORD, amid trumpet blasts.\nSing praise to God, sing praise;\nsing praise to our king, sing praise.\nR. God mounts his throne to shouts of joy: a blare of trumpets for the Lord.\nor:\nR. Alleluia.\nFor king of all the earth is God;\nsing hymns of praise.\nGod reigns over the nations,\nGod sits upon his holy throne.\nR. God mounts his throne to shouts of joy: a blare of trumpets for the Lord.\nor:\nR. Alleluia.",
+        "secondReading": "Ephesians 1:17-23",
+        "gospelAcclamation": "Matthew 28:19a, 20b",
+        "gospelAcclamationText": "R. Alleluia, alleluia.\nGo and teach all nations, says the Lord;\nI am with you always, until the end of the world.\nR. Alleluia, alleluia.",
+        "gospel": "Matthew 28:16-20"
+      }
+    }
+  ]
+}

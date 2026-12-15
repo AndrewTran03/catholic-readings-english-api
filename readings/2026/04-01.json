@@ -1,0 +1,18 @@
+{
+  "date": "2026-04-01",
+  "monthDay": "4/1",
+  "season": "Holy Week",
+  "source": "usccb",
+  "title": "Wednesday of Holy Week",
+  "lectionary": "259",
+  "readings": {
+    "firstReading": "Isaiah 50:4-9a",
+    "psalm": "Psalm 69:8-10, 21-22, 31 and 33-34",
+    "psalmRefrain": "Lord, in your great love, answer me.",
+    "psalmText": "R. (14c) Lord, in your great love, answer me.\nFor your sake I bear insult,\nand shame covers my face.\nI have become an outcast to my brothers,\na stranger to my mother’s sons,\nbecause zeal for your house consumes me,\nand the insults of those who blaspheme you fall upon me.\nR. Lord, in your great love, answer me.\nInsult has broken my heart, and I am weak,\nI looked for sympathy, but there was none;\nfor consolers, not one could I find.\nRather they put gall in my food,\nand in my thirst they gave me vinegar to drink.\nR. Lord, in your great love, answer me.\nI will praise the name of God in song,\nand I will glorify him with thanksgiving:\n“See, you lowly ones, and be glad;\nyou who seek God, may your hearts revive!\nFor the LORD hears the poor,\nand his own who are in bonds he spurns not.”\nR. Lord, in your great love, answer me.",
+    "gospelAcclamationText": "Hail to you, our King;\nyou alone are compassionate with our errors.\nOr\nHail to you, our King, obedient to the Father;\nyou were led to your crucifixion like a gentle lamb to the slaughter.",
+    "gospel": "Matthew 26:14-25"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/040126.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/04-01.json"
+}

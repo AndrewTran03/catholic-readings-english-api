@@ -1,0 +1,19 @@
+{
+  "date": "2025-09-03",
+  "monthDay": "9/3",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Gregory the Great, Pope and Doctor of the Church",
+  "lectionary": "433",
+  "readings": {
+    "firstReading": "Colossians 1:1-8",
+    "psalm": "Psalm 52:10, 11",
+    "psalmRefrain": "I trust in the mercy of God for ever.",
+    "psalmText": "R. (10) I trust in the mercy of God for ever.\nI, like a green olive tree\nin the house of God,\nTrust in the mercy of God\nforever and ever.\nR. I trust in the mercy of God for ever.\nI will thank you always for what you have done,\nand proclaim the goodness of your name\nbefore your faithful ones.\nR. I trust in the mercy of God for ever.",
+    "gospelAcclamation": "Luke 4:18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Lord sent me to bring glad tidings to the poor\nand to proclaim liberty to captives.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 4:38-44"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/090325.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-03.json"
+}

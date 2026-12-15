@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-30",
+  "monthDay": "10/30",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Thirtieth Week in Ordinary Time",
+  "lectionary": "483",
+  "readings": {
+    "firstReading": "Philippians 1:1-11",
+    "psalm": "Psalm 111:1-2, 3-4, 5-6",
+    "psalmRefrain": "How great are the works of the Lord!",
+    "psalmText": "R. (2) How great are the works of the Lord!\nor:\nR. Alleluia.\nI will give thanks to the LORD with all my heart\nin the company and assembly of the just.\nGreat are the works of the LORD,\nexquisite in all their delights.\nR. How great are the works of the Lord!\nor:\nR. Alleluia.\nMajesty and glory are his work,\nand his justice endures forever.\nHe has won renown for his wondrous deeds;\ngracious and merciful is the LORD.\nR. How great are the works of the Lord!\nor:\nR. Alleluia.\nHe has given food to those who fear him;\nhe will forever be mindful of his covenant.\nHe has made known to his people the power of his works,\ngiving them the inheritance of the nations.\nR. How great are the works of the Lord!\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 10:27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 14:1-6"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/103026.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-30.json"
+}

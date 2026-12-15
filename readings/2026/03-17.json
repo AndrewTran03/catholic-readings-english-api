@@ -1,0 +1,19 @@
+{
+  "date": "2026-03-17",
+  "monthDay": "3/17",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Tuesday of the Fourth Week of Lent",
+  "lectionary": "245",
+  "readings": {
+    "firstReading": "Ezekiel 47:1-9, 12",
+    "psalm": "Psalm 46:2-3, 5-6, 8-9",
+    "psalmRefrain": "The Lord of hosts is with us; our stronghold is the God of Jacob.",
+    "psalmText": "R. (8) The Lord of hosts is with us; our stronghold is the God of Jacob.\nGod is our refuge and our strength,\nan ever-present help in distress.\nTherefore we fear not, though the earth be shaken\nand mountains plunge into the depths of the sea.\nR. The Lord of hosts is with us; our stronghold is the God of Jacob.\nThere is a stream whose runlets gladden the city of God,\nthe holy dwelling of the Most High.\nGod is in its midst; it shall not be disturbed;\nGod will help it at the break of dawn.\nR. The Lord of hosts is with us; our stronghold is the God of Jacob.\nThe LORD of hosts is with us;\nour stronghold is the God of Jacob.\nCome! behold the deeds of the LORD,\nthe astounding things he has wrought on earth.\nR. The Lord of hosts is with us; our stronghold is the God of Jacob.",
+    "gospelAcclamation": "Psalm 51:12a, 14a",
+    "gospelAcclamationText": "A clean heart create for me, O God;\ngive me back the joy of your salvation.",
+    "gospel": "John 5:1-16"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/031726.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/03-17.json"
+}

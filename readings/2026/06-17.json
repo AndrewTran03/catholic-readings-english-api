@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-17",
+  "monthDay": "6/17",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Eleventh Week in Ordinary Time",
+  "lectionary": "367",
+  "readings": {
+    "firstReading": "2 Kings 2:1, 6-14",
+    "psalm": "Psalm 31:20, 21, 24",
+    "psalmRefrain": "Let your hearts take comfort, all who hope in the Lord.",
+    "psalmText": "R. (25) Let your hearts take comfort, all who hope in the Lord.\nHow great is the goodness, O LORD,\nwhich you have in store for those who fear you,\nAnd which, toward those who take refuge in you,\nyou show in the sight of the children of men.\nR. Let your hearts take comfort, all who hope in the Lord.\nYou hide them in the shelter of your presence\nfrom the plottings of men;\nYou screen them within your abode\nfrom the strife of tongues.\nR. Let your hearts take comfort, all who hope in the Lord.\nLove the LORD, all you his faithful ones!\nThe LORD keeps those who are constant,\nbut more than requites those who act proudly.\nR. Let your hearts take comfort, all who hope in the Lord.",
+    "gospelAcclamation": "John 14:23",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever loves me will keep my word,\nand my Father will love him\nand we will come to him.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 6:1-6, 16-18"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/061726.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-17.json"
+}

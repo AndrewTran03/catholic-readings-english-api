@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-02",
+  "monthDay": "7/2",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Thirteenth Week in Ordinary Time",
+  "lectionary": "379",
+  "readings": {
+    "firstReading": "Genesis 21:5, 8-20a",
+    "psalm": "Psalm 34:7-8, 10-11, 12-13",
+    "psalmRefrain": "The Lord hears the cry of the poor.",
+    "psalmText": "R. (7a) The Lord hears the cry of the poor.\nWhen the poor one called out, the LORD heard,\nand from all his distress he saved him.\nThe angel of the LORD encamps\naround those who fear him, and delivers them.\nR. The Lord hears the cry of the poor.\nFear the LORD, you his holy ones,\nfor nought is lacking to those who fear him.\nThe great grow poor and hungry;\nbut those who seek the LORD want for no good thing.\nR. The Lord hears the cry of the poor.\nCome, children, hear me;\nI will teach you the fear of the LORD.\nWhich of you desires life,\nand takes delight in prosperous days?\nR. The Lord hears the cry of the poor.",
+    "gospelAcclamation": "James 1:18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Father willed to give us birth by the word of truth\nthat we may be a kind of firstfruits of his creatures.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 8:28-34"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/070225.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-02.json"
+}

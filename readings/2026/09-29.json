@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-29",
+  "monthDay": "9/29",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Feast of Saints Michael, Gabriel, and Raphael, Archangels",
+  "lectionary": "647",
+  "readings": {
+    "firstReading": "Daniel 7:9-10, 13-14",
+    "psalm": "Psalm 138:1-2ab, 2cde-3, 4-5",
+    "psalmRefrain": "In the sight of the angels I will sing your praises, Lord.",
+    "psalmText": "R. (1) In the sight of the angels I will sing your praises, Lord.\nI will give thanks to you, O LORD, with all my heart,\nfor you have heard the words of my mouth;\nin the presence of the angels I will sing your praise;\nI will worship at your holy temple\nand give thanks to your name.\nR. In the sight of the angels I will sing your praises, Lord.\nBecause of your kindness and your truth;\nfor you have made great above all things\nyour name and your promise.\nWhen I called, you answered me;\nyou built up strength within me.\nR. In the sight of the angels I will sing your praises, Lord.\nAll the kings of the earth shall give thanks to you, O LORD\nwhen they hear the words of your mouth;\nAnd they shall sing of the ways of the LORD\n\"Great is the glory of the LORD\nR. In the sight of the angels I will sing your praises, Lord.",
+    "gospelAcclamation": "Psalm 103:21",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBless the LORD, all you angels,\nyou ministers, who do his will.\nR. Alleluia, alleluia.",
+    "gospel": "John 1:47-51"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/092926.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-29.json"
+}

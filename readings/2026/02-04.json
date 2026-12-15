@@ -1,0 +1,19 @@
+{
+  "date": "2026-02-04",
+  "monthDay": "2/4",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Fourth Week in Ordinary Time",
+  "lectionary": "325",
+  "readings": {
+    "firstReading": "2 Samuel 24:2, 9-17",
+    "psalm": "Psalm 32:1-2, 5, 6, 7",
+    "psalmRefrain": "Lord, forgive the wrong I have done.",
+    "psalmText": "R. (see 5c) Lord, forgive the wrong I have done.\nBlessed is he whose fault is taken away,\nwhose sin is covered.\nBlessed the man to whom the LORD imputes not guilt,\nin whose spirit there is no guile.\nR. Lord, forgive the wrong I have done.\nThen I acknowledged my sin to you,\nmy guilt I covered not.\nI said, “I confess my faults to the LORD,”\nand you took away the guilt of my sin.\nR. Lord, forgive the wrong I have done.\nFor this shall every faithful man pray to you\nin time of stress.\nThough deep waters overflow,\nthey shall not reach him.\nR. Lord, forgive the wrong I have done.\nYou are my shelter; from distress you will preserve me;\nwith glad cries of freedom you will ring me round.\nR. Lord, forgive the wrong I have done.",
+    "gospelAcclamation": "John 10:27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 6:1-6"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/020426.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/02-04.json"
+}

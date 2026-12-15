@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-30",
+  "monthDay": "7/30",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Seventeenth Week in Ordinary Time",
+  "lectionary": "403",
+  "readings": {
+    "firstReading": "Exodus 34:29-35",
+    "psalm": "Psalm 99:5, 6, 7, 9",
+    "psalmRefrain": "Holy is the Lord our God.",
+    "psalmText": "R. (see 9c) Holy is the Lord our God.\nExtol the LORD, our God,\nand worship at his footstool;\nholy is he!\nR. Holy is the Lord our God.\nMoses and Aaron were among his priests,\nand Samuel, among those who called upon his name;\nthey called upon the LORD, and he answered them.\nR. Holy is the Lord our God.\nFrom the pillar of cloud he spoke to them;\nthey heard his decrees and the law he gave them.\nR. Holy is the Lord our God.\nExtol the LORD, our God,\nand worship at his holy mountain;\nfor holy is the LORD, our God.\nR. Holy is the Lord our God.",
+    "gospelAcclamation": "John 15:15b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI call you my friends, says the Lord,\nfor I have made known to you all that the Father has told me.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 13:44-46"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/073025.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-30.json"
+}

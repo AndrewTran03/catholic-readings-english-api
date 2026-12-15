@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-21",
+  "monthDay": "7/21",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Sixteenth Week in Ordinary Time",
+  "lectionary": "395",
+  "readings": {
+    "firstReading": "Exodus 14:5-18",
+    "psalm": "Exodus 15:1bc-2, 3-4, 5-6",
+    "psalmRefrain": "Let us sing to the Lord; he has covered himself in glory.",
+    "psalmText": "R. (1b) Let us sing to the Lord; he has covered himself in glory.\nI will sing to the LORD, for he is gloriously triumphant;\nhorse and chariot he has cast into the sea.\nMy strength and my courage is the LORD,\nand he has been my savior.\nHe is my God, I praise him;\nthe God of my father, I extol him.\nR. Let us sing to the Lord; he has covered himself in glory.\nThe LORD is a warrior,\nLORD is his name!\nPharaoh's chariots and army he hurled into the sea;\nthe elite of his officers were submerged in the Red Sea.\nR. Let us sing to the Lord; he has covered himself in glory.\nThe flood waters covered them,\nthey sank into the depths like a stone.\nYour right hand, O LORD, magnificent in power,\nyour right hand, O LORD, has shattered the enemy.\nR. Let us sing to the Lord; he has covered himself in glory.",
+    "gospelAcclamation": "Psalm 95:8",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIf today you hear his voice,\nharden not your hearts.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 12:38-42"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/072125.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-21.json"
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2026-01-18",
+  "monthDay": "1/18",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Second Sunday in Ordinary Time",
+  "lectionary": "64",
+  "readings": {
+    "firstReading": "Isaiah 49:3, 5-6",
+    "psalm": "Psalm 40:2, 4, 7-8, 8-9, 10",
+    "psalmRefrain": "Here am I, Lord; I come to do your will.",
+    "psalmText": "R/ (8a and 9a) Here am I, Lord; I come to do your will.\nI have waited, waited for the LORD,\nand he stooped toward me and heard my cry.\nAnd he put a new song into my mouth,\na hymn to our God.\nR/ Here am I, Lord; I come to do your will.\nSacrifice or offering you wished not,\nbut ears open to obedience you gave me.\nHolocausts or sin-offerings you sought not;\nthen said I, “Behold I come.”\nR/ Here am I, Lord; I come to do your will.\n“In the written scroll it is prescribed for me,\nto do your will, O my God, is my delight,\nand your law is within my heart!”\nR/ Here am I, Lord; I come to do your will.\nI announced your justice in the vast assembly;\nI did not restrain my lips, as you, O LORD, know.\nR/ Here am I, Lord; I come to do your will.",
+    "secondReading": "1 Corinthians 1:1-3",
+    "gospelAcclamation": "John 1:14a, 12a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Word of God became flesh and dwelt among us.\nTo those who accepted him,\nhe gave power to become children of God.\nR. Alleluia, alleluia.",
+    "gospel": "John 1:29-34"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/011826.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-18.json"
+}

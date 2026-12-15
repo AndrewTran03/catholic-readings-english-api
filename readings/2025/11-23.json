@@ -1,0 +1,20 @@
+{
+  "date": "2025-11-23",
+  "monthDay": "11/23",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "The Solemnity of Our Lord Jesus Christ, King of the Universe",
+  "lectionary": "162",
+  "readings": {
+    "firstReading": "2 Samuel 5:1-3",
+    "psalm": "Psalm 122:1-2, 3-4, 4-5",
+    "psalmRefrain": "Let us go rejoicing to the house of the Lord.",
+    "psalmText": "R. (cf. 1) Let us go rejoicing to the house of the Lord.\nI rejoiced because they said to me,\n\"We will go up to the house of the LORD.\"\nAnd now we have set foot\nwithin your gates, O Jerusalem.\nR. Let us go rejoicing to the house of the Lord.\nJerusalem, built as a city\nwith compact unity.\nTo it the tribes go up,\nthe tribes of the LORD.\nR. Let us go rejoicing to the house of the Lord.\nAccording to the decree for Israel,\nto give thanks to the name of the LORD.\nIn it are set up judgment seats,\nseats for the house of David.\nR. Let us go rejoicing to the house of the Lord.",
+    "secondReading": "Colossians 1:12-20",
+    "gospelAcclamation": "Mark 11:9, 10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed is he who comes in the name of the Lord!\nBlessed is the kingdom of our father David that is to come!\nR. Alleluia, alleluia.",
+    "gospel": "Luke 23:35-43"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/112325.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-23.json"
+}

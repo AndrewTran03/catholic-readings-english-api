@@ -1,0 +1,19 @@
+{
+  "date": "2025-05-05",
+  "monthDay": "5/5",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Monday of the Third Week of Easter",
+  "lectionary": "273",
+  "readings": {
+    "firstReading": "Acts 6:8-15",
+    "psalm": "Psalm 119:23-24, 26-27, 29-30",
+    "psalmRefrain": "Blessed are they who follow the law of the Lord!",
+    "psalmText": "R. (1ab) Blessed are they who follow the law of the Lord!\nor:\nR. Alleluia.\nThough princes meet and talk against me,\nyour servant meditates on your statutes.\nYes, your decrees are my delight;\nthey are my counselors.\nR. Blessed are they who follow the law of the Lord!\nor:\nR. Alleluia.\nI declared my ways, and you answered me;\nteach me your statutes.\nMake me understand the way of your precepts,\nand I will meditate on your wondrous deeds.\nR. Blessed are they who follow the law of the Lord!\nor:\nR. Alleluia.\nRemove from me the way of falsehood,\nand favor me with your law.\nThe way of truth I have chosen;\nI have set your ordinances before me.\nR. Blessed are they who follow the law of the Lord!\nor:\nR. Alleluia.",
+    "gospelAcclamation": "Matthew 4:4b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOne does not live on bread alone\nbut on every word that comes forth from the mouth of God.\nR. Alleluia, alleluia.",
+    "gospel": "John 6:22-29"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/050525.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/05-05.json"
+}

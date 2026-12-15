@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-03",
+  "monthDay": "6/3",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Charles Lwanga and Companions, Martyrs",
+  "lectionary": "355",
+  "readings": {
+    "firstReading": "2 Timothy 1:1-3, 6-12",
+    "psalm": "Psalm 123:1b-2ab, 2cdef",
+    "psalmRefrain": "To you, O Lord, I lift up my eyes.",
+    "psalmText": "R. (1b) To you, O Lord, I lift up my eyes.\nTo you I lift up my eyes\nwho are enthroned in heaven.\nBehold, as the eyes of servants\nare on the hands of their masters.\nR. To you, O Lord, I lift up my eyes.\nAs the eyes of a maid\nare on the hands of her mistress,\nSo are our eyes on the LORD, our God,\ntill he have pity on us.\nR. To you, O Lord, I lift up my eyes.",
+    "gospelAcclamation": "John 11:25a, 26",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the resurrection and the life, says the Lord;\nwhoever believes in me will never die.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 12:18-27"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/060326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-03.json"
+}

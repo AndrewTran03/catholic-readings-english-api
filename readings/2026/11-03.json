@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-03",
+  "monthDay": "11/3",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Thirty-first Week in Ordinary Time",
+  "lectionary": "486",
+  "readings": {
+    "firstReading": "Philippians 2:5-11",
+    "psalm": "Psalm 22:26b-27, 28-30ab, 30e, 31-32",
+    "psalmRefrain": "I will praise you, Lord, in the assembly of your people.",
+    "psalmText": "R. (26a) I will praise you, Lord, in the assembly of your people.\nI will fulfill my vows before those who fear him.\nThe lowly shall eat their fill;\nthey who seek the LORD shall praise him:\n“May your hearts be ever merry!”\nR. I will praise you, Lord, in the assembly of your people.\nAll the ends of the earth\nshall remember and turn to the LORD;\nAll the families of the nations\nshall bow down before him.\nR. I will praise you, Lord, in the assembly of your people.\nFor dominion is the LORD’s,\nand he rules the nations.\nTo him alone shall bow down\nall who sleep in the earth.\nR. I will praise you, Lord, in the assembly of your people.\nTo him my soul shall live;\nmy descendants shall serve him.\nLet the coming generation be told of the LORD\nthat they may proclaim to a people yet to be born\nthe justice he has shown.\nR. I will praise you, Lord, in the assembly of your people.",
+    "gospelAcclamation": "Matthew 11:28",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nCome to me, all you who labor and are burdened,\nand I will give you rest, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 14:15-24"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/110326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/11-03.json"
+}

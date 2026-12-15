@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-20",
+  "monthDay": "6/20",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Eleventh Week in Ordinary Time",
+  "lectionary": "370",
+  "readings": {
+    "firstReading": "2 Chronicles 24:17-25",
+    "psalm": "Psalm 89:4-5, 29-30, 31-32, 33-34",
+    "psalmRefrain": "For ever I will maintain my love for my servant.",
+    "psalmText": "R. (29a) For ever I will maintain my love for my servant.\n\"I have made a covenant with my chosen one,\nI have sworn to David my servant:\nForever will I confirm your posterity\nand establish your throne for all generations.\"\nR. For ever I will maintain my love for my servant.\n\"Forever I will maintain my kindness toward him,\nand my covenant with him stands firm.\nI will make his posterity endure forever\nand his throne as the days of heaven.\"\nR. For ever I will maintain my love for my servant.\n\"If his sons forsake my law\nand walk not according to my ordinances,\nIf they violate my statutes\nand keep not my commands.\"\nR. For ever I will maintain my love for my servant.\n\"I will punish their crime with a rod\nand their guilt with stripes.\nYet my mercy I will not take from him,\nnor will I belie my faithfulness.\"\nR. For ever I will maintain my love for my servant.",
+    "gospelAcclamation": "2 Corinthians 8:9",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nJesus Christ became poor although he was rich,\nso that by his poverty you might become rich.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 6:24-34"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/062026.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-20.json"
+}

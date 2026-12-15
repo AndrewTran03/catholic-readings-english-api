@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-09",
+  "monthDay": "10/9",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Twenty-seventh Week in Ordinary Time",
+  "lectionary": "465",
+  "readings": {
+    "firstReading": "Galatians 3:7-14",
+    "psalm": "Psalm 111:1b-2, 3-4, 5-6",
+    "psalmRefrain": "The Lord will remember his covenant for ever.",
+    "psalmText": "R. (5) The Lord will remember his covenant for ever.\nI will give thanks to the LORD with all my heart\nin the company and assembly of the just.\nGreat are the works of the LORD,\nexquisite in all their delights.\nR. The Lord will remember his covenant for ever.\nMajesty and glory are his work,\nand his justice endures forever.\nHe has won renown for his wondrous deeds;\ngracious and merciful is the LORD.\nR. The Lord will remember his covenant for ever.\nHe has given food to those who fear him;\nhe will forever be mindful of his covenant.\nHe has made known to his people the power of his works,\ngiving them the inheritance of the nations.\nR. The Lord will remember his covenant for ever.",
+    "gospelAcclamation": "John 12:31b-32",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe prince of this world will now be cast out,\nand when I am lifted up from the earth\nI will draw all to myself, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 11:15-26"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/100926.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-09.json"
+}

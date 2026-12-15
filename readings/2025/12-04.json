@@ -1,0 +1,19 @@
+{
+  "date": "2025-12-04",
+  "monthDay": "12/4",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Thursday of the First Week of Advent",
+  "lectionary": "178",
+  "readings": {
+    "firstReading": "Isaiah 26:1-6",
+    "psalm": "Psalm 118:1 and 8-9, 19-21, 25-27a",
+    "psalmRefrain": "Blessed is he who comes in the name of the Lord.",
+    "psalmText": "R. (26a) Blessed is he who comes in the name of the Lord.\nor:\nR. Alleluia.\nGive thanks to the LORD, for he is good,\nfor his mercy endures forever.\nIt is better to take refuge in the LORD\nthan to trust in man.\nIt is better to take refuge in the LORD\nthan to trust in princes.\nR. Blessed is he who comes in the name of the Lord.\nor:\nR. Alleluia.\nOpen to me the gates of justice;\nI will enter them and give thanks to the LORD.\nThis gate is the LORD’s;\nthe just shall enter it.\nI will give thanks to you, for you have answered me\nand have been my savior.\nR. Blessed is he who comes in the name of the Lord.\nor:\nR. Alleluia.\nO LORD, grant salvation!\nO LORD, grant prosperity!\nBlessed is he who comes in the name of the LORD;\nwe bless you from the house of the LORD.\nThe LORD is God, and he has given us light.\nR. Blessed is he who comes in the name of the Lord.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "Isaiah 55:6",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nSeek the LORD while he may be found;\ncall him while he is near.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 7:21, 24-27"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/120425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/12-04.json"
+}

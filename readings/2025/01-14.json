@@ -1,0 +1,19 @@
+{
+  "date": "2025-01-14",
+  "monthDay": "1/14",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the First Week in Ordinary Time",
+  "lectionary": "306",
+  "readings": {
+    "firstReading": "Hebrews 2:5-12",
+    "psalm": "Psalm 8:2ab and 5, 6-7, 8-9",
+    "psalmRefrain": "You have given your Son rule over the works of your hands.",
+    "psalmText": "R. (see 7) You have given your Son rule over the works of your hands.\nO LORD, our Lord,\nhow glorious is your name over all the earth!\nWhat is man that you should be mindful of him,\nor the son of man that you should care for him?\nR. You have given your Son rule over the works of your hands.\nYou have made him little less than the angels,\nand crowned him with glory and honor.\nYou have given him rule over the works of your hands,\nputting all things under his feet.\nR. You have given your Son rule over the works of your hands.\nAll sheep and oxen,\nyes, and the beasts of the field,\nThe birds of the air, the fishes of the sea,\nand whatever swims the paths of the seas.\nR. You have given your Son rule over the works of your hands.",
+    "gospelAcclamation": "1 Thessalonians 2:13",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nReceive the word of God, not as the word of men,\nbut as it truly is, the word of God.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 1:21-28"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/011425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-14.json"
+}

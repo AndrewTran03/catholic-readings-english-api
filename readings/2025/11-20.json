@@ -1,0 +1,19 @@
+{
+  "date": "2025-11-20",
+  "monthDay": "11/20",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Thirty-third Week in Ordinary Time",
+  "lectionary": "500",
+  "readings": {
+    "firstReading": "1 Maccabees 2:15-29",
+    "psalm": "Psalm 50:1b-2, 5-6, 14-15",
+    "psalmRefrain": "To the upright I will show the saving power of God.",
+    "psalmText": "R. (23b) To the upright I will show the saving power of God.\nGod the LORD has spoken and summoned the earth,\nfrom the rising of the sun to its setting.\nFrom Zion, perfect in beauty,\nGod shines forth.\nR. To the upright I will show the saving power of God.\n“Gather my faithful ones before me,\nthose who have made a covenant with me by sacrifice.”\nAnd the heavens proclaim his justice;\nfor God himself is the judge.\nR. To the upright I will show the saving power of God.\n“Offer to God praise as your sacrifice\nand fulfill your vows to the Most High;\nThen call upon me in time of distress;\nI will rescue you, and you shall glorify me.”\nR. To the upright I will show the saving power of God.",
+    "gospelAcclamation": "Psalm 95:8",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIf today you hear his voice,\nharden not your hearts.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 19:41-44"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/112025.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-20.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2025-08-21",
+  "monthDay": "8/21",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Pius X, Pope",
+  "lectionary": "422",
+  "readings": {
+    "firstReading": "Judges 11:29-39a",
+    "psalm": "Psalm 40:5, 7-8a, 8b-9, 10",
+    "psalmRefrain": "Here I am, Lord; I come to do your will.",
+    "psalmText": "R. (8a and 9a) Here I am, Lord; I come to do your will.\nBlessed the man who makes the LORD his trust;\nwho turns not to idolatry\nor to those who stray after falsehood.\nR. Here I am, Lord; I come to do your will.\nSacrifice or oblation you wished not,\nbut ears open to obedience you gave me.\nBurnt offerings or sin-offerings you sought not;\nthen said I, “Behold I come.”\nR. Here I am, Lord; I come to do your will.\n“In the written scroll it is prescribed for me.\nTo do your will, O my God, is my delight,\nand your law is within my heart!”\nR. Here I am, Lord; I come to do your will.\nI announced your justice in the vast assembly;\nI did not restrain my lips, as you, O LORD, know.\nR. Here I am, Lord; I come to do your will.",
+    "gospelAcclamation": "Psalm 95:8",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIf today you hear his voice,\nharden not your hearts.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 22:1-14"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/082125.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-21.json"
+}

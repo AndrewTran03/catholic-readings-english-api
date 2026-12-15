@@ -1,0 +1,19 @@
+{
+  "date": "2026-01-22",
+  "monthDay": "1/22",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Day of Prayer for the Legal Protection of Unborn Children",
+  "lectionary": "314",
+  "readings": {
+    "firstReading": "1 Samuel 18:6-9; 19:1-7",
+    "psalm": "Psalm 56:2-3, 9-10a, 10b-11, 12-13",
+    "psalmRefrain": "In God I trust; I shall not fear.",
+    "psalmText": "R. (5b) In God I trust; I shall not fear.\nHave mercy on me, O God, for men trample upon me;\nall the day they press their attack against me.\nMy adversaries trample upon me all the day;\nyes, many fight against me.\nR. In God I trust; I shall not fear.\nMy wanderings you have counted;\nmy tears are stored in your flask;\nare they not recorded in your book?\nThen do my enemies turn back,\nwhen I call upon you.\nR. In God I trust; I shall not fear.\nNow I know that God is with me.\nIn God, in whose promise I glory,\nin God I trust without fear;\nwhat can flesh do against me?\nR. In God I trust; I shall not fear.\nI am bound, O God, by vows to you;\nyour thank offerings I will fulfill.\nFor you have rescued me from death,\nmy feet, too, from stumbling;\nthat I may walk before God in the light of the living.\nR. In God I trust; I shall not fear.",
+    "gospelAcclamation": "2 Timothy 1:10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOur Savior Jesus Christ has destroyed death\nand brought life to light through the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 3:7-12"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/012226.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-22.json"
+}

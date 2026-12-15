@@ -1,0 +1,19 @@
+{
+  "date": "2025-06-14",
+  "monthDay": "6/14",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Tenth Week in Ordinary Time",
+  "lectionary": "364",
+  "readings": {
+    "firstReading": "2 Corinthians 5:14-21",
+    "psalm": "Psalm 103:1-2, 3-4, 9-10, 11-12",
+    "psalmRefrain": "The Lord is kind and merciful.",
+    "psalmText": "R.(8a) The Lord is kind and merciful.\nBless the LORD, O my soul;\nand all my being, bless his holy name.\nBless the LORD, O my soul,\nand forget not all his benefits.\nR. The Lord is kind and merciful.\nHe pardons all your iniquities,\nhe heals all your ills.\nHe redeems your life from destruction,\nhe crowns you with kindness and compassion.\nR. The Lord is kind and merciful.\nHe will not always chide,\nnor does he keep his wrath forever.\nNot according to our sins does he deal with us,\nnor does he requite us according to our crimes.\nR. The Lord is kind and merciful.\nFor as the heavens are high above the earth,\nso surpassing is his kindness toward those who fear him.\nAs far as the east is from the west,\nso far has he put our transgressions from us.\nR. The Lord is kind and merciful.",
+    "gospelAcclamation": "Psalm 119:36a, 29b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIncline my heart, O God, to your decrees;\nand favor me with your law.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 5:33-37"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/061425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-14.json"
+}

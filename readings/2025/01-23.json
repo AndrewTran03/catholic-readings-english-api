@@ -1,0 +1,19 @@
+{
+  "date": "2025-01-23",
+  "monthDay": "1/23",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Second Week in Ordinary Time",
+  "lectionary": "314",
+  "readings": {
+    "firstReading": "Hebrews 7:25—8:6",
+    "psalm": "Psalm 40:7-8a, 8b-9, 10, 17",
+    "psalmRefrain": "Here am I, Lord; I come to do your will.",
+    "psalmText": "R. (8a and 9a) Here am I, Lord; I come to do your will.\nSacrifice or oblation you wished not,\nbut ears open to obedience you gave me.\nBurnt offerings or sin-offerings you sought not;\nthen said I, “Behold I come.”\nR. Here am I, Lord; I come to do your will.\n“In the written scroll it is prescribed for me,\nTo do your will, O my God, is my delight,\nand your law is within my heart!”\nR. Here am I, Lord; I come to do your will.\nI announced your justice in the vast assembly;\nI did not restrain my lips, as you, O LORD, know.\nR. Here am I, Lord; I come to do your will.\nMay all who seek you\nexult and be glad in you,\nAnd may those who love your salvation\nsay ever, “The LORD be glorified.”\nR. Here am I, Lord; I come to do your will.",
+    "gospelAcclamation": "2 Timothy 1:10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOur Savior Jesus Christ has destroyed death\nand brought life to light through the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 3:7-12"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/012325.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-23.json"
+}

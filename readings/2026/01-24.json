@@ -1,0 +1,19 @@
+{
+  "date": "2026-01-24",
+  "monthDay": "1/24",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Francis de Sales, Bishop and Doctor of the Church",
+  "lectionary": "316",
+  "readings": {
+    "firstReading": "2 Samuel 1:1-4, 11-12, 19, 23-27",
+    "psalm": "Psalm 80:2-3, 5-7",
+    "psalmRefrain": "Let us see your face, Lord, and we shall be saved.",
+    "psalmText": "R. (4b) Let us see your face, Lord, and we shall be saved.\nO shepherd of Israel, hearken,\nO guide of the flock of Joseph!\nFrom your throne upon the cherubim, shine forth\nbefore Ephraim, Benjamin and Manasseh.\nRouse your power,\nand come to save us.\nR. Let us see your face, Lord, and we shall be saved.\nO LORD of hosts, how long will you burn with anger\nwhile your people pray?\nYou have fed them with the bread of tears\nand given them tears to drink in ample measure.\nYou have left us to be fought over by our neighbors,\nand our enemies mock us.\nR. Let us see your face, Lord, and we shall be saved.",
+    "gospelAcclamation": "See Acts 16:14b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOpen our hearts, O Lord,\nto listen to the words of your Son.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 3:20-21"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/012426.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-24.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-25",
+  "monthDay": "9/25",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Twenty-fifth Week in Ordinary Time",
+  "lectionary": "453",
+  "readings": {
+    "firstReading": "Ecclesiastes 3:1-11",
+    "psalm": "Psalm 144:1b and 2abc, 3-4",
+    "psalmRefrain": "Blessed be the Lord, my Rock!",
+    "psalmText": "R. (1) Blessed be the Lord, my Rock!\nBlessed be the LORD, my rock,\nmy mercy and my fortress,\nmy stronghold, my deliverer,\nMy shield, in whom I trust.\nR. Blessed be the Lord, my Rock!\nLORD, what is man, that you notice him;\nthe son of man, that you take thought of him?\nMan is like a breath;\nhis days, like a passing shadow.\nR. Blessed be the Lord, my Rock!",
+    "gospelAcclamation": "Mark 10:45",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Son of Man came to serve\nand to give his life as a ransom for many.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 9:18-22"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/092526.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-25.json"
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2025-09-07",
+  "monthDay": "9/7",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Twenty-third Sunday in Ordinary Time",
+  "lectionary": "129",
+  "readings": {
+    "firstReading": "Wisdom 9:13-18b",
+    "psalm": "Psalm 90:3-4, 5-6, 12-13, 14 and 17",
+    "psalmRefrain": "In every age, O Lord, you have been our refuge.",
+    "psalmText": "R. (1) In every age, O Lord, you have been our refuge.\nYou turn man back to dust,\nsaying, “Return, O children of men.”\nFor a thousand years in your sight\nare as yesterday, now that it is past,\nor as a watch of the night.\nR. In every age, O Lord, you have been our refuge.\nYou make an end of them in their sleep;\nthe next morning they are like the changing grass,\nWhich at dawn springs up anew,\nbut by evening wilts and fades.\nR. In every age, O Lord, you have been our refuge.\nTeach us to number our days aright,\nthat we may gain wisdom of heart.\nReturn, O LORD! How long?\nHave pity on your servants!\nR. In every age, O Lord, you have been our refuge.\nFill us at daybreak with your kindness,\nthat we may shout for joy and gladness all our days.\nAnd may the gracious care of the LORD our God be ours;\nprosper the work of our hands for us!\nProsper the work of our hands!\nR. In every age, O Lord, you have been our refuge.",
+    "secondReading": "Philemon 9-10, 12-17",
+    "gospelAcclamation": "Psalm 119:135",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nLet your face shine upon your servant;\nand teach me your laws.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 14:25-33"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/090725.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-07.json"
+}

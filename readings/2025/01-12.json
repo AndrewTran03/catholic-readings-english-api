@@ -1,0 +1,20 @@
+{
+  "date": "2025-01-12",
+  "monthDay": "1/12",
+  "season": "Christmas",
+  "source": "usccb",
+  "title": "The Baptism of the Lord",
+  "lectionary": "21",
+  "readings": {
+    "firstReading": "Isaiah 42:1-4, 6-7",
+    "psalm": "Psalm 29:1-2, 3-4, 3, 9-10",
+    "psalmRefrain": "The Lord will bless his people with peace.",
+    "psalmText": "R. (11b) The Lord will bless his people with peace.\nGive to the LORD, you sons of God,\ngive to the LORD glory and praise,\nGive to the LORD the glory due his name;\nadore the LORD in holy attire.\nR. The Lord will bless his people with peace.\nThe voice of the LORD is over the waters,\nthe LORD, over vast waters.\nThe voice of the LORD is mighty;\nthe voice of the LORD is majestic.\nR. The Lord will bless his people with peace.\nThe God of glory thunders,\nand in his temple all say, “Glory!”\nThe LORD is enthroned above the flood;\nthe LORD is enthroned as king forever.\nR. The Lord will bless his people with peace.\nOR:\nPsalm 104:1b-2, 3-4, 24-25, 27-28, 29-30\nR. (1) O bless the Lord, my soul.\nO LORD, my God, you are great indeed!\nyou are clothed with majesty and glory,\nrobed in light as with a cloak.\nYou have spread out the heavens like a tent-cloth;\nR. O bless the Lord, my soul.\nYou have constructed your palace upon the waters.\nYou make the clouds your chariot;\nyou travel on the wings of the wind.\nYou make the winds your messengers,\nand flaming fire your ministers.\nR. O bless the Lord, my soul.\nHow manifold are your works, O LORD!\nIn wisdom you have wrought them all--\nthe earth is full of your creatures;\nthe sea also, great and wide,\nin which are schools without number\nof living things both small and great.\nR. O bless the Lord, my soul.\nThey look to you to give them food in due time.\nWhen you give it to them, they gather it;\nwhen you open your hand, they are filled with good things.\nR. O bless the Lord, my soul.\nIf you take away their breath, they perish and return to the dust.\nWhen you send forth your spirit, they are created,\nand you renew the face of the earth.\nR. O bless the Lord, my soul.",
+    "secondReading": "Acts 10:34-38",
+    "gospelAcclamation": "Cf. Mark 9:7",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe heavens were opened and the voice of the Father thundered:\nThis is my beloved Son, listen to him.\nR. Alleluia, alleluia.\nOR:\nCf. Luke 3:16\nR. Alleluia, alleluia.\nJohn said: One mightier than I is coming;\nhe will baptize you with the Holy Spirit and with fire.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 3:15-16, 21-22"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/011225.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-12.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-04-17",
+  "monthDay": "4/17",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Friday of the Second Week of Easter",
+  "lectionary": "271",
+  "readings": {
+    "firstReading": "Acts 5:34-42",
+    "psalm": "Psalm 27:1, 4, 13-14",
+    "psalmRefrain": "One thing I seek: to dwell in the house of the Lord.",
+    "psalmText": "R. (see 4abc) One thing I seek: to dwell in the house of the Lord.\nor:\nR. Alleluia.\nThe LORD is my light and my salvation;\nwhom should I fear?\nThe LORD is my life's refuge;\nof whom should I be afraid?\nR. One thing I seek: to dwell in the house of the Lord.\nor:\nR. Alleluia.\nOne thing I ask of the LORD\nthis I seek:\nTo dwell in the house of the LORD\nall the days of my life,\nThat I may gaze on the loveliness of the LORD\nand contemplate his temple.\nR. One thing I seek: to dwell in the house of the Lord.\nor:\nR. Alleluia.\nI believe that I shall see the bounty of the LORD\nin the land of the living.\nWait for the LORD with courage;\nbe stouthearted, and wait for the LORD.\nR. One thing I seek: to dwell in the house of the Lord.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "Matthew 4:4b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOne does not live on bread alone,\nbut on every word that comes forth from the mouth of God.\nR. Alleluia, alleluia.",
+    "gospel": "John 6:1-15"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/041726.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/04-17.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2025-01-13",
+  "monthDay": "1/13",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the First Week in Ordinary Time",
+  "lectionary": "305",
+  "readings": {
+    "firstReading": "Hebrews 1:1-6",
+    "psalm": "Psalm 97:1 and 2b, 6 and 7c, 9",
+    "psalmRefrain": "Let all his angels worship him.",
+    "psalmText": "R. (see 7c) Let all his angels worship him.\nThe LORD is king; let the earth rejoice;\nlet the many isles be glad.\nJustice and judgment are the foundation of his throne.\nR. Let all his angels worship him.\nThe heavens proclaim his justice,\nand all peoples see his glory.\nLet all his angels worship him.\nR. Let all his angels worship him.\nBecause you, O LORD, are the Most High over all the earth,\nexalted far above all gods.\nR. Let all his angels worship him.",
+    "gospelAcclamation": "Mark 1:15",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Kingdom of God is at hand;\nrepent and believe in the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 1:14-20"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/011325.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-13.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-08-12",
+  "monthDay": "8/12",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Nineteenth Week in Ordinary Time",
+  "lectionary": "415",
+  "readings": {
+    "firstReading": "Ezekiel 9:1-7; 10:18-22",
+    "psalm": "Psalm 113:1-2, 3-4, 5-6",
+    "psalmRefrain": "The glory of the Lord is higher than the skies.",
+    "psalmText": "R. (4b) The glory of the Lord is higher than the skies.\nor:\nR. Alleluia.\nPraise, you servants of the LORD,\npraise the name of the LORD.\nBlessed be the name of the LORD\nboth now and forever.\nR. The glory of the Lord is higher than the skies.\nor:\nR. Alleluia.\nFrom the rising to the setting of the sun\nis the name of the LORD to be praised.\nHigh above all nations is the LORD;\nabove the heavens is his glory.\nR. The glory of the Lord is higher than the skies.\nor:\nR. Alleluia.\nWho is like the LORD, our God, who is enthroned on high,\nand looks upon the heavens and the earth below?\nR. The glory of the Lord is higher than the skies.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "2 Corinthians 5:19",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nGod was reconciling the world to himself in Christ,\nand entrusting to us the message of reconciliation.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 18:15-20"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/wednesday-nineteenth-week-ordinary-time",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-12.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-26",
+  "monthDay": "10/26",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Thirtieth Week in Ordinary Time",
+  "lectionary": "479",
+  "readings": {
+    "firstReading": "Ephesians 4:32–5:8",
+    "psalm": "Psalm 1:1-2, 3, 4, 6",
+    "psalmRefrain": "Behave like God as his very dear children.",
+    "psalmText": "R. (see Eph. 5:1) Behave like God as his very dear children.\nBlessed the man who follows not\nthe counsel of the wicked\nNor walks in the way of sinners,\nnor sits in the company of the insolent,\nBut delights in the law of the LORD\nand meditates on his law day and night.\nR. Behave like God as his very dear children.\nHe is like a tree\nplanted near running water,\nThat yields its fruit in due season,\nand whose leaves never fade.\nWhatever he does, prospers.\nR. Behave like God as his very dear children.\nNot so the wicked, not so;\nthey are like chaff which the wind drives away.\nFor the LORD watches over the way of the just,\nbut the way of the wicked vanishes.\nR. Behave like God as his very dear children.",
+    "gospelAcclamation": "John 17:17b, 17a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYour word, O Lord, is truth;\nconsecrate us in the truth.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 13:10-17"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/102626.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-26.json"
+}

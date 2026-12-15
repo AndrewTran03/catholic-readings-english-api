@@ -1,0 +1,19 @@
+{
+  "date": "2025-09-24",
+  "monthDay": "9/24",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Twenty-fifth Week in Ordinary Time",
+  "lectionary": "451",
+  "readings": {
+    "firstReading": "Ezra 9:5-9",
+    "psalm": "Tobit 13:2, 3-4a, 4befghn, 7-8",
+    "psalmRefrain": "Blessed be God, who lives for ever.",
+    "psalmText": "R. (1b) Blessed be God, who lives for ever.\nHe scourges and then has mercy;\nhe casts down to the depths of the nether world,\nand he brings up from the great abyss.\nNo one can escape his hand.\nR. Blessed be God, who lives for ever.\nPraise him, you children of Israel, before the Gentiles,\nfor though he has scattered you among them,\nhe has shown you his greatness even there.\nR. Blessed be God, who lives for ever.\nSo now consider what he has done for you,\nand praise him with full voice.\nBless the Lord of righteousness,\nand exalt the King of ages.\nR. Blessed be God, who lives for ever.\nIn the land of my exile I praise him\nand show his power and majesty to a sinful nation.\nR. Blessed be God, who lives for ever.\nBless the Lord, all you his chosen ones,\nand may all of you praise his majesty.\nCelebrate days of gladness, and give him praise.\nR. Blessed be God, who lives for ever.",
+    "gospelAcclamation": "Mark 1:15",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Kingdom of God is at hand;\nrepent and believe in the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 9:1-6"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/092425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-24.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-24",
+  "monthDay": "12/24",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Thursday of the Fourth Week of Advent - Mass in the Morning",
+  "lectionary": "200",
+  "readings": {
+    "firstReading": "2 Samuel 7:1-5, 8b-12, 14a, 16",
+    "psalm": "Psalm 89:2-3, 4-5, 27 and 29",
+    "psalmRefrain": "For ever I will sing the goodness of the Lord.",
+    "psalmText": "R. (2) For ever I will sing the goodness of the Lord.\nThe favors of the LORD I will sing forever;\nthrough all generations my mouth shall proclaim your faithfulness.\nFor you have said, “My kindness is established forever”;\nin heaven you have confirmed your faithfulness.\nR. For ever I will sing the goodness of the Lord.\n“I have made a covenant with my chosen one,\nI have sworn to David my servant:\nForever will I confirm your posterity\nand establish your throne for all generations.”\nR. For ever I will sing the goodness of the Lord.\n“He shall say of me, ‘You are my father,\nmy God, the rock, my savior.’\nForever I will maintain my kindness toward him,\nand my covenant with him stands firm.”\nR. For ever I will sing the goodness of the Lord.",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nO Radiant Dawn,\nsplendor of eternal light, sun of justice:\ncome and shine on those who dwell in darkness and in the shadow of death.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 1:67-79"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/122426.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/12-24.json"
+}

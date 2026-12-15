@@ -1,0 +1,19 @@
+{
+  "date": "2026-07-11",
+  "monthDay": "7/11",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Benedict, Abbot",
+  "lectionary": "388",
+  "readings": {
+    "firstReading": "Isaiah 6:1-8",
+    "psalm": "Psalm 93:1ab, 1cd-2, 5",
+    "psalmRefrain": "The Lord is king; he is robed in majesty.",
+    "psalmText": "R. (1a) The Lord is king; he is robed in majesty.\nThe LORD is king, in splendor robed;\nrobed is the LORD and girt about with strength.\nR. The Lord is king; he is robed in majesty.\nAnd he has made the world firm,\nnot to be moved.\nYour throne stands firm from of old;\nfrom everlasting you are, O LORD.\nR. The Lord is king; he is robed in majesty.\nYour decrees are worthy of trust indeed:\nholiness befits your house,\nO LORD, for length of days.\nR. The Lord is king; he is robed in majesty.",
+    "gospelAcclamation": "1 Peter 4:14",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIf you are insulted for the name of Christ, blessed are you,\nfor the Spirit of God rests upon you.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 10:24-33"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/071126.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-11.json"
+}

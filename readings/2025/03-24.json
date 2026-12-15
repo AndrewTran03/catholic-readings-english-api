@@ -1,0 +1,19 @@
+{
+  "date": "2025-03-24",
+  "monthDay": "3/24",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Monday of the Third Week of Lent",
+  "lectionary": "237",
+  "readings": {
+    "firstReading": "2 Kings 5:1-15ab",
+    "psalm": "Psalm 42:2, 3; 43:3, 4",
+    "psalmRefrain": "Athirst is my soul for the living God.",
+    "psalmText": "R. (see 42:3) Athirst is my soul for the living God.\nWhen shall I go and behold the face of God?\nAs the hind longs for the running waters,\nso my soul longs for you, O God.\nR. Athirst is my soul for the living God.\nWhen shall I go and behold the face of God?\nAthirst is my soul for God, the living God.\nWhen shall I go and behold the face of God?\nR. Athirst is my soul for the living God.\nWhen shall I go and behold the face of God?\nSend forth your light and your fidelity;\nthey shall lead me on\nAnd bring me to your holy mountain,\nto your dwelling-place.\nR. Athirst is my soul for the living God.\nWhen shall I go and behold the face of God?\nThen will I go in to the altar of God,\nthe God of my gladness and joy;\nThen will I give you thanks upon the harp,\nO God, my God!\nR. Athirst is my soul for the living God.\nWhen shall I go and behold the face of God?",
+    "gospelAcclamation": "Psalm 130:5, 7",
+    "gospelAcclamationText": "I hope in the LORD, I trust in his word;\nwith him there is kindness and plenteous redemption.",
+    "gospel": "Luke 4:24-30"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/032425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/03-24.json"
+}

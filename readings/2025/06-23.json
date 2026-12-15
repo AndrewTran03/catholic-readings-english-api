@@ -1,0 +1,19 @@
+{
+  "date": "2025-06-23",
+  "monthDay": "6/23",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Twelfth Week in Ordinary Time",
+  "lectionary": "371",
+  "readings": {
+    "firstReading": "Genesis 12:1-9",
+    "psalm": "Psalm 33:12-13, 18-19, 20 and 22",
+    "psalmRefrain": "Blessed the people the Lord has chosen to be his own.",
+    "psalmText": "R. (12) Blessed the people the Lord has chosen to be his own.\nBlessed the nation whose God is the LORD,\nthe people he has chosen for his own inheritance.\nFrom heaven the LORD looks down;\nhe sees all mankind.\nR. Blessed the people the Lord has chosen to be his own.\nSee, the eyes of the LORD are upon those who fear him,\nupon those who hope for his kindness,\nTo deliver them from death\nand preserve them in spite of famine.\nR. Blessed the people the Lord has chosen to be his own.\nOur soul waits for the LORD,\nwho is our help and our shield.\nMay your kindness, O LORD, be upon us\nwho have put our hope in you.\nR. Blessed the people the Lord has chosen to be his own.",
+    "gospelAcclamation": "Hebrews 4:12",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe word of God is living and effective,\nable to discern reflections and thoughts of the heart.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 7:1-5"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/062325.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-23.json"
+}

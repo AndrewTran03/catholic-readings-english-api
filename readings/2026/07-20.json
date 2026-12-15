@@ -1,0 +1,19 @@
+{
+  "date": "2026-07-20",
+  "monthDay": "7/20",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Sixteenth Week in Ordinary Time",
+  "lectionary": "395",
+  "readings": {
+    "firstReading": "Micah 6:1-4, 6-8",
+    "psalm": "Psalm 50:5-6, 8-9, 16bc-17, 21, 23",
+    "psalmRefrain": "To the upright I will show the saving power of God.",
+    "psalmText": "R. (23b) To the upright I will show the saving power of God.\n“Gather my faithful ones before me,\nthose who have made a covenant with me by sacrifice.”\nAnd the heavens proclaim his justice;\nfor God himself is the judge.\nR. To the upright I will show the saving power of God.\n“Not for your sacrifices do I rebuke you,\nfor your burnt offerings are before me always.\nI take from your house no bullock,\nno goats out of your fold.”\nR. To the upright I will show the saving power of God.\n“Why do you recite my statutes,\nand profess my covenant with your mouth,\nThough you hate discipline\nand cast my words behind you?”\nR. To the upright I will show the saving power of God.\n“When you do these things, shall I be deaf to it?\nOr do you think that I am like yourself?\nI will correct you by drawing them up before your eyes.\nHe that offers praise as a sacrifice glorifies me;\nand to him that goes the right way I will show the salvation of God.”\nR. To the upright I will show the saving power of God.",
+    "gospelAcclamation": "Psalm 95:8",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIf today you hear his voice,\nharden not your hearts.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 12:38-42"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/072026.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-20.json"
+}

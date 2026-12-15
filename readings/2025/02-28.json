@@ -1,0 +1,19 @@
+{
+  "date": "2025-02-28",
+  "monthDay": "2/28",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Seventh Week in Ordinary Time",
+  "lectionary": "345",
+  "readings": {
+    "firstReading": "Sirach 6:5-17",
+    "psalm": "Psalm 119:12, 16, 18, 27, 34, 35",
+    "psalmRefrain": "Guide me, Lord, in the way of your commands.",
+    "psalmText": "R. (35a) Guide me, Lord, in the way of your commands.\nBlessed are you, O LORD;\nteach me your statutes.\nR. Guide me, Lord, in the way of your commands.\nIn your statutes I will delight;\nI will not forget your words.\nR. Guide me, Lord, in the way of your commands.\nOpen my eyes, that I may consider\nthe wonders of your law.\nR. Guide me, Lord, in the way of your commands.\nMake me understand the way of your precepts,\nand I will meditate on your wondrous deeds.\nR. Guide me, Lord, in the way of your commands.\nGive me discernment, that I may observe your law\nand keep it with all my heart.\nR. Guide me, Lord, in the way of your commands.\nLead me in the path of your commands,\nfor in it I delight.\nR. Guide me, Lord, in the way of your commands.",
+    "gospelAcclamation": "John 17:17b, 17a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYour word, O Lord, is truth;\nconsecrate us in the truth.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 10:1-12"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/022825.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/02-28.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-02",
+  "monthDay": "9/2",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Twenty-second Week in Ordinary Time",
+  "lectionary": "433",
+  "readings": {
+    "firstReading": "1 Corinthians 3:1-9",
+    "psalm": "Psalm 33:12-13, 14-15, 20-21",
+    "psalmRefrain": "Blessed the people the Lord has chosen to be his own.",
+    "psalmText": "R. (12) Blessed the people the Lord has chosen to be his own.\nBlessed the nation whose God is the LORD,\nthe people he has chosen for his own inheritance.\nFrom heaven the LORD looks down;\nhe sees all mankind.\nR. Blessed the people the Lord has chosen to be his own.\nFrom his fixed throne he beholds\nall who dwell on the earth,\nHe who fashioned the heart of each,\nhe who knows all their works.\nR. Blessed the people the Lord has chosen to be his own.\nOur soul waits for the LORD,\nwho is our help and our shield,\nFor in him our hearts rejoice;\nin his holy name we trust.\nR. Blessed the people the Lord has chosen to be his own.",
+    "gospelAcclamation": "Luke 4:18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Lord sent me to bring glad tidings to the poor\nand to proclaim liberty to captives.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 4:38-44"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/090226.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-02.json"
+}

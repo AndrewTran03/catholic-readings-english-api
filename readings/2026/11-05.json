@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-05",
+  "monthDay": "11/5",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Thirty-first Week in Ordinary Time",
+  "lectionary": "488",
+  "readings": {
+    "firstReading": "Philippians 3:3-8a",
+    "psalm": "Psalm 105:2-3, 4-5, 6-7",
+    "psalmRefrain": "Let hearts rejoice who search for the Lord.",
+    "psalmText": "R. (3b) Let hearts rejoice who search for the Lord.\nor:\nR. Alleluia.\nSing to him, sing his praise,\nproclaim all his wondrous deeds.\nGlory in his holy name;\nrejoice, O hearts that seek the LORD!\nR. Let hearts rejoice who search for the Lord.\nor:\nR. Alleluia.\nLook to the LORD in his strength;\nseek to serve him constantly.\nRecall the wondrous deeds that he has wrought,\nhis portents, and the judgments he has uttered.\nR. Let hearts rejoice who search for the Lord.\nor:\nR. Alleluia.\nYou descendants of Abraham, his servants,\nsons of Jacob, his chosen ones!\nHe, the LORD, is our God;\nthroughout the earth his judgments prevail.\nR. Let hearts rejoice who search for the Lord.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "Matthew 11:28",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nCome to me, all you who labor and are burdened,\nand I will give you rest, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 15:1-10"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/110526.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/11-05.json"
+}

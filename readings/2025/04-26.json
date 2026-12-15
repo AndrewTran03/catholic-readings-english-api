@@ -1,0 +1,19 @@
+{
+  "date": "2025-04-26",
+  "monthDay": "4/26",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Saturday in the Octave of Easter",
+  "lectionary": "266",
+  "readings": {
+    "firstReading": "Acts 4:13-21",
+    "psalm": "Psalm 118:1 and 14-15ab, 16-18, 19-21",
+    "psalmRefrain": "I will give thanks to you, for you have answered me.",
+    "psalmText": "R. (21a) I will give thanks to you, for you have answered me.\nor:\nR. Alleluia.\nGive thanks to the LORD, for he is good,\nfor his mercy endures forever.\nMy strength and my courage is the LORD,\nand he has been my savior.\nThe joyful shout of victory\nin the tents of the just.\nR. I will give thanks to you, for you have answered me.\nor:\nR. Alleluia.\n“The right hand of the LORD is exalted;\nthe right hand of the LORD has struck with power.”\nI shall not die, but live,\nand declare the works of the LORD.\nThough the LORD has indeed chastised me,\nyet he has not delivered me to death.\nR. I will give thanks to you, for you have answered me.\nor:\nR. Alleluia.\nOpen to me the gates of justice;\nI will enter them and give thanks to the LORD.\nThis is the gate of the LORD;\nthe just shall enter it.\nI will give thanks to you, for you have answered me\nand have been my savior.\nR. I will give thanks to you, for you have answered me.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "Psalm 118:24",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThis is the day the LORD has made;\nlet us be glad and rejoice in it.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 16:9-15"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/042625.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/04-26.json"
+}

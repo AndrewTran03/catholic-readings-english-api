@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-21",
+  "monthDay": "10/21",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Twenty-ninth Week in Ordinary Time",
+  "lectionary": "475",
+  "readings": {
+    "firstReading": "Ephesians 3:2-12",
+    "psalm": "Isaiah 12:2-3, 4bcd, 5-6",
+    "psalmRefrain": "You will draw water joyfully from the springs of salvation.",
+    "psalmText": "R. (see 3) You will draw water joyfully from the springs of salvation.\nGod indeed is my savior;\nI am confident and unafraid.\nMy strength and my courage is the LORD,\nand he has been my savior.\nWith joy you will draw water\nat the fountain of salvation.\nR. You will draw water joyfully from the springs of salvation.\nGive thanks to the LORD, acclaim his name;\namong the nations make known his deeds,\nproclaim how exalted is his name.\nR. You will draw water joyfully from the springs of salvation.\nSing praise to the LORD for his glorious achievement;\nlet this be known throughout all the earth.\nShout with exultation, O city of Zion,\nfor great in your midst\nis the Holy One of Israel!\nR. You will draw water joyfully from the springs of salvation.",
+    "gospelAcclamation": "Matthew 24:42a, 44",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nStay awake!\nFor you do not know when the Son of Man will come.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 12:39-48"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/102126.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-21.json"
+}

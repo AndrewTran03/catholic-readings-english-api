@@ -1,0 +1,19 @@
+{
+  "date": "2025-08-20",
+  "monthDay": "8/20",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Bernard, Abbot and Doctor of the Church",
+  "lectionary": "421",
+  "readings": {
+    "firstReading": "Judges 9:6-15",
+    "psalm": "Psalm 21:2-3, 4-5, 6-7",
+    "psalmRefrain": "Lord, in your strength the king is glad.",
+    "psalmText": "R. (2a) Lord, in your strength the king is glad.\nO LORD, in your strength the king is glad;\nin your victory how greatly he rejoices!\nYou have granted him his heart's desire;\nyou refused not the wish of his lips.\nR. Lord, in your strength the king is glad.\nFor you welcomed him with goodly blessings,\nyou placed on his head a crown of pure gold.\nHe asked life of you: you gave him\nlength of days forever and ever.\nR. Lord, in your strength the king is glad.\nGreat is his glory in your victory;\nmajesty and splendor you conferred upon him.\nYou made him a blessing forever,\nyou gladdened him with the joy of your face.\nR. Lord, in your strength the king is glad.",
+    "gospelAcclamation": "Hebrews 4:12",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe word of God is living and effective,\nable to discern the reflections and thoughts of the heart.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 20:1-16"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/082025.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-20.json"
+}

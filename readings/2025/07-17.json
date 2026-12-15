@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-17",
+  "monthDay": "7/17",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Fifteenth Week in Ordinary Time",
+  "lectionary": "392",
+  "readings": {
+    "firstReading": "Exodus 3:13-20",
+    "psalm": "Psalm 105:1 and 5, 8-9, 24-25, 26-27",
+    "psalmRefrain": "The Lord remembers his covenant for ever.",
+    "psalmText": "R.(8a) The Lord remembers his covenant for ever.\nor:\nR. Alleluia.\nGive thanks to the LORD, invoke his name;\nmake known among the nations his deeds.\nRecall the wondrous deeds that he has wrought,\nhis portents, and the judgments he has uttered.\nR. The Lord remembers his covenant for ever.\nor:\nR. Alleluia.\nHe remembers forever his covenant\nwhich he made binding for a thousand generations--\nWhich he entered into with Abraham\nand by his oath to Isaac.\nR. The Lord remembers his covenant for ever.\nor:\nR. Alleluia.\nHe greatly increased his people\nand made them stronger than their foes,\nWhose hearts he changed, so that they hated his people,\nand dealt deceitfully with his servants.\nR. The Lord remembers his covenant for ever.\nor:\nR. Alleluia.\nHe sent Moses his servant;\nAaron, whom he had chosen.\nThey wrought his signs among them,\nand wonders in the land of Ham.\nR. The Lord remembers his covenant for ever.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "Matthew 11:28",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nCome to me, all you who labor and are burdened,\nand I will give you rest, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 11:28-30"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/071725.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-17.json"
+}

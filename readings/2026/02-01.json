@@ -1,0 +1,20 @@
+{
+  "date": "2026-02-01",
+  "monthDay": "2/1",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Fourth Sunday in Ordinary Time",
+  "lectionary": "70",
+  "readings": {
+    "firstReading": "Zephaniah 2:3; 3:12-13",
+    "psalm": "Psalm 146:6-7, 8-9, 9-10",
+    "psalmRefrain": "Blessed are the poor in spirit; the kingdom of heaven is theirs!",
+    "psalmText": "R. (Mt 5:3) Blessed are the poor in spirit; the kingdom of heaven is theirs!\nor:\nR. Alleluia.\nThe LORD keeps faith forever,\nsecures justice for the oppressed,\ngives food to the hungry.\nThe LORD sets captives free.\nR. Blessed are the poor in spirit; the kingdom of heaven is theirs!\nor:\nR. Alleluia.\nThe LORD gives sight to the blind;\nthe LORD raises up those who were bowed down.\nThe LORD loves the just;\nthe LORD protects strangers.\nR. Blessed are the poor in spirit; the kingdom of heaven is theirs!\nor:\nR. Alleluia.\nThe fatherless and the widow the LORD sustains,\nbut the way of the wicked he thwarts.\nThe LORD shall reign forever;\nyour God, O Zion, through all generations. Alleluia.\nR. Blessed are the poor in spirit; the kingdom of heaven is theirs!\nor:\nR. Alleluia.",
+    "secondReading": "1 Corinthians 1:26-31",
+    "gospelAcclamation": "Matthew 5:12a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nRejoice and be glad;\nyour reward will be great in heaven.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 5:1-12a"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/020126.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/02-01.json"
+}

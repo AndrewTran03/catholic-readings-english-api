@@ -1,0 +1,18 @@
+{
+  "date": "2025-01-29",
+  "monthDay": "1/29",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Third Week in Ordinary Time",
+  "lectionary": "319",
+  "readings": {
+    "firstReading": "Hebrews 10:11-18",
+    "psalm": "Psalm 110:1, 2, 3, 4",
+    "psalmRefrain": "You are a priest for ever, in the line of Melchizedek.",
+    "psalmText": "R. (4b) You are a priest for ever, in the line of Melchizedek.\nThe LORD said to my Lord: “Sit at my right hand\ntill I make your enemies your footstool.”\nR. You are a priest for ever, in the line of Melchizedek.\nThe scepter of your power the LORD will stretch forth from Zion:\n“Rule in the midst of your enemies.”\nR. You are a priest for ever, in the line of Melchizedek.\n“Yours is princely power in the day of your birth, in holy splendor;\nbefore the daystar, like the dew, I have begotten you.”\nR. You are a priest for ever, in the line of Melchizedek.\nThe LORD has sworn, and he will not repent:\n“You are a priest forever, according to the order of Melchizedek.”\nR. You are a priest for ever, in the line of Melchizedek.",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe seed is the word of God, Christ is the sower;\nall who come to him will live for ever.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 4:1-20"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/012925.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-29.json"
+}

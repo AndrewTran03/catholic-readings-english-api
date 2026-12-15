@@ -1,0 +1,19 @@
+{
+  "date": "2025-01-16",
+  "monthDay": "1/16",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the First Week in Ordinary Time",
+  "lectionary": "308",
+  "readings": {
+    "firstReading": "Hebrews 3:7-14",
+    "psalm": "Psalm 95:6-7c, 8-9, 10-11",
+    "psalmRefrain": "If today you hear his voice, harden not your hearts.",
+    "psalmText": "R. (8) If today you hear his voice, harden not your hearts.\nCome, let us bow down in worship;\nlet us kneel before the LORD who made us.\nFor he is our God,\nand we are the people he shepherds, the flock he guides.\nR. If today you hear his voice, harden not your hearts.\nOh, that today you would hear his voice:\n“Harden not your hearts as at Meribah,\nas in the day of Massah in the desert,\nWhere your fathers tempted me;\nthey tested me though they had seen my works.”\nR. If today you hear his voice, harden not your hearts.\nForty years I was wearied of that generation;\nI said: “This people’s heart goes astray,\nthey do not know my ways.”\nTherefore I swore in my anger:\n“They shall never enter my rest.”\nR. If today you hear his voice, harden not your hearts.",
+    "gospelAcclamation": "Matthew 4:23",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nJesus preached the Gospel of the Kingdom\nand cured every disease among the people.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 1:40-45"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/011625.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-16.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-19",
+  "monthDay": "9/19",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Twenty-fourth Week in Ordinary Time",
+  "lectionary": "448",
+  "readings": {
+    "firstReading": "1 Corinthians 15:35-37, 42-49",
+    "psalm": "Psalm 56:10c-12, 13-14",
+    "psalmRefrain": "I will walk in the presence of God, in the light of the living.",
+    "psalmText": "R. (14) I will walk in the presence of God, in the light of the living.\nNow I know that God is with me.\nIn God, in whose promise I glory,\nin God I trust without fear;\nwhat can flesh do against me?\nR. I will walk in the presence of God, in the light of the living.\nI am bound, O God, by vows to you;\nyour thank offerings I will fulfill.\nFor you have rescued me from death,\nmy feet, too, from stumbling;\nthat I may walk before God in the light of the living.\nR. I will walk in the presence of God, in the light of the living.",
+    "gospelAcclamation": "Luke 8:15",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are they who have kept the word with a generous heart\nand yield a harvest through perseverance.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 8:4-15"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/091926.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-19.json"
+}

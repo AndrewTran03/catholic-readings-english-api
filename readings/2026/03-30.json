@@ -1,0 +1,18 @@
+{
+  "date": "2026-03-30",
+  "monthDay": "3/30",
+  "season": "Holy Week",
+  "source": "usccb",
+  "title": "Monday of Holy Week",
+  "lectionary": "257",
+  "readings": {
+    "firstReading": "Isaiah 42:1-7",
+    "psalm": "Psalm 27:1, 2, 3, 13-14",
+    "psalmRefrain": "The Lord is my light and my salvation.",
+    "psalmText": "R. (1a) The Lord is my light and my salvation.\nThe LORD is my light and my salvation;\nwhom should I fear?\nThe LORD is my life's refuge;\nof whom should I be afraid?\nR. The Lord is my light and my salvation.\nWhen evildoers come at me\nto devour my flesh,\nMy foes and my enemies\nthemselves stumble and fall.\nR. The Lord is my light and my salvation.\nThough an army encamp against me,\nmy heart will not fear;\nThough war be waged upon me,\neven then will I trust.\nR. The Lord is my light and my salvation.\nI believe that I shall see the bounty of the LORD\nin the land of the living.\nWait for the LORD with courage;\nbe stouthearted, and wait for the LORD.\nR. The Lord is my light and my salvation.",
+    "gospelAcclamationText": "Hail to you, our King;\nyou alone are compassionate with our faults.",
+    "gospel": "John 12:1-11"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/033026.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/03-30.json"
+}

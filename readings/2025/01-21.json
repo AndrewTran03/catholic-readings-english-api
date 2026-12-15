@@ -1,0 +1,19 @@
+{
+  "date": "2025-01-21",
+  "monthDay": "1/21",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Agnes, Virgin and Martyr",
+  "lectionary": "312",
+  "readings": {
+    "firstReading": "Hebrews 6:10-20",
+    "psalm": "Psalm 111:1-2, 4-5, 9, 10c",
+    "psalmRefrain": "The Lord will remember his covenant for ever.",
+    "psalmText": "R. (5) The Lord will remember his covenant for ever.\nor:\nR. Alleluia.\nI will give thanks to the LORD with all my heart\nin the company and assembly of the just.\nGreat are the works of the LORD,\nexquisite in all their delights.\nR. The Lord will remember his covenant for ever.\nor:\nR. Alleluia.\nHe has won renown for his wondrous deeds;\ngracious and merciful is the LORD.\nHe has given food to those who fear him;\nhe will forever be mindful of his covenant.\nR. The Lord will remember his covenant for ever.\nor:\nR. Alleluia.\nHe has sent deliverance to his people;\nhe has ratified his covenant forever;\nholy and awesome is his name.\nHis praise endures forever.\nR. The Lord will remember his covenant for ever.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "Ephesians 1:17-18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMay the Father of our Lord Jesus Christ\nenlighten the eyes of our hearts,\nthat we may know what is the hope\nthat belongs to our call.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 2:23-28"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/012125.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-21.json"
+}

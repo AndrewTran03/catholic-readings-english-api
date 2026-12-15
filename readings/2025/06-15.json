@@ -1,0 +1,20 @@
+{
+  "date": "2025-06-15",
+  "monthDay": "6/15",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "The Solemnity of the Most Holy Trinity",
+  "lectionary": "166",
+  "readings": {
+    "firstReading": "Proverbs 8:22-31",
+    "psalm": "Psalm 8:4-5, 6-7, 8-9",
+    "psalmRefrain": "O Lord, our God, how wonderful your name in all the earth!",
+    "psalmText": "R (2a) O Lord, our God, how wonderful your name in all the earth!\nWhen I behold your heavens, the work of your fingers,\nthe moon and the stars which you set in place —\nWhat is man that you should be mindful of him,\nor the son of man that you should care for him?\nR O Lord, our God, how wonderful your name in all the earth!\nYou have made him little less than the angels,\nand crowned him with glory and honor.\nYou have given him rule over the works of your hands,\nputting all things under his feet:\nR O Lord, our God, how wonderful your name in all the earth!\nAll sheep and oxen,\nyes, and the beasts of the field,\nThe birds of the air, the fishes of the sea,\nand whatever swims the paths of the seas.\nR O Lord, our God, how wonderful your name in all the earth!",
+    "secondReading": "Romans 5:1-5",
+    "gospelAcclamation": "Cf. Revelation 1:8",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nGlory to the Father, the Son, and the Holy Spirit;\nto God who is, who was, and who is to come.\nR. Alleluia, alleluia.",
+    "gospel": "John 16:12-15"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/061525.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-15.json"
+}

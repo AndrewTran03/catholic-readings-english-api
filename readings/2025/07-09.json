@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-09",
+  "monthDay": "7/9",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Fourteenth Week in Ordinary Time",
+  "lectionary": "385",
+  "readings": {
+    "firstReading": "Genesis 41:55-57; 42:5-7a, 17-24a",
+    "psalm": "Psalm 33:2-3, 10-11, 18-19",
+    "psalmRefrain": "Lord, let your mercy be on us, as we place our trust in you.",
+    "psalmText": "R. (22) Lord, let your mercy be on us, as we place our trust in you.\nGive thanks to the LORD on the harp;\nwith the ten-stringed lyre chant his praises.\nSing to him a new song;\npluck the strings skillfully, with shouts of gladness.\nR. Lord, let your mercy be on us, as we place our trust in you.\nThe LORD brings to nought the plans of nations;\nhe foils the designs of peoples.\nBut the plan of the LORD stands forever;\nthe design of his heart, through all generations.\nR. Lord, let your mercy be on us, as we place our trust in you.\nBut see, the eyes of the LORD are upon those who fear him,\nupon those who hope for his kindness,\nTo deliver them from death\nand preserve them in spite of famine.\nR. Lord, let your mercy be on us, as we place our trust in you.",
+    "gospelAcclamation": "Mark 1:15",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Kingdom of God is at hand:\nrepent and believe in the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 10:1-7"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/070925.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-09.json"
+}

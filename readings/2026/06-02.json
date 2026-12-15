@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-02",
+  "monthDay": "6/2",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Ninth Week in Ordinary Time",
+  "lectionary": "354",
+  "readings": {
+    "firstReading": "2 Peter 3:12-15a, 17-18",
+    "psalm": "Psalm 90:2, 3-4, 10, 14 and 16",
+    "psalmRefrain": "In every age, O Lord, you have been our refuge.",
+    "psalmText": "R. (1) In every age, O Lord, you have been our refuge.\nBefore the mountains were begotten\nand the earth and the world were brought forth,\nfrom everlasting to everlasting you are God.\nR. In every age, O Lord, you have been our refuge.\nYou turn man back to dust,\nsaying, “Return, O children of men.”\nFor a thousand years in your sight\nare as yesterday, now that it is past,\nor as a watch of the night.\nR. In every age, O Lord, you have been our refuge.\nSeventy is the sum of our years,\nor eighty, if we are strong,\nAnd most of them are fruitless toil,\nfor they pass quickly and we drift away.\nR. In every age, O Lord, you have been our refuge.\nFill us at daybreak with your kindness,\nthat we may shout for joy and gladness all our days.\nLet your work be seen by your servants\nand your glory by their children.\nR. In every age, O Lord, you have been our refuge.",
+    "gospelAcclamation": "Ephesians 1:17-18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMay the Father of our Lord Jesus Christ\nenlighten the eyes of our hearts,\nthat we may know what is the hope\nthat belongs to his call.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 12:13-17"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/060226.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-02.json"
+}

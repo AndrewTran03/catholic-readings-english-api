@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-13",
+  "monthDay": "11/13",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Frances Xavier Cabrini, Virgin [In the Dioceses of the United States]",
+  "lectionary": "495",
+  "readings": {
+    "firstReading": "2 John 4-9",
+    "psalm": "Psalm 119:1, 2, 10, 11, 17, 18",
+    "psalmRefrain": "Blessed are they who follow the law of the Lord!",
+    "psalmText": "R. (1b) Blessed are they who follow the law of the Lord!\nBlessed are they whose way is blameless,\nwho walk in the law of the LORD.\nR. Blessed are they who follow the law of the Lord!\nBlessed are they who observe his decrees,\nwho seek him with all their heart.\nR. Blessed are they who follow the law of the Lord!\nWith all my heart I seek you;\nlet me not stray from your commands.\nR. Blessed are they who follow the law of the Lord!\nWithin my heart I treasure your promise,\nthat I may not sin against you.\nR. Blessed are they who follow the law of the Lord!\nBe good to your servant, that I may live\nand keep your words.\nR. Blessed are they who follow the law of the Lord!\nOpen my eyes, that I may consider\nthe wonders of your law.\nR. Blessed are they who follow the law of the Lord!",
+    "gospelAcclamation": "Luke 21:28",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nStand erect and raise your heads\nbecause your redemption is at hand.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 17:26-37"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/111326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/11-13.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-02-06",
+  "monthDay": "2/6",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Paul Miki and Companions, Martyrs",
+  "lectionary": "327",
+  "readings": {
+    "firstReading": "Sirach 47:2-11",
+    "psalm": "Psalm 18:31, 47 and 50, 51",
+    "psalmRefrain": "Blessed be God my salvation!",
+    "psalmText": "R. (see 47b) Blessed be God my salvation!\nGod’s way is unerring,\nthe promise of the LORD is fire-tried;\nhe is a shield to all who take refuge in him.\nR. Blessed be God my salvation!\nThe LORD live! And blessed be my Rock!\nExtolled be God my savior.\nTherefore will I proclaim you, O LORD, among the nations,\nand I will sing praise to your name.\nR. Blessed be God my salvation!\nYou who gave great victories to your king\nand showed kindness to your anointed,\nto David and his posterity forever.\nR. Blessed be God my salvation!",
+    "gospelAcclamation": "See Luke 8:15",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are they who have kept the word with a generous heart,\nand yield a harvest through perseverance.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 6:14-29"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/020626.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/02-06.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2025-10-14",
+  "monthDay": "10/14",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Twenty-eighth Week in Ordinary Time",
+  "lectionary": "468",
+  "readings": {
+    "firstReading": "Romans 1:16-25",
+    "psalm": "Psalm 19:2-3, 4-5",
+    "psalmRefrain": "The heavens proclaim the glory of God.",
+    "psalmText": "R. (2a) The heavens proclaim the glory of God.\nThe heavens declare the glory of God,\nand the firmament proclaims his handiwork.\nDay pours out the word to day,\nand night to night imparts knowledge.\nR. The heavens proclaim the glory of God.\nNot a word nor a discourse\nwhose voice is not heard;\nThrough all the earth their voice resounds,\nand to the ends of the world, their message.\nR. The heavens proclaim the glory of God.",
+    "gospelAcclamation": "Hebrews 4:12",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe word of God is living and effective,\nable to discern reflections and thoughts of the heart.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 11:37-41"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/101425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-14.json"
+}

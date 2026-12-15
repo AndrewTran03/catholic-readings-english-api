@@ -1,0 +1,19 @@
+{
+  "date": "2025-11-14",
+  "monthDay": "11/14",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Thirty-second Week in Ordinary Time",
+  "lectionary": "495",
+  "readings": {
+    "firstReading": "Wisdom 13:1-9",
+    "psalm": "Psalm 19:2-3, 4-5ab",
+    "psalmRefrain": "The heavens proclaim the glory of God.",
+    "psalmText": "R.(2a) The heavens proclaim the glory of God.\nThe heavens declare the glory of God,\nand the firmament proclaims his handiwork.\nDay pours out the word to day,\nand night to night imparts knowledge.\nR. The heavens proclaim the glory of God.\nNot a word nor a discourse\nwhose voice is not heard;\nThrough all the earth their voice resounds,\nand to the ends of the world, their message.\nR. The heavens proclaim the glory of God.",
+    "gospelAcclamation": "Luke 21:28",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nStand erect and raise your heads\nbecause your redemption is at hand.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 17:26-37"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/111425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-14.json"
+}

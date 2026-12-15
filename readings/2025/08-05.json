@@ -1,0 +1,19 @@
+{
+  "date": "2025-08-05",
+  "monthDay": "8/5",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Eighteenth Week in Ordinary Time",
+  "lectionary": "408",
+  "readings": {
+    "firstReading": "Numbers 12:1-13",
+    "psalm": "Psalm 51:3-4, 5-6ab, 6cd-7, 12-13",
+    "psalmRefrain": "Be merciful, O Lord, for we have sinned.",
+    "psalmText": "R. (see 3a) Be merciful, O Lord, for we have sinned.\nHave mercy on me, O God, in your goodness;\nin the greatness of your compassion wipe out my offense.\nThoroughly wash me from my guilt\nand of my sin cleanse me.\nR. Be merciful, O Lord, for we have sinned.\nFor I acknowledge my offense;\nand my sin is before me always:\n“Against you only have I sinned;\nand done what is evil in your sight.”\nR. Be merciful, O Lord, for we have sinned.\nThat you may be justified in your sentence,\nvindicated when you condemn.\nIndeed, in guilt was I born,\nand in sin my mother conceived me.\nR. Be merciful, O Lord, for we have sinned.\nA clean heart create for me, O God,\nand a steadfast spirit renew within me.\nCast me not off from your presence,\nand your Holy Spirit take not from me.\nR. Be merciful, O Lord, for we have sinned.",
+    "gospelAcclamation": "John 1:49b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nRabbi, you are the Son of God;\nyou are the King of Israel.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 14:22-36"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/080525.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-05.json"
+}

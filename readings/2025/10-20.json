@@ -1,0 +1,19 @@
+{
+  "date": "2025-10-20",
+  "monthDay": "10/20",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Twenty-ninth Week in Ordinary Time",
+  "lectionary": "473",
+  "readings": {
+    "firstReading": "Romans 4:20-25",
+    "psalm": "Luke 1:69-70, 71-72, 73-75",
+    "psalmRefrain": "Blessed be the Lord, the God of Israel; he has come to his people.",
+    "psalmText": "R. (see 68) Blessed be the Lord, the God of Israel; he has come to his people.\nHe has come to his people and set them free.\nHe has raised up for us a mighty savior,\nborn of the house of his servant David.\nR. Blessed be the Lord, the God of Israel; he has come to his people.\nThrough his holy prophets he promised of old\nthat he would save us from our enemies,\nfrom the hands of all who hate us.\nHe promised to show mercy to our fathers\nand to remember his holy covenant.\nR. Blessed be the Lord, the God of Israel; he has come to his people.\nThis was the oath he swore to our father Abraham:\nto set us free from the hands of our enemies,\nfree to worship him without fear,\nholy and righteous in his sight all the days of our life.\nR. Blessed be the Lord, the God of Israel; he has come to his people.",
+    "gospelAcclamation": "Matthew 5:3",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are the poor in spirit;\nfor theirs is the Kingdom of heaven.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 12:13-21"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/102025.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-20.json"
+}

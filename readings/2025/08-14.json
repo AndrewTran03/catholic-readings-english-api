@@ -1,0 +1,19 @@
+{
+  "date": "2025-08-14",
+  "monthDay": "8/14",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Maximilian Kolbe, Priest and Martyr",
+  "lectionary": "416",
+  "readings": {
+    "firstReading": "Joshua 3:7-10a, 11, 13-17",
+    "psalm": "Psalm 114:1-2, 3-4, 5-6",
+    "psalmRefrain": "Alleluia!",
+    "psalmText": "R. Alleluia!\nWhen Israel came forth from Egypt,\nthe house of Jacob from a people of alien tongue,\nJudah became his sanctuary,\nIsrael his domain.\nR. Alleluia!\nThe sea beheld and fled;\nJordan turned back.\nThe mountains skipped like rams,\nthe hills like the lambs of the flock.\nR. Alleluia!\nWhy is it, O sea, that you flee?\nO Jordan, that you turn back?\nYou mountains, that you skip like rams?\nYou hills, like the lambs of the flock?\nR. Alleluia!",
+    "gospelAcclamation": "Psalm 119:135",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nLet your countenance shine upon your servant\nand teach me your statutes.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 18:21–19:1"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/081425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-14.json"
+}

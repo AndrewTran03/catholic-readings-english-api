@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-18",
+  "monthDay": "7/18",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Fifteenth Week in Ordinary Time",
+  "lectionary": "393",
+  "readings": {
+    "firstReading": "Exodus 11:10—12:14",
+    "psalm": "Psalm 116:12-13, 15 and 16bc, 17-18",
+    "psalmRefrain": "I will take the cup of salvation, and call on the name of the Lord.",
+    "psalmText": "R. (13) I will take the cup of salvation, and call on the name of the Lord.\nHow shall I make a return to the LORD\nfor all the good he has done for me?\nThe cup of salvation I will take up,\nand I will call upon the name of the LORD.\nR. I will take the cup of salvation, and call on the name of the Lord.\nPrecious in the eyes of the LORD\nis the death of his faithful ones.\nI am your servant, the son of your handmaid;\nyou have loosed my bonds.\nR. I will take the cup of salvation, and call on the name of the Lord.\nTo you will I offer sacrifice of thanksgiving,\nand I will call upon the name of the LORD.\nMy vows to the LORD I will pay\nin the presence of all his people.\nR. I will take the cup of salvation, and call on the name of the Lord.",
+    "gospelAcclamation": "John 10:27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord,\nI know them, and they follow me.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 12:1-8"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/071825.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-18.json"
+}

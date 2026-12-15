@@ -1,0 +1,19 @@
+{
+  "date": "2025-01-28",
+  "monthDay": "1/28",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Thomas Aquinas, Priest and Doctor of the Church",
+  "lectionary": "318",
+  "readings": {
+    "firstReading": "Hebrews 10:1-10",
+    "psalm": "Psalm 40:2, 4ab, 7-8a, 10, 11",
+    "psalmRefrain": "Here am I Lord; I come to do your will.",
+    "psalmText": "R. (8a and 9a) Here am I Lord; I come to do your will.\nI have waited, waited for the LORD,\nand he stooped toward me.\nAnd he put a new song into my mouth,\na hymn to our God.\nR. Here am I Lord; I come to do your will.\nSacrifice or oblation you wished not,\nbut ears open to obedience you gave me.\nBurnt offerings or sin-offerings you sought not;\nthen said I,\"Behold I come.\"\nR. Here am I Lord; I come to do your will.\nI announced your justice in the vast assembly;\nI did not restrain my lips, as you, O LORD, know.\nR. Here am I Lord; I come to do your will.\nYour justice I kept not hid within my heart;\nyour faithfulness and your salvation I have spoken of;\nI have made no secret of your kindness and your truth\nin the vast assembly.\nR. Here am I Lord; I come to do your will.",
+    "gospelAcclamation": "Matthew 11:25",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, Father, Lord of heaven and earth;\nyou have revealed to little ones the mysteries of the Kingdom.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 3:31-35"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/012825.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-28.json"
+}

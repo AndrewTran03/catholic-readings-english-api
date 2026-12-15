@@ -1,0 +1,19 @@
+{
+  "date": "2025-03-13",
+  "monthDay": "3/13",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Thursday of the First Week in Lent",
+  "lectionary": "227",
+  "readings": {
+    "firstReading": "Esther C:12, 14-16, 23-25",
+    "psalm": "Psalm 138:1-2ab, 2cde-3, 7c-8",
+    "psalmRefrain": "Lord, on the day I called for help, you answered me.",
+    "psalmText": "R. (3a) Lord, on the day I called for help, you answered me.\nI will give thanks to you, O LORD, with all my heart,\nfor you have heard the words of my mouth;\nin the presence of the angels I will sing your praise;\nI will worship at your holy temple\nand give thanks to your name.\nR. Lord, on the day I called for help, you answered me.\nBecause of your kindness and your truth;\nfor you have made great above all things\nyour name and your promise.\nWhen I called, you answered me;\nyou built up strength within me.\nR. Lord, on the day I called for help, you answered me.\nYour right hand saves me.\nThe LORD will complete what he has done for me;\nyour kindness, O LORD, endures forever;\nforsake not the work of your hands.\nR. Lord, on the day I called for help, you answered me.",
+    "gospelAcclamation": "Psalm 51:12a, 14a",
+    "gospelAcclamationText": "A clean heart create for me, O God;\ngive me back the joy of your salvation.",
+    "gospel": "Matthew 7:7-12"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/031325.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/03-13.json"
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2025-10-19",
+  "monthDay": "10/19",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Twenty-ninth Sunday in Ordinary Time",
+  "lectionary": "147",
+  "readings": {
+    "firstReading": "Exodus 17:8-13",
+    "psalm": "Psalm 121:1-2, 3-4, 5-6, 7-8",
+    "psalmRefrain": "Our help is from the Lord, who made heaven and earth.",
+    "psalmText": "R.(cf. 2) Our help is from the Lord, who made heaven and earth.\nI lift up my eyes toward the mountains;\nwhence shall help come to me?\nMy help is from the LORD,\nwho made heaven and earth.\nR. Our help is from the Lord, who made heaven and earth.\nMay he not suffer your foot to slip;\nmay he slumber not who guards you:\nindeed he neither slumbers nor sleeps,\nthe guardian of Israel.\nR. Our help is from the Lord, who made heaven and earth.\nThe LORD is your guardian; the LORD is your shade;\nhe is beside you at your right hand.\nThe sun shall not harm you by day,\nnor the moon by night.\nR. Our help is from the Lord, who made heaven and earth.\nThe LORD will guard you from all evil;\nhe will guard your life.\nThe LORD will guard your coming and your going,\nboth now and forever.\nR. Our help is from the Lord, who made heaven and earth.",
+    "secondReading": "2 Timothy 3:14-4:2",
+    "gospelAcclamation": "Hebrews 4:12",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe word of God is living and effective,\ndiscerning reflections and thoughts of the heart.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 18:1-8"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/101925.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-19.json"
+}

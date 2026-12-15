@@ -1,0 +1,20 @@
+{
+  "date": "2025-01-01",
+  "monthDay": "1/1",
+  "season": "Christmas",
+  "source": "usccb",
+  "title": "Solemnity of the Blessed Virgin Mary, the Mother of God - The Octave Day of Christmas",
+  "lectionary": "18",
+  "readings": {
+    "firstReading": "Numbers 6:22-27",
+    "psalm": "Psalm 67:2-3, 5, 6, 8",
+    "psalmRefrain": "May God bless us in his mercy.",
+    "psalmText": "R. (2a) May God bless us in his mercy.\nMay God have pity on us and bless us;\nmay he let his face shine upon us.\nSo may your way be known upon earth;\namong all nations, your salvation.\nR. May God bless us in his mercy.\nMay the nations be glad and exult\nbecause you rule the peoples in equity;\nthe nations on the earth you guide.\nR. May God bless us in his mercy.\nMay the peoples praise you, O God;\nmay all the peoples praise you!\nMay God bless us,\nand may all the ends of the earth fear him!\nR. May God bless us in his mercy.",
+    "secondReading": "Galatians 4:4-7",
+    "gospelAcclamation": "Hebrews 1:1-2",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIn the past God spoke to our ancestors through the prophets;\nin these last days, he has spoken to us through the Son.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 2:16-21"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/010125.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-01.json"
+}

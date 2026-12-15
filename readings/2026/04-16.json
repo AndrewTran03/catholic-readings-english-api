@@ -1,0 +1,19 @@
+{
+  "date": "2026-04-16",
+  "monthDay": "4/16",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Thursday of the Second Week of Easter",
+  "lectionary": "270",
+  "readings": {
+    "firstReading": "Acts 5:27-33",
+    "psalm": "Psalm 34:2 and 9, 17-18, 19-20",
+    "psalmRefrain": "The Lord hears the cry of the poor.",
+    "psalmText": "R. (7a) The Lord hears the cry of the poor.\nor:\nR. Alleluia.\nI will bless the LORD at all times;\nhis praise shall be ever in my mouth.\nTaste and see how good the LORD is;\nblessed the man who takes refuge in him.\nR. The Lord hears the cry of the poor.\nor:\nR. Alleluia.\nThe LORD confronts the evildoers,\nto destroy remembrance of them from the earth.\nWhen the just cry out, the LORD hears them,\nand from all their distress he rescues them.\nR. The Lord hears the cry of the poor.\nor:\nR. Alleluia.\nThe LORD is close to the brokenhearted;\nand those who are crushed in spirit he saves.\nMany are the troubles of the just man,\nbut out of them all the LORD delivers him.\nR. The Lord hears the cry of the poor.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 20:29",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYou believe in me, Thomas, because you have seen me, says the Lord;\nblessed are those who have not seen, but still believe!\nR. Alleluia, alleluia.",
+    "gospel": "John 3:31-36"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/041626.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/04-16.json"
+}

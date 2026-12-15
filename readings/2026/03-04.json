@@ -1,0 +1,19 @@
+{
+  "date": "2026-03-04",
+  "monthDay": "3/4",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Wednesday of the Second Week of Lent",
+  "lectionary": "232",
+  "readings": {
+    "firstReading": "Jeremiah 18:18-20",
+    "psalm": "Psalm 31:5-6, 14, 15-16",
+    "psalmRefrain": "Save me, O Lord, in your kindness.",
+    "psalmText": "R. (17b) Save me, O Lord, in your kindness.\nYou will free me from the snare they set for me,\nfor you are my refuge.\nInto your hands I commend my spirit;\nyou will redeem me, O LORD, O faithful God.\nR. Save me, O Lord, in your kindness.\nI hear the whispers of the crowd, that frighten me from every side,\nas they consult together against me, plotting to take my life.\nR. Save me, O Lord, in your kindness.\nBut my trust is in you, O LORD;\nI say,\"You are my God.\"\nIn your hands is my destiny; rescue me\nfrom the clutches of my enemies and my persecutors.\nR. Save me, O Lord, in your kindness.",
+    "gospelAcclamation": "John 8:12",
+    "gospelAcclamationText": "I am the light of the world, says the Lord;\nwhoever follows me will have the light of life.",
+    "gospel": "Matthew 20:17-28"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/030426.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/03-04.json"
+}

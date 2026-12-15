@@ -1,0 +1,20 @@
+{
+  "date": "2026-08-09",
+  "monthDay": "8/9",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Nineteenth Sunday in Ordinary Time",
+  "lectionary": "115",
+  "readings": {
+    "firstReading": "1 Kings 19:9a, 11-13a",
+    "psalm": "Psalm 85:9, 10, 11-12, 13-14",
+    "psalmRefrain": "Lord, let us see your kindness, and grant us your salvation.",
+    "psalmText": "R. (8) Lord, let us see your kindness, and grant us your salvation.\nI will hear what God proclaims;\nthe LORD — for he proclaims peace.\nNear indeed is his salvation to those who fear him,\nglory dwelling in our land.\nR. Lord, let us see your kindness, and grant us your salvation.\nKindness and truth shall meet;\njustice and peace shall kiss.\nTruth shall spring out of the earth,\nand justice shall look down from heaven.\nR. Lord, let us see your kindness, and grant us your salvation.\nThe LORD himself will give his benefits;\nour land shall yield its increase.\nJustice shall walk before him,\nand prepare the way of his steps.\nR. Lord, let us see your kindness, and grant us your salvation.",
+    "secondReading": "Romans 9:1-5",
+    "gospelAcclamation": "Psalm 130:5",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI wait for the Lord;\nmy soul waits for his word.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 14:22-33"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/080926.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-09.json"
+}

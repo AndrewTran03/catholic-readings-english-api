@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-22",
+  "monthDay": "9/22",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Twenty-fifth Week in Ordinary Time",
+  "lectionary": "450",
+  "readings": {
+    "firstReading": "Proverbs 21:1-6, 10-13",
+    "psalm": "Psalm 119:1, 27, 30, 34, 35, 44",
+    "psalmRefrain": "Guide me, Lord, in the way of your commands.",
+    "psalmText": "R. (35) Guide me, Lord, in the way of your commands.\nBlessed are they whose way is blameless,\nwho walk in the law of the LORD.\nR. Guide me, Lord, in the way of your commands.\nMake me understand the way of your precepts,\nand I will meditate on your wondrous deeds.\nR. Guide me, Lord, in the way of your commands.\nThe way of truth I have chosen;\nI have set your ordinances before me.\nR. Guide me, Lord, in the way of your commands.\nGive me discernment, that I may observe your law\nand keep it with all my heart.\nR. Guide me, Lord, in the way of your commands.\nLead me in the path of your commands,\nfor in it I delight.\nR. Guide me, Lord, in the way of your commands.\nAnd I will keep your law continually,\nforever and ever.\nR. Guide me, Lord, in the way of your commands.",
+    "gospelAcclamation": "Luke 11:28",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are those who hear the word of God\nand observe it.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 8:19-21"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/092226.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-22.json"
+}

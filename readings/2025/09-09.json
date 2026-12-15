@@ -1,0 +1,19 @@
+{
+  "date": "2025-09-09",
+  "monthDay": "9/9",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Peter Claver, Priest",
+  "lectionary": "438",
+  "readings": {
+    "firstReading": "Colossians 2:6-15",
+    "psalm": "Psalm 145:1b-2, 8-9, 10-11",
+    "psalmRefrain": "The Lord is compassionate toward all his works.",
+    "psalmText": "R. (9) The Lord is compassionate toward all his works.\nI will extol you, O my God and King,\nand I will bless your name forever and ever.\nEvery day will I bless you,\nand I will praise your name forever and ever.\nR. The Lord is compassionate toward all his works.\nThe LORD is gracious and merciful,\nslow to anger and of great kindness.\nThe LORD is good to all\nand compassionate toward all his works.\nR. The Lord is compassionate toward all his works.\nLet all your works give you thanks, O LORD,\nand let your faithful ones bless you.\nLet them discourse of the glory of your Kingdom\nand speak of your might.\nR. The Lord is compassionate toward all his works.",
+    "gospelAcclamation": "See John 15:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI chose you from the world,\nthat you may go and bear fruit that will last, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 6:12-19"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/090925.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-09.json"
+}

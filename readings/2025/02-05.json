@@ -1,0 +1,19 @@
+{
+  "date": "2025-02-05",
+  "monthDay": "2/5",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Agatha, Virgin and Martyr",
+  "lectionary": "325",
+  "readings": {
+    "firstReading": "Hebrews 12:4-7, 11-15",
+    "psalm": "Psalm 103:1-2, 13-14, 17-18a",
+    "psalmRefrain": "The Lord’s kindness is everlasting to those who fear him.",
+    "psalmText": "R. (see 17) The Lord’s kindness is everlasting to those who fear him.\nBless the LORD, O my soul;\nand all my being, bless his holy name.\nBless the LORD, O my soul,\nand forget not all his benefits.\nR. The Lord’s kindness is everlasting to those who fear him.\nAs a father has compassion on his children,\nso the LORD has compassion on those who fear him,\nFor he knows how we are formed;\nhe remembers that we are dust.\nR. The Lord’s kindness is everlasting to those who fear him.\nBut the kindness of the LORD is from eternity\nto eternity toward those who fear him,\nAnd his justice toward children’s children\namong those who keep his covenant.\nR. The Lord’s kindness is everlasting to those who fear him.",
+    "gospelAcclamation": "John 10:27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 6:1-6"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/020525.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/02-05.json"
+}

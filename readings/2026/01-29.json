@@ -1,0 +1,19 @@
+{
+  "date": "2026-01-29",
+  "monthDay": "1/29",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Third Week in Ordinary Time",
+  "lectionary": "320",
+  "readings": {
+    "firstReading": "2 Samuel 7:18-19, 24-29",
+    "psalm": "Psalm 132:1-2, 3-5, 11, 12, 13-14",
+    "psalmRefrain": "The Lord God will give him the throne of David, his father.",
+    "psalmText": "R. (Lk 1:32b) The Lord God will give him the throne of David, his father.\nLORD, remember David\nand all his anxious care;\nHow he swore an oath to the LORD,\nvowed to the Mighty One of Jacob.\nR. The Lord God will give him the throne of David, his father.\n“I will not enter the house where I live,\nnor lie on the couch where I sleep;\nI will give my eyes no sleep,\nmy eyelids no rest,\nTill I find a home for the LORD,\na dwelling for the Mighty One of Jacob.”\nR. The Lord God will give him the throne of David, his father.\nThe LORD swore an oath to David\na firm promise from which he will not withdraw:\n“Your own offspring\nI will set upon your throne.”\nR. The Lord God will give him the throne of David, his father.\n“If your sons keep my covenant,\nand the decrees which I shall teach them,\nTheir sons, too, forever\nshall sit upon your throne.”\nR. The Lord God will give him the throne of David, his father.\nFor the LORD has chosen Zion,\nhe prefers her for his dwelling:\n“Zion is my resting place forever;\nin her I will dwell, for I prefer her.”\nR. The Lord God will give him the throne of David, his father.",
+    "gospelAcclamation": "Psalm 119:105",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nA lamp to my feet is your word,\na light to my path.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 4:21-25"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/012926.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-29.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-07-10",
+  "monthDay": "7/10",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Fourteenth Week in Ordinary Time",
+  "lectionary": "387",
+  "readings": {
+    "firstReading": "Hosea 14:2-10",
+    "psalm": "Psalm 51:3-4, 8-9, 12-13, 14, 17",
+    "psalmRefrain": "My mouth will declare your praise.",
+    "psalmText": "R. (17b) My mouth will declare your praise.\nHave mercy on me, O God, in your goodness;\nin the greatness of your compassion wipe out my offense.\nThoroughly wash me from my guilt\nand of my sin cleanse me.\nR. My mouth will declare your praise.\nBehold, you are pleased with sincerity of heart,\nand in my inmost being you teach me wisdom.\nCleanse me of sin with hyssop, that I may be purified;\nwash me, and I shall be whiter than snow.\nR. My mouth will declare your praise.\nA clean heart create for me, O God,\nand a steadfast spirit renew within me.\nCast me not out from your presence,\nand your Holy Spirit take not from me.\nR. My mouth will declare your praise.\nGive me back the joy of your salvation,\nand a willing spirit sustain in me.\nO Lord, open my lips,\nand my mouth shall proclaim your praise.\nR. My mouth will declare your praise.",
+    "gospelAcclamation": "John 16:13a; 14:26d",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWhen the Spirit of truth comes,\nhe will guide you to all truth\nand remind you of all I told you.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 10:16-23"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/071026.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-10.json"
+}

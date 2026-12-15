@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-17",
+  "monthDay": "10/17",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Ignatius of Antioch, Bishop and Martyr",
+  "lectionary": "472",
+  "readings": {
+    "firstReading": "Ephesians 1:15-23",
+    "psalm": "Psalm 8:2-3ab, 4-5, 6-7",
+    "psalmRefrain": "You have given your Son rule over the works of your hands.",
+    "psalmText": "R. (7) You have given your Son rule over the works of your hands.\nO LORD, our LORD,\nhow glorious is your name over all the earth!\nYou have exalted your majesty above the heavens.\nOut of the mouths of babes and sucklings\nyou have fashioned praise because of your foes.\nR. You have given your Son rule over the works of your hands.\nWhen I behold your heavens, the work of your fingers,\nthe moon and the stars which you set in place—\nWhat is man that you should be mindful of him,\nor the son of man that you should care for him?\nR. You have given your Son rule over the works of your hands.\nYou have made him little less than the angels,\nand crowned him with glory and honor.\nYou have given him rule over the works of your hands,\nputting all things under his feet.\nR. You have given your Son rule over the works of your hands.",
+    "gospelAcclamation": "John 15:26b, 27a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Spirit of truth will testify to me, says the Lord,\nand you also will testify.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 12:8-12"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/101726.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-17.json"
+}

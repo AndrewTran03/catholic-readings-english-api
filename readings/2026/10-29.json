@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-29",
+  "monthDay": "10/29",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Thirtieth Week in Ordinary Time",
+  "lectionary": "482",
+  "readings": {
+    "firstReading": "Ephesians 6:10-20",
+    "psalm": "Psalm 144:1b, 2, 9-10",
+    "psalmRefrain": "Blessed be the Lord, my Rock!",
+    "psalmText": "R. (1b) Blessed be the Lord, my Rock!\nBlessed be the LORD, my rock,\nwho trains my hands for battle, my fingers for war.\nR. Blessed be the Lord, my Rock!\nMy mercy and my fortress,\nmy stronghold, my deliverer,\nMy shield, in whom I trust,\nwho subdues my people under me.\nR. Blessed be the Lord, my Rock!\nO God, I will sing a new song to you;\nwith a ten-stringed lyre I will chant your praise,\nYou who give victory to kings,\nand deliver David, your servant from the evil sword.\nR. Blessed be the Lord, my Rock!",
+    "gospelAcclamation": "See Luke 19:38; 2:14",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed is the king who comes in the name of the Lord.\nGlory to God in the highest and on earth peace to those on whom his favor rests.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 13:31-35"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/102926.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-29.json"
+}

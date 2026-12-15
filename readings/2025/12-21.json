@@ -1,0 +1,20 @@
+{
+  "date": "2025-12-21",
+  "monthDay": "12/21",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Fourth Sunday of Advent",
+  "lectionary": "10",
+  "readings": {
+    "firstReading": "Isaiah 7:10-14",
+    "psalm": "Psalm 24:1-2, 3-4, 5-6.",
+    "psalmRefrain": "Let the Lord enter; he is king of glory.",
+    "psalmText": "R. (7c and 10b) Let the Lord enter; he is king of glory.\nThe LORD's are the earth and its fullness;\nthe world and those who dwell in it.\nFor he founded it upon the seas\nand established it upon the rivers.\nR. Let the Lord enter; he is king of glory.\nWho can ascend the mountain of the LORD?\nor who may stand in his holy place?\nOne whose hands are sinless, whose heart is clean,\nwho desires not what is vain.\nR. Let the Lord enter; he is king of glory.\nHe shall receive a blessing from the LORD,\na reward from God his savior.\nSuch is the race that seeks for him,\nthat seeks the face of the God of Jacob.\nR. Let the Lord enter; he is king of glory.",
+    "secondReading": "Romans 1:1-7",
+    "gospelAcclamation": "Matthew 1:23",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe virgin shall conceive, and bear a son,\nand they shall name him Emmanuel.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 1:18-24"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/122125.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/12-21.json"
+}

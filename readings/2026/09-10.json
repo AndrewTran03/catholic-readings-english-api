@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-10",
+  "monthDay": "9/10",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Twenty-third Week in Ordinary Time",
+  "lectionary": "440",
+  "readings": {
+    "firstReading": "1 Corinthians 8:1b-7, 11-13",
+    "psalm": "Psalm 139:1b-3, 13-14ab, 23-24",
+    "psalmRefrain": "Guide me, Lord, along the everlasting way.",
+    "psalmText": "R. (24b) Guide me, Lord, along the everlasting way.\nO LORD, you have probed me and you know me;\nyou know when I sit and when I stand;\nyou understand my thoughts from afar.\nMy journeys and my rest you scrutinize,\nwith all my ways you are familiar.\nR. Guide me, Lord, along the everlasting way.\nTruly you have formed my inmost being;\nyou knit me in my mother’s womb.\nI give you thanks that I am fearfully, wonderfully made;\nwonderful are your works.\nR. Guide me, Lord, along the everlasting way.\nProbe me, O God, and know my heart;\ntry me, and know my thoughts;\nSee if my way is crooked,\nand lead me in the way of old.\nR. Guide me, Lord, along the everlasting way.",
+    "gospelAcclamation": "1 John 4:12",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIf we love one another,\nGod remains in us,\nand his love is brought to perfection in us.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 6:27-38"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/091026.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-10.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2025-10-04",
+  "monthDay": "10/4",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Francis of Assisi",
+  "lectionary": "460",
+  "readings": {
+    "firstReading": "Baruch 4:5-12, 27-29",
+    "psalm": "Psalm 69:33-35, 36-37",
+    "psalmRefrain": "The Lord listens to the poor.",
+    "psalmText": "R. (34) The Lord listens to the poor.\n\"See, you lowly ones, and be glad;\nyou who seek God, may your hearts revive!\nFor the LORD hears the poor,\nand his own who are in bonds he spurns not.\nLet the heavens and the earth praise him,\nthe seas and whatever moves in them!\"\nR. The Lord listens to the poor.\nFor God will save Zion\nand rebuild the cities of Judah.\nThey shall dwell in the land and own it,\nand the descendants of his servants shall inherit it,\nand those who love his name shall inhabit it.\nR. The Lord listens to the poor.",
+    "gospelAcclamation": "See Matthew 11:25",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, Father, Lord of heaven and earth;\nyou have revealed to little ones the mysteries of the kingdom.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 10:17-24"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/100425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-04.json"
+}

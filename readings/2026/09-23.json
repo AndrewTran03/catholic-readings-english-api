@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-23",
+  "monthDay": "9/23",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Pius of Pietrelcina, Priest",
+  "lectionary": "451",
+  "readings": {
+    "firstReading": "Proverbs 30:5-9",
+    "psalm": "Psalm 119:29, 72, 89, 101, 104, 163",
+    "psalmRefrain": "Your word, O Lord, is a lamp for my feet.",
+    "psalmText": "R. (105) Your word, O Lord, is a lamp for my feet.\nRemove from me the way of falsehood,\nand favor me with your law.\nR. Your word, O Lord, is a lamp for my feet.\nThe law of your mouth is to me more precious\nthan thousands of gold and silver pieces.\nR. Your word, O Lord, is a lamp for my feet.\nYour word, O LORD, endures forever;\nit is firm as the heavens.\nR. Your word, O Lord, is a lamp for my feet.\nFrom every evil way I withhold my feet,\nthat I may keep your words.\nR. Your word, O Lord, is a lamp for my feet.\nThrough your precepts I gain discernment;\ntherefore I hate every false way.\nR. Your word, O Lord, is a lamp for my feet.\nFalsehood I hate and abhor;\nyour law I love.\nR. Your word, O Lord, is a lamp for my feet.",
+    "gospelAcclamation": "Mark 1:15",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Kingdom of God is at hand;\nrepent and believe in the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 9:1-6"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/092326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-23.json"
+}

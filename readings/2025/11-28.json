@@ -1,0 +1,19 @@
+{
+  "date": "2025-11-28",
+  "monthDay": "11/28",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Thirty-fourth Week in Ordinary Time",
+  "lectionary": "507",
+  "readings": {
+    "firstReading": "Daniel 7:2-14",
+    "psalm": "Daniel 3:75, 76, 77, 78, 79, 80, 81",
+    "psalmRefrain": "Give glory and eternal praise to him!",
+    "psalmText": "R. Give glory and eternal praise to him!\n\"Mountains and hills, bless the Lord;\npraise and exalt him above all forever.\"\nR. Give glory and eternal praise to him!\n\"Everything growing from the earth, bless the Lord;\npraise and exalt him above all forever.\nR. Give glory and eternal praise to him!\n\"You springs, bless the Lord;\npraise and exalt him above all forever.\"\nR. Give glory and eternal praise to him!\n\"Seas and rivers, bless the Lord;\npraise and exalt him above all forever.\"\nR. Give glory and eternal praise to him!\n\"You dolphins and all water creatures, bless the Lord;\npraise and exalt him above all forever.\"\nR. Give glory and eternal praise to him!\n\"All you birds of the air, bless the Lord;\npraise and exalt him above all forever.\"\nR. Give glory and eternal praise to him!\n\"All you beasts, wild and tame, bless the Lord;\npraise and exalt him above all forever.\"\nR. Give glory and eternal praise to him!",
+    "gospelAcclamation": "Luke 21:28",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nStand erect and raise your heads\nbecause your redemption is at hand.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 21:29-33"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/112825.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-28.json"
+}

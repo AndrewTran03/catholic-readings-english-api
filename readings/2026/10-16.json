@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-16",
+  "monthDay": "10/16",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Twenty-eighth Week in Ordinary Time",
+  "lectionary": "471",
+  "readings": {
+    "firstReading": "Ephesians 1:11-14",
+    "psalm": "Psalm 33:1-2, 4-5, 12-13",
+    "psalmRefrain": "Blessed the people the Lord has chosen to be his own.",
+    "psalmText": "R. (12) Blessed the people the Lord has chosen to be his own.\nExult, you just, in the LORD;\npraise from the upright is fitting.\nGive thanks to the LORD on the harp;\nwith the ten-stringed lyre chant his praises.\nR. Blessed the people the Lord has chosen to be his own.\nFor upright is the word of the LORD,\nand all his works are trustworthy.\nHe loves justice and right;\nof the kindness of the LORD the earth is full.\nR. Blessed the people the Lord has chosen to be his own.\nBlessed the nation whose God is the LORD,\nthe people he has chosen for his own inheritance.\nFrom heaven the LORD looks down;\nhe sees all mankind.\nR. Blessed the people the Lord has chosen to be his own.",
+    "gospelAcclamation": "Psalm 33:22",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMay your kindness, LORD, be upon us;\nwho have put our hope in you.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 12:1-7"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/101626.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-16.json"
+}

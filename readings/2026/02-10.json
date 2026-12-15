@@ -1,0 +1,19 @@
+{
+  "date": "2026-02-10",
+  "monthDay": "2/10",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Scholastica, Virgin",
+  "lectionary": "330",
+  "readings": {
+    "firstReading": "1 Kings 8:22-23, 27-30",
+    "psalm": "Psalm 84:3, 4, 5 and 10, 11",
+    "psalmRefrain": "How lovely is your dwelling place, Lord, mighty God!",
+    "psalmText": "R. (2) How lovely is your dwelling place, Lord, mighty God!\nMy soul yearns and pines\nfor the courts of the LORD.\nMy heart and my flesh\ncry out for the living God.\nR. How lovely is your dwelling place, Lord, mighty God!\nEven the sparrow finds a home,\nand the swallow a nest\nin which she puts her young—\nYour altars, O LORD of hosts,\nmy king and my God!\nR. How lovely is your dwelling place, Lord, mighty God!\nBlessed they who dwell in your house!\ncontinually they praise you.\nO God, behold our shield,\nand look upon the face of your anointed.\nR. How lovely is your dwelling place, Lord, mighty God!\nI had rather one day in your courts\nthan a thousand elsewhere;\nI had rather lie at the threshold of the house of my God\nthan dwell in the tents of the wicked.\nR. How lovely is your dwelling place, Lord, mighty God!",
+    "gospelAcclamation": "Psalm 119:36, 29b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIncline my heart, O God, to your decrees;\nand favor me with your law.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 7:1-13"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/021026.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/02-10.json"
+}

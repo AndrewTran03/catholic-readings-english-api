@@ -1,0 +1,19 @@
+{
+  "date": "2025-03-10",
+  "monthDay": "3/10",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Monday of the First Week of Lent",
+  "lectionary": "224",
+  "readings": {
+    "firstReading": "Leviticus 19:1-2, 11-18",
+    "psalm": "Psalm 19:8, 9, 10, 15",
+    "psalmRefrain": "Your words, Lord, are Spirit and life.",
+    "psalmText": "R. (John 6:63b) Your words, Lord, are Spirit and life.\nThe law of the LORD is perfect,\nrefreshing the soul.\nThe decree of the LORD is trustworthy,\ngiving wisdom to the simple.\nR. Your words, Lord, are Spirit and life.\nThe precepts of the LORD are right,\nrejoicing the heart.\nThe command of the LORD is clear,\nenlightening the eye.\nR. Your words, Lord, are Spirit and life.\nThe fear of the LORD is pure,\nenduring forever;\nThe ordinances of the LORD are true,\nall of them just.\nR. Your words, Lord, are Spirit and life.\nLet the words of my mouth and the thought of my heart\nfind favor before you,\nO LORD, my rock and my redeemer.\nR. Your words, Lord, are Spirit and life.",
+    "gospelAcclamation": "2 Corinthians 6:2b",
+    "gospelAcclamationText": "Behold, now is a very acceptable time;\nbehold, now is the day of salvation.",
+    "gospel": "Matthew 25:31-46"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/031025.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/03-10.json"
+}

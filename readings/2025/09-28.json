@@ -1,0 +1,20 @@
+{
+  "date": "2025-09-28",
+  "monthDay": "9/28",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Twenty-sixth Sunday in Ordinary Time",
+  "lectionary": "138",
+  "readings": {
+    "firstReading": "Amos 6:1a, 4-7",
+    "psalm": "Psalm 146:7, 8-9, 9-10",
+    "psalmRefrain": "Praise the Lord, my soul!",
+    "psalmText": "R. (1b) Praise the Lord, my soul!\nor:\nR. Alleluia.\nBlessed is he who keeps faith forever,\nsecures justice for the oppressed,\ngives food to the hungry.\nThe LORD sets captives free.\nR. Praise the Lord, my soul!\nor:\nR. Alleluia.\nThe LORD gives sight to the blind;\nthe LORD raises up those who were bowed down.\nThe LORD loves the just;\nthe LORD protects strangers.\nR. Praise the Lord, my soul!\nor:\nR. Alleluia.\nThe fatherless and the widow he sustains,\nbut the way of the wicked he thwarts.\nThe LORD shall reign forever;\nyour God, O Zion, through all generations. Alleluia.\nR. Praise the Lord, my soul!\nor:\nR. Alleluia.",
+    "secondReading": "1 Timothy 6:11-16",
+    "gospelAcclamation": "Cf. 2 Corinthians 8:9",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThough our Lord Jesus Christ was rich, he became poor,\nso that by his poverty you might become rich.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 16:19-31"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/092825.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-28.json"
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2026-03-01",
+  "monthDay": "3/1",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Second Sunday of Lent",
+  "lectionary": "25",
+  "readings": {
+    "firstReading": "Genesis 12:1-4a",
+    "psalm": "Psalm 33:4-5, 18-19, 20, 22.",
+    "psalmRefrain": "Lord, let your mercy be on us, as we place our trust in you.",
+    "psalmText": "R. (22) Lord, let your mercy be on us, as we place our trust in you.\nUpright is the word of the LORD,\nand all his works are trustworthy.\nHe loves justice and right;\nof the kindness of the LORD the earth is full.\nR. Lord, let your mercy be on us, as we place our trust in you.\nSee, the eyes of the LORD are upon those who fear him,\nupon those who hope for his kindness,\nTo deliver them from death\nand preserve them in spite of famine.\nR. Lord, let your mercy be on us, as we place our trust in you.\nOur soul waits for the LORD,\nwho is our help and our shield.\nMay your kindness, O LORD, be upon us\nwho have put our hope in you.\nR. Lord, let your mercy be on us, as we place our trust in you.",
+    "secondReading": "2 Timothy 1:8b-10",
+    "gospelAcclamation": "Matthew 17:5",
+    "gospelAcclamationText": "From the shining cloud the Father’s voice is heard:\nThis is my beloved Son, hear him.",
+    "gospel": "Matthew 17:1-9"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/030126.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/03-01.json"
+}

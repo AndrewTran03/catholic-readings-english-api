@@ -1,0 +1,19 @@
+{
+  "date": "2025-03-03",
+  "monthDay": "3/3",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Eighth Week in Ordinary Time",
+  "lectionary": "347",
+  "readings": {
+    "firstReading": "Sirach 17:20-24",
+    "psalm": "Psalm 32:1-2, 5, 6, 7",
+    "psalmRefrain": "Let the just exult and rejoice in the Lord.",
+    "psalmText": "R. (11a) Let the just exult and rejoice in the Lord.\nBlessed is he whose fault is taken away,\nwhose sin is covered.\nBlessed the man to whom the LORD imputes not guilt,\nin whose spirit there is no guile.\nR. Let the just exult and rejoice in the Lord.\nThen I acknowledged my sin to you,\nmy guilt I covered not.\nI said,\"I confess my faults to the LORD,\"\nand you took away the guilt of my sin.\nR. Let the just exult and rejoice in the Lord.\nFor this shall every faithful man pray to you\nin time of stress.\nThough deep waters overflow,\nthey shall not reach him.\nR. Let the just exult and rejoice in the Lord.\nYou are my shelter; from distress you will preserve me;\nwith glad cries of freedom you will ring me round.\nR. Let the just exult and rejoice in the Lord.",
+    "gospelAcclamation": "2 Corinthians 8:9",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nJesus Christ became poor although he was rich,\nso that by his poverty you might become rich.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 10:17-27"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/030325.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/03-03.json"
+}

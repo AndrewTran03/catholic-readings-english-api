@@ -1,0 +1,19 @@
+{
+  "date": "2025-03-07",
+  "monthDay": "3/7",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Friday after Ash Wednesday",
+  "lectionary": "221",
+  "readings": {
+    "firstReading": "Isaiah 58:1-9a",
+    "psalm": "Psalm 51:3-4, 5-6ab, 18-19",
+    "psalmRefrain": "A heart contrite and humbled, O God, you will not spurn.",
+    "psalmText": "R. (19b) A heart contrite and humbled, O God, you will not spurn.\nHave mercy on me, O God, in your goodness;\nin the greatness of your compassion wipe out my offense.\nThoroughly wash me from my guilt\nand of my sin cleanse me.\nR. A heart contrite and humbled, O God, you will not spurn.\nFor I acknowledge my offense,\nand my sin is before me always:\n\"Against you only have I sinned,\nand done what is evil in your sight.\"\nR. A heart contrite and humbled, O God, you will not spurn.\nFor you are not pleased with sacrifices;\nshould I offer a burnt offering, you would not accept it.\nMy sacrifice, O God, is a contrite spirit;\na heart contrite and humbled, O God, you will not spurn.\nR. A heart contrite and humbled, O God, you will not spurn.",
+    "gospelAcclamation": "Amos 5:14",
+    "gospelAcclamationText": "Seek good and not evil so that you may live,\nand the Lord will be with you.",
+    "gospel": "Matthew 9:14-15"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/030725.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/03-07.json"
+}

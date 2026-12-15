@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-22",
+  "monthDay": "11/22",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "The Solemnity of Our Lord Jesus Christ, King of the Universe",
+  "lectionary": "160",
+  "readings": {
+    "firstReading": "Ezekiel 34:11-12, 15-17",
+    "psalm": "Psalm 23:1-2, 2-3, 5-6",
+    "psalmRefrain": "The Lord is my shepherd; there is nothing I shall want.",
+    "psalmText": "R. (1) The Lord is my shepherd; there is nothing I shall want.\nThe LORD is my shepherd; I shall not want.\nIn verdant pastures he gives me repose.\nR. The Lord is my shepherd; there is nothing I shall want.\nBeside restful waters he leads me;\nhe refreshes my soul.\nHe guides me in right paths\nfor his name's sake.\nR. The Lord is my shepherd; there is nothing I shall want.\nYou spread the table before me\nin the sight of my foes;\nyou anoint my head with oil;\nmy cup overflows.\nR. The Lord is my shepherd; there is nothing I shall want.\nOnly goodness and kindness follow me\nall the days of my life;\nand I shall dwell in the house of the LORD\nfor years to come.\nR. The Lord is my shepherd; there is nothing I shall want.",
+    "secondReading": "1 Corinthians 15:20-26, 28",
+    "gospelAcclamation": "Mark 11:9, 10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed is he who comes in the name of the Lord!\nBlessed is the kingdom of our father David that is to come!\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 25:31-46"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/112226.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/11-22.json"
+}

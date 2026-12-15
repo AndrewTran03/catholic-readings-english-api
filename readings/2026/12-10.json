@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-10",
+  "monthDay": "12/10",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Thursday of the Second Week of Advent",
+  "lectionary": "184",
+  "readings": {
+    "firstReading": "Isaiah 41:13-20",
+    "psalm": "Psalm 145:1 and 9, 10-11, 12-13ab",
+    "psalmRefrain": "The Lord is gracious and merciful; slow to anger, and of great kindness.",
+    "psalmText": "R. (8) The Lord is gracious and merciful; slow to anger, and of great kindness.\nI will extol you, O my God and King,\nand I will bless your name forever and ever.\nThe LORD is good to all\nand compassionate toward all his works.\nR. The Lord is gracious and merciful; slow to anger, and of great kindness.\nLet all your works give you thanks, O LORD,\nand let your faithful ones bless you.\nLet them discourse of the glory of your Kingdom\nand speak of your might.\nR. The Lord is gracious and merciful; slow to anger, and of great kindness.\nLet them make known to men your might\nand the glorious splendor of your Kingdom.\nYour Kingdom is a Kingdom for all ages,\nand your dominion endures through all generations.\nR. The Lord is gracious and merciful; slow to anger, and of great kindness.",
+    "gospelAcclamation": "See Isaiah 45:8",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nLet the clouds rain down the Just One,\nand the earth bring forth a Savior.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 11:11-15"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/121026.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/12-10.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-01-26",
+  "monthDay": "1/26",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saints Timothy and Titus, Bishops",
+  "lectionary": "520/317",
+  "readings": {
+    "firstReading": "2 Timothy 1:1-8",
+    "psalm": "Psalm 96:1-2a, 2b-3, 7-8a, 10",
+    "psalmRefrain": "Proclaim God’s marvelous deeds to all the nations.",
+    "psalmText": "R. (3) Proclaim God’s marvelous deeds to all the nations.\nSing to the LORD a new song;\nsing to the LORD, all you lands.\nSing to the LORD; bless his name.\nR. Proclaim God’s marvelous deeds to all the nations.\nAnnounce his salvation, day after day.\nTell his glory among the nations;\namong all peoples, his wondrous deeds.\nR. Proclaim God’s marvelous deeds to all the nations.\nGive to the LORD, you families of nations,\ngive to the LORD glory and praise;\ngive to the LORD the glory due his name!\nR. Proclaim God’s marvelous deeds to all the nations.\nSay among the nations: The LORD is king.\nHe has made the world firm, not to be moved;\nhe governs the peoples with equity.\nR. Proclaim God’s marvelous deeds to all the nations.",
+    "gospelAcclamation": "See 2 Timothy 1:10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOur Savior Jesus Christ has destroyed death\nand brought life to light through the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 3:22-30"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/012626.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-26.json"
+}

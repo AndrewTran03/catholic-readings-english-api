@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-28",
+  "monthDay": "9/28",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Twenty-sixth Week in Ordinary Time",
+  "lectionary": "455",
+  "readings": {
+    "firstReading": "Job 1:6-22",
+    "psalm": "Psalm 17:1bcd, 2-3, 6-7",
+    "psalmRefrain": "Incline your ear to me and hear my word.",
+    "psalmText": "R. (6) Incline your ear to me and hear my word.\nHear, O LORD, a just suit;\nattend to my outcry;\nhearken to my prayer from lips without deceit.\nR. Incline your ear to me and hear my word.\nFrom you let my judgment come;\nyour eyes behold what is right.\nThough you test my heart, searching it in the night,\nthough you try me with fire, you shall find no malice in me.\nR. Incline your ear to me and hear my word.\nI call upon you, for you will answer me, O God;\nincline your ear to me; hear my word.\nShow your wondrous mercies,\nO savior of those who flee\nfrom their foes to refuge at your right hand.\nR. Incline your ear to me and hear my word.",
+    "gospelAcclamation": "Mark 10:45",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Son of Man came to serve\nand to give his life as a ransom for many.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 9:46-50"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/092826.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-28.json"
+}

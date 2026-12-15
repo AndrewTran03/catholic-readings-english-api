@@ -1,0 +1,19 @@
+{
+  "date": "2025-10-31",
+  "monthDay": "10/31",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Thirtieth Week in Ordinary Time",
+  "lectionary": "483",
+  "readings": {
+    "firstReading": "Romans 9:1-5",
+    "psalm": "Psalm 147:12-13, 14-15, 19-20",
+    "psalmRefrain": "Praise the Lord, Jerusalem.",
+    "psalmText": "R. Praise the Lord, Jerusalem.\nGlorify the LORD, O Jerusalem;\npraise your God, O Zion.\nFor he has strengthened the bars of your gates;\nhe has blessed your children within you.\nR. Praise the Lord, Jerusalem.\nHe has granted peace in your borders;\nwith the best of wheat he fills you.\nHe sends forth his command to the earth;\nswiftly runs his word!\nR. Praise the Lord, Jerusalem.\nHe has proclaimed his word to Jacob,\nhis statutes and his ordinances to Israel.\nHe has not done thus for any other nation;\nhis ordinances he has not made known to them. Alleluia.\nR. Praise the Lord, Jerusalem.",
+    "gospelAcclamation": "John 10:27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 14:1-6"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/103125.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-31.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2025-05-03",
+  "monthDay": "5/3",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Feast of Saints Philip and James, Apostles",
+  "lectionary": "561",
+  "readings": {
+    "firstReading": "1 Corinthians 15:1-8",
+    "psalm": "Psalm 19:2-3, 4-5",
+    "psalmRefrain": "Their message goes out through all the earth.",
+    "psalmText": "R. (5) Their message goes out through all the earth.\nor:\nR. Alleluia.\nThe heavens declare the glory of God;\nand the firmament proclaims his handiwork.\nDay pours out the word to day;\nand night to night imparts knowledge.\nR. Their message goes out through all the earth.\nor:\nR. Alleluia.\nNot a word nor a discourse\nwhose voice is not heard;\nThrough all the earth their voice resounds,\nand to the ends of the world, their message.\nR. Their message goes out through all the earth.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 14:6b, 9c",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the way, the truth, and the life, says the Lord;\nPhilip, whoever has seen me has seen the Father.\nR. Alleluia, alleluia.",
+    "gospel": "John 14:6-14"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/050325.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/05-03.json"
+}

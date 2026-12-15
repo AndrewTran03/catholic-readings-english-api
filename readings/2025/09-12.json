@@ -1,0 +1,19 @@
+{
+  "date": "2025-09-12",
+  "monthDay": "9/12",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Twenty-third Week in Ordinary Time",
+  "lectionary": "441",
+  "readings": {
+    "firstReading": "1 Timothy 1:1-2, 12-14",
+    "psalm": "Psalm 16:1b-2a and 5, 7-8, 11",
+    "psalmRefrain": "You are my inheritance, O Lord.",
+    "psalmText": "R. (see 5) You are my inheritance, O Lord.\nKeep me, O God, for in you I take refuge;\nI say to the LORD, “My Lord are you.”\nO LORD, my allotted portion and my cup,\nyou it is who hold fast my lot.\nR. You are my inheritance, O Lord.\nI bless the LORD who counsels me;\neven in the night my heart exhorts me.\nI set the LORD ever before me;\nwith him at my right hand I shall not be disturbed.\nR. You are my inheritance, O Lord.\nYou will show me the path to life,\nfullness of joys in your presence,\nthe delights at your right hand forever.\nR. You are my inheritance, O Lord.",
+    "gospelAcclamation": "See John 17:17b, 17a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYour word, O Lord, is truth;\nconsecrate us in the truth.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 6:39-42"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/091225.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-12.json"
+}

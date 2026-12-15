@@ -1,0 +1,19 @@
+{
+  "date": "2025-08-07",
+  "monthDay": "8/7",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Eighteenth Week in Ordinary Time",
+  "lectionary": "410",
+  "readings": {
+    "firstReading": "Numbers 20:1-13",
+    "psalm": "Psalm 95:1-2, 6-7, 8-9",
+    "psalmRefrain": "If today you hear his voice, harden not your hearts.",
+    "psalmText": "R. (8) If today you hear his voice, harden not your hearts.\nCome, let us sing joyfully to the LORD;\nlet us acclaim the Rock of our salvation.\nLet us come into his presence with thanksgiving;\nlet us joyfully sing psalms to him.\nR. If today you hear his voice, harden not your hearts.\nCome, let us bow down in worship;\nlet us kneel before the LORD who made us.\nFor he is our God,\nand we are the people he shepherds, the flock he guides.\nR. If today you hear his voice, harden not your hearts.\nOh, that today you would hear his voice:\n“Harden not your hearts as at Meribah,\nas in the day of Massah in the desert,\nWhere your fathers tested me;\nthey tested me though they had seen my works.”\nR. If today you hear his voice, harden not your hearts.",
+    "gospelAcclamation": "Matthew 16:18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYou are Peter, and upon this rock I will build my Church,\nand the gates of the netherworld shall not prevail against it.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 16:13-23"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/080725.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-07.json"
+}

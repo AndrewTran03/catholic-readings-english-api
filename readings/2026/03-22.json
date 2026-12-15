@@ -1,0 +1,20 @@
+{
+  "date": "2026-03-22",
+  "monthDay": "3/22",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Fifth Sunday of Lent",
+  "lectionary": "34",
+  "readings": {
+    "firstReading": "Ezekiel 37:12-14",
+    "psalm": "Psalm 130:1-2, 3-4, 5-6, 7-8",
+    "psalmRefrain": "With the Lord there is mercy and fullness of redemption.",
+    "psalmText": "R. (7) With the Lord there is mercy and fullness of redemption.\nOut of the depths I cry to you, O LORD;\nLORD, hear my voice!\nLet your ears be attentive\nto my voice in supplication.\nR. With the Lord there is mercy and fullness of redemption.\nIf you, O LORD, mark iniquities,\nLORD, who can stand?\nBut with you is forgiveness,\nthat you may be revered.\nR. With the Lord there is mercy and fullness of redemption.\nI trust in the LORD;\nmy soul trusts in his word.\nMore than sentinels wait for the dawn,\nlet Israel wait for the LORD.\nR. With the Lord there is mercy and fullness of redemption.\nFor with the LORD is kindness\nand with him is plenteous redemption;\nAnd he will redeem Israel\nfrom all their iniquities.\nR. With the Lord there is mercy and fullness of redemption.",
+    "secondReading": "Romans 8:8-11",
+    "gospelAcclamation": "John 11:25a, 26",
+    "gospelAcclamationText": "I am the resurrection and the life, says the Lord;\nwhoever believes in me, even if he dies, will never die.",
+    "gospel": "John 11:1-45"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/032226.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/03-22.json"
+}

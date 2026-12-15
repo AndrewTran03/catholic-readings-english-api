@@ -1,0 +1,18 @@
+{
+  "date": "2025-12-30",
+  "monthDay": "12/30",
+  "season": "Christmas",
+  "source": "usccb",
+  "title": "The Sixth Day in the Octave of Christmas",
+  "lectionary": "203",
+  "readings": {
+    "firstReading": "1 John 2:12-17",
+    "psalm": "Psalm 96:7-8a, 8b-9, 10",
+    "psalmRefrain": "Let the heavens be glad and the earth rejoice!",
+    "psalmText": "R. (11a) Let the heavens be glad and the earth rejoice!\nGive to the LORD, you families of nations,\ngive to the LORD glory and praise;\ngive to the LORD the glory due his name!\nR. Let the heavens be glad and the earth rejoice!\nBring gifts, and enter his courts;\nworship the LORD in holy attire.\nTremble before him, all the earth.\nR. Let the heavens be glad and the earth rejoice!\nSay among the nations: The LORD is king.\nHe has made the world firm, not to be moved;\nhe governs the peoples with equity.\nR. Let the heavens be glad and the earth rejoice!",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nA holy day has dawned upon us.\nCome, you nations, and adore the Lord.\nToday a great light has come upon the earth.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 2:36-40"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/123025.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/12-30.json"
+}

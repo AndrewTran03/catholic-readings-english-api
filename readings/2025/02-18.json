@@ -1,0 +1,19 @@
+{
+  "date": "2025-02-18",
+  "monthDay": "2/18",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Sixth Week in Ordinary Time",
+  "lectionary": "336",
+  "readings": {
+    "firstReading": "Genesis 6:5-8; 7:1-5, 10",
+    "psalm": "Psalm 29:1a, 2, 3ac-4, 3b & 9c-10",
+    "psalmRefrain": "The Lord will bless his people with peace.",
+    "psalmText": "R. (11b) The Lord will bless his people with peace.\nGive to the LORD, you sons of God,\ngive to the LORD glory and praise,\nGive to the LORD the glory due his name;\nadore the LORD in holy attire.\nR. The Lord will bless his people with peace.\nThe voice of the LORD is over the waters,\nthe LORD, over vast waters.\nThe voice of the LORD is mighty;\nthe voice of the LORD is majestic.\nR. The Lord will bless his people with peace.\nThe God of glory thunders,\nand in his temple all say, “Glory!”\nThe LORD is enthroned above the flood;\nthe LORD is enthroned as king forever.\nR. The Lord will bless his people with peace.",
+    "gospelAcclamation": "John 14:23",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever loves me will keep my word, says the Lord;\nand my Father will love him\nand we will come to him.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 8:14-21"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/021825.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/02-18.json"
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2025-08-03",
+  "monthDay": "8/3",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Eighteenth Sunday in Ordinary Time",
+  "lectionary": "114",
+  "readings": {
+    "firstReading": "Ecclesiastes 1:2; 2:21-23",
+    "psalm": "Psalm 90:3-4, 5-6, 12-13, 14 and 17",
+    "psalmRefrain": "If today you hear his voice, harden not your hearts.",
+    "psalmText": "R. (1) If today you hear his voice, harden not your hearts.\nYou turn man back to dust,\nsaying, “Return, O children of men.”\nFor a thousand years in your sight\nare as yesterday, now that it is past,\nor as a watch of the night.\nR. If today you hear his voice, harden not your hearts.\nYou make an end of them in their sleep;\nthe next morning they are like the changing grass,\nWhich at dawn springs up anew,\nbut by evening wilts and fades.\nR. If today you hear his voice, harden not your hearts.\nTeach us to number our days aright,\nthat we may gain wisdom of heart.\nReturn, O LORD! How long?\nHave pity on your servants!\nR. If today you hear his voice, harden not your hearts.\nFill us at daybreak with your kindness,\nthat we may shout for joy and gladness all our days.\nAnd may the gracious care of the LORD our God be ours;\nprosper the work of our hands for us!\nProsper the work of our hands!\nR. If today you hear his voice, harden not your hearts.",
+    "secondReading": "Colossians 3:1-5, 9-11",
+    "gospelAcclamation": "Matthew 5:3",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are the poor in spirit,\nfor theirs is the kingdom of heaven.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 12:13-21"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/080325.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-03.json"
+}

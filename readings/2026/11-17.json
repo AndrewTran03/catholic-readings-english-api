@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-17",
+  "monthDay": "11/17",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Elizabeth of Hungary, Religious",
+  "lectionary": "498",
+  "readings": {
+    "firstReading": "Revelation 3:1-6, 14-22",
+    "psalm": "Psalm 15:2-3a, 3bc-4ab, 5",
+    "psalmRefrain": "I will seat the victor beside me on my throne.",
+    "psalmText": "R. (Rev. 3: 21) I will seat the victor beside me on my throne.\nHe who walks blamelessly and does justice;\nwho thinks the truth in his heart\nand slanders not with his tongue.\nR. I will seat the victor beside me on my throne.\nWho harms not his fellow man,\nnor takes up a reproach against his neighbor;\nBy whom the reprobate is despised,\nwhile he honors those who fear the LORD.\nR. I will seat the victor beside me on my throne.\nWho lends not his money at usury\nand accepts no bribe against the innocent.\nHe who does these things\nshall never be disturbed.\nR. I will seat the victor beside me on my throne.",
+    "gospelAcclamation": "1 John 4:10b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nGod loved us, and sent his Son\nas expiation for our sins.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 19:1-10"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/111726.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/11-17.json"
+}

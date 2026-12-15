@@ -1,0 +1,19 @@
+{
+  "date": "2025-04-09",
+  "monthDay": "4/9",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Wednesday of the Fifth Week of Lent",
+  "lectionary": "253",
+  "readings": {
+    "firstReading": "Daniel 3:14-20, 91-92, 95",
+    "psalm": "Daniel 3:52, 53, 54, 55, 56",
+    "psalmRefrain": "Glory and praise for ever!",
+    "psalmText": "R. (52b) Glory and praise for ever!\n\"Blessed are you, O Lord, the God of our fathers,\npraiseworthy and exalted above all forever;\nAnd blessed is your holy and glorious name,\npraiseworthy and exalted above all for all ages.\"\nR. Glory and praise for ever!\n\"Blessed are you in the temple of your holy glory,\npraiseworthy and exalted above all forever.\nR. Glory and praise for ever!\n\"Blessed are you on the throne of your kingdom,\npraiseworthy and exalted above all forever.\"\nR. Glory and praise for ever!\n\"Blessed are you who look into the depths\nfrom your throne upon the cherubim;\npraiseworthy and exalted above all forever.\"\nR. Glory and praise for ever!\n\"Blessed are you in the firmament of heaven,\npraiseworthy and glorious forever.\"\nR. Glory and praise for ever!",
+    "gospelAcclamation": "See Luke 8:15",
+    "gospelAcclamationText": "Blessed are they who have kept the word with a generous heart\nand yield a harvest through perseverance.",
+    "gospel": "John 8:31-42"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/040925.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/04-09.json"
+}
