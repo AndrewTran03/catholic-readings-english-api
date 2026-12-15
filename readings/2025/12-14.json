@@ -1,0 +1,20 @@
+{
+  "date": "2025-12-14",
+  "monthDay": "12/14",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Third Sunday of Advent",
+  "lectionary": "7",
+  "readings": {
+    "firstReading": "Isaiah 35:1-6a, 10",
+    "psalm": "Psalm 146:6-7, 8-9, 9-10.",
+    "psalmRefrain": "Lord, come and save us.",
+    "psalmText": "R. (cf. Is 35:4) Lord, come and save us.\nor:\nR. Alleluia.\nThe LORD God keeps faith forever,\nsecures justice for the oppressed,\ngives food to the hungry.\nThe LORD sets captives free.\nR. Lord, come and save us.\nor:\nR. Alleluia.\nThe LORD gives sight to the blind;\nthe LORD raises up those who were bowed down.\nThe LORD loves the just;\nthe LORD protects strangers.\nR. Lord, come and save us.\nor:\nR. Alleluia.\nThe fatherless and the widow he sustains,\nbut the way of the wicked he thwarts.\nThe LORD shall reign forever;\nyour God, O Zion, through all generations.\nR. Lord, come and save us.\nor:\nR. Alleluia.",
+    "secondReading": "James 5:7-10",
+    "gospelAcclamation": "Isaiah 61:1 (cited in Lk 4:18)",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Spirit of the Lord is upon me,\nbecause he has anointed me\nto bring glad tidings to the poor.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 11:2-11"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/121425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/12-14.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-02-24",
+  "monthDay": "2/24",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Tuesday of the First Week of Lent",
+  "lectionary": "225",
+  "readings": {
+    "firstReading": "Isaiah 55:10-11",
+    "psalm": "Psalm 34:4-5, 6-7, 16-17, 18-19",
+    "psalmRefrain": "From all their distress God rescues the just.",
+    "psalmText": "R. (18b) From all their distress God rescues the just.\nGlorify the LORD with me,\nlet us together extol his name.\nI sought the LORD, and he answered me\nand delivered me from all my fears.\nR. From all their distress God rescues the just.\nLook to him that you may be radiant with joy,\nand your faces may not blush with shame.\nWhen the poor one called out, the LORD heard,\nand from all his distress he saved him.\nR. From all their distress God rescues the just.\nThe LORD has eyes for the just,\nand ears for their cry.\nThe LORD confronts the evildoers,\nto destroy remembrance of them from the earth.\nR. From all their distress God rescues the just.\nWhen the just cry out, the LORD hears them,\nand from all their distress he rescues them.\nThe LORD is close to the brokenhearted;\nand those who are crushed in spirit he saves.\nR. From all their distress God rescues the just.",
+    "gospelAcclamation": "Matthew 4:4b",
+    "gospelAcclamationText": "One does not live on bread alone,\nbut on every word that comes forth from the mouth of God.",
+    "gospel": "Matthew 6:7-15"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/022426.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/02-24.json"
+}

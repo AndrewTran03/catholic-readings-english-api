@@ -1,0 +1,20 @@
+{
+  "date": "2025-11-27",
+  "monthDay": "11/27",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thanksgiving Day - Thanksgiving Day [In the Dioceses of the United States]",
+  "lectionary": "943-947",
+  "readings": {
+    "firstReading": "Sirach 50:22-24",
+    "psalm": "Psalm 145:2-3, 4-5, 6-7, 8-9, 10-11",
+    "psalmRefrain": "I will praise your name for ever, Lord.",
+    "psalmText": "R. (see 1) I will praise your name for ever, Lord.\nEvery day will I bless you,\nand I will praise your name forever and ever.\nGreat is the LORD and highly to be praised;\nhis greatness is unsearchable.\nR. I will praise your name for ever, Lord.\nGeneration after generation praises your works\nand proclaims your might.\nThey speak of the splendor of your glorious majesty\nand tell of your wondrous works.\nR. I will praise your name for ever, Lord.\nThey discourse of the power of your terrible deeds\nand declare your greatness.\nThey publish the fame of your abundant goodness\nand joyfully sing of your justice.\nR. I will praise your name for ever, Lord.\nThe LORD is gracious and merciful,\nslow to anger and of great kindness.\nThe LORD is good to all\nand compassionate toward all his works.\nR. I will praise your name for ever, Lord.\nLet all your works give you thanks, O LORD,\nand let your faithful ones bless you.\nLet them discourse of the glory of your Kingdom\nand speak of your might.\nR. I will praise your name for ever, Lord",
+    "secondReading": "1 Corinthians 1:3-9",
+    "gospelAcclamation": "1 Thessalonians 5:18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIn all circumstances, give thanks,\nfor this is the will of God for you in Christ Jesus.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 17:11-19"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/112725-Thanksgiving.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-27.json"
+}

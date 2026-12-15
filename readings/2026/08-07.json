@@ -1,0 +1,19 @@
+{
+  "date": "2026-08-07",
+  "monthDay": "8/7",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Eighteenth Week in Ordinary Time",
+  "lectionary": "411",
+  "readings": {
+    "firstReading": "Nahum 2:1, 3; 3:1-3, 6-7",
+    "psalm": "Deuteronomy 32:35cd-36ab, 39abcd, 41",
+    "psalmRefrain": "It is I who deal death and give life.",
+    "psalmText": "R. (39c) It is I who deal death and give life.\nClose at hand is the day of their disaster,\nand their doom is rushing upon them!\nSurely, the LORD shall do justice for his people;\non his servants he shall have pity.\nR. It is I who deal death and give life.\n“Learn then that I, I alone, am God,\nand there is no god besides me.\nIt is I who bring both death and life,\nI who inflict wounds and heal them.”\nR. It is I who deal death and give life.\nI will sharpen my flashing sword,\nand my hand shall lay hold of my quiver,\n“With vengeance I will repay my foes\nand requite those who hate me.”\nR. It is I who deal death and give life.",
+    "gospelAcclamation": "Matthew 5:10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are they who are persecuted for the sake of righteousness;\nfor theirs is the Kingdom of heaven.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 16:24-28"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/080726.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-07.json"
+}

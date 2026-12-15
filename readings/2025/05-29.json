@@ -1,0 +1,20 @@
+{
+  "date": "2025-05-29",
+  "monthDay": "5/29",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Solemnity of the Ascension of the Lord",
+  "lectionary": "58",
+  "readings": {
+    "firstReading": "Acts 1:1-11",
+    "psalm": "Psalm 47:2-3, 6-7, 8-9",
+    "psalmRefrain": "God mounts his throne to shouts of joy: a blare of trumpets for the Lord.",
+    "psalmText": "R (6) God mounts his throne to shouts of joy: a blare of trumpets for the Lord.\nor:\nR Alleluia.\nAll you peoples, clap your hands,\nshout to God with cries of gladness,\nFor the LORD, the Most High, the awesome,\nis the great king over all the earth.\nR God mounts his throne to shouts of joy: a blare of trumpets for the Lord.\nor:\nR Alleluia.\nGod mounts his throne amid shouts of joy;\nthe LORD, amid trumpet blasts.\nSing praise to God, sing praise;\nsing praise to our king, sing praise.\nR God mounts his throne to shouts of joy: a blare of trumpets for the Lord.\nor:\nR Alleluia.\nFor king of all the earth is God;\nsing hymns of praise.\nGod reigns over the nations,\nGod sits upon his holy throne.\nR God mounts his throne to shouts of joy: a blare of trumpets for the Lord.\nor:\nR Alleluia.",
+    "secondReading": "Ephesians 1:17-23",
+    "gospelAcclamation": "Matthew 28:19a, 20b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nGo and teach all nations, says the Lord;\nI am with you always, until the end of the world.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 24:46-53"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/052925-Ascension.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/05-29.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2025-12-26",
+  "monthDay": "12/26",
+  "season": "Christmas",
+  "source": "usccb",
+  "title": "Feast of Saint Stephen, First Martyr",
+  "lectionary": "696",
+  "readings": {
+    "firstReading": "Acts 6:8-10; 7:54-59",
+    "psalm": "Psalm 31:3cd-4, 6 and 8ab, 16bc and 17",
+    "psalmRefrain": "Into your hands, O Lord, I commend my spirit.",
+    "psalmText": "R. (6) Into your hands, O Lord, I commend my spirit.\nBe my rock of refuge,\na stronghold to give me safety.\nYou are my rock and my fortress;\nfor your name's sake you will lead and guide me.\nR. Into your hands, O Lord, I commend my spirit.\nInto your hands I commend my spirit;\nyou will redeem me, O LORD, O faithful God.\nI will rejoice and be glad because of your mercy.\nR. Into your hands, O Lord, I commend my spirit.\nRescue me from the clutches of my enemies and my persecutors.\nLet your face shine upon your servant;\nsave me in your kindness.\nR. Into your hands, O Lord, I commend my spirit.",
+    "gospelAcclamation": "Psalm 118:26a, 27a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed is he who comes in the name of the LORD:\nthe LORD is God and has given us light.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 10:17-22"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/122625.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/12-26.json"
+}

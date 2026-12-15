@@ -1,0 +1,19 @@
+{
+  "date": "2025-04-23",
+  "monthDay": "4/23",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Wednesday in the Octave of Easter",
+  "lectionary": "263",
+  "readings": {
+    "firstReading": "Acts 3:1-10",
+    "psalm": "Psalm 105:1-2, 3-4, 6-7, 8-9",
+    "psalmRefrain": "Rejoice, O hearts that seek the Lord.",
+    "psalmText": "R.(3b) Rejoice, O hearts that seek the Lord.\nor:\nR. Alleluia.\nGive thanks to the LORD, invoke his name;\nmake known among the nations his deeds.\nSing to him, sing his praise,\nproclaim all his wondrous deeds.\nR. Rejoice, O hearts that seek the Lord.\nor:\nR. Alleluia.\nGlory in his holy name;\nrejoice, O hearts that seek the LORD!\nLook to the LORD in his strength;\nseek to serve him constantly.\nR. Rejoice, O hearts that seek the Lord.\nor:\nR. Alleluia.\nYou descendants of Abraham, his servants,\nsons of Jacob, his chosen ones!\nHe, the LORD, is our God;\nthroughout the earth his judgments prevail.\nR. Rejoice, O hearts that seek the Lord.\nor:\nR. Alleluia.\nHe remembers forever his covenant\nwhich he made binding for a thousand generations--\nWhich he entered into with Abraham\nand by his oath to Isaac.\nR. Rejoice, O hearts that seek the Lord.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "Psalm 118:24",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThis is the day the LORD has made;\nlet us be glad and rejoice in it.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 24:13-35"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/042325.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/04-23.json"
+}

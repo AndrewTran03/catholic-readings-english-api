@@ -1,0 +1,20 @@
+{
+  "date": "2025-07-20",
+  "monthDay": "7/20",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Sixteenth Sunday in Ordinary Time",
+  "lectionary": "108",
+  "readings": {
+    "firstReading": "Genesis 18:1-10a",
+    "psalm": "Psalm 15:2-3, 3-4, 5",
+    "psalmRefrain": "He who does justice will live in the presence of the Lord.",
+    "psalmText": "R.(1a) He who does justice will live in the presence of the Lord.\nOne who walks blamelessly and does justice;\nwho thinks the truth in his heart\nand slanders not with his tongue.\nR. He who does justice will live in the presence of the Lord.\nWho harms not his fellow man,\nnor takes up a reproach against his neighbor;\nby whom the reprobate is despised,\nwhile he honors those who fear the LORD.\nR. He who does justice will live in the presence of the Lord.\nWho lends not his money at usury\nand accepts no bribe against the innocent.\nOne who does these things\nshall never be disturbed.\nR. He who does justice will live in the presence of the Lord.",
+    "secondReading": "Colossians 1:24-28",
+    "gospelAcclamation": "Cf. Luke 8:15",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are they who have kept the word with a generous heart\nand yield a harvest through perseverance.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 10:38-42"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/072025.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-20.json"
+}

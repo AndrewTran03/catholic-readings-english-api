@@ -1,0 +1,19 @@
+{
+  "date": "2026-01-30",
+  "monthDay": "1/30",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Third Week of Ordinary Time",
+  "lectionary": "321",
+  "readings": {
+    "firstReading": "2 Samuel 11:1-4a, 5-10a, 13-17",
+    "psalm": "Psalm 51:3-4, 5-6a, 6bcd-7, 10-11",
+    "psalmRefrain": "Be merciful, O Lord, for we have sinned.",
+    "psalmText": "R. (see 3a) Be merciful, O Lord, for we have sinned.\nHave mercy on me, O God, in your goodness;\nin the greatness of your compassion wipe out my offense.\nThoroughly wash me from my guilt\nand of my sin cleanse me.\nR. Be merciful, O Lord, for we have sinned.\nFor I acknowledge my offense,\nand my sin is before me always:\n“Against you only have I sinned,\nand done what is evil in your sight.”\nR. Be merciful, O Lord, for we have sinned.\nI have done such evil in your sight\nthat you are just in your sentence,\nblameless when you condemn.\nTrue, I was born guilty,\na sinner, even as my mother conceived me.\nR. Be merciful, O Lord, for we have sinned.\nLet me hear the sounds of joy and gladness;\nthe bones you have crushed shall rejoice.\nTurn away your face from my sins,\nand blot out all my guilt.\nR. Be merciful, O Lord, for we have sinned.",
+    "gospelAcclamation": "Matthew 11:25",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, Father, Lord of heaven and earth;\nyou have revealed to little ones the mysteries of the Kingdom.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 4:26-34"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/013026.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-30.json"
+}

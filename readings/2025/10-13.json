@@ -1,0 +1,19 @@
+{
+  "date": "2025-10-13",
+  "monthDay": "10/13",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Twenty-eighth Week in Ordinary Time",
+  "lectionary": "467",
+  "readings": {
+    "firstReading": "Romans 1:1-7",
+    "psalm": "Psalm 98:1bcde, 2-3ab, 3cd-4",
+    "psalmRefrain": "The Lord has made known his salvation.",
+    "psalmText": "R. (2a) The Lord has made known his salvation.\nSing to the LORD a new song,\nfor he has done wondrous deeds;\nHis right hand has won victory for him,\nhis holy arm.\nR. The Lord has made known his salvation.\nThe LORD has made his salvation known:\nin the sight of the nations he has revealed his justice.\nHe has remembered his kindness and his faithfulness\ntoward the house of Israel.\nR. The Lord has made known his salvation.\nAll the ends of the earth have seen\nthe salvation by our God.\nSing joyfully to the LORD, all you lands;\nbreak into song; sing praise.\nR. The Lord has made known his salvation.",
+    "gospelAcclamation": "Psalm 95:8",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIf today you hear his voice,\nharden not your hearts.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 11:29-32"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/101325.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-13.json"
+}

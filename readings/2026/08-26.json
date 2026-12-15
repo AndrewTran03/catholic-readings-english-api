@@ -1,0 +1,19 @@
+{
+  "date": "2026-08-26",
+  "monthDay": "8/26",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Twenty-first Week in Ordinary Time",
+  "lectionary": "427",
+  "readings": {
+    "firstReading": "2 Thessalonians 3:6-10, 16-18",
+    "psalm": "Psalm 128:1-2, 4-5",
+    "psalmRefrain": "Blessed are those who fear the Lord.",
+    "psalmText": "R. (1) Blessed are those who fear the Lord.\nBlessed are you who fear the LORD,\nwho walk in his ways!\nFor you shall eat the fruit of your handiwork;\nblessed shall you be, and favored.\nR. Blessed are those who fear the Lord.\nBehold, thus is the man blessed\nwho fears the LORD.\nThe LORD bless you from Zion:\nmay you see the prosperity of Jerusalem\nall the days of your life.\nR. Blessed are those who fear the Lord.",
+    "gospelAcclamation": "1 John 2:5",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever keeps the word of Christ,\nthe love of God is truly perfected in him.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 23:27-32"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/082626.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-26.json"
+}

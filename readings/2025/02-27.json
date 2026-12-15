@@ -1,0 +1,19 @@
+{
+  "date": "2025-02-27",
+  "monthDay": "2/27",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Seventh Week in Ordinary Time",
+  "lectionary": "344",
+  "readings": {
+    "firstReading": "Sirach 5:1-8",
+    "psalm": "Psalm 1:1-4, 6",
+    "psalmRefrain": "Blessed are they who hope in the Lord.",
+    "psalmText": "R. (40:5a) Blessed are they who hope in the Lord.\nBlessed the man who follows not\nthe counsel of the wicked\nNor walks in the way of sinners,\nnor sits in the company of the insolent,\nBut delights in the law of the LORD\nand meditates on his law day and night.\nR. Blessed are they who hope in the Lord.\nHe is like a tree\nplanted near running water,\nThat yields its fruit in due season,\nand whose leaves never fade.\nWhatever he does, prospers.\nR. Blessed are they who hope in the Lord.\nNot so the wicked, not so;\nthey are like chaff which the wind drives away.\nFor the LORD watches over the way of the just,\nbut the way of the wicked vanishes.\nR. Blessed are they who hope in the Lord.",
+    "gospelAcclamation": "1 Thessalonians 2:13",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nReceive the word of God, not as the word of men,\nbut as it truly is, the word of God.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 9:41-50"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/022725.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/02-27.json"
+}

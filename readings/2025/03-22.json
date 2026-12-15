@@ -1,0 +1,19 @@
+{
+  "date": "2025-03-22",
+  "monthDay": "3/22",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Saturday of the Second Week of Lent",
+  "lectionary": "235",
+  "readings": {
+    "firstReading": "Micah 7:14-15, 18-20",
+    "psalm": "Psalm 103:1-2, 3-4, 9-10, 11-12",
+    "psalmRefrain": "The Lord is kind and merciful.",
+    "psalmText": "R. (8a) The Lord is kind and merciful.\nBless the LORD, O my soul;\nand all my being, bless his holy name.\nBless the LORD, O my soul,\nand forget not all his benefits.\nR. The Lord is kind and merciful.\nHe pardons all your iniquities,\nhe heals all your ills.\nHe redeems your life from destruction,\nhe crowns you with kindness and compassion.\nR. The Lord is kind and merciful.\nHe will not always chide,\nnor does he keep his wrath forever.\nNot according to our sins does he deal with us,\nnor does he requite us according to our crimes.\nR. The Lord is kind and merciful.\nFor as the heavens are high above the earth,\nso surpassing is his kindness toward those who fear him.\nAs far as the east is from the west,\nso far has he put our transgressions from us.\nR. The Lord is kind and merciful.",
+    "gospelAcclamation": "Luke 15:18",
+    "gospelAcclamationText": "I will get up and go to my father and shall say to him,\nFather, I have sinned against heaven and against you.",
+    "gospel": "Luke 15:1-3, 11-32"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/032225.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/03-22.json"
+}

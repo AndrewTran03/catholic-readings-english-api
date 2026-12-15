@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-04",
+  "monthDay": "6/4",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Ninth Week in Ordinary Time",
+  "lectionary": "356",
+  "readings": {
+    "firstReading": "2 Timothy 2:8-15",
+    "psalm": "Psalm 25:4-5ab, 8-9, 10 and 14",
+    "psalmRefrain": "Teach me your ways, O Lord.",
+    "psalmText": "R. (4) Teach me your ways, O Lord.\nYour ways, O LORD, make known to me;\nteach me your paths,\nGuide me in your truth and teach me,\nfor you are God my savior.\nR. Teach me your ways, O Lord.\nGood and upright is the LORD;\nthus he shows sinners the way.\nHe guides the humble to justice,\nhe teaches the humble his way.\nR. Teach me your ways, O Lord.\nAll the paths of the LORD are kindness and constancy\ntoward those who keep his covenant and his decrees.\nThe friendship of the LORD is with those who fear him,\nand his covenant, for their instruction.\nR. Teach me your ways, O Lord.",
+    "gospelAcclamation": "See 2 Timothy 1:10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOur Savior Jesus Christ has destroyed death\nand brought life to light through the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 12:28-34"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/060426.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-04.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2025-08-08",
+  "monthDay": "8/8",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Dominic, Priest",
+  "lectionary": "411",
+  "readings": {
+    "firstReading": "Deuteronomy 4:32-40",
+    "psalm": "Psalm 77:12-13, 14-15, 16 and 21",
+    "psalmRefrain": "I remember the deeds of the Lord.",
+    "psalmText": "R. (12a) I remember the deeds of the Lord.\nI remember the deeds of the LORD;\nyes, I remember your wonders of old.\nAnd I meditate on your works;\nyour exploits I ponder.\nR. I remember the deeds of the Lord.\nO God, your way is holy;\nwhat great god is there like our God?\nYou are the God who works wonders;\namong the peoples you have made known your power.\nR. I remember the deeds of the Lord.\nWith your strong arm you redeemed your people,\nthe sons of Jacob and Joseph.\nYou led your people like a flock\nunder the care of Moses and Aaron.\nR. I remember the deeds of the Lord.",
+    "gospelAcclamation": "Matthew 5:10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are they who are persecuted for the sake of righteousness;\nfor theirs is the Kingdom of heaven.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 16:24-28"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/080825.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-08.json"
+}

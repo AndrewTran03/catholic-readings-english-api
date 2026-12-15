@@ -1,0 +1,19 @@
+{
+  "date": "2025-09-01",
+  "monthDay": "9/1",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Twenty-second Week in Ordinary Time",
+  "lectionary": "431",
+  "readings": {
+    "firstReading": "1 Thessalonians 4:13-18",
+    "psalm": "Psalm 96:1 and 3, 4-5, 11-12, 13",
+    "psalmRefrain": "The Lord comes to judge the earth.",
+    "psalmText": "R. (13b) The Lord comes to judge the earth.\nSing to the LORD a new song;\nsing to the LORD, all you lands.\nTell his glory among the nations;\namong all peoples, his wondrous deeds.\nR. The Lord comes to judge the earth.\nFor great is the LORD and highly to be praised;\nawesome is he, beyond all gods.\nFor all the gods of the nations are things of nought,\nbut the LORD made the heavens.\nR. The Lord comes to judge the earth.\nLet the heavens be glad and the earth rejoice;\nlet the sea and what fills it resound;\nlet the plains be joyful and all that is in them!\nThen shall all the trees of the forest exult.\nR. The Lord comes to judge the earth.\nBefore the LORD, for he comes;\nfor he comes to rule the earth.\nHe shall rule the world with justice\nand the peoples with his constancy.\nR. The Lord comes to judge the earth.",
+    "gospelAcclamation": "See Luke 4:18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Spirit of the Lord is upon me;\nhe has sent me to bring glad tidings to the poor.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 4:16-30"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/090125.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-01.json"
+}

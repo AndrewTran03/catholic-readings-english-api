@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-19",
+  "monthDay": "6/19",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Eleventh Week in Ordinary Time",
+  "lectionary": "369",
+  "readings": {
+    "firstReading": "2 Kings 11:1-4, 9-18, 20",
+    "psalm": "Psalm 132:11, 12, 13-14, 17-18",
+    "psalmRefrain": "The Lord has chosen Zion for his dwelling.",
+    "psalmText": "R. (13) The Lord has chosen Zion for his dwelling.\nThe LORD swore to David\na firm promise from which he will not withdraw:\n“Your own offspring\nI will set upon your throne.”\nR. The Lord has chosen Zion for his dwelling.\n“If your sons keep my covenant\nand the decrees which I shall teach them,\nTheir sons, too, forever\nshall sit upon your throne.”\nR. The Lord has chosen Zion for his dwelling.\nFor the LORD has chosen Zion;\nhe prefers her for his dwelling.\n“Zion is my resting place forever;\nin her will I dwell, for I prefer her.”\nR. The Lord has chosen Zion for his dwelling.\n“In her will I make a horn to sprout forth for David;\nI will place a lamp for my anointed.\nHis enemies I will clothe with shame,\nbut upon him my crown shall shine.”\nR. The Lord has chosen Zion for his dwelling.",
+    "gospelAcclamation": "Matthew 5:3",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are the poor in spirit;\nfor theirs is the Kingdom of heaven.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 6:19-23"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/061926.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-19.json"
+}

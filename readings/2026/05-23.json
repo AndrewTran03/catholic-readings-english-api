@@ -1,0 +1,19 @@
+{
+  "date": "2026-05-23",
+  "monthDay": "5/23",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Saturday of the Seventh Week of Easter - Mass in the Morning",
+  "lectionary": "302",
+  "readings": {
+    "firstReading": "Acts 28:16-20, 30-31",
+    "psalm": "Psalm 11:4, 5 and 7",
+    "psalmRefrain": "The just will gaze on your face, O Lord.",
+    "psalmText": "R. (see 7b) The just will gaze on your face, O Lord.\nor:\nR. Alleluia.\nThe LORD is in his holy temple;\nthe LORD's throne is in heaven.\nHis eyes behold,\nhis searching glance is on mankind.\nR. The just will gaze on your face, O Lord.\nor:\nR. Alleluia.\nThe LORD searches the just and the wicked;\nthe lover of violence he hates.\nFor the LORD is just, he loves just deeds;\nthe upright shall see his face.\nR. The just will gaze on your face, O Lord.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 16:7, 13",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI will send to you the Spirit of truth, says the Lord;\nhe will guide you to all truth.\nR. Alleluia, alleluia.",
+    "gospel": "John 21:20-25"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/052326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/05-23.json"
+}

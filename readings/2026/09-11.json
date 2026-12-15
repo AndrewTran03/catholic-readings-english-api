@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-11",
+  "monthDay": "9/11",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Twenty-third Week in Ordinary Time",
+  "lectionary": "441",
+  "readings": {
+    "firstReading": "1 Corinthians 9:16-19, 22b-27",
+    "psalm": "Psalm 84:3, 4, 5-6, 12",
+    "psalmRefrain": "How lovely is your dwelling place, Lord, mighty God!",
+    "psalmText": "R. (2) How lovely is your dwelling place, Lord, mighty God!\nMy soul yearns and pines\nfor the courts of the LORD.\nMy heart and my flesh\ncry out for the living God.\nR. How lovely is your dwelling place, Lord, mighty God!\nEven the sparrow finds a home,\nand the swallow a nest\nin which she puts her young—\nYour altars, O LORD of hosts,\nmy king and my God!\nR. How lovely is your dwelling place, Lord, mighty God!\nBlessed they who dwell in your house!\ncontinually they praise you.\nBlessed the men whose strength you are!\ntheir hearts are set upon the pilgrimage.\nR. How lovely is your dwelling place, Lord, mighty God!\nFor a sun and a shield is the LORD God;\ngrace and glory he bestows;\nThe LORD withholds no good thing\nfrom those who walk in sincerity.\nR. How lovely is your dwelling place, Lord, mighty God!",
+    "gospelAcclamation": "See John 17:17b, 17a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYour word, O Lord, is truth;\nconsecrate us in the truth.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 6:39-42"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/091126.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-11.json"
+}

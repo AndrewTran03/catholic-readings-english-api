@@ -1,0 +1,19 @@
+{
+  "date": "2026-08-17",
+  "monthDay": "8/17",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Twentieth Week in Ordinary Time",
+  "lectionary": "419",
+  "readings": {
+    "firstReading": "Ezekiel 24:15-23",
+    "psalm": "Deuteronomy 32:18-19, 20, 21",
+    "psalmRefrain": "You have forgotten God who gave you birth.",
+    "psalmText": "R. (see 18a) You have forgotten God who gave you birth.\nYou were unmindful of the Rock that begot you.\nYou forgot the God who gave you birth.\nWhen the LORD saw this, he was filled with loathing\nand anger toward his sons and daughters.\nR. You have forgotten God who gave you birth.\n“I will hide my face from them,” he said,\n“and see what will then become of them.\nWhat a fickle race they are,\nsons with no loyalty in them!”\nR. You have forgotten God who gave you birth.\n“Since they have provoked me with their ‘no-god’\nand angered me with their vain idols,\nI will provoke them with a ‘no-people’;\nwith a foolish nation I will anger them.”\nR. You have forgotten God who gave you birth.",
+    "gospelAcclamation": "Matthew 5:3",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are the poor in spirit;\nfor theirs is the Kingdom of heaven.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 19:16-22"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/081726.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-17.json"
+}

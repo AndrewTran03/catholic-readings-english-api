@@ -1,0 +1,20 @@
+{
+  "date": "2025-11-02",
+  "monthDay": "11/2",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "The Commemoration of All the Faithful Departed - (All Souls)",
+  "lectionary": "668",
+  "readings": {
+    "firstReading": "Wisdom 3:1-9",
+    "psalm": "Psalm 23:1-3a, 3b-4, 5, 6",
+    "psalmRefrain": "The Lord is my shepherd; there is nothing I shall want.",
+    "psalmText": "R. (1) The Lord is my shepherd; there is nothing I shall want.\nor:\nR. Though I walk in the valley of darkness, I fear no evil, for you are with me.\nThe LORD is my shepherd; I shall not want.\nIn verdant pastures he gives me repose;\nbeside restful waters he leads me;\nhe refreshes my soul.\nR. The Lord is my shepherd; there is nothing I shall want.\nor:\nR. Though I walk in the valley of darkness, I fear no evil, for you are with me.\nHe guides me in right paths\nfor his name’s sake.\nEven though I walk in the dark valley\nI fear no evil; for you are at my side\nwith your rod and your staff\nthat give me courage.\nR. The Lord is my shepherd; there is nothing I shall want.\nor:\nR. Though I walk in the valley of darkness, I fear no evil, for you are with me.\nYou spread the table before me\nin the sight of my foes;\nYou anoint my head with oil;\nmy cup overflows.\nR. The Lord is my shepherd; there is nothing I shall want.\nor:\nR. Though I walk in the valley of darkness, I fear no evil, for you are with me.\nOnly goodness and kindness follow me\nall the days of my life;\nand I shall dwell in the house of the LORD\nfor years to come.\nR. The Lord is my shepherd; there is nothing I shall want.\nor:\nR. Though I walk in the valley of darkness, I fear no evil, for you are with me.",
+    "secondReading": "Romans 5:5-11",
+    "gospelAcclamation": "Matthew 25:34",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nCome, you who are blessed by my Father;\ninherit the Kingdom prepared for you from the foundation of the world.\nR. Alleluia, alleluia.",
+    "gospel": "John 6:37-40"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/110225.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-02.json"
+}

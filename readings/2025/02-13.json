@@ -1,0 +1,19 @@
+{
+  "date": "2025-02-13",
+  "monthDay": "2/13",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Fifth Week in Ordinary Time",
+  "lectionary": "332",
+  "readings": {
+    "firstReading": "Genesis 2:18-25",
+    "psalm": "Psalm 128:1-2, 3, 4-5",
+    "psalmRefrain": "Blessed are those who fear the Lord.",
+    "psalmText": "R. (see 1a) Blessed are those who fear the Lord.\nBlessed are you who fear the LORD,\nwho walk in his ways!\nFor you shall eat the fruit of your handiwork;\nblessed shall you be, and favored.\nR. Blessed are those who fear the Lord.\nYour wife shall be like a fruitful vine\nin the recesses of your home;\nYour children like olive plants\naround your table.\nR. Blessed are those who fear the Lord.\nBehold, thus is the man blessed\nwho fears the LORD.\nThe LORD bless you from Zion:\nmay you see the prosperity of Jerusalem\nall the days of your life.\nR. Blessed are those who fear the Lord.",
+    "gospelAcclamation": "James 1:21bc",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nHumbly welcome the word that has been planted in you\nand is able to save your souls.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 7:24-30"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/021325.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/02-13.json"
+}

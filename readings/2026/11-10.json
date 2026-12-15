@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-10",
+  "monthDay": "11/10",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Leo the Great, Pope and Doctor of the Church",
+  "lectionary": "492",
+  "readings": {
+    "firstReading": "Titus 2:1-8, 11-14",
+    "psalm": "Psalm 37:3-4, 18 and 23, 27 and 29",
+    "psalmRefrain": "The salvation of the just comes from the Lord.",
+    "psalmText": "R. (39a) The salvation of the just comes from the Lord.\nTrust in the LORD and do good,\nthat you may dwell in the land and be fed in security.\nTake delight in the LORD,\nand he will grant you your heart’s requests.\nR. The salvation of the just comes from the Lord.\nThe LORD watches over the lives of the wholehearted;\ntheir inheritance lasts forever.\nBy the LORD are the steps of a man made firm,\nand he approves his way.\nR. The salvation of the just comes from the Lord.\nTurn from evil and do good,\nthat you may abide forever;\nThe just shall possess the land\nand dwell in it forever.\nR. The salvation of the just comes from the Lord.",
+    "gospelAcclamation": "John 14:23",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever loves me will keep my word,\nand my Father will love him,\nand we will come to him.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 17:7-10"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/111026.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/11-10.json"
+}

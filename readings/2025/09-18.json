@@ -1,0 +1,19 @@
+{
+  "date": "2025-09-18",
+  "monthDay": "9/18",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Twenty-fourth Week in Ordinary Time",
+  "lectionary": "446",
+  "readings": {
+    "firstReading": "1 Timothy 4:12-16",
+    "psalm": "Psalm 111:7-8, 9, 10",
+    "psalmRefrain": "How great are the works of the Lord!",
+    "psalmText": "R.(2) How great are the works of the Lord!\nThe works of his hands are faithful and just;\nsure are all his precepts,\nReliable forever and ever,\nwrought in truth and equity.\nR. How great are the works of the Lord!\nHe has sent deliverance to his people;\nhe has ratified his covenant forever;\nholy and awesome is his name.\nR. How great are the works of the Lord!\nThe fear of the LORD is the beginning of wisdom;\nprudent are all who live by it.\nHis praise endures forever.\nR. How great are the works of the Lord!",
+    "gospelAcclamation": "Matthew 11:28",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nCome to me, all you who labor and are burdened,\nand I will give you rest, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 7:36-50"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/091825.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-18.json"
+}

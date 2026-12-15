@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-17",
+  "monthDay": "9/17",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Twenty-fourth Week in Ordinary Time",
+  "lectionary": "446",
+  "readings": {
+    "firstReading": "1 Corinthians 15:1-11",
+    "psalm": "Psalm 118:1b-2, 16ab-17, 28",
+    "psalmRefrain": "Give thanks to the Lord, for he is good.",
+    "psalmText": "R. (1) Give thanks to the Lord, for he is good.\nGive thanks to the LORD, for he is good,\nfor his mercy endures forever.\nLet the house of Israel say,\n“His mercy endures forever.”\nR. Give thanks to the Lord, for he is good.\n“The right hand of the LORD is exalted;\nthe right hand of the Lord has struck with power.”\nI shall not die, but live,\nand declare the works of the LORD.\nR. Give thanks to the Lord, for he is good.\nYou are my God, and I give thanks to you;\nO my God, I extol you.\nR. Give thanks to the Lord, for he is good.",
+    "gospelAcclamation": "Matthew 11:28",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nCome to me, all you who labor and are burdened,\nand I will give you rest, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 7:36-50"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/091726.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-17.json"
+}

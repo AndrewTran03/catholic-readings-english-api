@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-05",
+  "monthDay": "10/5",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Twenty-seventh Week in Ordinary Time",
+  "lectionary": "461",
+  "readings": {
+    "firstReading": "Galatians 1:6-12",
+    "psalm": "Psalm 111:1b-2, 7-8, 9, 10c",
+    "psalmRefrain": "The Lord will remember his covenant for ever.",
+    "psalmText": "R. (5) The Lord will remember his covenant for ever.\nor:\nR. Alleluia.\nI will give thanks to the LORD with all my heart\nin the company and assembly of the just.\nGreat are the works of the LORD,\nexquisite in all their delights.\nR. The Lord will remember his covenant for ever.\nor:\nR. Alleluia.\nThe works of his hands are faithful and just;\nsure are all his precepts,\nReliable forever and ever,\nwrought in truth and equity.\nR. The Lord will remember his covenant for ever.\nor:\nR. Alleluia.\nHe has sent deliverance to his people;\nhe has ratified his covenant forever;\nholy and awesome is his name.\nHis praise endures forever.\nR. The Lord will remember his covenant for ever.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 13:34",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI give you a new commandment:\nlove one another as I have loved you.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 10:25-37"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/100526.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-05.json"
+}

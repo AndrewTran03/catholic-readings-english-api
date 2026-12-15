@@ -1,0 +1,19 @@
+{
+  "date": "2026-08-25",
+  "monthDay": "8/25",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Twenty-first Week in Ordinary Time",
+  "lectionary": "426",
+  "readings": {
+    "firstReading": "2 Thessalonians 2:1-3a, 14-17",
+    "psalm": "Psalm 96:10, 11-12, 13",
+    "psalmRefrain": "The Lord comes to judge the earth.",
+    "psalmText": "R. (13b) The Lord comes to judge the earth.\nSay among the nations: The LORD is king.\nHe has made the world firm, not to be moved;\nhe governs the peoples with equity.\nR. The Lord comes to judge the earth.\nLet the heavens be glad and the earth rejoice;\nlet the sea and what fills it resound;\nlet the plains be joyful and all that is in them!\nThen shall all the trees of the forest exult.\nR. The Lord comes to judge the earth.\nBefore the LORD, for he comes;\nfor he comes to rule the earth.\nHe shall rule the world with justice\nand the peoples with his constancy.\nR. The Lord comes to judge the earth.",
+    "gospelAcclamation": "Hebrews 4:12",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe word of God is living and effective,\nable to discern reflections and thoughts of the heart.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 23:23-26"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/082526.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-25.json"
+}

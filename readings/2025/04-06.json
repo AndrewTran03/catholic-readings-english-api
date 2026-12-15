@@ -1,0 +1,35 @@
+{
+  "date": "2025-04-06",
+  "monthDay": "4/6",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Fifth Sunday of Lent - Year C Readings",
+  "lectionary": "36",
+  "readings": {
+    "firstReading": "Isaiah 43:16-21",
+    "psalm": "Psalm 126:1-2, 2-3, 4-5, 6.",
+    "psalmRefrain": "The Lord has done great things for us; we are filled with joy.",
+    "psalmText": "R. (3) The Lord has done great things for us; we are filled with joy.\nWhen the LORD brought back the captives of Zion,\nwe were like men dreaming.\nThen our mouth was filled with laughter,\nand our tongue with rejoicing.\nR. The Lord has done great things for us; we are filled with joy.\nThen they said among the nations,\n“The LORD has done great things for them.”\nThe LORD has done great things for us;\nwe are glad indeed.\nR. The Lord has done great things for us; we are filled with joy.\nRestore our fortunes, O LORD,\nlike the torrents in the southern desert.\nThose that sow in tears\nshall reap rejoicing.\nR. The Lord has done great things for us; we are filled with joy.\nAlthough they go forth weeping,\ncarrying the seed to be sown,\nThey shall come back rejoicing,\ncarrying their sheaves.\nR. The Lord has done great things for us; we are filled with joy.",
+    "secondReading": "Philippians 3:8-14",
+    "gospelAcclamation": "Joel 2:12-13",
+    "gospelAcclamationText": "Even now, says the Lord,\nreturn to me with your whole heart;\nfor I am gracious and merciful.",
+    "gospel": "John 8:1-11"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/040625-YearC.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/04-06.json",
+  "additionalMasses": [
+    {
+      "name": "Scrutiny Year A Readings",
+      "readings": {
+        "firstReading": "Ezekiel 37:12-14",
+        "psalm": "Psalm 130:1-2, 3-4, 5-6, 7-8",
+        "psalmRefrain": "With the Lord there is mercy and fullness of redemption.",
+        "psalmText": "R. (7) With the Lord there is mercy and fullness of redemption.\nOut of the depths I cry to you, O LORD;\nLORD, hear my voice!\nLet your ears be attentive\nto my voice in supplication.\nR. With the Lord there is mercy and fullness of redemption.\nIf you, O LORD, mark iniquities,\nLORD, who can stand?\nBut with you is forgiveness,\nthat you may be revered.\nR. With the Lord there is mercy and fullness of redemption.\nI trust in the LORD;\nmy soul trusts in his word.\nMore than sentinels wait for the dawn,\nlet Israel wait for the LORD.\nR. With the Lord there is mercy and fullness of redemption.\nFor with the LORD is kindness\nand with him is plenteous redemption;\nAnd he will redeem Israel\nfrom all their iniquities.\nR. With the Lord there is mercy and fullness of redemption.",
+        "secondReading": "Romans 8:8-11",
+        "gospelAcclamation": "John 11:25a, 26",
+        "gospelAcclamationText": "I am the resurrection and the life, says the Lord;\nwhoever believes in me, even if he dies, will never die.",
+        "gospel": "John 11:1-45"
+      }
+    }
+  ]
+}

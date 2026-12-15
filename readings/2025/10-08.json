@@ -1,0 +1,19 @@
+{
+  "date": "2025-10-08",
+  "monthDay": "10/8",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Twenty-seventh Week in Ordinary Time",
+  "lectionary": "463",
+  "readings": {
+    "firstReading": "Jonah 4:1-11",
+    "psalm": "Psalm 86:3-4, 5-6, 9-10",
+    "psalmRefrain": "Lord, you are merciful and gracious.",
+    "psalmText": "R. (15) Lord, you are merciful and gracious.\nHave mercy on me, O Lord,\nfor to you I call all the day.\nGladden the soul of your servant,\nfor to you, O Lord, I lift up my soul.\nR. Lord, you are merciful and gracious.\nFor you, O Lord, are good and forgiving,\nabounding in kindness to all who call upon you.\nHearken, O LORD, to my prayer\nand attend to the sound of my pleading.\nR. Lord, you are merciful and gracious.\nAll the nations you have made shall come\nand worship you, O Lord,\nand glorify your name.\nFor you are great, and you do wondrous deeds;\nyou alone are God.\nR. Lord, you are merciful and gracious.",
+    "gospelAcclamation": "Romans 8:15bc",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYou have received a spirit of adoption as sons\nthrough which we cry: Abba! Father!\nR. Alleluia, alleluia.",
+    "gospel": "Luke 11:1-4"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/100825.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-08.json"
+}

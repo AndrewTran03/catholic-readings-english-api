@@ -1,0 +1,19 @@
+{
+  "date": "2025-02-26",
+  "monthDay": "2/26",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Seventh Week in Ordinary Time",
+  "lectionary": "343",
+  "readings": {
+    "firstReading": "Sirach 4:11-19",
+    "psalm": "Psalm 119:165, 168, 171, 172, 174, 175",
+    "psalmRefrain": "O Lord, great peace have they who love your law.",
+    "psalmText": "R. (165a) O Lord, great peace have they who love your law.\nThose who love your law have great peace,\nand for them there is no stumbling block.\nR. O Lord, great peace have they who love your law.\nI keep your precepts and your decrees,\nfor all my ways are before you.\nR. O Lord, great peace have they who love your law.\nMy lips pour forth your praise,\nbecause you teach me your statutes.\nR. O Lord, great peace have they who love your law.\nMay my tongue sing of your promise,\nfor all your commands are just.\nR. O Lord, great peace have they who love your law.\nI long for your salvation, O LORD,\nand your law is my delight.\nR. O Lord, great peace have they who love your law.\nLet my soul live to praise you,\nand may your ordinances help me.\nR. O Lord, great peace have they who love your law.",
+    "gospelAcclamation": "John 14:6",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the way and the truth and the life, says the Lord;\nno one comes to the Father except through me.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 9:38-40"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/022625.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/02-26.json"
+}

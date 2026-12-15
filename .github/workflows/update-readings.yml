@@ -1,0 +1,148 @@
+name: Sync English Catholic Readings
+
+on:
+  schedule:
+    # Weekly (Sundays at 06:00 UTC) so current and upcoming USCCB readings stay fresh.
+    - cron: "0 6 * * 0"
+  workflow_dispatch:
+    inputs:
+      year:
+        description: "Optional specific year to run (defaults to current UTC year + next year if script exists)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: update-readings
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run yearly reading generator(s) for current year
+        env:
+          INPUT_YEAR: ${{ inputs.year }}
+        run: |
+          if [ -n "$INPUT_YEAR" ]; then
+            SCRIPT="src/generate_${INPUT_YEAR}_readings.py"
+            if [ ! -f "$SCRIPT" ]; then
+              echo "::error::Missing yearly generator script: $SCRIPT"
+              exit 1
+            fi
+            echo "Running $SCRIPT..."
+            PYTHONPATH=. python "$SCRIPT"
+            exit 0
+          fi
+
+          CURRENT_YEAR=$(date -u +%Y)
+          NEXT_YEAR=$((CURRENT_YEAR + 1))
+
+          CURRENT_SCRIPT="src/generate_${CURRENT_YEAR}_readings.py"
+          if [ ! -f "$CURRENT_SCRIPT" ]; then
+            echo "::error::Missing generator for current year (${CURRENT_YEAR}): ${CURRENT_SCRIPT}"
+            exit 1
+          fi
+          echo "Running $CURRENT_SCRIPT..."
+          PYTHONPATH=. python "$CURRENT_SCRIPT"
+
+          NEXT_SCRIPT="src/generate_${NEXT_YEAR}_readings.py"
+          if [ -f "$NEXT_SCRIPT" ]; then
+            echo "Running $NEXT_SCRIPT..."
+            PYTHONPATH=. python "$NEXT_SCRIPT"
+          else
+            echo "Skipping ${NEXT_YEAR} (${NEXT_SCRIPT} does not exist yet)."
+          fi
+
+      - name: Validate mappings and generated readings
+        run: PYTHONPATH=. python src/validate.py
+
+      - name: Open or update pull request with new/updated readings
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -z "$(git status --porcelain readings/)" ]; then
+            echo "No new or updated readings found; skipping PR."
+            exit 0
+          fi
+
+          BRANCH="bot/sync-readings"
+          CHANGED=$(git status --porcelain readings/ | grep -v 'readings/index.json' | wc -l | tr -d ' ')
+          if [ "$CHANGED" -gt 0 ]; then
+            TITLE="chore(readings): sync ${CHANGED} new/updated English reading(s)"
+          else
+            TITLE="chore(readings): refresh readings index manifest"
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git checkout -B "$BRANCH"
+          git add readings/
+          git commit -m "$TITLE"
+          git push --force origin "$BRANCH"
+
+          SUMMARY=$(git diff --stat main..."$BRANCH" | tail -n 1)
+          BODY=$(printf '%s\n' \
+            "Automated weekly sync of English Catholic Mass readings (USCCB)." \
+            "" \
+            "- **Changes:** ${SUMMARY}" \
+            "- **Validation:** \`PYTHONPATH=. python src/validate.py\` passed (73 books, \`readings/index.json\`, and all daily JSON files)." \
+            "" \
+            "Review the diff and merge into \`main\` to publish via GitHub Pages.")
+
+          EXISTING_PR=$(gh pr list --base main --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$EXISTING_PR" ]; then
+            gh pr edit "$EXISTING_PR" --title "$TITLE" --body "$BODY"
+            echo "Updated existing PR #${EXISTING_PR}."
+          else
+            gh pr create --base main --head "$BRANCH" --title "$TITLE" --body "$BODY"
+          fi
+
+      - name: Open annual reminder issue for next year's generator (Nov-Dec)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          CURRENT_MONTH=$(date -u +%-m)
+          CURRENT_YEAR=$(date -u +%Y)
+          NEXT_YEAR=$((CURRENT_YEAR + 1))
+          NEXT_SCRIPT="src/generate_${NEXT_YEAR}_readings.py"
+
+          if [ "$CURRENT_MONTH" -lt 11 ] || [ -f "$NEXT_SCRIPT" ]; then
+            exit 0
+          fi
+
+          TITLE="Add ${NEXT_SCRIPT}"
+          EXISTING=$(gh issue list --state open --search "in:title \"${TITLE}\"" --json number --jq 'length')
+          if [ "$EXISTING" -gt 0 ]; then
+            echo "Reminder issue already open for ${NEXT_YEAR}; skipping duplicate."
+            exit 0
+          fi
+
+          BODY=$(printf '%s\n' \
+            "It is time to add next year's yearly generator script before **January 1, ${NEXT_YEAR}** so USCCB daily readings for ${NEXT_YEAR} are generated automatically." \
+            "" \
+            "### Steps" \
+            "1. Copy \`src/generate_${CURRENT_YEAR}_readings.py\` to \`${NEXT_SCRIPT}\`." \
+            "2. Set \`YEAR = ${NEXT_YEAR}\` and clear/update \`URL_OVERRIDES\` for ${NEXT_YEAR}." \
+            "3. Run \`PYTHONPATH=. python ${NEXT_SCRIPT}\` and \`PYTHONPATH=. python src/validate.py\`." \
+            "4. Push to \`main\` and close this issue.")
+          gh issue create --title "$TITLE" --body "$BODY"

@@ -1,0 +1,19 @@
+{
+  "date": "2025-02-01",
+  "monthDay": "2/1",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Third Week in Ordinary Time",
+  "lectionary": "322",
+  "readings": {
+    "firstReading": "Hebrews 11:1-2, 8-19",
+    "psalm": "Luke 1:69-70, 71-72, 73-75",
+    "psalmRefrain": "Blessed be the Lord the God of Israel; he has come to his people.",
+    "psalmText": "R. (see 68) Blessed be the Lord the God of Israel; he has come to his people.\nHe has raised up for us a mighty savior,\nborn of the house of his servant David.\nR. Blessed be the Lord the God of Israel; he has come to his people.\nThrough his holy prophets he promised of old.\nthat he would save us from our sins\nfrom the hands of all who hate us.\nHe promised to show mercy to our fathers\nand to remember his holy covenant.\nR. Blessed be the Lord the God of Israel; he has come to his people.\nThis was the oath he swore to our father Abraham:\nto set us free from the bonds of our enemies,\nfree to worship him without fear,\nholy and righteous in his sight\nall the days of our life.\nR. Blessed be the Lord the God of Israel; he has come to his people.",
+    "gospelAcclamation": "John 3:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nGod so loved the world that he gave his only-begotten Son,\nso that everyone who believes in him might have eternal life.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 4:35-41"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/020125.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/02-01.json"
+}

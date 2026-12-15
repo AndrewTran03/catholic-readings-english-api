@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-27",
+  "monthDay": "11/27",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Thirty-fourth Week in Ordinary Time",
+  "lectionary": "507",
+  "readings": {
+    "firstReading": "Revelation 20:1-4, 11—21:2",
+    "psalm": "Psalm 84:3, 4, 5-6a, 8a",
+    "psalmRefrain": "Here God lives among his people.",
+    "psalmText": "R. (Revelation 21:3b) Here God lives among his people.\nMy soul yearns and pines\nfor the courts of the LORD.\nMy heart and my flesh\ncry out for the living God.\nR. Here God lives among his people.\nEven the sparrow finds a home,\nand the swallow a nest\nin which she puts her young–\nYour altars, O LORD of hosts,\nmy king and my God!\nR. Here God lives among his people.\nBlessed they who dwell in your house!\ncontinually they praise you.\nBlessed the men whose strength you are!\nThey go from strength to strength.\nR. Here God lives among his people.",
+    "gospelAcclamation": "Luke 21:28",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nStand erect and raise your heads\nbecause your redemption is at hand.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 21:29-33"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/112726.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/11-27.json"
+}

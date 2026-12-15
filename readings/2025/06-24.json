@@ -1,0 +1,35 @@
+{
+  "date": "2025-06-24",
+  "monthDay": "6/24",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Solemnity of the Nativity of Saint John the Baptist - Mass during the Day",
+  "lectionary": "587",
+  "readings": {
+    "firstReading": "Isaiah 49:1-6",
+    "psalm": "Psalm 139:1b-3, 13-14ab, 14c-15",
+    "psalmRefrain": "I praise you, for I am wonderfully made.",
+    "psalmText": "R. (14) I praise you, for I am wonderfully made.\nO LORD, you have probed me, you know me:\nyou know when I sit and when I stand;\nyou understand my thoughts from afar.\nMy journeys and my rest you scrutinize,\nwith all my ways you are familiar.\nR. I praise you for I am wonderfully made.\nTruly you have formed my inmost being;\nyou knit me in my mother’s womb.\nI give you thanks that I am fearfully, wonderfully made;\nwonderful are your works.\nR. I praise you, for I am wonderfully made.\nMy soul also you knew full well;\nnor was my frame unknown to you\nWhen I was made in secret,\nwhen I was fashioned in the depths of the earth.\nR. I praise you, for I am wonderfully made.",
+    "secondReading": "Acts 13:22-26",
+    "gospelAcclamation": "See Luke 1:76",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYou, child, will be called prophet of the Most High,\nfor you will go before the Lord to prepare his way.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 1:57-66, 80"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/062425-Mass.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-24.json",
+  "additionalMasses": [
+    {
+      "name": "Vigil",
+      "readings": {
+        "firstReading": "Jeremiah 1:4-10",
+        "psalm": "Psalm 71:1-2, 3-4a, 5-6ab, 15ab and 17",
+        "psalmRefrain": "Since my mother’s womb, you have been my strength.",
+        "psalmText": "R. (6) Since my mother’s womb, you have been my strength.\nIn you, O LORD, I take refuge;\nlet me never be put to shame.\nIn your justice rescue me, and deliver me;\nincline your ear to me, and save me.\nR. Since my mother’s womb, you have been my strength.\nBe my rock of refuge,\na stronghold to give me safety,\nfor you are my rock and my fortress.\nO my God, rescue me from the hand of the wicked.\nR. Since my mother’s womb, you have been my strength.\nFor you are my hope, O Lord;\nmy trust, O LORD, from my youth.\nOn you I depend from birth;\nfrom my mother’s womb you are my strength.\nR. Since my mother’s womb, you have been my strength.\nMy mouth shall declare your justice,\nday by day your salvation.\nO God, you have taught me from my youth,\nand till the present I proclaim your wondrous deeds.\nR. Since my mother’s womb, you have been my strength.",
+        "secondReading": "1 Peter 1:8-12",
+        "gospelAcclamation": "See John 1:7; Luke 1:17",
+        "gospelAcclamationText": "R. Alleluia, alleluia.\nHe came to testify to the light,\nto prepare a people fit for the Lord.\nR. Alleluia, alleluia.",
+        "gospel": "Luke 1:5-17"
+      }
+    }
+  ]
+}

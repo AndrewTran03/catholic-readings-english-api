@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-13",
+  "monthDay": "12/13",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Third Sunday of Advent",
+  "lectionary": "8",
+  "readings": {
+    "firstReading": "Isaiah 61:1-2a, 10-11",
+    "psalm": "Luke 1:46-48, 49-50, 53-54",
+    "psalmRefrain": "My soul rejoices in my God.",
+    "psalmText": "R. (Is 61:10b) My soul rejoices in my God.\nMy soul proclaims the greatness of the Lord;\nmy spirit rejoices in God my Savior,\nfor he has looked upon his lowly servant.\nFrom this day all generations will call me blessed:\nR. My soul rejoices in my God.\nthe Almighty has done great things for me,\nand holy is his Name.\nHe has mercy on those who fear him\nin every generation.\nR. My soul rejoices in my God.\nHe has filled the hungry with good things,\nand the rich he has sent away empty.\nHe has come to the help of his servant Israel\nfor he has remembered his promise of mercy,\nR. My soul rejoices in my God.",
+    "secondReading": "1 Thessalonians 5:16-24",
+    "gospelAcclamation": "Isaiah 61:1 (cited in Luke 4:18)",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Spirit of the Lord is upon me,\nbecause he has anointed me\nto bring glad tidings to the poor.\nR. Alleluia, alleluia.",
+    "gospel": "John 1:6-8, 19-28"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/121326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/12-13.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-26",
+  "monthDay": "7/26",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saints Joachim and Anne, Parents of the Blessed Virgin Mary",
+  "lectionary": "400",
+  "readings": {
+    "firstReading": "Exodus 24:3-8",
+    "psalm": "Psalm 50:1b-2, 5-6, 14-15",
+    "psalmRefrain": "Offer to God a sacrifice of praise.",
+    "psalmText": "R. (14a) Offer to God a sacrifice of praise.\nGod the LORD has spoken and summoned the earth,\nfrom the rising of the sun to its setting.\nFrom Zion, perfect in beauty,\nGod shines forth.\nR. Offer to God a sacrifice of praise.\n“Gather my faithful ones before me,\nthose who have made a covenant with me by sacrifice.”\nAnd the heavens proclaim his justice;\nfor God himself is the judge.\nR. Offer to God a sacrifice of praise.\n“Offer to God praise as your sacrifice\nand fulfill your vows to the Most High;\nThen call upon me in time of distress;\nI will rescue you, and you shall glorify me.”\nR. Offer to God a sacrifice of praise.",
+    "gospelAcclamation": "James 1:21bc",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nHumbly welcome the word that has been planted in you\nand is able to save your souls.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 13:24-30"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/072625.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-26.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-12",
+  "monthDay": "7/12",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Fourteenth Week in Ordinary Time",
+  "lectionary": "388",
+  "readings": {
+    "firstReading": "Genesis 49:29-32; 50:15-26a",
+    "psalm": "Psalm 105:1-2, 3-4, 6-7",
+    "psalmRefrain": "Be glad you lowly ones; may your hearts be glad!",
+    "psalmText": "R. (see Psalm 69:33) Be glad you lowly ones; may your hearts be glad!\nGive thanks to the LORD, invoke his name;\nmake known among the nations his deeds.\nSing to him, sing his praise,\nproclaim all his wondrous deeds.\nR. Be glad you lowly ones; may your hearts be glad!\nGlory in his holy name;\nrejoice, O hearts that seek the LORD!\nLook to the LORD in his strength;\nseek to serve him constantly.\nR. Be glad you lowly ones; may your hearts be glad!\nYou descendants of Abraham, his servants,\nsons of Jacob, his chosen ones!\nHe, the LORD, is our God;\nthroughout the earth his judgments prevail.\nR. Be glad you lowly ones; may your hearts be glad!",
+    "gospelAcclamation": "1 Peter 4:14",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIf you are insulted for the name of Christ, blessed are you,\nfor the Spirit of God rests upon you.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 10:24-33"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/071225.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-12.json"
+}

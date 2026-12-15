@@ -1,0 +1,20 @@
+[tool.ruff]
+line-length = 120
+lint.select = ["F", "W", "I"]
+include = ["src/**/*.py"]
+exclude = ["src/**/*.ipynb"]
+
+[tool.ruff.format]
+quote-style = "double"
+line-ending = "lf"
+indent-style = "space"
+skip-magic-trailing-comma = false
+docstring-code-format = true
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["src/tests"]
+addopts = ["--strict-markers"]
+markers = [
+    "unit: marks tests as unit tests (deselect with '-m \"not unit\"')",
+]

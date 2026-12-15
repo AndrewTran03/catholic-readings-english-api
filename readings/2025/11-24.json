@@ -1,0 +1,19 @@
+{
+  "date": "2025-11-24",
+  "monthDay": "11/24",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Andrew Dŭng-Lạc, Priest, and Companions, Martyrs",
+  "lectionary": "503",
+  "readings": {
+    "firstReading": "Daniel 1:1-6, 8-20",
+    "psalm": "Daniel 3:52, 53, 54, 55, 56",
+    "psalmRefrain": "Glory and praise for ever!",
+    "psalmText": "R. (52b) Glory and praise for ever!\n\"Blessed are you, O Lord, the God of our fathers,\npraiseworthy and exalted above all forever;\nAnd blessed is your holy and glorious name,\npraiseworthy and exalted above all for all ages.\"\nR. Glory and praise for ever!\n\"Blessed are you in the temple of your holy glory,\npraiseworthy and glorious above all forever.\"\nR. Glory and praise for ever!\n\"Blessed are you on the throne of your Kingdom,\npraiseworthy and exalted above all forever.\"\nR. Glory and praise for ever!\n\"Blessed are you who look into the depths\nfrom your throne upon the cherubim,\npraiseworthy and exalted above all forever.\"\nR. Glory and praise for ever!\n\"Blessed are you in the firmament of heaven,\npraiseworthy and glorious forever.\"\nR. Glory and praise for ever!",
+    "gospelAcclamation": "Matthew 24:42a, 44",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nStay awake!\nFor you do not know when the Son of Man will come.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 21:1-4"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/112425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-24.json"
+}

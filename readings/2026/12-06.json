@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-06",
+  "monthDay": "12/6",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Second Sunday of Advent",
+  "lectionary": "5",
+  "readings": {
+    "firstReading": "Isaiah 40:1-5, 9-11",
+    "psalm": "Psalm 85:9-10-11-12, 13-14",
+    "psalmRefrain": "Lord, let us see your kindness, and grant us your salvation.",
+    "psalmText": "R. (8) Lord, let us see your kindness, and grant us your salvation.\nI will hear what God proclaims;\nthe LORD—for he proclaims peace to his people.\nNear indeed is his salvation to those who fear him,\nglory dwelling in our land.\nR. Lord, let us see your kindness, and grant us your salvation.\nKindness and truth shall meet;\njustice and peace shall kiss.\nTruth shall spring out of the earth,\nand justice shall look down from heaven.\nR. Lord, let us see your kindness, and grant us your salvation.\nThe LORD himself will give his benefits;\nour land shall yield its increase.\nJustice shall walk before him,\nand prepare the way of his steps.\nR. Lord, let us see your kindness, and grant us your salvation.",
+    "secondReading": "2 Peter 3:8-14",
+    "gospelAcclamation": "Luke 3:4, 6",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nPrepare the way of the Lord, make straight his paths:\nall flesh shall see the salvation of God.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 1:1-8"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/120626.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/12-06.json"
+}

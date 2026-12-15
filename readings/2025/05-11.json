@@ -1,0 +1,20 @@
+{
+  "date": "2025-05-11",
+  "monthDay": "5/11",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Fourth Sunday of Easter",
+  "lectionary": "51",
+  "readings": {
+    "firstReading": "Acts 13:14, 43-52",
+    "psalm": "Psalm 100:1-2, 3, 5",
+    "psalmRefrain": "We are his people, the sheep of his flock.",
+    "psalmText": "R.(3c) We are his people, the sheep of his flock.\nor:\nR. Alleluia.\nSing joyfully to the LORD, all you lands;\nserve the LORD with gladness;\ncome before him with joyful song.\nR. We are his people, the sheep of his flock.\nor:\nR. Alleluia.\nKnow that the LORD is God;\nhe made us, his we are;\nhis people, the flock he tends.\nR.We are his people, the sheep of his flock.\nor:\nR. Alleluia.\nThe LORD is good:\nhis kindness endures forever,\nand his faithfulness, to all generations.\nR.We are his people, the sheep of his flock.\nor:\nR. Alleluia.",
+    "secondReading": "Revelation 7:9, 14b-17",
+    "gospelAcclamation": "John 10:14",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the good shepherd, says the Lord;\nI know my sheep, and mine know me.\nR. Alleluia, alleluia.",
+    "gospel": "John 10:27-30"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/051125.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/05-11.json"
+}

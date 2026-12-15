@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-24",
+  "monthDay": "10/24",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Twenty-ninth Week in Ordinary Time",
+  "lectionary": "478",
+  "readings": {
+    "firstReading": "Ephesians 4:7-16",
+    "psalm": "Psalm 122:1-2, 3-4ab, 4cd-5",
+    "psalmRefrain": "Let us go rejoicing to the house of the Lord.",
+    "psalmText": "R. (1) Let us go rejoicing to the house of the Lord.\nI rejoiced because they said to me,\n“We will go up to the house of the LORD.”\nAnd now we have set foot\nwithin your gates, O Jerusalem.\nR. Let us go rejoicing to the house of the Lord.\nJerusalem, built as a city\nwith compact unity.\nTo it the tribes go up,\nthe tribes of the LORD.\nR. Let us go rejoicing to the house of the Lord.\nAccording to the decree for Israel,\nto give thanks to the name of the LORD.\nIn it are set up judgment seats,\nseats for the house of David.\nR. Let us go rejoicing to the house of the Lord.",
+    "gospelAcclamation": "Ezekiel 33:11",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI take no pleasure in the death of the wicked man, says the Lord,\nbut rather in his conversion that he may live.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 13:1-9"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/102426.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-24.json"
+}

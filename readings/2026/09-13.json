@@ -1,0 +1,20 @@
+{
+  "date": "2026-09-13",
+  "monthDay": "9/13",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Twenty-fourth Sunday in Ordinary Time",
+  "lectionary": "130",
+  "readings": {
+    "firstReading": "Sirach 27:30—28:7",
+    "psalm": "Psalm 103:1-2, 3-4, 9-10, 11-12",
+    "psalmRefrain": "The Lord is kind and merciful, slow to anger, and rich in compassion.",
+    "psalmText": "R. (8) The Lord is kind and merciful, slow to anger, and rich in compassion.\nBless the LORD, O my soul;\nand all my being, bless his holy name.\nBless the LORD, O my soul,\nand forget not all his benefits.\nR. The Lord is kind and merciful, slow to anger, and rich in compassion.\nHe pardons all your iniquities,\nheals all your ills.\nHe redeems your life from destruction,\ncrowns you with kindness and compassion.\nR. The Lord is kind and merciful, slow to anger, and rich in compassion.\nHe will not always chide,\nnor does he keep his wrath forever.\nNot according to our sins does he deal with us,\nnor does he requite us according to our crimes.\nR. The Lord is kind and merciful, slow to anger, and rich in compassion.\nFor as the heavens are high above the earth,\nso surpassing is his kindness toward those who fear him.\nAs far as the east is from the west,\nso far has he put our transgressions from us.\nR. The Lord is kind and merciful, slow to anger, and rich in compassion.",
+    "secondReading": "Romans 14:7-9",
+    "gospelAcclamation": "John 13:34",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI give you a new commandment, says the Lord:\nlove one another as I have loved you.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 18:21-35"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/091326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-13.json"
+}

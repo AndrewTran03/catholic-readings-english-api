@@ -1,0 +1,20 @@
+{
+  "date": "2025-10-26",
+  "monthDay": "10/26",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thirtieth Sunday in Ordinary Time",
+  "lectionary": "150",
+  "readings": {
+    "firstReading": "Sirach 35:12-14, 16-18",
+    "psalm": "Psalm 34:2-3, 17-18, 19, 23",
+    "psalmRefrain": "The Lord hears the cry of the poor.",
+    "psalmText": "R. (7a) The Lord hears the cry of the poor.\nI will bless the LORD at all times;\nhis praise shall be ever in my mouth.\nLet my soul glory in the LORD;\nthe lowly will hear me and be glad.\nR. The Lord hears the cry of the poor.\nThe LORD confronts the evildoers,\nto destroy remembrance of them from the earth.\nWhen the just cry out, the LORD hears them,\nand from all their distress he rescues them.\nR. The Lord hears the cry of the poor.\nThe LORD is close to the brokenhearted;\nand those who are crushed in spirit he saves.\nThe LORD redeems the lives of his servants;\nno one incurs guilt who takes refuge in him.\nR. The Lord hears the cry of the poor.",
+    "secondReading": "2 Timothy 4:6-8, 16-18",
+    "gospelAcclamation": "2 Corinthians 5:19",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nGod was reconciling the world to himself in Christ,\nand entrusting to us the message of salvation.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 18:9-14"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/102625.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-26.json"
+}

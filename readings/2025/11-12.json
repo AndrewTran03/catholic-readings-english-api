@@ -1,0 +1,19 @@
+{
+  "date": "2025-11-12",
+  "monthDay": "11/12",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Josaphat, Bishop and Martyr",
+  "lectionary": "493",
+  "readings": {
+    "firstReading": "Wisdom 6:1-11",
+    "psalm": "Psalm 82:3-4, 6-7",
+    "psalmRefrain": "Rise up, O God, bring judgment to the earth.",
+    "psalmText": "R. (8a) Rise up, O God, bring judgment to the earth.\nDefend the lowly and the fatherless;\nrender justice to the afflicted and the destitute.\nRescue the lowly and the poor;\nfrom the hand of the wicked deliver them.\nR. Rise up, O God, bring judgment to the earth.\nI said:\"You are gods,\nall of you sons of the Most High;\nyet like men you shall die,\nand fall like any prince.\"\nR. Rise up, O God, bring judgment to the earth.",
+    "gospelAcclamation": "1 Thessalonians 5:18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIn all circumstances, give thanks,\nfor this is the will of God for you in Christ Jesus.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 17:11-19"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/111225.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-12.json"
+}

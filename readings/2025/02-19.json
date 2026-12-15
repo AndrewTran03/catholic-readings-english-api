@@ -1,0 +1,19 @@
+{
+  "date": "2025-02-19",
+  "monthDay": "2/19",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Sixth Week in Ordinary Time",
+  "lectionary": "337",
+  "readings": {
+    "firstReading": "Genesis 8:6-13, 20-22",
+    "psalm": "Psalm 116:12-13, 14-15, 18-19",
+    "psalmRefrain": "To you, Lord, I will offer a sacrifice of praise.",
+    "psalmText": "R. (17a) To you, Lord, I will offer a sacrifice of praise.\nor:\nR. Alleluia.\nHow shall I make a return to the LORD\nfor all the good he has done for me?\nThe cup of salvation I will take up,\nand I will call upon the name of the LORD.\nR. To you, Lord, I will offer a sacrifice of praise.\nor:\nR. Alleluia.\nMy vows to the LORD I will pay\nin the presence of all his people.\nPrecious in the eyes of the LORD\nis the death of his faithful ones.\nR. To you, Lord, I will offer a sacrifice of praise.\nor:\nR. Alleluia.\nMy vows to the LORD I will pay\nin the presence of all his people,\nIn the courts of the house of the LORD,\nin your midst, O Jerusalem.\nR. To you, Lord, I will offer a sacrifice of praise.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "Ephesians 1:17-18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMay the Father of our Lord Jesus Christ\nenlighten the eyes of our hearts,\nthat we may know what is the hope\nthat belongs to his call.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 8:22-26"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/021925.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/02-19.json"
+}

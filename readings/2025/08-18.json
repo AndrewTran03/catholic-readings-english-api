@@ -1,0 +1,19 @@
+{
+  "date": "2025-08-18",
+  "monthDay": "8/18",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Twentieth Week in Ordinary Time",
+  "lectionary": "419",
+  "readings": {
+    "firstReading": "Judges 2:11-19",
+    "psalm": "Psalm 106:34-35, 36-37, 39-40, 43ab and 44",
+    "psalmRefrain": "Remember us, O Lord, as you favor your people.",
+    "psalmText": "R. (4a) Remember us, O Lord, as you favor your people.\nThey did not exterminate the peoples,\nas the LORD had commanded them,\nBut mingled with the nations\nand learned their works.\nR. Remember us, O Lord, as you favor your people.\nThey served their idols,\nwhich became a snare for them.\nThey sacrificed their sons\nand their daughters to demons.\nR. Remember us, O Lord, as you favor your people.\nThey became defiled by their works,\nand wanton in their crimes.\nAnd the LORD grew angry with his people,\nand abhorred his inheritance.\nR. Remember us, O Lord, as you favor your people.\nMany times did he rescue them,\nbut they embittered him with their counsels.\nYet he had regard for their affliction\nwhen he heard their cry.\nR. Remember us, O Lord, as you favor your people.",
+    "gospelAcclamation": "Matthew 5:3",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are the poor in spirit;\nfor theirs is the Kingdom of heaven.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 19:16-22"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/081825.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-18.json"
+}

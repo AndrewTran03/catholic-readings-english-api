@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15",
+  "monthDay": "12/15",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Tuesday of the Third Week of Advent",
+  "lectionary": "188",
+  "readings": {
+    "firstReading": "Zephaniah 3:1-2, 9-13",
+    "psalm": "Psalm 34:2-3, 6-7, 17-18, 19 and 23",
+    "psalmRefrain": "The Lord hears the cry of the poor.",
+    "psalmText": "R. (7a) The Lord hears the cry of the poor.\nI will bless the LORD at all times;\nhis praise shall be ever in my mouth.\nLet my soul glory in the LORD;\nthe lowly will hear me and be glad.\nR. The Lord hears the cry of the poor.\nLook to him that you may be radiant with joy,\nand your faces may not blush with shame.\nWhen the poor one called out, the LORD heard,\nand from all his distress he saved him.\nR. The Lord hears the cry of the poor.\nThe LORD confronts the evildoers,\nto destroy remembrance of them from the earth.\nWhen the just cry out, the LORD hears them,\nand from all their distress he rescues them.\nR. The Lord hears the cry of the poor.\nThe LORD is close to the brokenhearted;\nand those who are crushed in spirit he saves.\nThe LORD redeems the lives of his servants;\nno one incurs guilt who takes refuge in him.\nR. The Lord hears the cry of the poor.",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nCome, O Lord, do not delay;\nforgive the sins of your people.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 21:28-32"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/121526.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/12-15.json"
+}

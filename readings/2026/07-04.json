@@ -1,0 +1,19 @@
+{
+  "date": "2026-07-04",
+  "monthDay": "7/4",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Thirteenth Week in Ordinary Time",
+  "lectionary": "382",
+  "readings": {
+    "firstReading": "Amos 9:11-15",
+    "psalm": "Psalm 85:9 and 10, 11-12, 13-14",
+    "psalmRefrain": "The Lord speaks of peace to his people.",
+    "psalmText": "R. (see 9b) The Lord speaks of peace to his people.\nI will hear what God proclaims;\nthe LORD–for he proclaims peace to his people.\nNear indeed is his salvation to those who fear him,\nglory dwelling in our land.\nR. The Lord speaks of peace to his people.\nKindness and truth shall meet;\njustice and peace shall kiss.\nTruth shall spring out of the earth,\nand justice shall look down from heaven.\nR. The Lord speaks of peace to his people.\nThe LORD himself will give his benefits;\nour land shall yield its increase.\nJustice shall walk before him,\nand salvation, along the way of his steps.\nR. The Lord speaks of peace to his people.",
+    "gospelAcclamation": "John 10:27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 9:14-17"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/070426.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-04.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2025-03-04",
+  "monthDay": "3/4",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Eighth Week in Ordinary Time",
+  "lectionary": "348",
+  "readings": {
+    "firstReading": "Sirach 35:1-12",
+    "psalm": "Psalm 50:5-6, 7-8, 14, 23",
+    "psalmRefrain": "To the upright I will show the saving power of God.",
+    "psalmText": "R. (23b) To the upright I will show the saving power of God.\n\"Gather my faithful ones before me,\nthose who have made a covenant with me by sacrifice.\"\nAnd the heavens proclaim his justice;\nfor God himself is the judge.\nR. To the upright I will show the saving power of God.\n\"Hear, my people, and I will speak;\nIsrael, I will testify against you;\nGod, your God, am I.\nNot for your sacrifices do I rebuke you,\nfor your burnt offerings are before me always.\"\nR. To the upright I will show the saving power of God.\n\"Offer to God praise as your sacrifice\nand fulfill your vows to the Most High.\nHe that offers praise as a sacrifice glorifies me;\nand to him that goes the right way I will show the salvation of God.\"\nR. To the upright I will show the saving power of God.",
+    "gospelAcclamation": "Matthew 11:25",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, Father, Lord of heaven and earth;\nyou have revealed to little ones the mysteries of the Kingdom.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 10:28-31"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/030425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/03-04.json"
+}

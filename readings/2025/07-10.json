@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-10",
+  "monthDay": "7/10",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Fourteenth Week in Ordinary Time",
+  "lectionary": "386",
+  "readings": {
+    "firstReading": "Genesis 44:18-21, 23b-29; 45:1-5",
+    "psalm": "Psalm 105:16-17, 18-19, 20-21",
+    "psalmRefrain": "Remember the marvels the Lord has done.",
+    "psalmText": "R. (5a) Remember the marvels the Lord has done.\nor:\nR. Alleluia.\nWhen the LORD called down a famine on the land\nand ruined the crop that sustained them,\nHe sent a man before them,\nJoseph, sold as a slave.\nR. Remember the marvels the Lord has done.\nor:\nR. Alleluia.\nThey had weighed him down with fetters,\nand he was bound with chains,\nTill his prediction came to pass\nand the word of the LORD proved him true.\nR. Remember the marvels the Lord has done.\nor:\nR. Alleluia.\nThe king sent and released him,\nthe ruler of the peoples set him free.\nHe made him lord of his house\nand ruler of all his possessions.\nR. Remember the marvels the Lord has done.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "Mark 1:15",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Kingdom of God is at hand:\nrepent and believe in the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 10:7-15"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/071025.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-10.json"
+}

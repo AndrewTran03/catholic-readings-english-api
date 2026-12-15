@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-28",
+  "monthDay": "11/28",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Thirty-fourth Week in Ordinary Time",
+  "lectionary": "508",
+  "readings": {
+    "firstReading": "Revelation 22:1-7",
+    "psalm": "Psalm 95:1-2, 3-5, 6-7ab",
+    "psalmRefrain": "Marana tha! Come, Lord Jesus!",
+    "psalmText": "R. (1 Cor 16: 22b, see Rev. 22: 20c) Marana tha! Come, Lord Jesus!\nCome, let us sing joyfully to the LORD;\nlet us acclaim the Rock of our salvation.\nLet us come into his presence with thanksgiving;\nlet us joyfully sing psalms to him.\nR. Marana tha! Come, Lord Jesus!\nFor the LORD is a great God,\nand a great king above all gods;\nIn his hands are the depths of the earth,\nand the tops of the mountains are his.\nHis is the sea, for he has made it,\nand the dry land, which his hands have formed.\nR. Marana tha! Come, Lord Jesus!\nCome, let us bow down in worship;\nlet us kneel before the LORD who made us.\nFor he is our God,\nand we are the people he shepherds, the flock he guides.\nR. Marana tha! Come, Lord Jesus!",
+    "gospelAcclamation": "Luke 21:36",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBe vigilant at all times and pray\nthat you may have the strength to stand before the Son of Man.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 21:34-36"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/112826.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/11-28.json"
+}

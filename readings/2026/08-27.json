@@ -1,0 +1,19 @@
+{
+  "date": "2026-08-27",
+  "monthDay": "8/27",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Monica",
+  "lectionary": "428",
+  "readings": {
+    "firstReading": "1 Corinthians 1:1-9",
+    "psalm": "Psalm 145:2-3, 4-5, 6-7",
+    "psalmRefrain": "I will praise your name for ever, Lord.",
+    "psalmText": "R. (1) I will praise your name for ever, Lord.\nEvery day will I bless you,\nand I will praise your name forever and ever.\nGreat is the LORD and highly to be praised;\nhis greatness is unsearchable.\nR. I will praise your name for ever, Lord.\nGeneration after generation praises your works\nand proclaims your might.\nThey speak of the splendor of your glorious majesty\nand tell of your wondrous works.\nR. I will praise your name for ever, Lord.\nThey discourse of the power of your terrible deeds\nand declare your greatness.\nThey publish the fame of your abundant goodness\nand joyfully sing of your justice.\nR. I will praise your name for ever, Lord.",
+    "gospelAcclamation": "Matthew 24:42a, 44",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nStay awake!\nFor you do not know when the Son of Man will come.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 24:42-51"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/082726.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-27.json"
+}

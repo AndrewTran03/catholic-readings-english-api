@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-31",
+  "monthDay": "10/31",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Thirtieth Week in Ordinary Time",
+  "lectionary": "484",
+  "readings": {
+    "firstReading": "Philippians 1:18b-26",
+    "psalm": "Psalm 42:2, 3, 5cdef",
+    "psalmRefrain": "My soul is thirsting for the living God.",
+    "psalmText": "R. My soul is thirsting for the living God.\nAs the hind longs for the running waters,\nso my soul longs for you, O God.\nR. My soul is thirsting for the living God.\nAthirst is my soul for God, the living God.\nWhen shall I go and behold the face of God?\nR. My soul is thirsting for the living God.\nI went with the throng\nand led them in procession to the house of God.\nAmid loud cries of joy and thanksgiving,\nwith the multitude keeping festival.\nR. My soul is thirsting for the living God.",
+    "gospelAcclamation": "Matthew 11:29ab",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nTake my yoke upon you and learn from me,\nfor I am meek and humble of heart.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 14:1, 7-11"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/103126.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-31.json"
+}

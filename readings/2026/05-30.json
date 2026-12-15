@@ -1,0 +1,19 @@
+{
+  "date": "2026-05-30",
+  "monthDay": "5/30",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Eighth Week in Ordinary Time",
+  "lectionary": "352",
+  "readings": {
+    "firstReading": "Jude 17, 20b-25",
+    "psalm": "Psalm 63:2, 3-4, 5-6",
+    "psalmRefrain": "My soul is thirsting for you, O Lord my God.",
+    "psalmText": "R. (2b) My soul is thirsting for you, O Lord my God.\nO God, you are my God whom I seek;\nfor you my flesh pines and my soul thirsts\nlike the earth, parched, lifeless and without water.\nR. My soul is thirsting for you, O Lord my God.\nThus have I gazed toward you in the sanctuary\nto see your power and your glory,\nFor your kindness is a greater good than life;\nmy lips shall glorify you.\nR. My soul is thirsting for you, O Lord my God.\nThus will I bless you while I live;\nlifting up my hands, I will call upon your name.\nAs with the riches of a banquet shall my soul be satisfied,\nand with exultant lips my mouth shall praise you.\nR. My soul is thirsting for you, O Lord my God.",
+    "gospelAcclamation": "See Colossians 3:16a, 17c",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nLet the word of Christ dwell in you richly;\ngiving thanks to God the Father through him.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 11:27-33"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/053026.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/05-30.json"
+}

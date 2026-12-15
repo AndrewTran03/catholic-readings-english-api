@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-06",
+  "monthDay": "6/6",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Ninth Week in Ordinary Time",
+  "lectionary": "358",
+  "readings": {
+    "firstReading": "2 Timothy 4:1-8",
+    "psalm": "Psalm 71:8-9, 14-15AB, 16-17, 22",
+    "psalmRefrain": "I will sing of your salvation.",
+    "psalmText": "R. (see 15ab) I will sing of your salvation.\nMy mouth shall be filled with your praise,\nwith your glory day by day.\nCast me not off in my old age;\nas my strength fails, forsake me not.\nR. I will sing of your salvation.\nBut I will always hope\nand praise you ever more and more.\nMy mouth shall declare your justice,\nday by day your salvation.\nR. I will sing of your salvation.\nI will treat of the mighty works of the Lord;\nO God, I will tell of your singular justice.\nO God, you have taught me from my youth,\nand till the present I proclaim your wondrous deeds.\nR. I will sing of your salvation.\nSo will I give you thanks with music on the lyre,\nfor your faithfulness, O my God!\nI will sing your praises with the harp,\nO Holy One of Israel!\nR. I will sing of your salvation.",
+    "gospelAcclamation": "Matthew 5:3",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are the poor in spirit;\nfor theirs is the Kingdom of heaven.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 12:38-44"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/060626.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-06.json"
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2026-02-15",
+  "monthDay": "2/15",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Sixth Sunday in Ordinary Time",
+  "lectionary": "76",
+  "readings": {
+    "firstReading": "Sirach 15:15-20",
+    "psalm": "Psalm 119:1-2, 4-5, 17-18, 33-34",
+    "psalmRefrain": "Blessed are they who follow the law of the Lord!",
+    "psalmText": "R. (1b) Blessed are they who follow the law of the Lord!\nBlessed are they whose way is blameless,\nwho walk in the law of the LORD.\nBlessed are they who observe his decrees,\nwho seek him with all their heart.\nR. Blessed are they who follow the law of the Lord!\nYou have commanded that your precepts\nbe diligently kept.\nOh, that I might be firm in the ways\nof keeping your statutes!\nR. Blessed are they who follow the law of the Lord!\nBe good to your servant, that I may live\nand keep your words.\nOpen my eyes, that I may consider\nthe wonders of your law.\nR. Blessed are they who follow the law of the Lord!\nInstruct me, O LORD, in the way of your statutes,\nthat I may exactly observe them.\nGive me discernment, that I may observe your law\nand keep it with all my heart.\nR. Blessed are they who follow the law of the Lord!",
+    "secondReading": "1 Corinthians 2:6-10",
+    "gospelAcclamation": "Cf. Matthew 11:25",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, Father, Lord of heaven and earth;\nyou have revealed to little ones the mysteries of the kingdom.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 5:17-37"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/021526.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/02-15.json"
+}

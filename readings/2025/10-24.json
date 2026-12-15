@@ -1,0 +1,19 @@
+{
+  "date": "2025-10-24",
+  "monthDay": "10/24",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Twenty-ninth Week in Ordinary Time",
+  "lectionary": "477",
+  "readings": {
+    "firstReading": "Romans 7:18-25a",
+    "psalm": "Psalm 119:66, 68, 76, 77, 93, 94",
+    "psalmRefrain": "Lord, teach me your statutes.",
+    "psalmText": "R. (68b) Lord, teach me your statutes.\nTeach me wisdom and knowledge,\nfor in your commands I trust.\nR. Lord, teach me your statutes.\nYou are good and bountiful;\nteach me your statutes.\nR. Lord, teach me your statutes.\nLet your kindness comfort me\naccording to your promise to your servants.\nR. Lord, teach me your statutes.\nLet your compassion come to me that I may live,\nfor your law is my delight.\nR. Lord, teach me your statutes.\nNever will I forget your precepts,\nfor through them you give me life.\nR. Lord, teach me your statutes.\nI am yours; save me,\nfor I have sought your precepts.\nR. Lord, teach me your statutes.",
+    "gospelAcclamation": "See Matthew 11:25",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, Father, Lord of heaven and earth;\nyou have revealed to little ones the mysteries of the Kingdom.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 12:54-59"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/102425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-24.json"
+}

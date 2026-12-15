@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-07",
+  "monthDay": "7/7",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Fourteenth Week in Ordinary Time",
+  "lectionary": "383",
+  "readings": {
+    "firstReading": "Genesis 28:10-22a",
+    "psalm": "Psalm 91:1-2, 3-4, 14-15ab",
+    "psalmRefrain": "In you, my God, I place my trust.",
+    "psalmText": "R.(see 2b) In you, my God, I place my trust.\nYou who dwell in the shelter of the Most High,\nwho abide in the shadow of the Almighty,\nSay to the LORD,\"My refuge and my fortress,\nmy God, in whom I trust.\"\nR. In you, my God, I place my trust.\nFor he will rescue you from the snare of the fowler,\nfrom the destroying pestilence.\nWith his pinions he will cover you,\nand under his wings you shall take refuge.\nR. In you, my God, I place my trust.\nBecause he clings to me, I will deliver him;\nI will set him on high because he acknowledges my name.\nHe shall call upon me, and I will answer him;\nI will be with him in distress.\nR. In you, my God, I place my trust.",
+    "gospelAcclamation": "See 2 Timothy 1:10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOur Savior Jesus Christ has destroyed death\nand brought life to light through the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 9:18-26"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/070725.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-07.json"
+}

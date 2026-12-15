@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-29",
+  "monthDay": "7/29",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saints Martha, Mary, and Lazarus",
+  "lectionary": "402/607",
+  "readings": {
+    "firstReading": "Exodus 33:7-11; 34:5b-9, 28",
+    "psalm": "Psalm 103:6-7, 8-9, 10-11, 12-13",
+    "psalmRefrain": "The Lord is kind and merciful.",
+    "psalmText": "R. (8a) The Lord is kind and merciful.\nThe LORD secures justice\nand the rights of all the oppressed.\nHe has made known his ways to Moses,\nand his deeds to the children of Israel.\nR. The Lord is kind and merciful.\nMerciful and gracious is the LORD,\nslow to anger and abounding in kindness.\nHe will not always chide,\nnor does he keep his wrath forever.\nR. The Lord is kind and merciful.\nNot according to our sins does he deal with us,\nnor does he requite us according to our crimes.\nFor as the heavens are high above the earth,\nso surpassing is his kindness toward those who fear him.\nR. The Lord is kind and merciful.\nAs far as the east is from the west,\nso far has he put our transgressions from us.\nAs a father has compassion on his children,\nso the LORD has compassion on those who fear him.\nR. The Lord is kind and merciful.",
+    "gospelAcclamation": "John 8:12",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the light of the world, says the Lord;\nwhoever follows me will have the light of life.\nR. Alleluia, alleluia.",
+    "gospel": "John 11:19-27"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/072925.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-29.json"
+}

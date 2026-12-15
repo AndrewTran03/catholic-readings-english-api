@@ -1,0 +1,19 @@
+{
+  "date": "2025-05-30",
+  "monthDay": "5/30",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Friday of the Sixth Week of Easter",
+  "lectionary": "295",
+  "readings": {
+    "firstReading": "Acts 18:9-18",
+    "psalm": "Psalm 47:2-3, 4-5, 6-7",
+    "psalmRefrain": "God is king of all the earth.",
+    "psalmText": "R. (8a) God is king of all the earth.\nor:\nR. Alleluia.\nAll you peoples, clap your hands,\nshout to God with cries of gladness,\nFor the LORD, the Most High, the awesome,\nis the great king over all the earth.\nR. God is king of all the earth.\nor:\nR. Alleluia.\nHe brings people under us;\nnations under our feet.\nHe chooses for us our inheritance,\nthe glory of Jacob, whom he loves.\nR. God is king of all the earth.\nor:\nR. Alleluia.\nGod mounts his throne amid shouts of joy;\nthe LORD, amid trumpet blasts.\nSing praise to God, sing praise;\nsing praise to our king, sing praise.\nR. God is king of all the earth.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "See Luke 24:46, 26",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nChrist had to suffer and to rise from the dead,\nand so enter into his glory.\nR. Alleluia, alleluia.",
+    "gospel": "John 16:20-23"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/053025.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/05-30.json"
+}

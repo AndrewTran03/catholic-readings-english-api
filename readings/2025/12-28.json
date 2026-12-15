@@ -1,0 +1,20 @@
+{
+  "date": "2025-12-28",
+  "monthDay": "12/28",
+  "season": "Christmas",
+  "source": "usccb",
+  "title": "Feast of the Holy Family of Jesus, Mary and Joseph",
+  "lectionary": "17",
+  "readings": {
+    "firstReading": "Sirach 3:2-6, 12-14",
+    "psalm": "Psalm 128:1-2, 3, 4-5.",
+    "psalmRefrain": "Blessed are those who fear the Lord and walk in his ways.",
+    "psalmText": "R. (cf. 1) Blessed are those who fear the Lord and walk in his ways.\nBlessed is everyone who fears the LORD,\nwho walks in his ways!\nFor you shall eat the fruit of your handiwork;\nblessed shall you be, and favored.\nR. Blessed are those who fear the Lord and walk in his ways.\nYour wife shall be like a fruitful vine\nin the recesses of your home;\nyour children like olive plants\naround your table.\nR. Blessed are those who fear the Lord and walk in his ways.\nBehold, thus is the man blessed\nwho fears the LORD.\nThe LORD bless you from Zion:\nmay you see the prosperity of Jerusalem\nall the days of your life.\nR. Blessed are those who fear the Lord and walk in his ways.",
+    "secondReading": "Colossians 3:12-21 or 3:12-17",
+    "gospelAcclamation": "Colossians 3:15a, 16a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nLet the peace of Christ control your hearts;\nLet the word of Christ dwell in you richly.\nR. Alleluia, alleluia.",
+    "gospel": "Mt 2:13-15, 19-23"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/122825.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/12-28.json"
+}

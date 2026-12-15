@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-13",
+  "monthDay": "10/13",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Twenty-eighth Week in Ordinary Time",
+  "lectionary": "468",
+  "readings": {
+    "firstReading": "Galatians 5:1-6",
+    "psalm": "Psalm 119:41, 43, 44, 45, 47, 48",
+    "psalmRefrain": "Let your mercy come to me, O Lord.",
+    "psalmText": "R. (41a) Let your mercy come to me, O Lord.\nLet your mercy come to me, O LORD,\nyour salvation according to your promise.\nR. Let your mercy come to me, O Lord.\nTake not the word of truth from my mouth,\nfor in your ordinances is my hope.\nR. Let your mercy come to me, O Lord.\nAnd I will keep your law continually,\nforever and ever.\nR. Let your mercy come to me, O Lord.\nAnd I will walk at liberty,\nbecause I seek your precepts.\nR. Let your mercy come to me, O Lord.\nAnd I will delight in your commands,\nwhich I love.\nR. Let your mercy come to me, O Lord.\nAnd I will lift up my hands to your commands\nand meditate on your statutes.\nR. Let your mercy come to me, O Lord.",
+    "gospelAcclamation": "Hebrews 4:12",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe word of God is living and effective,\nable to discern reflections and thoughts of the heart.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 11:37-41"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/101326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-13.json"
+}

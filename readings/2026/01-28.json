@@ -1,0 +1,18 @@
+{
+  "date": "2026-01-28",
+  "monthDay": "1/28",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Thomas Aquinas, Priest and Doctor of the Church",
+  "lectionary": "319",
+  "readings": {
+    "firstReading": "2 Samuel 7:4-17",
+    "psalm": "Psalm 89:4-5, 27-28, 29-30",
+    "psalmRefrain": "For ever I will maintain my love for my servant.",
+    "psalmText": "R. (29a) For ever I will maintain my love for my servant.\n“I have made a covenant with my chosen one;\nI have sworn to David my servant:\nI will make your dynasty stand forever\nand establish your throne through all ages.”\nR. For ever I will maintain my love for my servant.\n“He shall cry to me, ‘You are my father,\nmy God, the Rock that brings me victory!’\nI myself make him firstborn,\nMost High over the kings of the earth.”\nR. For ever I will maintain my love for my servant.\n“Forever I will maintain my love for him;\nmy covenant with him stands firm.\nI will establish his dynasty forever,\nhis throne as the days of the heavens.”\nR. For ever I will maintain my love for my servant.",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe seed is the word of God, Christ is the sower;\nall who come to him will live forever.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 4:1-20"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/012826.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-28.json"
+}

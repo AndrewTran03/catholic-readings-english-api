@@ -1,0 +1,19 @@
+{
+  "date": "2026-08-03",
+  "monthDay": "8/3",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Eighteenth Week in Ordinary Time",
+  "lectionary": "407/408",
+  "readings": {
+    "firstReading": "Jeremiah 28:1-17",
+    "psalm": "Psalm 119:29, 43, 79, 80, 95, 102",
+    "psalmRefrain": "Lord, teach me your statutes.",
+    "psalmText": "R. (68b) Lord, teach me your statutes.\nRemove from me the way of falsehood,\nand favor me with your law.\nR. Lord, teach me your statutes.\nTake not the word of truth from my mouth,\nfor in your ordinances is my hope.\nR. Lord, teach me your statutes.\nLet those turn to me who fear you\nand acknowledge your decrees.\nR. Lord, teach me your statutes.\nLet my heart be perfect in your statutes,\nthat I be not put to shame.\nR. Lord, teach me your statutes.\nSinners wait to destroy me,\nbut I pay heed to your decrees.\nR. Lord, teach me your statutes.\nFrom your ordinances I turn not away,\nfor you have instructed me.\nR. Lord, teach me your statutes.",
+    "gospelAcclamation": "John 1:49b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nRabbi, you are the Son of God;\nyou are the King of Israel.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 14:22-36"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/080326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-03.json"
+}

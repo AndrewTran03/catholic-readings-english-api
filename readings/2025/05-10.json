@@ -1,0 +1,19 @@
+{
+  "date": "2025-05-10",
+  "monthDay": "5/10",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Saturday of the Third Week of Easter",
+  "lectionary": "278",
+  "readings": {
+    "firstReading": "Acts 9:31-42",
+    "psalm": "Psalm 116:12-13, 14-15, 16-17",
+    "psalmRefrain": "How shall I make a return to the Lord for all the good he has done for me?",
+    "psalmText": "R. (12) How shall I make a return to the Lord for all the good he has done for me?\nor:\nR. Alleluia.\nHow shall I make a return to the LORD\nfor all the good he has done for me?\nThe cup of salvation I will take up,\nand I will call upon the name of the LORD\nR. How shall I make a return to the Lord for all the good he has done for me?\nor:\nR. Alleluia.\nMy vows to the LORD I will pay\nin the presence of all his people.\nPrecious in the eyes of the LORD\nis the death of his faithful ones.\nR. How shall I make a return to the Lord for all the good he has done for me?\nor:\nR. Alleluia.\nO LORD, I am your servant;\nI am your servant, the son of your handmaid;\nyou have loosed my bonds.\nTo you will I offer sacrifice of thanksgiving,\nand I will call upon the name of the LORD.\nR. How shall I make a return to the Lord for all the good he has done for me?\nor:\nR. Alleluia.",
+    "gospelAcclamation": "See John 6:63c, 68c",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYour words, Lord, are Spirit and life;\nyou have the words of everlasting life.\nR. Alleluia, alleluia.",
+    "gospel": "John 6:60-69"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/051025.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/05-10.json"
+}

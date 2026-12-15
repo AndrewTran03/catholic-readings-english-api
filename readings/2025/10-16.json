@@ -1,0 +1,19 @@
+{
+  "date": "2025-10-16",
+  "monthDay": "10/16",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Twenty-eighth Week in Ordinary Time",
+  "lectionary": "470",
+  "readings": {
+    "firstReading": "Romans 3:21-30",
+    "psalm": "Psalm 130:1b-2, 3-4, 5-6ab",
+    "psalmRefrain": "With the Lord there is mercy, and fullness of redemption.",
+    "psalmText": "R. (7) With the Lord there is mercy, and fullness of redemption.\nOut of the depths I cry to you, O LORD;\nLORD, hear my voice!\nLet your ears be attentive\nto my voice in supplication.\nR. With the Lord there is mercy, and fullness of redemption.\nIf you, O LORD, mark iniquities,\nLord, who can stand?\nBut with you is forgiveness,\nthat you may be revered.\nR. With the Lord there is mercy, and fullness of redemption.\nI trust in the LORD;\nmy soul trusts in his word.\nMy soul waits for the LORD\nmore than sentinels wait for the dawn.\nR. With the Lord there is mercy, and fullness of redemption.",
+    "gospelAcclamation": "John 14:6",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the way and the truth and the life, says the Lord;\nno one comes to the Father except through me.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 11:47-54"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/101625.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-16.json"
+}

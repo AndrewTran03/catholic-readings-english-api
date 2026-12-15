@@ -1,0 +1,20 @@
+{
+  "date": "2026-01-11",
+  "monthDay": "1/11",
+  "season": "Christmas",
+  "source": "usccb",
+  "title": "The Baptism of the Lord",
+  "lectionary": "21",
+  "readings": {
+    "firstReading": "Isaiah 42:1-4, 6-7",
+    "psalm": "Psalm 29:1-2, 3-4, 3, 9-10",
+    "psalmRefrain": "The Lord will bless his people with peace.",
+    "psalmText": "R. (11b) The Lord will bless his people with peace.\nGive to the LORD, you sons of God,\ngive to the LORD glory and praise,\nGive to the LORD the glory due his name;\nadore the LORD in holy attire.\nR. The Lord will bless his people with peace.\nThe voice of the LORD is over the waters,\nthe LORD, over vast waters.\nThe voice of the LORD is mighty;\nthe voice of the LORD is majestic.\nR. The Lord will bless his people with peace.\nThe God of glory thunders,\nand in his temple all say, “Glory!”\nThe LORD is enthroned above the flood;\nthe LORD is enthroned as king forever.\nR. The Lord will bless his people with peace.",
+    "secondReading": "Acts 10:34-38",
+    "gospelAcclamation": "Cf. Mark 9:7",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe heavens were opened and the voice of the Father thundered:\nThis is my beloved Son, listen to him.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 3:13-17"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/011126.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-11.json"
+}

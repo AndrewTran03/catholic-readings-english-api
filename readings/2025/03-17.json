@@ -1,0 +1,19 @@
+{
+  "date": "2025-03-17",
+  "monthDay": "3/17",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Monday of the Second Week in Lent",
+  "lectionary": "230",
+  "readings": {
+    "firstReading": "Daniel 9:4b-10",
+    "psalm": "Psalm 79:8, 9, 11 and 13",
+    "psalmRefrain": "Lord, do not deal with us according to our sins.",
+    "psalmText": "R. (see 103:10a) Lord, do not deal with us according to our sins.\nRemember not against us the iniquities of the past;\nmay your compassion quickly come to us,\nfor we are brought very low.\nR. Lord, do not deal with us according to our sins.\nHelp us, O God our savior,\nbecause of the glory of your name;\nDeliver us and pardon our sins\nfor your name’s sake.\nR. Lord, do not deal with us according to our sins.\nLet the prisoners’ sighing come before you;\nwith your great power free those doomed to death.\nThen we, your people and the sheep of your pasture,\nwill give thanks to you forever;\nthrough all generations we will declare your praise.\nR. Lord, do not deal with us according to our sins.",
+    "gospelAcclamation": "John 6:63c, 68c",
+    "gospelAcclamationText": "Your words, Lord, are Spirit and life;\nyou have the words of everlasting life.",
+    "gospel": "Luke 6:36-38"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/031725.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/03-17.json"
+}

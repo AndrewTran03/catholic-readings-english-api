@@ -1,0 +1,19 @@
+{
+  "date": "2025-06-16",
+  "monthDay": "6/16",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Eleventh Week in Ordinary Time",
+  "lectionary": "365",
+  "readings": {
+    "firstReading": "2 Corinthians 6:1-10",
+    "psalm": "Psalm 98:1, 2b, 3ab, 3cd-4",
+    "psalmRefrain": "The Lord has made known his salvation.",
+    "psalmText": "R.(2a) The Lord has made known his salvation.\nSing to the LORD a new song,\nfor he has done wondrous deeds;\nHis right hand has won victory for him,\nhis holy arm.\nR. The Lord has made known his salvation.\nIn the sight of the nations he has revealed his justice.\nHe has remembered his kindness and his faithfulness\ntoward the house of Israel.\nR. The Lord has made known his salvation.\nAll the ends of the earth have seen\nthe salvation by our God.\nSing joyfully to the LORD, all you lands;\nbreak into song; sing praise.\nR. The Lord has made known his salvation.",
+    "gospelAcclamation": "Psalm 119:105",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nA lamp to my feet is your word,\na light to my path.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 5:38-42"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/061625.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-16.json"
+}

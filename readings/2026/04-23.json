@@ -1,0 +1,19 @@
+{
+  "date": "2026-04-23",
+  "monthDay": "4/23",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Thursday of the Third Week of Easter",
+  "lectionary": "276",
+  "readings": {
+    "firstReading": "Acts 8:26-40",
+    "psalm": "Psalm 66:8-9, 16-17, 20",
+    "psalmRefrain": "Let all the earth cry out to God with joy.",
+    "psalmText": "R.(1) Let all the earth cry out to God with joy.\nor:\nR. Alleluia.\nBless our God, you peoples,\nloudly sound his praise;\nHe has given life to our souls,\nand has not let our feet slip.\nR. Let all the earth cry out to God with joy.\nor:\nR. Alleluia.\nHear now, all you who fear God, while I declare\nwhat he has done for me.\nWhen I appealed to him in words,\npraise was on the tip of my tongue.\nR. Let all the earth cry out to God with joy.\nor:\nR. Alleluia.\nBlessed be God who refused me not\nmy prayer or his kindness!\nR. Let all the earth cry out to God with joy.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 6:51",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the living bread that came down from heaven, says the Lord;\nwhoever eats this bread will live forever.\nR. Alleluia, alleluia.",
+    "gospel": "John 6:44-51"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/042326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/04-23.json"
+}

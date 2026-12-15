@@ -1,0 +1,19 @@
+{
+  "date": "2026-01-15",
+  "monthDay": "1/15",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the First Week in Ordinary Time",
+  "lectionary": "308",
+  "readings": {
+    "firstReading": "1 Samuel 4:1-11",
+    "psalm": "Psalm 44:10-11, 14-15, 24-25",
+    "psalmRefrain": "Redeem us, Lord, because of your mercy.",
+    "psalmText": "R. (27b) Redeem us, Lord, because of your mercy.\nYet now you have cast us off and put us in disgrace,\nand you go not forth with our armies.\nYou have let us be driven back by our foes;\nthose who hated us plundered us at will.\nR. Redeem us, Lord, because of your mercy.\nYou made us the reproach of our neighbors,\nthe mockery and the scorn of those around us.\nYou made us a byword among the nations,\na laughingstock among the peoples.\nR. Redeem us, Lord, because of your mercy.\nWhy do you hide your face,\nforgetting our woe and our oppression?\nFor our souls are bowed down to the dust,\nour bodies are pressed to the earth.\nR. Redeem us, Lord, because of your mercy.",
+    "gospelAcclamation": "See Matthew 4:23",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nJesus preached the Gospel of the Kingdom\nand cured every disease among the people.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 1:40-45"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/011526.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-15.json"
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2025-01-19",
+  "monthDay": "1/19",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Second Sunday in Ordinary Time",
+  "lectionary": "66",
+  "readings": {
+    "firstReading": "Isaiah 62:1-5",
+    "psalm": "Psalm 96:1-2, 2-3, 7-8, 9-10",
+    "psalmRefrain": "Proclaim his marvelous deeds to all the nations.",
+    "psalmText": "R. (3) Proclaim his marvelous deeds to all the nations.\nSing to the LORD a new song;\nsing to the LORD, all you lands.\nSing to the LORD; bless his name.\nR. Proclaim his marvelous deeds to all the nations.\nAnnounce his salvation, day after day.\nTell his glory among the nations;\namong all peoples, his wondrous deeds.\nR. Proclaim his marvelous deeds to all the nations.\nGive to the LORD, you families of nations,\ngive to the LORD glory and praise;\ngive to the LORD the glory due his name!\nR. Proclaim his marvelous deeds to all the nations.\nWorship the LORD in holy attire.\nTremble before him, all the earth;\nSay among the nations: The LORD is king.\nHe governs the peoples with equity.\nR. Proclaim his marvelous deeds to all the nations.",
+    "secondReading": "1 Corinthians 12:4-11",
+    "gospelAcclamation": "2 Thessalonians 2:14",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nGod has called us through the Gospel\nto possess the glory of our Lord Jesus Christ.\nR. Alleluia, alleluia.",
+    "gospel": "John 2:1-11"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/011925.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-19.json"
+}

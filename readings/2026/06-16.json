@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-16",
+  "monthDay": "6/16",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Eleventh Week in Ordinary Time",
+  "lectionary": "366",
+  "readings": {
+    "firstReading": "1 Kings 21:17-29",
+    "psalm": "Psalm 51:3-4, 5-6ab, 11 and 16",
+    "psalmRefrain": "Be merciful, O Lord, for we have sinned.",
+    "psalmText": "R. (see 3a) Be merciful, O Lord, for we have sinned.\nHave mercy on me, O God, in your goodness;\nin the greatness of your compassion wipe out my offense.\nThoroughly wash me from my guilt\nand of my sin cleanse me.\nR. Be merciful, O Lord, for we have sinned.\nFor I acknowledge my offense,\nand my sin is before me always:\n\"Against you only have I sinned,\nand done what is evil in your sight.\"\nR. Be merciful, O Lord, for we have sinned.\nTurn away your face from my sins,\nand blot out all my guilt.\nFree me from blood guilt, O God, my saving God;\nthen my tongue shall revel in your justice.\nR. Be merciful, O Lord, for we have sinned.",
+    "gospelAcclamation": "John 13:34",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI give you a new commandment;\nlove one another as I have loved you.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 5:43-48"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/061626.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-16.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-08-13",
+  "monthDay": "8/13",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Nineteenth Week in Ordinary Time",
+  "lectionary": "416",
+  "readings": {
+    "firstReading": "Ezekiel 12:1-12",
+    "psalm": "Psalm 78:56-57, 58-59, 61-62",
+    "psalmRefrain": "Do not forget the works of the Lord!",
+    "psalmText": "R. (see 7b) Do not forget the works of the Lord!\nThey tempted and rebelled against God the Most High,\nand kept not his decrees.\nThey turned back and were faithless like their fathers;\nthey recoiled like a treacherous bow.\nR. Do not forget the works of the Lord!\nThey angered him with their high places\nand with their idols roused his jealousy.\nGod heard and was enraged\nand utterly rejected Israel.\nR. Do not forget the works of the Lord!\nAnd he surrendered his strength into captivity,\nhis glory in the hands of the foe.\nHe abandoned his people to the sword\nand was enraged against his inheritance.\nR. Do not forget the works of the Lord!",
+    "gospelAcclamation": "Psalm 119:135",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nLet your countenance shine upon your servant\nand teach me your statutes.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 18:21–19:1"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/081326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-13.json"
+}

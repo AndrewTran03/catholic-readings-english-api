@@ -1,0 +1,19 @@
+{
+  "date": "2025-09-13",
+  "monthDay": "9/13",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint John Chrysostom, Bishop and Doctor of the Church",
+  "lectionary": "442",
+  "readings": {
+    "firstReading": "1 Timothy 1:15-17",
+    "psalm": "Psalm 113:1b-2, 3-4, 5 and 6-7",
+    "psalmRefrain": "Blessed be the name of the Lord for ever.",
+    "psalmText": "R. (2) Blessed be the name of the Lord for ever.\nPraise, you servants of the LORD,\npraise the name of the LORD.\nBlessed be the name of the LORD\nboth now and forever.\nR. Blessed be the name of the Lord for ever.\nFrom the rising to the setting of the sun\nis the name of the LORD to be praised.\nHigh above all nations is the LORD;\nabove the heavens is his glory.\nR. Blessed be the name of the Lord for ever.\nWho is like the LORD, our God,\nand looks upon the heavens and the earth below?\nHe raises up the lowly from the dust;\nfrom the dunghill he lifts up the poor.\nR. Blessed be the name of the Lord for ever.",
+    "gospelAcclamation": "John 14:23",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever loves me will keep my word,\nand my Father will love him,\nand we will come to him.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 6:43-49"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/091325.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-13.json"
+}

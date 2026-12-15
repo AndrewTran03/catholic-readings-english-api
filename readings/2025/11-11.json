@@ -1,0 +1,19 @@
+{
+  "date": "2025-11-11",
+  "monthDay": "11/11",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Martin of Tours, Bishop",
+  "lectionary": "492",
+  "readings": {
+    "firstReading": "Wisdom 2:23–3:9",
+    "psalm": "Psalm 34:2-3, 16-17, 18-19",
+    "psalmRefrain": "I will bless the Lord at all times.",
+    "psalmText": "R. (2a) I will bless the Lord at all times.\nI will bless the LORD at all times;\nhis praise shall be ever in my mouth.\nLet my soul glory in the LORD;\nthe lowly will hear me and be glad.\nR. I will bless the Lord at all times.\nThe LORD has eyes for the just,\nand ears for their cry.\nThe LORD confronts the evildoers,\nto destroy remembrance of them from the earth.\nR. I will bless the Lord at all times.\nWhen the just cry out, the LORD hears them,\nand from all their distress he rescues them.\nThe LORD is close to the brokenhearted;\nand those who are crushed in spirit he saves.\nR. I will bless the Lord at all times.",
+    "gospelAcclamation": "John 14:23",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever loves me will keep my word,\nand my Father will love him,\nand we will come to him.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 17:7-10"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/111125.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-11.json"
+}

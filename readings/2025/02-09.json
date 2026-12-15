@@ -1,0 +1,20 @@
+{
+  "date": "2025-02-09",
+  "monthDay": "2/9",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Fifth Sunday in Ordinary Time",
+  "lectionary": "75",
+  "readings": {
+    "firstReading": "Isaiah 6:1-2a, 3-8",
+    "psalm": "Psalm 138:1-2, 2-3, 4-5, 7-8",
+    "psalmRefrain": "In the sight of the angels I will sing your praises, Lord.",
+    "psalmText": "R. (1c) In the sight of the angels I will sing your praises, Lord.\nI will give thanks to you, O LORD, with all my heart,\nfor you have heard the words of my mouth;\nin the presence of the angels I will sing your praise;\nI will worship at your holy temple\nand give thanks to your name.\nR. In the sight of the angels I will sing your praises, Lord.\nBecause of your kindness and your truth;\nfor you have made great above all things\nyour name and your promise.\nWhen I called, you answered me;\nyou built up strength within me.\nR. In the sight of the angels I will sing your praises, Lord.\nAll the kings of the earth shall give thanks to you, O LORD,\nwhen they hear the words of your mouth;\nand they shall sing of the ways of the LORD:\n\"Great is the glory of the LORD.\"\nR. In the sight of the angels I will sing your praises, Lord.\nYour right hand saves me.\nThe LORD will complete what he has done for me;\nyour kindness, O LORD, endures forever;\nforsake not the work of your hands.\nR. In the sight of the angels I will sing your praises, Lord.",
+    "secondReading": "1 Corinthians 15:1-11",
+    "gospelAcclamation": "Matthew 4:19",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nCome after me\nand I will make you fishers of men.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 5:1-11"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/020925.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/02-09.json"
+}

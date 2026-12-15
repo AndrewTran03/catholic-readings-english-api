@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-15",
+  "monthDay": "10/15",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Teresa of Jesus, Virgin and Doctor of the Church",
+  "lectionary": "470",
+  "readings": {
+    "firstReading": "Ephesians 1:1-10",
+    "psalm": "Psalm 98:1, 2-3ab, 3cd-4, 5-6",
+    "psalmRefrain": "The Lord has made known his salvation.",
+    "psalmText": "R. (2a) The Lord has made known his salvation.\nSing to the LORD a new song,\nfor he has done wondrous deeds;\nHis right hand has won victory for him,\nhis holy arm.\nR. The Lord has made known his salvation.\nThe LORD has made his salvation known:\nin the sight of the nations he has revealed his justice.\nHe has remembered his kindness and his faithfulness\ntoward the house of Israel.\nR. The Lord has made known his salvation.\nAll the ends of the earth have seen\nthe salvation by our God.\nSing joyfully to the LORD, all you lands;\nbreak into song; sing praise.\nR. The Lord has made known his salvation.\nSing praise to the LORD with the harp,\nwith the harp and melodious song.\nWith trumpets and the sound of the horn\nsing joyfully before the King, the LORD.\nR. The Lord has made known his salvation.",
+    "gospelAcclamation": "John 14:6",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the way and the truth and the life, says the Lord;\nno one comes to the Father except through me.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 11:47-54"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/101526.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-15.json"
+}

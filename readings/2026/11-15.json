@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-15",
+  "monthDay": "11/15",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thirty-third Sunday in Ordinary Time",
+  "lectionary": "157",
+  "readings": {
+    "firstReading": "Proverbs 31:10-13, 19-20, 30-31",
+    "psalm": "Psalm 128:1-2, 3, 4-5",
+    "psalmRefrain": "Blessed are those who fear the Lord.",
+    "psalmText": "R. (cf. 1a) Blessed are those who fear the Lord.\nBlessed are you who fear the LORD,\nwho walk in his ways!\nFor you shall eat the fruit of your handiwork;\nblessed shall you be, and favored.\nR. Blessed are those who fear the Lord.\nYour wife shall be like a fruitful vine\nin the recesses of your home;\nYour children like olive plants\naround your table.\nR. Blessed are those who fear the Lord.\nBehold, thus is the man blessed\nwho fears the LORD.\nThe LORD bless you from Zion:\nmay you see the prosperity of Jerusalem\nall the days of your life.\nR. Blessed are those who fear the Lord.",
+    "secondReading": "1 Thessalonians 5:1-6",
+    "gospelAcclamation": "John 15:4a, 5b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nRemain in me as I remain in you, says the Lord.\nWhoever remains in me bears much fruit.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 25:14-30"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/111526.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/11-15.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-14",
+  "monthDay": "10/14",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Twenty-eighth Week in Ordinary Time",
+  "lectionary": "469",
+  "readings": {
+    "firstReading": "Galatians 5:18-25",
+    "psalm": "Psalm 1:1-2, 3, 4, 6",
+    "psalmRefrain": "Those who follow you, Lord, will have the light of life.",
+    "psalmText": "R. (see Jn 8:12) Those who follow you, Lord, will have the light of life.\nBlessed the man who follows not\nthe counsel of the wicked\nNor walks in the way of sinners,\nnor sits in the company of the insolent,\nBut delights in the law of the LORD\nand meditates on his law day and night.\nR. Those who follow you, Lord, will have the light of life.\nHe is like a tree\nplanted near running water,\nThat yields its fruit in due season,\nand whose leaves never fade.\nWhatever he does, prospers.\nR. Those who follow you, Lord, will have the light of life.\nNot so the wicked, not so;\nthey are like chaff which the wind drives away.\nFor the LORD watches over the way of the just,\nbut the way of the wicked vanishes.\nR. Those who follow you, Lord, will have the light of life.",
+    "gospelAcclamation": "John 10:27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 11:42-46"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/101426.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-14.json"
+}

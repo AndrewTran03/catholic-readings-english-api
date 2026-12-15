@@ -1,0 +1,20 @@
+{
+  "date": "2025-01-26",
+  "monthDay": "1/26",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Third Sunday in Ordinary Time",
+  "lectionary": "69",
+  "readings": {
+    "firstReading": "Nehemiah 8:2-4a, 5-6, 8-10",
+    "psalm": "Psalm 19:8, 9, 10, 15",
+    "psalmRefrain": "Your words, Lord, are Spirit and life.",
+    "psalmText": "R. (cf John 6:63c) Your words, Lord, are Spirit and life.\nThe law of the LORD is perfect,\nrefreshing the soul;\nThe decree of the LORD is trustworthy,\ngiving wisdom to the simple.\nR. Your words, Lord, are Spirit and life.\nThe precepts of the LORD are right,\nrejoicing the heart;\nThe command of the LORD is clear,\nenlightening the eye.\nR. Your words, Lord, are Spirit and life.\nThe fear of the LORD is pure,\nenduring forever;\nThe ordinances of the LORD are true,\nall of them just.\nR. Your words, Lord, are Spirit and life.\nLet the words of my mouth and the thought of my heart\nfind favor before you,\nO LORD, my rock and my redeemer.\nR. Your words, Lord, are Spirit and life.",
+    "secondReading": "1 Corinthians 12:12-30",
+    "gospelAcclamation": "Cf. Luke 4:18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Lord sent me to bring glad tidings to the poor,\nand to proclaim liberty to captives.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 1:1-4; 4:14-21"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/012625.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-26.json"
+}

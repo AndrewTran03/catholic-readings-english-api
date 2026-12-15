@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-23",
+  "monthDay": "12/23",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Wednesday of the Fourth Week of Advent",
+  "lectionary": "199",
+  "readings": {
+    "firstReading": "Malachi 3:1-4, 23-24",
+    "psalm": "Psalm 25:4-5ab, 8-9, 10 and 14",
+    "psalmRefrain": "Lift up your heads and see; your redemption is near at hand.",
+    "psalmText": "R. (see Luke 21:28) Lift up your heads and see; your redemption is near at hand.\nYour ways, O LORD, make known to me;\nteach me your paths,\nGuide me in your truth and teach me,\nfor you are God my savior.\nR. Lift up your heads and see; your redemption is near at hand.\nGood and upright is the LORD;\nthus he shows sinners the way.\nHe guides the humble to justice,\nhe teaches the humble his way.\nR. Lift up your heads and see; your redemption is near at hand.\nAll the paths of the LORD are kindness and constancy\ntoward those who keep his covenant and his decrees.\nThe friendship of the LORD is with those who fear him,\nand his covenant, for their instruction.\nR. Lift up your heads and see; your redemption is near at hand.",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nO King of all nations and keystone of the Church;\ncome and save man, whom you formed from the dust!\nR. Alleluia, alleluia.",
+    "gospel": "Luke 1:57-66"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/122326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/12-23.json"
+}

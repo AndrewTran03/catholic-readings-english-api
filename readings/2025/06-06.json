@@ -1,0 +1,19 @@
+{
+  "date": "2025-06-06",
+  "monthDay": "6/6",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Friday of the Seventh Week of Easter",
+  "lectionary": "301",
+  "readings": {
+    "firstReading": "Acts 25:13b-21",
+    "psalm": "Psalm 103:1-2, 11-12, 19-20ab",
+    "psalmRefrain": "The Lord has established his throne in heaven.",
+    "psalmText": "R. (19a) The Lord has established his throne in heaven.\nor:\nR. Alleluia.\nBless the LORD, O my soul;\nand all my being, bless his holy name.\nBless the LORD, O my soul,\nand forget not all his benefits.\nR. The Lord has established his throne in heaven.\nor:\nR. Alleluia.\nFor as the heavens are high above the earth,\nso surpassing is his kindness toward those who fear him.\nAs far as the east is from the west,\nso far has he put our transgressions from us.\nR. The Lord has established his throne in heaven.\nor:\nR. Alleluia.\nThe LORD has established his throne in heaven,\nand his kingdom rules over all.\nBless the LORD, all you his angels,\nyou mighty in strength, who do his bidding.\nR. The Lord has established his throne in heaven.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 14:26",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Holy Spirit will teach you everything\nand remind you of all I told you.\nR. Alleluia, alleluia.",
+    "gospel": "John 21:15-19"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/060625.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-06.json"
+}

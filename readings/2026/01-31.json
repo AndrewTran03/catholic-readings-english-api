@@ -1,0 +1,19 @@
+{
+  "date": "2026-01-31",
+  "monthDay": "1/31",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint John Bosco, Priest",
+  "lectionary": "322",
+  "readings": {
+    "firstReading": "2 Samuel 12:1-7a, 10-17",
+    "psalm": "Psalm 51:12-13, 14-15, 16-17",
+    "psalmRefrain": "Create a clean heart in me, O God.",
+    "psalmText": "R. (12a) Create a clean heart in me, O God.\nA clean heart create for me, O God,\nand a steadfast spirit renew within me.\nCast me not out from your presence,\nand your Holy Spirit take not from me.\nR. Create a clean heart in me, O God.\nGive me back the joy of your salvation,\nand a willing spirit sustain in me.\nI will teach transgressors your ways,\nand sinners shall return to you.\nR. Create a clean heart in me, O God.\nFree me from blood guilt, O God, my saving God;\nthen my tongue shall revel in your justice.\nO Lord, open my lips,\nand my mouth shall proclaim your praise.\nR. Create a clean heart in me, O God.",
+    "gospelAcclamation": "John 3:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nGod so loved the world that he gave his only-begotten Son,\nso that everyone who believes in him might have eternal life.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 4:35-41"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/013126.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-31.json"
+}

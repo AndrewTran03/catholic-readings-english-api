@@ -1,0 +1,19 @@
+{
+  "date": "2025-02-10",
+  "monthDay": "2/10",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Scholastica, Virgin",
+  "lectionary": "329",
+  "readings": {
+    "firstReading": "Genesis 1:1-19",
+    "psalm": "Psalm 104:1-2a, 5-6, 10, 12, 24, 35c",
+    "psalmRefrain": "May the Lord be glad in his works.",
+    "psalmText": "R. (31b) May the Lord be glad in his works.\nBless the LORD, O my soul!\nO LORD, my God, you are great indeed!\nYou are clothed with majesty and glory,\nrobed in light as with a cloak.\nR. May the Lord be glad in his works.\nYou fixed the earth upon its foundation,\nnot to be moved forever;\nWith the ocean, as with a garment, you covered it;\nabove the mountains the waters stood.\nR. May the Lord be glad in his works.\nYou send forth springs into the watercourses\nthat wind among the mountains.\nBeside them the birds of heaven dwell;\nfrom among the branches they send forth their song.\nR. May the Lord be glad in his works.\nHow manifold are your works, O LORD!\nIn wisdom you have wrought them all—\nthe earth is full of your creatures;\nBless the LORD, O my soul! Alleluia.\nR. May the Lord be glad in his works.",
+    "gospelAcclamation": "Matthew 4:23",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nJesus preached the Gospel of the Kingdom\nand cured every disease among the people.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 6:53-56"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/021025.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/02-10.json"
+}

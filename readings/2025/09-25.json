@@ -1,0 +1,19 @@
+{
+  "date": "2025-09-25",
+  "monthDay": "9/25",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Twenty-fifth Week in Ordinary Time",
+  "lectionary": "452",
+  "readings": {
+    "firstReading": "Haggai 1:1-8",
+    "psalm": "Psalm 149:1b-2, 3-4, 5-6a and 9b",
+    "psalmRefrain": "The Lord takes delight in his people.",
+    "psalmText": "R. (see 4a) The Lord takes delight in his people.\nSing to the LORD a new song\nof praise in the assembly of the faithful.\nLet Israel be glad in their maker,\nlet the children of Zion rejoice in their king.\nR. The Lord takes delight in his people.\nLet them praise his name in the festive dance,\nlet them sing praise to him with timbrel and harp.\nFor the LORD loves his people,\nand he adorns the lowly with victory.\nR. The Lord takes delight in his people.\nLet the faithful exult in glory;\nlet them sing for joy upon their couches;\nLet the high praises of God be in their throats.\nThis is the glory of all his faithful. Alleluia.\nR. The Lord takes delight in his people.",
+    "gospelAcclamation": "John 14:6",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the way and the truth and the life, says the Lord;\nno one comes to the Father except through me.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 9:7-9"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/092525.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-25.json"
+}

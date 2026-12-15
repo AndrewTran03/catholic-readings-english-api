@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-04",
+  "monthDay": "11/4",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Charles Borromeo, Bishop",
+  "lectionary": "487",
+  "readings": {
+    "firstReading": "Philippians 2:12-18",
+    "psalm": "Psalm 27:1, 4, 13-14",
+    "psalmRefrain": "The Lord is my light and my salvation.",
+    "psalmText": "R. (1a) The Lord is my light and my salvation.\nThe LORD is my light and my salvation;\nwhom should I fear?\nThe LORD is my life’s refuge;\nof whom should I be afraid?\nR. The Lord is my light and my salvation.\nOne thing I ask of the LORD;\nthis I seek:\nTo dwell in the house of the LORD\nall the days of my life,\nThat I may gaze on the loveliness of the LORD\nand contemplate his temple.\nR. The Lord is my light and my salvation.\nI believe that I shall see the bounty of the LORD\nin the land of the living.\nWait for the LORD with courage;\nbe stouthearted, and wait for the LORD.\nR. The Lord is my light and my salvation.",
+    "gospelAcclamation": "1 Peter 4:14",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIf you are insulted for the name of Christ, blessed are you,\nfor the Spirit of God rests upon you.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 14:25-33"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/110426.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/11-04.json"
+}

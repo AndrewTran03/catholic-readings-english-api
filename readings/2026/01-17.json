@@ -1,0 +1,19 @@
+{
+  "date": "2026-01-17",
+  "monthDay": "1/17",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Anthony, Abbot",
+  "lectionary": "310",
+  "readings": {
+    "firstReading": "1 Samuel 9:1-4, 17-19; 10:1",
+    "psalm": "Psalm 21:2-3, 4-5, 6-7",
+    "psalmRefrain": "Lord, in your strength the king is glad.",
+    "psalmText": "R. (2a) Lord, in your strength the king is glad.\nO LORD, in your strength the king is glad;\nin your victory how greatly he rejoices!\nYou have granted him his heart’s desire;\nyou refused not the wish of his lips.\nR. Lord, in your strength the king is glad.\nFor you welcomed him with goodly blessings,\nyou placed on his head a crown of pure gold.\nHe asked life of you: you gave him\nlength of days forever and ever.\nR. Lord, in your strength the king is glad.\nGreat is his glory in your victory;\nmajesty and splendor you conferred upon him.\nFor you made him a blessing forever;\nyou gladdened him with the joy of your face.\nR. Lord, in your strength the king is glad.",
+    "gospelAcclamation": "Luke 4:18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Lord sent me to bring glad tidings to the poor\nand to proclaim liberty to captives.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 2:13-17"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/011726.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-17.json"
+}

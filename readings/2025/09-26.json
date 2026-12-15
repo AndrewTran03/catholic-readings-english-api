@@ -1,0 +1,19 @@
+{
+  "date": "2025-09-26",
+  "monthDay": "9/26",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Twenty-fifth Week in Ordinary Time",
+  "lectionary": "453",
+  "readings": {
+    "firstReading": "Haggai 2:1-9",
+    "psalm": "Psalm 43:1, 2, 3, 4",
+    "psalmRefrain": "Hope in God; I will praise him, my savior and my God.",
+    "psalmText": "R. (5) Hope in God; I will praise him, my savior and my God.\nDo me justice, O God, and fight my fight\nagainst a faithless people;\nfrom the deceitful and impious man rescue me.\nR. Hope in God; I will praise him, my savior and my God.\nFor you, O God, are my strength.\nWhy do you keep me so far away?\nWhy must I go about in mourning,\nwith the enemy oppressing me?\nR. Hope in God; I will praise him, my savior and my God.\nSend forth your light and your fidelity;\nthey shall lead me on\nAnd bring me to your holy mountain,\nto your dwellingplace.\nR. Hope in God; I will praise him, my savior and my God.\nThen will I go in to the altar of God,\nthe God of my gladness and joy;\nThen will I give you thanks upon the harp,\nO God, my God!\nR. Hope in God; I will praise him, my savior and my God.",
+    "gospelAcclamation": "Mark 10:45",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Son of Man came to serve\nand to give his life as a ransom for many.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 9:18-22"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/092625.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-26.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-01-06",
+  "monthDay": "1/6",
+  "season": "Christmas",
+  "source": "usccb",
+  "title": "Tuesday after Epiphany",
+  "lectionary": "213",
+  "readings": {
+    "firstReading": "1 John 4:7-10",
+    "psalm": "Psalm 72:1-2, 3-4, 7-8",
+    "psalmRefrain": "Lord, every nation on earth will adore you.",
+    "psalmText": "R. (see 11) Lord, every nation on earth will adore you.\nO God, with your judgment endow the king,\nand with your justice, the king’s son;\nHe shall govern your people with justice\nand your afflicted ones with judgment.\nR. Lord, every nation on earth will adore you.\nThe mountains shall yield peace for the people,\nand the hills justice.\nHe shall defend the afflicted among the people,\nsave the children of the poor.\nR. Lord, every nation on earth will adore you.\nJustice shall flower in his days,\nand profound peace, till the moon be no more.\nMay he rule from sea to sea,\nand from the River to the ends of the earth.\nR. Lord, every nation on earth will adore you.",
+    "gospelAcclamation": "Luke 4:18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Lord has sent me to bring glad tidings to the poor\nand to proclaim liberty to captives.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 6:34-44"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/010626.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-06.json"
+}

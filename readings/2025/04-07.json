@@ -1,0 +1,19 @@
+{
+  "date": "2025-04-07",
+  "monthDay": "4/7",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Monday of the Fifth Week of Lent",
+  "lectionary": "251",
+  "readings": {
+    "firstReading": "Daniel 13:1-9, 15-17, 19-30, 33-62 or 13:41c-62",
+    "psalm": "Psalm 23:1-3a, 3b-4, 5, 6",
+    "psalmRefrain": "Even though I walk in the dark valley I fear no evil; for you are at my side.",
+    "psalmText": "R. (4ab) Even though I walk in the dark valley I fear no evil; for you are at my side.\nThe LORD is my shepherd; I shall not want.\nIn verdant pastures he gives me repose;\nBeside restful waters he leads me;\nhe refreshes my soul.\nR. Even though I walk in the dark valley I fear no evil; for you are at my side.\nHe guides me in right paths\nfor his name’s sake.\nEven though I walk in the dark valley\nI fear no evil; for you are at my side\nWith your rod and your staff\nthat give me courage.\nR. Even though I walk in the dark valley I fear no evil; for you are at my side.\nYou spread the table before me\nin the sight of my foes;\nYou anoint my head with oil;\nmy cup overflows.\nR. Even though I walk in the dark valley I fear no evil; for you are at my side.\nOnly goodness and kindness follow me\nall the days of my life;\nAnd I shall dwell in the house of the LORD\nfor years to come.\nR. Even though I walk in the dark valley I fear no evil; for you are at my side.",
+    "gospelAcclamation": "Ezekiel 33:11",
+    "gospelAcclamationText": "I take no pleasure in the death of the wicked man, says the Lord,\nbut rather in his conversion, that he may live.",
+    "gospel": "John 8:12-20"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/040725.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/04-07.json"
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2025-03-02",
+  "monthDay": "3/2",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Eighth Sunday in Ordinary Time",
+  "lectionary": "84",
+  "readings": {
+    "firstReading": "Sirach 27:4-7",
+    "psalm": "Psalm 92:2-3, 13-14, 15-16",
+    "psalmRefrain": "Lord, it is good to give thanks to you.",
+    "psalmText": "R (cf. 2a) Lord, it is good to give thanks to you.\nIt is good to give thanks to the LORD,\nto sing praise to your name, Most High,\nTo proclaim your kindness at dawn\nand your faithfulness throughout the night.\nR Lord, it is good to give thanks to you.\nThe just one shall flourish like the palm tree,\nlike a cedar of Lebanon shall he grow.\nThey that are planted in the house of the LORD\nshall flourish in the courts of our God.\nR Lord, it is good to give thanks to you.\nThey shall bear fruit even in old age;\nvigorous and sturdy shall they be,\nDeclaring how just is the LORD,\nmy rock, in whom there is no wrong.\nR Lord, it is good to give thanks to you.",
+    "secondReading": "1 Corinthians 15:54-58",
+    "gospelAcclamation": "Philippians 2:15d, 16a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nShine like lights in the world\nas you hold on to the word of life.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 6:39-45"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/030225.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/03-02.json"
+}

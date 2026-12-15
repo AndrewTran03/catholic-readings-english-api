@@ -1,0 +1,19 @@
+{
+  "date": "2026-07-15",
+  "monthDay": "7/15",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Bonaventure, Bishop and Doctor of the Church",
+  "lectionary": "391",
+  "readings": {
+    "firstReading": "Isaiah 10:5-7, 13b-16",
+    "psalm": "Psalm 94:5-6, 7-8, 9-10, 14-15",
+    "psalmRefrain": "The Lord will not abandon his people.",
+    "psalmText": "R. (14a) The Lord will not abandon his people.\nYour people, O LORD, they trample down,\nyour inheritance they afflict.\nWidow and stranger they slay,\nthe fatherless they murder.\nR. The Lord will not abandon his people.\nAnd they say, “The LORD sees not;\nthe God of Jacob perceives not.”\nUnderstand, you senseless ones among the people;\nand, you fools, when will you be wise?\nR. The Lord will not abandon his people.\nShall he who shaped the ear not hear?\nor he who formed the eye not see?\nShall he who instructs nations not chastise,\nhe who teaches men knowledge?\nR. The Lord will not abandon his people.\nFor the LORD will not cast off his people,\nnor abandon his inheritance;\nBut judgment shall again be with justice,\nand all the upright of heart shall follow it.\nR. The Lord will not abandon his people",
+    "gospelAcclamation": "Matthew 11:25",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, Father, Lord of heaven and earth,\nyou have revealed to little ones the mysteries of the Kingdom.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 11:25-27"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/071526.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-15.json"
+}

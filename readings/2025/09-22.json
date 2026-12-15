@@ -1,0 +1,19 @@
+{
+  "date": "2025-09-22",
+  "monthDay": "9/22",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Twenty-fifth Week in Ordinary Time",
+  "lectionary": "449",
+  "readings": {
+    "firstReading": "Ezra 1:1-6",
+    "psalm": "Psalm 126:1b-2ab, 2cd-3, 4-5, 6",
+    "psalmRefrain": "The Lord has done marvels for us.",
+    "psalmText": "R. (3) The Lord has done marvels for us.\nWhen the LORD brought back the captives of Zion,\nwe were like men dreaming.\nThen our mouth was filled with laughter,\nand our tongue with rejoicing.\nR. The Lord has done marvels for us.\nThen they said among the nations,\n\"The LORD has done great things for them.\"\nThe LORD has done great things for us;\nwe are glad indeed.\nR. The Lord has done marvels for us.\nRestore our fortunes, O LORD,\nlike the torrents in the southern desert.\nThose that sow in tears\nshall reap rejoicing.\nR. The Lord has done marvels for us.\nAlthough they go forth weeping,\ncarrying the seed to be sown,\nThey shall come back rejoicing,\ncarrying their sheaves.\nR. The Lord has done marvels for us.",
+    "gospelAcclamation": "Matthew 5:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nLet your light shine before others,\nthat they may see your good deeds and glorify your heavenly Father.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 8:16-18"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/092225.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-22.json"
+}

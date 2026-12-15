@@ -1,0 +1,20 @@
+{
+  "date": "2026-03-29",
+  "monthDay": "3/29",
+  "season": "Holy Week",
+  "source": "usccb",
+  "title": "Palm Sunday of the Lord's Passion",
+  "lectionary": "37 and 38",
+  "readings": {
+    "firstReading": "Isaiah 50:4-7",
+    "psalm": "Psalm 22:8-9, 17-18, 19-20, 23-24",
+    "psalmRefrain": "My God, my God, why have you abandoned me?",
+    "psalmText": "R. (2a) My God, my God, why have you abandoned me?\nAll who see me scoff at me;\nthey mock me with parted lips, they wag their heads:\n“He relied on the LORD; let him deliver him,\nlet him rescue him, if he loves him.”\nR. My God, my God, why have you abandoned me?\nIndeed, many dogs surround me,\na pack of evildoers closes in upon me;\nThey have pierced my hands and my feet;\nI can count all my bones.\nR. My God, my God, why have you abandoned me?\nThey divide my garments among them,\nand for my vesture they cast lots.\nBut you, O LORD, be not far from me;\nO my help, hasten to aid me.\nR. My God, my God, why have you abandoned me?\nI will proclaim your name to my brethren;\nin the midst of the assembly I will praise you:\n“You who fear the LORD, praise him;\nall you descendants of Jacob, give glory to him;\nrevere him, all you descendants of Israel!”\nR. My God, my God, why have you abandoned me?",
+    "secondReading": "Philippians 2:6-11",
+    "gospelAcclamation": "Philippians 2:8-9",
+    "gospelAcclamationText": "Christ became obedient to the point of death,\neven death on a cross.\nBecause of this, God greatly exalted him\nand bestowed on him the name which is above every name.",
+    "gospel": "Matthew 26:14—27:66"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/032926.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/03-29.json"
+}

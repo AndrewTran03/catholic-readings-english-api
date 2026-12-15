@@ -1,0 +1,19 @@
+{
+  "date": "2026-07-14",
+  "monthDay": "7/14",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Kateri Tekakwitha, Virgin [In the Dioceses of the United States]",
+  "lectionary": "390",
+  "readings": {
+    "firstReading": "Isaiah 7:1-9",
+    "psalm": "Psalm 48:2-3a, 3b-4, 5-6, 7-8",
+    "psalmRefrain": "God upholds his city for ever.",
+    "psalmText": "R. (see 9d) God upholds his city for ever.\nGreat is the LORD and wholly to be praised\nin the city of our God.\nHis holy mountain, fairest of heights,\nis the joy of all the earth.\nR. God upholds his city for ever.\nMount Zion, “the recesses of the North,”\nis the city of the great King.\nGod is with her castles;\nrenowned is he as a stronghold.\nR. God upholds his city for ever.\nFor lo! the kings assemble,\nthey come on together;\nThey also see, and at once are stunned,\nterrified, routed.\nR. God upholds his city for ever.\nQuaking seizes them there;\nanguish, like a woman’s in labor,\nAs though a wind from the east\nwere shattering ships of Tarshish.\nR. God upholds his city for ever.",
+    "gospelAcclamation": "Psalm 95:8",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIf today you hear his voice,\nharden not your hearts.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 11:20-24"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/071426.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-14.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2025-08-23",
+  "monthDay": "8/23",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Twentieth Week in Ordinary Time",
+  "lectionary": "424",
+  "readings": {
+    "firstReading": "Ruth 2:1-3, 8-11; 4:13-17",
+    "psalm": "Psalm 128:1b-2, 3, 4, 5",
+    "psalmRefrain": "See how the Lord blesses those who fear him.",
+    "psalmText": "R. (4) See how the Lord blesses those who fear him.\nBlessed are you who fear the LORD,\nwho walk in his ways!\nFor you shall eat the fruit of your handiwork;\nblessed shall you be, and favored.\nR. See how the Lord blesses those who fear him.\nYour wife shall be like a fruitful vine\nin the recesses of your home;\nYour children like olive plants\naround your table.\nR. See how the Lord blesses those who fear him.\nBehold, thus is the man blessed\nwho fears the LORD.\nR. See how the Lord blesses those who fear him.\nThe LORD bless you from Zion:\nmay you see the prosperity of Jerusalem\nall the days of your life.\nR. See how the Lord blesses those who fear him.",
+    "gospelAcclamation": "Matthew 23:9b, 10b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYou have but one Father in heaven;\nyou have but one master, the Christ.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 23:1-12"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/082325.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-23.json"
+}

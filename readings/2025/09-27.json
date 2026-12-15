@@ -1,0 +1,19 @@
+{
+  "date": "2025-09-27",
+  "monthDay": "9/27",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Vincent de Paul, Priest",
+  "lectionary": "454",
+  "readings": {
+    "firstReading": "Zechariah 2:5-9, 14-15a",
+    "psalm": "Jeremiah 31:10, 11-12ab, 13",
+    "psalmRefrain": "The Lord will guard us as a shepherd guards his flock.",
+    "psalmText": "R. (see 10d) The Lord will guard us as a shepherd guards his flock.\nHear the word of the LORD, O nations,\nproclaim it on distant isles, and say:\nHe who scattered Israel, now gathers them together,\nhe guards them as a shepherd guards his flock.\nR. The Lord will guard us as a shepherd guards his flock.\nThe LORD shall ransom Jacob,\nhe shall redeem him from the hand of his conqueror.\nShouting, they shall mount the heights of Zion,\nthey shall come streaming to the LORD's blessings.\nR. The Lord will guard us as a shepherd guards his flock.\nThen the virgins shall make merry and dance,\nand young men and old as well.\nI will turn their mourning into joy,\nI will console and gladden them after their sorrows.\nR. The Lord will guard us as a shepherd guards his flock.",
+    "gospelAcclamation": "See 2 Timothy 1:10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOur Savior Christ Jesus destroyed death\nand brought life to light through the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 9:43b-45"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/092725.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-27.json"
+}

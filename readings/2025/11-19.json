@@ -1,0 +1,19 @@
+{
+  "date": "2025-11-19",
+  "monthDay": "11/19",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Thirty-third Week in Ordinary Time",
+  "lectionary": "499",
+  "readings": {
+    "firstReading": "2 Maccabees 7:1, 20-31",
+    "psalm": "Psalm 17:1bcd, 5-6, 8b and 15",
+    "psalmRefrain": "Lord, when your glory appears, my joy will be full.",
+    "psalmText": "R.(15b) Lord, when your glory appears, my joy will be full.\nHear, O LORD, a just suit;\nattend to my outcry;\nhearken to my prayer from lips without deceit.\nR. Lord, when your glory appears, my joy will be full.\nMy steps have been steadfast in your paths,\nmy feet have not faltered.\nI call upon you, for you will answer me, O God;\nincline your ear to me; hear my word.\nR. Lord, when your glory appears, my joy will be full.\nKeep me as the apple of your eye;\nhide me in the shadow of your wings.\nBut I in justice shall behold your face;\non waking, I shall be content in your presence.\nR. Lord, when your glory appears, my joy will be full.",
+    "gospelAcclamation": "See John 15:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI chose you from the world,\nto go and bear fruit that will last, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 19:11-28"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/111925.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-19.json"
+}

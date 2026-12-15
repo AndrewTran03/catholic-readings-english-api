@@ -1,0 +1,19 @@
+{
+  "date": "2025-11-13",
+  "monthDay": "11/13",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Frances Xavier Cabrini, Virgin - [In the Dioceses of the United States]",
+  "lectionary": "494",
+  "readings": {
+    "firstReading": "Wisdom 7:22b–8:1",
+    "psalm": "Psalm 119:89, 90, 91, 130, 135, 175",
+    "psalmRefrain": "Your word is for ever, O Lord.",
+    "psalmText": "R. (89a) Your word is for ever, O Lord.\nYour word, O LORD, endures forever;\nit is firm as the heavens.\nR. Your word is for ever, O Lord.\nThrough all generations your truth endures;\nyou have established the earth, and it stands firm.\nR. Your word is for ever, O Lord.\nAccording to your ordinances they still stand firm:\nall things serve you.\nR. Your word is for ever, O Lord.\nThe revelation of your words sheds light,\ngiving understanding to the simple.\nR. Your word is for ever, O Lord.\nLet your countenance shine upon your servant,\nand teach me your statutes.\nR. Your word is for ever, O Lord.\nLet my soul live to praise you,\nand may your ordinances help me.\nR. Your word is for ever, O Lord.",
+    "gospelAcclamation": "John 15:5",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the vine, you are the branches, says the Lord:\nwhoever remains in me and I in him will bear much fruit.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 17:20-25"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/111325.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-13.json"
+}

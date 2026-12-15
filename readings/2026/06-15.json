@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-15",
+  "monthDay": "6/15",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Eleventh Week in Ordinary Time",
+  "lectionary": "365",
+  "readings": {
+    "firstReading": "1 Kings 21:1-16",
+    "psalm": "Psalm 5:2-3ab, 4b-6a, 6b-7",
+    "psalmRefrain": "Lord, listen to my groaning.",
+    "psalmText": "R. (2b) Lord, listen to my groaning.\nHearken to my words, O LORD,\nattend to my sighing.\nHeed my call for help,\nmy king and my God!\nR. Lord, listen to my groaning.\nAt dawn I bring my plea expectantly before you.\nFor you, O God, delight not in wickedness;\nno evil man remains with you;\nthe arrogant may not stand in your sight.\nR. Lord, listen to my groaning.\nYou hate all evildoers.\nYou destroy all who speak falsehood;\nThe bloodthirsty and the deceitful\nthe LORD abhors.\nR. Lord, listen to my groaning.",
+    "gospelAcclamation": "Psalm 119:105",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nA lamp to my feet is your word,\na light to my path.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 5:38-42"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/061526.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-15.json"
+}

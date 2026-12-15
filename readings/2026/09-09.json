@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-09",
+  "monthDay": "9/9",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Peter Claver, Priest - [In the Dioceses of the United States]",
+  "lectionary": "439",
+  "readings": {
+    "firstReading": "1 Corinthians 7:25-31",
+    "psalm": "Psalm 45:11-12, 14-15, 16-17",
+    "psalmRefrain": "Listen to me, daughter; see and bend your ear.",
+    "psalmText": "R. (11) Listen to me, daughter; see and bend your ear.\nHear, O daughter, and see; turn your ear,\nforget your people and your father’s house.\nSo shall the king desire your beauty;\nfor he is your lord, and you must worship him.\nR. Listen to me, daughter; see and bend your ear.\nAll glorious is the king’s daughter as she enters;\nher raiment is threaded with spun gold.\nIn embroidered apparel she is borne in to the king;\nbehind her the virgins of her train are brought to you.\nR. Listen to me, daughter; see and bend your ear.\nThey are borne in with gladness and joy;\nthey enter the palace of the king.\nThe place of your fathers your sons shall have;\nyou shall make them princes through all the land.\nR. Listen to me, daughter; see and bend your ear.",
+    "gospelAcclamation": "Luke 6:23ab",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nRejoice and leap for joy!\nYour reward will be great in heaven.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 6:20-26"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/090926.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-09.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-01-02",
+  "monthDay": "1/2",
+  "season": "Christmas",
+  "source": "usccb",
+  "title": "Memorial of Saints Basil the Great and Gregory Nazianzen, Bishops and Doctors of the Church",
+  "lectionary": "205",
+  "readings": {
+    "firstReading": "1 John 2:22-28",
+    "psalm": "Psalm 98:1, 2-3ab, 3cd-4",
+    "psalmRefrain": "All the ends of the earth have seen the saving power of God.",
+    "psalmText": "R. (3cd) All the ends of the earth have seen the saving power of God.\nSing to the LORD a new song,\nfor he has done wondrous deeds;\nHis right hand has won victory for him,\nhis holy arm.\nR. All the ends of the earth have seen the saving power of God.\nThe LORD has made his salvation known:\nin the sight of the nations he has revealed his justice.\nHe has remembered his kindness and his faithfulness\ntoward the house of Israel.\nR. All the ends of the earth have seen the saving power of God.\nAll the ends of the earth have seen\nthe salvation by our God.\nSing joyfully to the LORD, all you lands;\nbreak into song; sing praise.\nR. All the ends of the earth have seen the saving power of God.",
+    "gospelAcclamation": "Hebrews 1:1-2",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIn times, past, God spoke to our ancestors through the prophets:\nin these last days, he has spoken to us through his Son.\nR. Alleluia, alleluia.",
+    "gospel": "John 1:19-28"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/010226.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-02.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2025-11-10",
+  "monthDay": "11/10",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Leo the Great, Pope and Doctor of the Church",
+  "lectionary": "491",
+  "readings": {
+    "firstReading": "Wisdom 1:1-7",
+    "psalm": "Psalm 139:1b-3, 4-6, 7-8, 9-10",
+    "psalmRefrain": "Guide me, Lord, along the everlasting way.",
+    "psalmText": "R. (24b) Guide me, Lord, along the everlasting way.\nO LORD, you have probed me and you know me;\nyou know when I sit and when I stand;\nyou understand my thoughts from afar.\nMy journeys and my rest you scrutinize,\nwith all my ways you are familiar.\nR. Guide me, Lord, along the everlasting way.\nEven before a word is on my tongue,\nbehold, O LORD, you know the whole of it.\nBehind me and before, you hem me in\nand rest your hand upon me.\nSuch knowledge is too wonderful for me;\ntoo lofty for me to attain.\nR. Guide me, Lord, along the everlasting way.\nWhere can I go from your spirit?\nFrom your presence where can I flee?\nIf I go up to the heavens, you are there;\nif I sink to the nether world, you are present there.\nR. Guide me, Lord, along the everlasting way.\nIf I take the wings of the dawn,\nif I settle at the farthest limits of the sea,\nEven there your hand shall guide me,\nand your right hand hold me fast.\nR. Guide me, Lord, along the everlasting way.",
+    "gospelAcclamation": "Philippians 2:15d, 16a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nShine like lights in the world,\nas you hold on to the word of life.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 17:1-6"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/111025.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-10.json"
+}

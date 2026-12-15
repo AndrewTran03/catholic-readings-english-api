@@ -1,0 +1,20 @@
+{
+  "date": "2025-09-21",
+  "monthDay": "9/21",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Twenty-fifth Sunday in Ordinary Time",
+  "lectionary": "135",
+  "readings": {
+    "firstReading": "Amos 8:4-7",
+    "psalm": "Psalm 113:1-2, 4-6, 7-8",
+    "psalmRefrain": "Praise the Lord who lifts up the poor.",
+    "psalmText": "R. (cf. 1a, 7b) Praise the Lord who lifts up the poor.\nor:\nR. Alleluia.\nPraise, you servants of the LORD,\npraise the name of the LORD.\nBlessed be the name of the LORD\nboth now and forever.\nR. Praise the Lord who lifts up the poor.\nor:\nR. Alleluia.\nHigh above all nations is the LORD;\nabove the heavens is his glory.\nWho is like the LORD, our God, who is enthroned on high\nand looks upon the heavens and the earth below?\nR. Praise the Lord who lifts up the poor.\nor:\nR. Alleluia.\nHe raises up the lowly from the dust;\nfrom the dunghill he lifts up the poor\nto seat them with princes,\nwith the princes of his own people.\nR. Praise the Lord who lifts up the poor.\nor:\nR. Alleluia.",
+    "secondReading": "1 Timothy 2:1-8",
+    "gospelAcclamation": "Cf. 2 Corinthians 8:9",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThough our Lord Jesus Christ was rich, he became poor,\nso that by his poverty you might become rich.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 16:1-13"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/092125.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-21.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-08-10",
+  "monthDay": "8/10",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Feast of Saint Lawrence, Deacon and Martyr",
+  "lectionary": "618",
+  "readings": {
+    "firstReading": "2 Corinthians 9:6-10",
+    "psalm": "Psalm 112:1-2, 5-6, 7-8, 9",
+    "psalmRefrain": "Blessed the man who is gracious and lends to those in need.",
+    "psalmText": "R. (5) Blessed the man who is gracious and lends to those in need.\nBlessed the man who fears the LORD,\nwho greatly delights in his commands.\nHis posterity shall be mighty upon the earth;\nthe upright generation shall be blessed.\nR. Blessed the man who is gracious and lends to those in need.\nWell for the man who is gracious and lends,\nwho conducts his affairs with justice;\nHe shall never be moved;\nthe just one shall be in everlasting remembrance.\nR. Blessed the man who is gracious and lends to those in need.\nAn evil report he shall not fear;\nhis heart is firm, trusting in the LORD.\nHis heart is steadfast; he shall not fear\ntill he looks down upon his foes.\nR. Blessed the man who is gracious and lends to those in need.\nLavishly he gives to the poor,\nhis generosity shall endure forever;\nhis horn shall be exalted in glory.\nR. Blessed the man who is gracious and lends to those in need.",
+    "gospelAcclamation": "John 8:12",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever follows me will not walk in darkness\nbut will have the light of life, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "John 12:24-26"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/081026.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-10.json"
+}

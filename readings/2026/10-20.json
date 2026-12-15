@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-20",
+  "monthDay": "10/20",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Twenty-ninth Week in Ordinary Time",
+  "lectionary": "474",
+  "readings": {
+    "firstReading": "Ephesians 2:12-22",
+    "psalm": "Psalm 85:9ab-10, 11-12, 13-14",
+    "psalmRefrain": "The Lord speaks of peace to his people.",
+    "psalmText": "R. (see 9) The Lord speaks of peace to his people.\nI will hear what God proclaims;\nthe LORD–for he proclaims peace.\nNear indeed is his salvation to those who fear him,\nglory dwelling in our land.\nR. The Lord speaks of peace to his people.\nKindness and truth shall meet;\njustice and peace shall kiss.\nTruth shall spring out of the earth,\nand justice shall look down from heaven.\nR. The Lord speaks of peace to his people.\nThe LORD himself will give his benefits;\nour land shall yield its increase.\nJustice shall walk before him,\nand salvation, along the way of his steps.\nR. The Lord speaks of peace to his people.",
+    "gospelAcclamation": "Luke 21:36",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBe vigilant at all times and pray\nthat you may have the strength to stand before the Son of Man.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 12:35-38"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/102026.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-20.json"
+}

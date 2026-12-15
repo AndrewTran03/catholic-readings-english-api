@@ -1,0 +1,13 @@
+{
+  "description": "Verified citation and URL overrides for upstream USCCB pages with omitted, typoed, or non-standard headings/slugs.",
+  "urlOverrides": {},
+  "usccb": [
+    {
+      "date": "2025-02-27",
+      "field": "firstReading",
+      "expectedRaw": "Sirarch 5:1-8",
+      "override": "Sirach 5:1-8",
+      "reason": "Upstream USCCB heading typo ('Sirarch' instead of 'Sirach')."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-01-03",
+  "monthDay": "1/3",
+  "season": "Christmas",
+  "source": "usccb",
+  "title": "Christmas Weekday",
+  "lectionary": "206",
+  "readings": {
+    "firstReading": "1 John 2:29–3:6",
+    "psalm": "Psalm 98:1, 3cd-4, 5-6",
+    "psalmRefrain": "All the ends of the earth have seen the saving power of God.",
+    "psalmText": "R. (3cd) All the ends of the earth have seen the saving power of God.\nSing to the LORD a new song,\nfor he has done wondrous deeds;\nHis right hand has won victory for him,\nhis holy arm.\nR. All the ends of the earth have seen the saving power of God.\nAll the ends of the earth have seen\nthe salvation by our God.\nSing joyfully to the LORD, all you lands;\nbreak into song; sing praise.\nR. All the ends of the earth have seen the saving power of God.\nSing praise to the LORD with the harp,\nwith the harp and melodious song.\nWith trumpets and the sound of the horn\nsing joyfully before the King, the LORD.\nR. All the ends of the earth have seen the saving power of God.",
+    "gospelAcclamation": "John 1:14a, 12a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Word of God became flesh and dwelt among us.\nTo those who accepted him\nhe gave power to become the children of God.\nR. Alleluia, alleluia.",
+    "gospel": "John 1:29-34"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/010326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-03.json"
+}

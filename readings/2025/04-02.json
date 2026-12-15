@@ -1,0 +1,19 @@
+{
+  "date": "2025-04-02",
+  "monthDay": "4/2",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Wednesday of the Fourth Week of Lent",
+  "lectionary": "246",
+  "readings": {
+    "firstReading": "Isaiah 49:8-15",
+    "psalm": "Psalm 145:8-9, 13cd-14, 17-18",
+    "psalmRefrain": "The Lord is gracious and merciful.",
+    "psalmText": "R. (8a) The Lord is gracious and merciful.\nThe LORD is gracious and merciful,\nslow to anger and of great kindness.\nThe LORD is good to all\nand compassionate toward all his works.\nR. The Lord is gracious and merciful.\nThe LORD is faithful in all his words\nand holy in all his works.\nThe LORD lifts up all who are falling\nand raises up all who are bowed down.\nR. The Lord is gracious and merciful.\nThe LORD is just in all his ways\nand holy in all his works.\nThe LORD is near to all who call upon him,\nto all who call upon him in truth.\nR. The Lord is gracious and merciful.",
+    "gospelAcclamation": "John 11:25a, 26",
+    "gospelAcclamationText": "I am the resurrection and the life, says the Lord;\nwhoever believes in me will never die.",
+    "gospel": "John 5:17-30"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/040225.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/04-02.json"
+}

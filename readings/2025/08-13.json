@@ -1,0 +1,19 @@
+{
+  "date": "2025-08-13",
+  "monthDay": "8/13",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Nineteenth Week in Ordinary Time",
+  "lectionary": "415",
+  "readings": {
+    "firstReading": "Deuteronomy 34:1-12",
+    "psalm": "Psalm 66:1-3a, 5 and 8, 16-17",
+    "psalmRefrain": "Blessed be God who filled my soul with fire!",
+    "psalmText": "R. (see 20a and 10b) Blessed be God who filled my soul with fire!\nShout joyfully to God, all the earth;\nsing praise to the glory of his name;\nproclaim his glorious praise.\nSay to God:\"How tremendous are your deeds!\"\nR. Blessed be God who filled my soul with fire!\nCome and see the works of God,\nhis tremendous deeds among the children of Adam.\nBless our God, you peoples;\nloudly sound his praise.\nR. Blessed be God who filled my soul with fire!\nHear now, all you who fear God, while I declare\nwhat he has done for me.\nWhen I appealed to him in words,\npraise was on the tip of my tongue.\nR. Blessed be God who filled my soul with fire!",
+    "gospelAcclamation": "2 Corinthians 5:19",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nGod was reconciling the world to himself in Christ,\nand entrusting to us the message of reconciliation.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 18:15-20"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/081325.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-13.json"
+}

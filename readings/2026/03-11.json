@@ -1,0 +1,19 @@
+{
+  "date": "2026-03-11",
+  "monthDay": "3/11",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Wednesday of the Third Week of Lent",
+  "lectionary": "239",
+  "readings": {
+    "firstReading": "Deuteronomy 4:1, 5-9",
+    "psalm": "Psalm 147:12-13, 15-16, 19-20",
+    "psalmRefrain": "Praise the Lord, Jerusalem.",
+    "psalmText": "R. (12a) Praise the Lord, Jerusalem.\nGlorify the LORD, O Jerusalem;\npraise your God, O Zion.\nFor he has strengthened the bars of your gates;\nhe has blessed your children within you.\nR. Praise the Lord, Jerusalem.\nHe sends forth his command to the earth;\nswiftly runs his word!\nHe spreads snow like wool;\nfrost he strews like ashes.\nR. Praise the Lord, Jerusalem.\nHe has proclaimed his word to Jacob,\nhis statutes and his ordinances to Israel.\nHe has not done thus for any other nation;\nhis ordinances he has not made known to them.\nR. Praise the Lord, Jerusalem.",
+    "gospelAcclamation": "See John 6:63c, 68c",
+    "gospelAcclamationText": "Your words, Lord, are Spirit and life;\nYou have the words of everlasting life.",
+    "gospel": "Matthew 5:17-19"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/031126.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/03-11.json"
+}

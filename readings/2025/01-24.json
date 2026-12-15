@@ -1,0 +1,19 @@
+{
+  "date": "2025-01-24",
+  "monthDay": "1/24",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Francis de Sales, Bishop and Doctor of the Church",
+  "lectionary": "315",
+  "readings": {
+    "firstReading": "Hebrews 8:6-13",
+    "psalm": "Psalm 85:8, 10, 11-12, 13-14",
+    "psalmRefrain": "Kindness and truth shall meet.",
+    "psalmText": "R. (11a) Kindness and truth shall meet.\nShow us, O LORD, your mercy,\nand grant us your salvation.\nNear indeed is his salvation to those who fear him,\nglory dwelling in our land.\nR. Kindness and truth shall meet.\nKindness and truth shall meet;\njustice and peace shall kiss.\nTruth shall spring out of the earth,\nand justice shall look down from heaven.\nR. Kindness and truth shall meet.\nThe LORD himself will give his benefits;\nour land shall yield its increase.\nJustice shall walk before him,\nand salvation, along the way of his steps.\nR. Kindness and truth shall meet.",
+    "gospelAcclamation": "2 Corinthians 5:19-21",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nGod was reconciling the world to himself in Christ,\nand entrusting to us the message of reconciliation.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 3:13-19"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/012425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-24.json"
+}

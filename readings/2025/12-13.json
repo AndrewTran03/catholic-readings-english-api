@@ -1,0 +1,19 @@
+{
+  "date": "2025-12-13",
+  "monthDay": "12/13",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Memorial of Saint Lucy, Virgin and Martyr",
+  "lectionary": "186",
+  "readings": {
+    "firstReading": "Sirach 48:1-4, 9-11",
+    "psalm": "Psalm 80:2ac and 3b, 15-16, 18-19",
+    "psalmRefrain": "Lord, make us turn to you; let us see your face and we shall be saved.",
+    "psalmText": "R. (4) Lord, make us turn to you; let us see your face and we shall be saved.\nO shepherd of Israel, hearken,\nFrom your throne upon the cherubim, shine forth.\nRouse your power.\nR. Lord, make us turn to you; let us see your face and we shall be saved.\nOnce again, O LORD of hosts,\nlook down from heaven, and see;\nTake care of this vine,\nand protect what your right hand has planted\nthe son of man whom you yourself made strong.\nR. Lord, make us turn to you; let us see your face and we shall be saved.\nMay your help be with the man of your right hand,\nwith the son of man whom you yourself made strong.\nThen we will no more withdraw from you;\ngive us new life, and we will call upon your name.\nR. Lord, make us turn to you; let us see your face and we shall be saved.",
+    "gospelAcclamation": "Luke 3:4, 6",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nPrepare the way of the Lord, make straight his paths:\nAll flesh shall see the salvation of God.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 17:9a, 10-13"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/121325.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/12-13.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-12",
+  "monthDay": "12/12",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Feast of Our Lady of Guadalupe - [In the Dioceses of the United States]",
+  "lectionary": "690A",
+  "readings": {
+    "firstReading": "Zechariah 2:14-17",
+    "psalm": "Judith 13:18bcde, 19",
+    "psalmRefrain": "You are the highest honor of our race.",
+    "psalmText": "R. (15:9d) You are the highest honor of our race.\nBlessed are you, daughter, by the Most High God,\nabove all the women on earth;\nand blessed be the LORD God,\nthe creator of heaven and earth.\nR. You are the highest honor of our race.\nYour deed of hope will never be forgotten\nby those who tell of the might of God.\nR. You are the highest honor of our race.",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, holy Virgin Mary, deserving of all praise;\nfrom you rose the sun of justice, Christ our God.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 1:26-38"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/121226.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/12-12.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-26",
+  "monthDay": "9/26",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Twenty-Fifth Week in Ordinary Time",
+  "lectionary": "454",
+  "readings": {
+    "firstReading": "Ecclesiastes 11:9—12:8",
+    "psalm": "Psalm 90:3-4, 5-6, 12-13, 14 and 17",
+    "psalmRefrain": "In every age, O Lord, you have been our refuge.",
+    "psalmText": "R. (1) In every age, O Lord, you have been our refuge.\nYou turn man back to dust,\nsaying, “Return, O children of men.”\nFor a thousand years in your sight\nare as yesterday, now that it is past,\nor as a watch of the night.\nR. In every age, O Lord, you have been our refuge.\nYou make an end of them in their sleep;\nthe next morning they are like the changing grass,\nWhich at dawn springs up anew,\nbut by evening wilts and fades.\nR. In every age, O Lord, you have been our refuge.\nTeach us to number our days aright,\nthat we may gain wisdom of heart.\nReturn, O LORD! How long?\nHave pity on your servants!\nR. In every age, O Lord, you have been our refuge.\nFill us at daybreak with your kindness,\nthat we may shout for joy and gladness all our days.\nAnd may the gracious care of the LORD our God be ours;\nprosper the work of our hands for us!\nProsper the work of our hands!\nR. In every age, O Lord, you have been our refuge.",
+    "gospelAcclamation": "2 Timothy 1:10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOur Savior Christ Jesus destroyed death\nand brought life to light through the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 9:43b-45"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/092626.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-26.json"
+}

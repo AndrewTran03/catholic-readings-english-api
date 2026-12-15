@@ -1,0 +1,19 @@
+{
+  "date": "2025-11-29",
+  "monthDay": "11/29",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Thirty-fourth Week in Ordinary Time",
+  "lectionary": "508",
+  "readings": {
+    "firstReading": "Daniel 7:15-27",
+    "psalm": "Daniel 3:82, 83, 84, 85, 86, 87",
+    "psalmRefrain": "Give glory and eternal praise to him.",
+    "psalmText": "R. Give glory and eternal praise to him.\n\"You sons of men, bless the Lord;\npraise and exalt him above all forever.\"\nR. Give glory and eternal praise to him.\n\"O Israel, bless the Lord;\npraise and exalt him above all forever.\"\nR. Give glory and eternal praise to him.\n\"Priests of the Lord, bless the Lord;\npraise and exalt him above all forever.\"\nR. Give glory and eternal praise to him.\n\"Servants of the Lord, bless the Lord;\npraise and exalt him above all forever.\"\nR. Give glory and eternal praise to him.\n\"Spirits and souls of the just, bless the Lord;\npraise and exalt him above all forever.\"\nR. Give glory and eternal praise to him.\n\"Holy men of humble heart, bless the Lord;\npraise and exalt him above all forever.\"\nR. Give glory and eternal praise to him.",
+    "gospelAcclamation": "Luke 21:36",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBe vigilant at all times and pray\nThat you may have the strength to stand before the Son of Man.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 21:34-36"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/112925.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-29.json"
+}

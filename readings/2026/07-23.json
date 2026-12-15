@@ -1,0 +1,19 @@
+{
+  "date": "2026-07-23",
+  "monthDay": "7/23",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Sixteenth Week in Ordinary Time",
+  "lectionary": "398",
+  "readings": {
+    "firstReading": "Jeremiah 2:1-3, 7-8, 12-13",
+    "psalm": "Psalm 36:6-7ab, 8-9, 10-11",
+    "psalmRefrain": "With you is the fountain of life, O Lord.",
+    "psalmText": "R. (10a) With you is the fountain of life, O Lord.\nO LORD, your mercy reaches to heaven;\nyour faithfulness, to the clouds.\nYour justice is like the mountains of God;\nyour judgments, like the mighty deep.\nR. With you is the fountain of life, O Lord.\nHow precious is your mercy, O God!\nThe children of men take refuge in the shadow of your wings.\nThey have their fill of the prime gifts of your house;\nfrom your delightful stream you give them to drink.\nR. With you is the fountain of life, O Lord.\nFor with you is the fountain of life,\nand in your light we see light.\nKeep up your mercy toward your friends,\nyour just defense of the upright of heart.\nR. With you is the fountain of life, O Lord.",
+    "gospelAcclamation": "Matthew 11:25",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, Father, Lord of heaven and earth;\nyou have revealed to little ones the mysteries of the Kingdom.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 13:10-17"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/072326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-23.json"
+}

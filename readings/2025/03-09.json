@@ -1,0 +1,20 @@
+{
+  "date": "2025-03-09",
+  "monthDay": "3/9",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "First Sunday of Lent",
+  "lectionary": "24",
+  "readings": {
+    "firstReading": "Deuteronomy 26:4-10",
+    "psalm": "Psalm 91:1-2, 10-11, 12-13, 14-15",
+    "psalmRefrain": "Be with me, Lord, when I am in trouble.",
+    "psalmText": "R. (cf. 15b) Be with me, Lord, when I am in trouble.\nYou who dwell in the shelter of the Most High,\nwho abide in the shadow of the Almighty,\nsay to the LORD, “My refuge and fortress,\nmy God in whom I trust.”\nR. Be with me, Lord, when I am in trouble.\nNo evil shall befall you,\nnor shall affliction come near your tent,\nFor to his angels he has given command about you,\nthat they guard you in all your ways.\nR. Be with me, Lord, when I am in trouble.\nUpon their hands they shall bear you up,\nlest you dash your foot against a stone.\nYou shall tread upon the asp and the viper;\nyou shall trample down the lion and the dragon.\nR. Be with me, Lord, when I am in trouble.\nBecause he clings to me, I will deliver him;\nI will set him on high because he acknowledges my name.\nHe shall call upon me, and I will answer him;\nI will be with him in distress;\nI will deliver him and glorify him.\nR. Be with me, Lord, when I am in trouble.",
+    "secondReading": "Romans 10:8-13",
+    "gospelAcclamation": "Matthew 4:4b",
+    "gospelAcclamationText": "One does not live on bread alone,\nbut on every word that comes forth from the mouth of God.",
+    "gospel": "Luke 4:1-13"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/030925.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/03-09.json"
+}

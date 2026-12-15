@@ -1,0 +1,19 @@
+{
+  "date": "2025-08-30",
+  "monthDay": "8/30",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Twenty-first Week in Ordinary Time",
+  "lectionary": "430",
+  "readings": {
+    "firstReading": "1 Thessalonians 4:9-11",
+    "psalm": "Psalm 98:1, 7-8, 9",
+    "psalmRefrain": "The Lord comes to rule the earth with justice.",
+    "psalmText": "R. (9) The Lord comes to rule the earth with justice.\nSing to the LORD a new song,\nfor he has done wondrous deeds;\nHis right hand has won victory for him,\nhis holy arm.\nR. The Lord comes to rule the earth with justice.\nLet the sea and what fills it resound,\nthe world and those who dwell in it;\nLet the rivers clap their hands,\nthe mountains shout with them for joy.\nR. The Lord comes to rule the earth with justice.\nBefore the LORD, for he comes,\nfor he comes to rule the earth;\nHe will rule the world with justice\nand the peoples with equity.\nR. The Lord comes to rule the earth with justice.",
+    "gospelAcclamation": "John 13:34",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI give you a new commandment:\nlove one another as I have loved you.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 25:14-30"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/083025.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-30.json"
+}

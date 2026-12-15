@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-15",
+  "monthDay": "7/15",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Bonaventure, Bishop and Doctor of the Church",
+  "lectionary": "390",
+  "readings": {
+    "firstReading": "Exodus 2:1-15a",
+    "psalm": "Psalm 69:3, 14, 30-31, 33-34",
+    "psalmRefrain": "Turn to the Lord in your need, and you will live.",
+    "psalmText": "R. (see 33) Turn to the Lord in your need, and you will live.\nI am sunk in the abysmal swamp\nwhere there is no foothold;\nI have reached the watery depths;\nthe flood overwhelms me.\nR. Turn to the Lord in your need, and you will live.\nBut I pray to you, O LORD,\nfor the time of your favor, O God!\nIn your great kindness answer me\nwith your constant help.\nR. Turn to the Lord in your need, and you will live.\nBut I am afflicted and in pain;\nlet your saving help, O God, protect me;\nI will praise the name of God in song,\nand I will glorify him with thanksgiving.\nR. Turn to the Lord in your need, and you will live.\n\"See, you lowly ones, and be glad;\nyou who seek God, may your hearts revive!\nFor the LORD hears the poor,\nand his own who are in bonds he spurns not.\"\nR. Turn to the Lord in your need, and you will live.",
+    "gospelAcclamation": "Psalm 95:8",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIf today you hear his voice,\nharden not your hearts.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 11:20-24"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/071525.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-15.json"
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2025-07-27",
+  "monthDay": "7/27",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Seventeenth Sunday in Ordinary Time",
+  "lectionary": "111",
+  "readings": {
+    "firstReading": "Genesis 18:20-32",
+    "psalm": "Psalm 138:1-2, 2-3, 6-7, 7-8",
+    "psalmRefrain": "Lord, on the day I called for help, you answered me.",
+    "psalmText": "R.(3a) Lord, on the day I called for help, you answered me.\nI will give thanks to you, O LORD, with all my heart,\nfor you have heard the words of my mouth;\nin the presence of the angels I will sing your praise;\nI will worship at your holy temple\nand give thanks to your name.\nR. Lord, on the day I called for help, you answered me.\nBecause of your kindness and your truth;\nfor you have made great above all things\nyour name and your promise.\nWhen I called you answered me;\nyou built up strength within me.\nR. Lord, on the day I called for help, you answered me.\nThe LORD is exalted, yet the lowly he sees,\nand the proud he knows from afar.\nThough I walk amid distress, you preserve me;\nagainst the anger of my enemies you raise your hand.\nR. Lord, on the day I called for help, you answered me.\nYour right hand saves me.\nThe LORD will complete what he has done for me;\nyour kindness, O LORD, endures forever;\nforsake not the work of your hands.\nR. Lord, on the day I called for help, you answered me.",
+    "secondReading": "Colossians 2:12-14",
+    "gospelAcclamation": "Romans 8:15bc",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYou have received a Spirit of adoption,\nthrough which we cry, Abba, Father.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 11:1-13"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/072725.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-27.json"
+}

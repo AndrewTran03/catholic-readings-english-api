@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-17",
+  "monthDay": "12/17",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Thursday of the Third Week of Advent",
+  "lectionary": "193",
+  "readings": {
+    "firstReading": "Genesis 49:2, 8-10",
+    "psalm": "Psalm 72:1-2, 3-4ab, 7-8, 17",
+    "psalmRefrain": "Justice shall flourish in his time, and fullness of peace for ever.",
+    "psalmText": "R. (see 7) Justice shall flourish in his time, and fullness of peace for ever.\nO God, with your judgment endow the king,\nand with your justice, the king’s son;\nHe shall govern your people with justice\nand your afflicted ones with judgment.\nR. Justice shall flourish in his time, and fullness of peace for ever.\nThe mountains shall yield peace for the people,\nand the hills justice.\nHe shall defend the afflicted among the people,\nsave the children of the poor.\nR. Justice shall flourish in his time, and fullness of peace for ever.\nJustice shall flower in his days,\nand profound peace, till the moon be no more.\nMay he rule from sea to sea,\nand from the River to the ends of the earth.\nR. Justice shall flourish in his time, and fullness of peace for ever.\nMay his name be blessed forever;\nas long as the sun his name shall remain.\nIn him shall all the tribes of the earth be blessed;\nall the nations shall proclaim his happiness.\nR. Justice shall flourish in his time, and fullness of peace for ever.",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nO Wisdom of our God Most High,\nguiding creation with power and love;\ncome to teach us the path of knowledge!\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 1:1-17"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/121726.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/12-17.json"
+}

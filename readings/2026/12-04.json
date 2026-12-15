@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-04",
+  "monthDay": "12/4",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Friday of the First Week of Advent",
+  "lectionary": "179",
+  "readings": {
+    "firstReading": "Isaiah 29:17-24",
+    "psalm": "Psalm 27:1, 4, 13-14",
+    "psalmRefrain": "The Lord is my light and my salvation.",
+    "psalmText": "R. (1a) The Lord is my light and my salvation.\nThe LORD is my light and my salvation;\nwhom should I fear?\nThe LORD is my life's refuge;\nof whom should I be afraid?\nR. The Lord is my light and my salvation.\nOne thing I ask of the LORD;\nthis I seek:\nTo dwell in the house of the LORD\nall the days of my life,\nThat I may gaze on the loveliness of the LORD\nand contemplate his temple.\nR. The Lord is my light and my salvation.\nI believe that I shall see the bounty of the LORD\nin the land of the living.\nWait for the LORD with courage;\nbe stouthearted, and wait for the LORD.\nR. The Lord is my light and my salvation.",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBehold, our Lord shall come with power;\nhe will enlighten the eyes of his servants.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 9:27-31"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/120426.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/12-04.json"
+}

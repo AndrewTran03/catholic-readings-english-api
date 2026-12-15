@@ -1,0 +1,19 @@
+{
+  "date": "2025-06-08",
+  "monthDay": "6/8",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Pentecost Sunday - Mass during the Day",
+  "lectionary": "63",
+  "readings": {
+    "firstReading": "Acts 2:1-11",
+    "psalm": "Psalm 104:1, 24, 29-30, 31, 34",
+    "psalmRefrain": "Lord, send out your Spirit, and renew the face of the earth.",
+    "psalmText": "R. (cf. 30) Lord, send out your Spirit, and renew the face of the earth.\nor:\nR. Alleluia.\nBless the LORD, O my soul!\nO LORD, my God, you are great indeed!\nHow manifold are your works, O LORD!\nthe earth is full of your creatures;\nR. Lord, send out your Spirit, and renew the face of the earth.\nor:\nR. Alleluia.\nMay the glory of the LORD endure forever;\nmay the LORD be glad in his works!\nPleasing to him be my theme;\nI will be glad in the LORD.\nR. Lord, send out your Spirit, and renew the face of the earth.\nor:\nR. Alleluia.\nIf you take away their breath, they perish\nand return to their dust.\nWhen you send forth your spirit, they are created,\nand you renew the face of the earth.\nR. Lord, send out your Spirit, and renew the face of the earth.\nor:\nR. Alleluia.",
+    "secondReading": "1 Corinthians 12:3b-7, 12-13",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nCome, Holy Spirit, fill the hearts of your faithful\nand kindle in them the fire of your love.\nR. Alleluia, alleluia.",
+    "gospel": "John 20:19-23"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/060825-Day.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-08.json"
+}

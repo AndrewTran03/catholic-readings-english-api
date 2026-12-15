@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-09",
+  "monthDay": "11/9",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Feast of the Dedication of the Lateran Basilica in Rome",
+  "lectionary": "671",
+  "readings": {
+    "firstReading": "Ezekiel 47:1-2, 8-9, 12",
+    "psalm": "Psalm 46:2-3, 5-6, 8-9",
+    "psalmRefrain": "The waters of the river gladden the city of God, the holy dwelling of the Most High!",
+    "psalmText": "R. (5) The waters of the river gladden the city of God, the holy dwelling of the Most High!\nGod is our refuge and our strength,\nan ever-present help in distress.\nTherefore, we fear not, though the earth be shaken\nand mountains plunge into the depths of the sea.\nR. The waters of the river gladden the city of God, the holy dwelling of the Most High!\nThere is a stream whose runlets gladden the city of God,\nthe holy dwelling of the Most High.\nGod is in its midst; it shall not be disturbed;\nGod will help it at the break of dawn.\nR. The waters of the river gladden the city of God, the holy dwelling of the Most High!\nThe LORD of hosts is with us;\nour stronghold is the God of Jacob.\nCome! behold the deeds of the LORD,\nthe astounding things he has wrought on earth.\nR. The waters of the river gladden the city of God, the holy dwelling of the Most High!",
+    "secondReading": "1 Corinthians 3:9c-11, 16-17",
+    "gospelAcclamation": "2 Chronicles 7:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI have chosen and consecrated this house, says the Lord,\nthat my name may be there forever.\nR. Alleluia, alleluia.",
+    "gospel": "John 2:13-22"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/110926.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/11-09.json"
+}

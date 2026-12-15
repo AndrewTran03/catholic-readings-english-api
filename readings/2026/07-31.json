@@ -1,0 +1,19 @@
+{
+  "date": "2026-07-31",
+  "monthDay": "7/31",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Ignatius of Loyola, Priest",
+  "lectionary": "405",
+  "readings": {
+    "firstReading": "Jeremiah 26:1-9",
+    "psalm": "Psalm 69:5, 8-10, 14",
+    "psalmRefrain": "Lord, in your great love, answer me.",
+    "psalmText": "R. (14c) Lord, in your great love, answer me.\nThose outnumber the hairs of my head\nwho hate me without cause.\nToo many for my strength\nare they who wrongfully are my enemies.\nMust I restore what I did not steal?\nR. Lord, in your great love, answer me.\nSince for your sake I bear insult,\nand shame covers my face.\nI have become an outcast to my brothers,\na stranger to my mother’s sons,\nBecause zeal for your house consumes me,\nand the insults of those who blaspheme you fall upon me.\nR. Lord, in your great love, answer me.\nBut I pray to you, O LORD,\nfor the time of your favor, O God!\nIn your great kindness answer me\nwith your constant help.\nR. Lord, in your great love, answer me.",
+    "gospelAcclamation": "1 Peter 1:25",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe word of the Lord remains forever;\nthis is the word that has been proclaimed to you.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 13:54-58"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/073126.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-31.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-08",
+  "monthDay": "10/8",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Twenty-seventh Week in Ordinary Time",
+  "lectionary": "464",
+  "readings": {
+    "firstReading": "Galatians 3:1-5",
+    "psalm": "Luke 1:69-70, 71-72, 73-75",
+    "psalmRefrain": "Blessed be the Lord, the God of Israel; he has come to his people.",
+    "psalmText": "R. (68) Blessed be the Lord, the God of Israel; he has come to his people.\nHe has raised up for us a mighty savior,\nborn of the house of his servant David.\nR. Blessed be the Lord, the God of Israel; he has come to his people.\nThrough his holy prophets he promised of old\nthat he would save us from our enemies,\nfrom the hands of all who hate us.\nR. Blessed be the Lord, the God of Israel; he has come to his people.\nHe promised to show mercy to our fathers\nand to remember his holy covenant.\nR. Blessed be the Lord, the God of Israel; he has come to his people.\nThis was the oath he swore to our father Abraham:\nto set us free from the hands of our enemies,\nfree to worship him without fear,\nholy and righteous in his sight\nall the days of our life.\nR. Blessed be the Lord, the God of Israel; He has come to his people.",
+    "gospelAcclamation": "Acts 16:14b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOpen our hearts, O Lord,\nto listen to the words of your Son.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 11:5-13"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/100826.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-08.json"
+}

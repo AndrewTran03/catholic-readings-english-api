@@ -1,0 +1,19 @@
+{
+  "date": "2025-02-12",
+  "monthDay": "2/12",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Fifth Week in Ordinary Time",
+  "lectionary": "331",
+  "readings": {
+    "firstReading": "Genesis 2:4b-9, 15-17",
+    "psalm": "Psalm 104:1-2a, 27-28, 29bc-30",
+    "psalmRefrain": "O bless the Lord, my soul!",
+    "psalmText": "R. (1a) O bless the Lord, my soul!\nBless the LORD, O my soul!\nO LORD, my God, you are great indeed!\nYou are clothed with majesty and glory,\nrobed in light as with a cloak.\nR. O bless the Lord, my soul!\nAll creatures look to you\nto give them food in due time.\nWhen you give it to them, they gather it;\nwhen you open your hand, they are filled with good things.\nR. O bless the Lord, my soul!\nIf you take away their breath, they perish\nand return to their dust.\nWhen you send forth your spirit, they are created,\nand you renew the face of the earth.\nR. O bless the Lord, my soul!",
+    "gospelAcclamation": "John 17:17b, 17a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYour word, O Lord, is truth:\nconsecrate us in the truth.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 7:14-23"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/021225.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/02-12.json"
+}

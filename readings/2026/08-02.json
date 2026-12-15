@@ -1,0 +1,20 @@
+{
+  "date": "2026-08-02",
+  "monthDay": "8/2",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Eighteenth Sunday In Ordinary Time",
+  "lectionary": "112",
+  "readings": {
+    "firstReading": "Isaiah 55:1-3",
+    "psalm": "Psalm 145:8-9, 15-16, 17-18",
+    "psalmRefrain": "The hand of the Lord feeds us; he answers all our needs.",
+    "psalmText": "R. (cf. 16) The hand of the Lord feeds us; he answers all our needs.\nThe LORD is gracious and merciful,\nslow to anger and of great kindness.\nThe LORD is good to all\nand compassionate toward all his works.\nR. The hand of the Lord feeds us; he answers all our needs.\nThe eyes of all look hopefully to you,\nand you give them their food in due season;\nyou open your hand\nand satisfy the desire of every living thing.\nR. The hand of the Lord feeds us; he answers all our needs.\nThe LORD is just in all his ways\nand holy in all his works.\nThe LORD is near to all who call upon him,\nto all who call upon him in truth.\nR. The hand of the Lord feeds us; he answers all our needs.",
+    "secondReading": "Romans 8:35, 37-39",
+    "gospelAcclamation": "Matthew 4:4b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOne does not live on bread alone,\nbut on every word that comes forth from the mouth of God.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 14:13-21"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/080226.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-02.json"
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2025-06-27",
+  "monthDay": "6/27",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Solemnity of Most Sacred Heart of Jesus",
+  "lectionary": "172",
+  "readings": {
+    "firstReading": "Ezekiel 34:11-16",
+    "psalm": "Psalm 23:1-3a, 3b-4, 5, 6.",
+    "psalmRefrain": "The Lord is my shepherd; there is nothing I shall want.",
+    "psalmText": "R.(1) The Lord is my shepherd; there is nothing I shall want.\nThe LORD is my shepherd; I shall not want.\nIn verdant pastures he gives me repose;\nbeside restful waters he leads me;\nhe refreshes my soul.\nR. The Lord is my shepherd; there is nothing I shall want.\nHe guides me in right paths\nfor his name's sake.\nEven though I walk in the dark valley\nI fear no evil; for you are at my side\nwith your rod and your staff\nthat give me courage.\nR. The Lord is my shepherd; there is nothing I shall want.\nYou spread the table before me\nin the sight of my foes;\nyou anoint my head with oil;\nmy cup overflows.\nR. The Lord is my shepherd; there is nothing I shall want.\nOnly goodness and kindness follow me\nall the days of my life;\nand I shall dwell in the house of the LORD\nfor years to come.\nR. The Lord is my shepherd; there is nothing I shall want.",
+    "secondReading": "Romans 5:5b-11",
+    "gospelAcclamation": "Matthew 11:29ab",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nTake my yoke upon you, says the Lord,\nand learn from me, for I am meek and humble of heart.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 15:3-7"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/062725.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-27.json"
+}

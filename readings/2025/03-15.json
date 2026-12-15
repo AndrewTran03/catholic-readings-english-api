@@ -1,0 +1,19 @@
+{
+  "date": "2025-03-15",
+  "monthDay": "3/15",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Saturday of the First Week of Lent",
+  "lectionary": "229",
+  "readings": {
+    "firstReading": "Deuteronomy 26:16-19",
+    "psalm": "Psalm 119:1-2, 4-5, 7-8",
+    "psalmRefrain": "Blessed are they who follow the law of the Lord!",
+    "psalmText": "R. (1b) Blessed are they who follow the law of the Lord!\nBlessed are they whose way is blameless,\nwho walk in the law of the LORD.\nBlessed are they who observe his decrees,\nwho seek him with all their heart.\nR. Blessed are they who follow the law of the Lord!\nYou have commanded that your precepts\nbe diligently kept.\nOh, that I might be firm in the ways\nof keeping your statutes!\nR. Blessed are they who follow the law of the Lord!\nI will give you thanks with an upright heart,\nwhen I have learned your just ordinances.\nI will keep your statutes;\ndo not utterly forsake me.\nR. Blessed are they who follow the law of the Lord!",
+    "gospelAcclamation": "2 Corinthians 6:2b",
+    "gospelAcclamationText": "Behold, now is a very acceptable time;\nbehold, now is the day of salvation.",
+    "gospel": "Matthew 5:43-48"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/031525.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/03-15.json"
+}

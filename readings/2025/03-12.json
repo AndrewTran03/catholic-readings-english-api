@@ -1,0 +1,19 @@
+{
+  "date": "2025-03-12",
+  "monthDay": "3/12",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Wednesday of the First Week in Lent",
+  "lectionary": "226",
+  "readings": {
+    "firstReading": "Jonah 3:1-10",
+    "psalm": "Psalm 51:3-4, 12-13, 18-19",
+    "psalmRefrain": "A heart contrite and humbled, O God, you will not spurn.",
+    "psalmText": "R. (19b) A heart contrite and humbled, O God, you will not spurn.\nHave mercy on me, O God, in your goodness;\nin the greatness of your compassion wipe out my offense.\nThoroughly wash me from my guilt\nand of my sin cleanse me.\nR. A heart contrite and humbled, O God, you will not spurn.\nA clean heart create for me, O God,\nand a steadfast spirit renew within me.\nCast me not out from your presence,\nand your Holy Spirit take not from me.\nR. A heart contrite and humbled, O God, you will not spurn.\nFor you are not pleased with sacrifices;\nshould I offer a burnt offering, you would not accept it.\nMy sacrifice, O God, is a contrite spirit;\na heart contrite and humbled, O God, you will not spurn.\nR. A heart contrite and humbled, O God, you will not spurn.",
+    "gospelAcclamation": "Joel 2:12-13",
+    "gospelAcclamationText": "Even now, says the LORD,\nreturn to me with your whole heart\nfor I am gracious and merciful.",
+    "gospel": "Luke 11:29-32"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/031225.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/03-12.json"
+}

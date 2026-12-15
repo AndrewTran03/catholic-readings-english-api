@@ -1,0 +1,19 @@
+{
+  "date": "2025-01-17",
+  "monthDay": "1/17",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Anthony, Abbot",
+  "lectionary": "309",
+  "readings": {
+    "firstReading": "Hebrews 4:1-5, 11",
+    "psalm": "Psalm 78:3 & 4bc, 6c-7, 8",
+    "psalmRefrain": "Do not forget the works of the Lord!",
+    "psalmText": "R. (see 7b) Do not forget the works of the Lord!\nWhat we have heard and know,\nand what our fathers have declared to us,\nwe will declare to the generation to come\nThe glorious deeds of the LORD and his strength.\nR. Do not forget the works of the Lord!\nThat they too may rise and declare to their sons\nthat they should put their hope in God,\nAnd not forget the deeds of God\nbut keep his commands.\nR. Do not forget the works of the Lord!\nAnd not be like their fathers,\na generation wayward and rebellious,\nA generation that kept not its heart steadfast\nnor its spirit faithful toward God.\nR. Do not forget the works of the Lord!",
+    "gospelAcclamation": "Luke 7:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nA great prophet has arisen in our midst\nand God has visited his people.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 2:1-12"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/011725.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-17.json"
+}

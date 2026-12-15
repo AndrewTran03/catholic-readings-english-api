@@ -1,0 +1,20 @@
+{
+  "date": "2025-03-25",
+  "monthDay": "3/25",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Solemnity of the Annunciation of the Lord",
+  "lectionary": "545",
+  "readings": {
+    "firstReading": "Isaiah 7:10-14; 8:10",
+    "psalm": "Psalm 40:7-8a, 8b-9, 10, 11",
+    "psalmRefrain": "Here I am, Lord; I come to do your will.",
+    "psalmText": "R. (8a and 9a) Here I am, Lord; I come to do your will.\nSacrifice or oblation you wished not,\nbut ears open to obedience you gave me.\nHolocausts or sin-offerings you sought not;\nthen said I, “Behold I come.”\nR. Here I am, Lord; I come to do your will.\n“In the written scroll it is prescribed for me,\nTo do your will, O my God, is my delight,\nand your law is within my heart!”\nR. Here I am, Lord; I come to do your will.\nI announced your justice in the vast assembly;\nI did not restrain my lips, as you, O LORD, know.\nR. Here I am, Lord; I come to do your will.\nYour justice I kept not hid within my heart;\nyour faithfulness and your salvation I have spoken of;\nI have made no secret of your kindness and your truth\nin the vast assembly.\nR. Here I am, Lord; I come to do your will.",
+    "secondReading": "Hebrews 10:4-10",
+    "gospelAcclamation": "John 1:14ab",
+    "gospelAcclamationText": "The Word of God became flesh and made his dwelling among us;\nand we saw his glory.",
+    "gospel": "Luke 1:26-38"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/032525.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/03-25.json"
+}

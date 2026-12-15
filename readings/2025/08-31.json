@@ -1,0 +1,20 @@
+{
+  "date": "2025-08-31",
+  "monthDay": "8/31",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Twenty-second Sunday in Ordinary Time",
+  "lectionary": "126",
+  "readings": {
+    "firstReading": "Sirach 3:17-18, 20, 28-29",
+    "psalm": "Psalm 68:4-5, 6-7, 10-11",
+    "psalmRefrain": "God, in your goodness, you have made a home for the poor.",
+    "psalmText": "R. (cf. 11b) God, in your goodness, you have made a home for the poor.\nThe just rejoice and exult before God;\nthey are glad and rejoice.\nSing to God, chant praise to his name;\nwhose name is the LORD.\nR. God, in your goodness, you have made a home for the poor.\nThe father of orphans and the defender of widows\nis God in his holy dwelling.\nGod gives a home to the forsaken;\nhe leads forth prisoners to prosperity.\nR. God, in your goodness, you have made a home for the poor.\nA bountiful rain you showered down, O God, upon your inheritance;\nyou restored the land when it languished;\nyour flock settled in it;\nin your goodness, O God, you provided it for the needy.\nR. God, in your goodness, you have made a home for the poor.",
+    "secondReading": "Hebrews 12:18-19, 22-24a",
+    "gospelAcclamation": "Matthew 11:29ab",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nTake my yoke upon you, says the Lord,\nand learn from me, for I am meek and humble of heart.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 14:1, 7-14"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/083125.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-31.json"
+}

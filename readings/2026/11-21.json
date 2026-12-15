@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-21",
+  "monthDay": "11/21",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of the Presentation of the Blessed Virgin Mary",
+  "lectionary": "502",
+  "readings": {
+    "firstReading": "Revelation 11:4-12",
+    "psalm": "Psalm 144:1, 2, 9-10",
+    "psalmRefrain": "Blessed be the Lord, my Rock!",
+    "psalmText": "R. (1b) Blessed be the Lord, my Rock!\nBlessed be the LORD, my rock,\nwho trains my hands for battle, my fingers for war.\nR. Blessed be the Lord, my Rock!\nMy mercy and my fortress,\nmy stronghold, my deliverer,\nMy shield, in whom I trust,\nwho subdues my people under me.\nR. Blessed be the Lord, my Rock!\nO God, I will sing a new song to you;\nwith a ten stringed lyre I will chant your praise,\nYou who give victory to kings,\nand deliver David, your servant from the evil sword.\nR. Blessed be the Lord, my Rock!",
+    "gospelAcclamation": "See 2 Timothy 1:10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOur Savior Jesus Christ has destroyed death\nand brought life to light through the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 20:27-40"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/112126.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/11-21.json"
+}

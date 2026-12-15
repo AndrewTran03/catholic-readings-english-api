@@ -1,0 +1,18 @@
+{
+  "date": "2025-04-15",
+  "monthDay": "4/15",
+  "season": "Holy Week",
+  "source": "usccb",
+  "title": "Tuesday of Holy Week",
+  "lectionary": "258",
+  "readings": {
+    "firstReading": "Isaiah 49:1-6",
+    "psalm": "Psalm 71:1-2, 3-4a, 5ab-6ab, 15 and 17",
+    "psalmRefrain": "I will sing of your salvation.",
+    "psalmText": "R. (see 15ab) I will sing of your salvation.\nIn you, O LORD, I take refuge;\nlet me never be put to shame.\nIn your justice rescue me, and deliver me;\nincline your ear to me, and save me.\nR. I will sing of your salvation.\nBe my rock of refuge,\na stronghold to give me safety,\nfor you are my rock and my fortress.\nO my God, rescue me from the hand of the wicked.\nR. I will sing of your salvation.\nFor you are my hope, O LORD;\nmy trust, O God, from my youth.\nOn you I depend from birth;\nfrom my mother's womb you are my strength.\nR. I will sing of your salvation.\nMy mouth shall declare your justice,\nday by day your salvation.\nO God, you have taught me from my youth,\nand till the present I proclaim your wondrous deeds.\nR. I will sing of your salvation.",
+    "gospelAcclamationText": "Hail to you, our King, obedient to the Father;\nyou were led to your crucifixion like a gentle lamb to the slaughter.",
+    "gospel": "John 13:21-33, 36-38"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/041525.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/04-15.json"
+}

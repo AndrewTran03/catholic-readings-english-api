@@ -1,0 +1,20 @@
+{
+  "date": "2026-06-14",
+  "monthDay": "6/14",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Eleventh Sunday in Ordinary Time",
+  "lectionary": "91",
+  "readings": {
+    "firstReading": "Exodus 19:2-6a",
+    "psalm": "Psalm 100:1-2, 3, 5",
+    "psalmRefrain": "We are his people: the sheep of his flock.",
+    "psalmText": "R. (3c) We are his people: the sheep of his flock.\nSing joyfully to the LORD, all you lands;\nserve the LORD with gladness;\ncome before him with joyful song.\nR. We are his people: the sheep of his flock.\nKnow that the LORD is God;\nhe made us, his we are;\nhis people, the flock he tends.\nR. We are his people: the sheep of his flock.\nThe LORD is good:\nhis kindness endures forever,\nand his faithfulness to all generations.\nR. We are his people: the sheep of his flock.",
+    "secondReading": "Romans 5:6-11",
+    "gospelAcclamation": "Mark 1:15",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe kingdom of God is at hand.\nRepent and believe in the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 9:36—10:8"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/061426.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-14.json"
+}

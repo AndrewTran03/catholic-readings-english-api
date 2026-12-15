@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-16",
+  "monthDay": "12/16",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Wednesday of the Third Week of Advent",
+  "lectionary": "189",
+  "readings": {
+    "firstReading": "Isaiah 45:6c-8, 18, 21c-25",
+    "psalm": "Psalm 85:9ab, 10, 11-12, 13-14",
+    "psalmRefrain": "Let the clouds rain down the Just One, and the earth bring forth a Savior.",
+    "psalmText": "R. (Isaiah 45:8) Let the clouds rain down the Just One, and the earth bring forth a Savior.\nI will hear what God proclaims;\nthe LORD–for he proclaims peace to his people.\nNear indeed is his salvation to those who fear him,\nglory dwelling in our land.\nR. Let the clouds rain down the Just One, and the earth bring forth a Savior.\nKindness and truth shall meet;\njustice and peace shall kiss.\nTruth shall spring out of the earth,\nand justice shall look down from heaven.\nR. Let the clouds rain down the Just One, and the earth bring forth a Savior.\nThe LORD himself will give his benefits;\nour land shall yield its increase.\nJustice shall walk before him,\nand salvation, along the way of his steps.\nR. Let the clouds rain down the Just One, and the earth bring forth a Savior.",
+    "gospelAcclamation": "See Isaiah 40:9-10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nRaise your voice and tell the Good News:\nBehold, the Lord GOD comes with power.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 7:18b-23"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/121626.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/12-16.json"
+}

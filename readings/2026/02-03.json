@@ -1,0 +1,19 @@
+{
+  "date": "2026-02-03",
+  "monthDay": "2/3",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Fourth Week in Ordinary Time",
+  "lectionary": "324",
+  "readings": {
+    "firstReading": "2 Samuel 18:9-10, 14b, 24-25a, 30–19:3",
+    "psalm": "Psalm 86:1-2, 3-4, 5-6",
+    "psalmRefrain": "Listen, Lord, and answer me.",
+    "psalmText": "R. (1a) Listen, Lord, and answer me.\nIncline your ear, O LORD; answer me,\nfor I am afflicted and poor.\nKeep my life, for I am devoted to you;\nsave your servant who trusts in you.\nYou are my God.\nR. Listen, Lord, and answer me.\nHave mercy on me, O Lord,\nfor to you I call all the day.\nGladden the soul of your servant,\nfor to you, O Lord, I lift up my soul.\nR. Listen, Lord, and answer me.\nFor you, O Lord, are good and forgiving,\nabounding in kindness to all who call upon you.\nHearken, O LORD, to my prayer\nand attend to the sound of my pleading.\nR. Listen, Lord, and answer me.",
+    "gospelAcclamation": "Matthew 8:17",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nChrist took away our infirmities\nand bore our diseases.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 5:21-43"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/020326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/02-03.json"
+}

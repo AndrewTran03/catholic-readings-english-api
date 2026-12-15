@@ -1,0 +1,19 @@
+{
+  "date": "2026-01-19",
+  "monthDay": "1/19",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Second Week in Ordinary Time",
+  "lectionary": "311",
+  "readings": {
+    "firstReading": "1 Samuel 15:16-23",
+    "psalm": "Psalm 50:8-9, 16bc-17, 21 and 23",
+    "psalmRefrain": "To the upright I will show the saving power of God.",
+    "psalmText": "R. (23b) To the upright I will show the saving power of God.\n“Not for your sacrifices do I rebuke you,\nfor your burnt offerings are before me always.\nI take from your house no bullock,\nno goats out of your fold.”\nR. To the upright I will show the saving power of God.\n“Why do you recite my statutes,\nand profess my covenant with your mouth,\nThough you hate discipline\nand cast my words behind you?”\nR. To the upright I will show the saving power of God.\n“When you do these things, shall I be deaf to it?\nOr do you think that I am like yourself?\nI will correct you by drawing them up before your eyes.\nHe that offers praise as a sacrifice glorifies me;\nand to him that goes the right way I will show the salvation of God.”\nR. To the upright I will show the saving power of God.",
+    "gospelAcclamation": "Hebrews 4:12",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe word of God is living and effective,\nable to discern reflections and thoughts of the heart.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 2:18-22"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/011926.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-19.json"
+}

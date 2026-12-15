@@ -1,0 +1,19 @@
+{
+  "date": "2026-01-16",
+  "monthDay": "1/16",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the First Week in Ordinary Time",
+  "lectionary": "309",
+  "readings": {
+    "firstReading": "1 Samuel 8:4-7, 10-22a",
+    "psalm": "Psalm 89:16-17, 18-19",
+    "psalmRefrain": "For ever I will sing the goodness of the Lord.",
+    "psalmText": "R. (2) For ever I will sing the goodness of the Lord.\nBlessed the people who know the joyful shout;\nin the light of your countenance, O LORD, they walk.\nAt your name they rejoice all the day,\nand through your justice they are exalted.\nR. For ever I will sing the goodness of the Lord.\nFor you are the splendor of their strength,\nand by your favor our horn is exalted.\nFor to the LORD belongs our shield,\nand to the Holy One of Israel, our King.\nR. For ever I will sing the goodness of the Lord.",
+    "gospelAcclamation": "Luke 7:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nA great prophet has arisen in our midst\nand God has visited his people.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 2:1-12"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/011626.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-16.json"
+}

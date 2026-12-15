@@ -1,0 +1,18 @@
+{
+  "date": "2025-07-23",
+  "monthDay": "7/23",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Sixteenth Week in Ordinary Time",
+  "lectionary": "397",
+  "readings": {
+    "firstReading": "Exodus 16:1-5, 9-15",
+    "psalm": "Psalm 78:18-19, 23-24, 25-26, 27-28",
+    "psalmRefrain": "The Lord gave them bread from heaven.",
+    "psalmText": "R. (24b) The Lord gave them bread from heaven.\nThey tempted God in their hearts\nby demanding the food they craved.\nYes, they spoke against God, saying,\n“Can God spread a table in the desert?”\nR. The Lord gave them bread from heaven.\nYet he commanded the skies above\nand the doors of heaven he opened;\nHe rained manna upon them for food\nand gave them heavenly bread.\nR. The Lord gave them bread from heaven.\nMan ate the bread of angels,\nfood he sent them in abundance.\nHe stirred up the east wind in the heavens,\nand by his power brought on the south wind.\nR. The Lord gave them bread from heaven.\nAnd he rained meat upon them like dust,\nand, like the sand of the sea, winged fowl,\nWhich fell in the midst of their camp\nround about their tents.\nR. The Lord gave them bread from heaven.",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe seed is the word of God, Christ is the sower;\nall who come to him will live for ever.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 13:1-9"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/072325.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-23.json"
+}

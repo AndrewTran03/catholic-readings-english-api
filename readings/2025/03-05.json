@@ -1,0 +1,20 @@
+{
+  "date": "2025-03-05",
+  "monthDay": "3/5",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Ash Wednesday",
+  "lectionary": "219",
+  "readings": {
+    "firstReading": "Joel 2:12-18",
+    "psalm": "Psalm 51:3-4, 5-6ab, 12-13, 14 and 17",
+    "psalmRefrain": "Be merciful, O Lord, for we have sinned.",
+    "psalmText": "R. (see 3a) Be merciful, O Lord, for we have sinned.\nHave mercy on me, O God, in your goodness;\nin the greatness of your compassion wipe out my offense.\nThoroughly wash me from my guilt\nand of my sin cleanse me.\nR. Be merciful, O Lord, for we have sinned.\nFor I acknowledge my offense,\nand my sin is before me always:\n\"Against you only have I sinned,\nand done what is evil in your sight.\"\nR. Be merciful, O Lord, for we have sinned.\nA clean heart create for me, O God,\nand a steadfast spirit renew within me.\nCast me not out from your presence,\nand your Holy Spirit take not from me.\nR. Be merciful, O Lord, for we have sinned.\nGive me back the joy of your salvation,\nand a willing spirit sustain in me.\nO Lord, open my lips,\nand my mouth shall proclaim your praise.\nR. Be merciful, O Lord, for we have sinned.",
+    "secondReading": "2 Corinthians 5:20—6:2",
+    "gospelAcclamation": "Psalm 95:8",
+    "gospelAcclamationText": "If today you hear his voice,\nharden not your hearts.",
+    "gospel": "Matthew 6:1-6, 16-18"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/030525.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/03-05.json"
+}

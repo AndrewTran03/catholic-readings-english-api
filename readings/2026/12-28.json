@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-28",
+  "monthDay": "12/28",
+  "season": "Christmas",
+  "source": "usccb",
+  "title": "Feast of the Holy Innocents, Martyrs",
+  "lectionary": "698",
+  "readings": {
+    "firstReading": "1 John 1:5—2:2",
+    "psalm": "Psalm 124:2-3, 4-5, 7cd-8",
+    "psalmRefrain": "Our soul has been rescued like a bird from the fowler's snare.",
+    "psalmText": "R. (7) Our soul has been rescued like a bird from the fowler's snare.\nHad not the LORD been with us—\nWhen men rose up against us,\nthen would they have swallowed us alive,\nWhen their fury was inflamed against us.\nR. Our soul has been rescued like a bird from the fowler's snare.\nThen would the waters have overwhelmed us;\nThe torrent would have swept over us;\nover us then would have swept the raging waters.\nR. Our soul has been rescued like a bird from the fowler's snare.\nBroken was the snare,\nand we were freed.\nOur help is in the name of the LORD,\nwho made heaven and earth.\nR. Our soul has been rescued like a bird from the fowler's snare.",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWe praise you, O God,\nwe acclaim you as Lord;\nthe white robed army of martyrs praise you.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 2:13-18"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/122826.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/12-28.json"
+}

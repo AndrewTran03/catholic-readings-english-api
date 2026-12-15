@@ -1,0 +1,19 @@
+{
+  "date": "2025-09-20",
+  "monthDay": "9/20",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Andrew Kim Tae-gŏn, Priest, and Paul Chŏng Ha-sang, and Companions, Martyrs",
+  "lectionary": "448",
+  "readings": {
+    "firstReading": "1 Timothy 6:13-16",
+    "psalm": "Psalm 100:1b-2, 3, 4, 5",
+    "psalmRefrain": "Come with joy into the presence of the Lord.",
+    "psalmText": "R. (2) Come with joy into the presence of the Lord.\nSing joyfully to the LORD all you lands;\nserve the LORD with gladness;\ncome before him with joyful song.\nR. Come with joy into the presence of the Lord.\nKnow that the LORD is God;\nhe made us, his we are;\nhis people, the flock he tends.\nR. Come with joy into the presence of the Lord.\nEnter his gates with thanksgiving,\nhis courts with praise;\nGive thanks to him; bless his name.\nR. Come with joy into the presence of the Lord.\nFor he is good:\nthe LORD, whose kindness endures forever,\nand his faithfulness, to all generations.\nR. Come with joy into the presence of the Lord.",
+    "gospelAcclamation": "See Luke 8:15",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are they who have kept the word with a generous heart\nand yield a harvest through perseverance.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 8:4-15"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/092025.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-20.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-07-16",
+  "monthDay": "7/16",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Fifteenth Week in Ordinary Time",
+  "lectionary": "392",
+  "readings": {
+    "firstReading": "Isaiah 26:7-9, 12, 16-19",
+    "psalm": "Psalm 102:13-14ab and 15, 16-18, 19-21",
+    "psalmRefrain": "From heaven the Lord looks down on the earth.",
+    "psalmText": "R. (20b) From heaven the Lord looks down on the earth.\nYou, O LORD, abide forever,\nand your name through all generations.\nYou will arise and have mercy on Zion,\nfor it is time to pity her.\nFor her stones are dear to your servants,\nand her dust moves them to pity.\nR. From heaven the Lord looks down on the earth.\nThe nations shall revere your name, O LORD,\nand all the kings of the earth your glory,\nWhen the LORD has rebuilt Zion\nand appeared in his glory;\nWhen he has regarded the prayer of the destitute,\nand not despised their prayer.\nR. From heaven the Lord looks down on the earth.\nLet this be written for the generation to come,\nand let his future creatures praise the LORD:\n\"The LORD looked down from his holy height,\nfrom heaven he beheld the earth,\nTo hear the groaning of the prisoners,\nto release those doomed to die.\"\nR. From heaven the Lord looks down on the earth.",
+    "gospelAcclamation": "Matthew 11:28",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nCome to me, all you who labor and are burdened,\nand I will give you rest, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 11:28-30"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/071626.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-16.json"
+}

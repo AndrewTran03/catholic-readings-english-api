@@ -1,0 +1,19 @@
+{
+  "date": "2025-06-28",
+  "monthDay": "6/28",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Twelfth Week in Ordinary Time",
+  "lectionary": "376",
+  "readings": {
+    "firstReading": "Genesis 18:1-15",
+    "psalm": "Luke 1:46-47, 48-49, 50 and 53, 54-55",
+    "psalmRefrain": "The Lord has remembered his mercy.",
+    "psalmText": "R. (see 54b) The Lord has remembered his mercy.\n\"My soul proclaims the greatness of the Lord,\nmy spirit rejoices in God my Savior.\"\nR. The Lord has remembered his mercy.\n\"For he has looked with favor on his lowly servant.\nFrom this day all generations will call me blessed:\nthe Almighty has done great things for me,\nand holy is his Name.\"\nR. The Lord has remembered his mercy.\n\"He has mercy on those who fear him\nin every generation.\nHe has filled the hungry with good things,\nand the rich he has sent away empty.\"\nR. The Lord has remembered his mercy.\n\"He has come to the help of his servant Israel\nfor he has remembered his promise of mercy,\nThe promise he made to our fathers,\nto Abraham and his children for ever.\"\nR. The Lord has remembered his mercy.",
+    "gospelAcclamation": "Matthew 8:17",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nChrist took away our infirmities\nand bore our diseases.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 8:5-17"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/062825.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-28.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-05-12",
+  "monthDay": "5/12",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Tuesday of the Sixth Week of Easter",
+  "lectionary": "292",
+  "readings": {
+    "firstReading": "Acts 16:22-34",
+    "psalm": "Psalm 138:1-2ab, 2cde-3, 7c-8",
+    "psalmRefrain": "Your right hand saves me, O Lord.",
+    "psalmText": "R. (7c) Your right hand saves me, O Lord.\nor:\nR. Alleluia.\nI will give thanks to you, O LORD, with all my heart,\nfor you have heard the words of my mouth;\nin the presence of the angels I will sing your praise;\nI will worship at your holy temple,\nand give thanks to your name.\nR. Your right hand saves me, O Lord.\nor:\nR. Alleluia.\nBecause of your kindness and your truth,\nyou have made great above all things\nyour name and your promise.\nWhen I called, you answered me;\nyou built up strength within me.\nR. Your right hand saves me, O Lord.\nor:\nR. Alleluia.\nYour right hand saves me.\nThe LORD will complete what he has done for me;\nyour kindness, O LORD, endures forever;\nforsake not the work of your hands.\nR. Your right hand saves me, O Lord.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "See John 16:7, 13",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI will send to you the Spirit of truth, says the Lord;\nhe will guide you to all truth.\nR. Alleluia, alleluia.",
+    "gospel": "John 16:5-11"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/051226.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/05-12.json"
+}

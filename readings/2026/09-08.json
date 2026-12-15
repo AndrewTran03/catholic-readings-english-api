@@ -1,0 +1,18 @@
+{
+  "date": "2026-09-08",
+  "monthDay": "9/8",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Feast of the Nativity of the Blessed Virgin Mary",
+  "lectionary": "636",
+  "readings": {
+    "firstReading": "Micah 5:1-4a",
+    "psalm": "Psalm 13:6ab, 6c",
+    "psalmRefrain": "With delight I rejoice in the Lord.",
+    "psalmText": "R. (Isaiah 61:10) With delight I rejoice in the Lord.\nThough I trusted in your mercy,\nlet my heart rejoice in your salvation.\nR. With delight I rejoice in the Lord.\nLet me sing of the LORD,\"He has been good to me.\"\nR. With delight I rejoice in the Lord.",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, holy Virgin Mary, deserving of all praise;\nfrom you rose the sun of justice, Christ our God.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 1:1-16, 18-23"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/090826.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-08.json"
+}

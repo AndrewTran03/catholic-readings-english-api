@@ -1,0 +1,20 @@
+{
+  "date": "2026-04-12",
+  "monthDay": "4/12",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Second Sunday of Easter (or Sunday of Divine Mercy)",
+  "lectionary": "43",
+  "readings": {
+    "firstReading": "Acts 2:42-47",
+    "psalm": "Psalm 118:2-4, 13-15, 22-24",
+    "psalmRefrain": "Give thanks to the LORD for he is good, his love is everlasting.",
+    "psalmText": "R. (1) Give thanks to the LORD for he is good, his love is everlasting.\nor:\nR. Alleluia.\nLet the house of Israel say,\n“His mercy endures forever.”\nLet the house of Aaron say,\n“His mercy endures forever.”\nLet those who fear the LORD say,\n“His mercy endures forever.”\nR. Give thanks to the LORD for he is good, his love is everlasting.\nor:\nR. Alleluia.\nI was hard pressed and was falling,\nbut the LORD helped me.\nMy strength and my courage is the LORD,\nand he has been my savior.\nThe joyful shout of victory\nin the tents of the just:\nR. Give thanks to the LORD for he is good, his love is everlasting.\nor:\nR. Alleluia.\nThe stone which the builders rejected\nhas become the cornerstone.\nBy the LORD has this been done;\nit is wonderful in our eyes.\nThis is the day the LORD has made;\nlet us be glad and rejoice in it.\nR. Give thanks to the LORD for he is good, his love is everlasting.\nor:\nR. Alleluia.",
+    "secondReading": "1 Peter 1:3-9",
+    "gospelAcclamation": "John 20:29",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYou believe in me, Thomas, because you have seen me, says the Lord;\nblessed are they who have not seen me, but still believe!\nR. Alleluia, alleluia.",
+    "gospel": "John 20:19-31"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/041226.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/04-12.json"
+}

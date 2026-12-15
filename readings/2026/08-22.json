@@ -1,0 +1,19 @@
+{
+  "date": "2026-08-22",
+  "monthDay": "8/22",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of the Queenship of the Blessed Virgin Mary",
+  "lectionary": "424",
+  "readings": {
+    "firstReading": "Ezekiel 43:1-7ab",
+    "psalm": "Psalm 85:9ab, 10, 11-12, 13-14",
+    "psalmRefrain": "The glory of the Lord will dwell in our land.",
+    "psalmText": "R. (see 10b) The glory of the Lord will dwell in our land.\nI will hear what God proclaims;\nthe LORD–for he proclaims peace.\nNear indeed is his salvation to those who fear him,\nglory dwelling in our land.\nR. The glory of the Lord will dwell in our land.\nKindness and truth shall meet;\njustice and peace shall kiss.\nTruth shall spring out of the earth,\nand justice shall look down from heaven.\nR. The glory of the Lord will dwell in our land.\nThe LORD himself will give his benefits;\nour land shall yield its increase.\nJustice shall walk before him,\nand salvation, along the way of his steps.\nR. The glory of the Lord will dwell in our land.",
+    "gospelAcclamation": "Matthew 23:9B, 10b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYou have but one Father in heaven;\nyou have but one master, the Christ.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 23:1-12"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/082226.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-22.json"
+}

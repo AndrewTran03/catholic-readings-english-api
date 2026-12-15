@@ -1,0 +1,19 @@
+{
+  "date": "2025-08-28",
+  "monthDay": "8/28",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Augustine, Bishop and Doctor of the Church",
+  "lectionary": "428",
+  "readings": {
+    "firstReading": "1 Thessalonians 3:7-13",
+    "psalm": "Psalm 90:3-5a, 12-13, 14 and 17",
+    "psalmRefrain": "Fill us with your love, O Lord, and we will sing for joy!",
+    "psalmText": "R. (14) Fill us with your love, O Lord, and we will sing for joy!\nYou turn man back to dust,\nsaying,\"Return, O children of men.\"\nFor a thousand years in your sight\nare as yesterday, now that it is past,\nor as a watch of the night.\nR. Fill us with your love, O Lord, and we will sing for joy!\nTeach us to number our days aright,\nthat we may gain wisdom of heart.\nReturn, O LORD! How long?\nHave pity on your servants!\nR. Fill us with your love, O Lord, and we will sing for joy!\nFill us at daybreak with your kindness,\nthat we may shout for joy and gladness all our days.\nAnd may the gracious care of the LORD our God be ours;\nprosper the work of our hands for us!\nProsper the work of our hands!\nR. Fill us with your love, O Lord, and we will sing for joy!",
+    "gospelAcclamation": "Matthew 24:42a, 44",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nStay awake!\nFor you do not know when the Son of Man will come.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 24:42-51"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/082825.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-28.json"
+}

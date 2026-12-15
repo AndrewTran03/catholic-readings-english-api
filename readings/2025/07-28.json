@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-28",
+  "monthDay": "7/28",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Seventeenth Week in Ordinary Time",
+  "lectionary": "401",
+  "readings": {
+    "firstReading": "Exodus 32:15-24, 30-34",
+    "psalm": "Psalm 106:19-20, 21-22, 23",
+    "psalmRefrain": "Give thanks to the Lord, for he is good.",
+    "psalmText": "R. (1a) Give thanks to the Lord, for he is good.\nOur fathers made a calf in Horeb\nand adored a molten image;\nThey exchanged their glory\nfor the image of a grass-eating bullock.\nR. Give thanks to the Lord, for he is good.\nThey forgot the God who had saved them,\nwho had done great deeds in Egypt,\nWondrous deeds in the land of Ham,\nterrible things at the Red Sea.\nR. Give thanks to the Lord, for he is good.\nThen he spoke of exterminating them,\nbut Moses, his chosen one,\nWithstood him in the breach\nto turn back his destructive wrath.\nR. Give thanks to the Lord, for he is good.",
+    "gospelAcclamation": "James 1:18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Father willed to give us birth by the word of truth\nthat we may be a kind of firstfruits of his creatures.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 13:31-35"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/072825.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-28.json"
+}

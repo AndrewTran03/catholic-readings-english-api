@@ -1,0 +1,19 @@
+{
+  "date": "2026-07-30",
+  "monthDay": "7/30",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Seventeenth Week in Ordinary Time",
+  "lectionary": "404",
+  "readings": {
+    "firstReading": "Jeremiah 18:1-6",
+    "psalm": "Psalm 146:1B-2, 3-4, 5-6ab",
+    "psalmRefrain": "Blessed is he whose help is the God of Jacob.",
+    "psalmText": "R. (5a) Blessed is he whose help is the God of Jacob.\nor:\nR. Alleluia.\nPraise the LORD, O my soul;\nI will praise the LORD all my life;\nI will sing praise to my God while I live.\nR. Blessed is he whose help is the God of Jacob.\nor:\nR. Alleluia.\nPut not your trust in princes,\nin the sons of men, in whom there is no salvation.\nWhen his spirit departs he returns to his earth;\non that day his plans perish.\nR. Blessed is he whose help is the God of Jacob.\nor:\nR. Alleluia.\nBlessed he whose help is the God of Jacob,\nwhose hope is in the LORD, his God.\nWho made heaven and earth,\nthe sea and all that is in them.\nR. Blessed is he whose help is the God of Jacob.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "Acts 16:14",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOpen our heart, O Lord,\nto listen to the words of your Son.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 13:47-53"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/073026.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-30.json"
+}

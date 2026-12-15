@@ -1,0 +1,19 @@
+{
+  "date": "2025-12-15",
+  "monthDay": "12/15",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Monday of the Third Week of Advent",
+  "lectionary": "187",
+  "readings": {
+    "firstReading": "Numbers 24:2-7, 15-17a",
+    "psalm": "Psalm 25:4-5ab, 6 and 7bc, 8-9",
+    "psalmRefrain": "Teach me your ways, O Lord.",
+    "psalmText": "R.(4) Teach me your ways, O Lord.\nYour ways, O LORD, make known to me;\nteach me your paths,\nGuide me in your truth and teach me,\nfor you are God my savior.\nR. Teach me your ways, O Lord.\nRemember that your compassion, O LORD,\nand your kindness are from of old.\nIn your kindness remember me,\nbecause of your goodness, O LORD.\nR. Teach me your ways, O Lord.\nGood and upright is the LORD;\nthus he shows sinners the way.\nHe guides the humble to justice,\nhe teaches the humble his way.\nR. Teach me your ways, O Lord.",
+    "gospelAcclamation": "Psalm 85:8",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nShow us, LORD, your love,\nand grant us your salvation.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 21:23-27"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/121525.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/12-15.json"
+}

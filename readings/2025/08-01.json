@@ -1,0 +1,19 @@
+{
+  "date": "2025-08-01",
+  "monthDay": "8/1",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Alphonsus Liguori, Bishop and Doctor of the Church",
+  "lectionary": "405",
+  "readings": {
+    "firstReading": "Leviticus 23:1, 4-11, 15-16, 27, 34b-37",
+    "psalm": "Psalm 81:3-4, 5-6, 10-11ab",
+    "psalmRefrain": "Sing with joy to God our help.",
+    "psalmText": "R. (2a) Sing with joy to God our help.\nTake up a melody, and sound the timbrel,\nthe pleasant harp and the lyre.\nBlow the trumpet at the new moon,\nat the full moon, on our solemn feast.\nR. Sing with joy to God our help.\nFor it is a statute in Israel,\nan ordinance of the God of Jacob,\nWho made it a decree for Joseph\nwhen he came forth from the land of Egypt.\nR. Sing with joy to God our help.\nThere shall be no strange god among you\nnor shall you worship any alien god.\nI, the LORD, am your God\nwho led you forth from the land of Egypt.\nR. Sing with joy to God our help.",
+    "gospelAcclamation": "1 Peter 1:25",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe word of the Lord remains forever;\nthis is the word that has been proclaimed to you.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 13:54-58"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/080125.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-01.json"
+}

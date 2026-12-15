@@ -1,0 +1,33 @@
+{
+  "date": "2026-05-24",
+  "monthDay": "5/24",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Pentecost Sunday - Mass during the Day",
+  "lectionary": "63",
+  "readings": {
+    "firstReading": "Acts 2:1-11",
+    "psalm": "Psalm 104:1, 24, 29-30, 31, 34",
+    "psalmRefrain": "Lord, send out your Spirit, and renew the face of the earth.",
+    "psalmText": "R. (cf. 30) Lord, send out your Spirit, and renew the face of the earth.\nor:\nR. Alleluia.\nBless the LORD, O my soul!\nO LORD, my God, you are great indeed!\nHow manifold are your works, O LORD!\nthe earth is full of your creatures;\nR. Lord, send out your Spirit, and renew the face of the earth.\nor:\nR. Alleluia.\nMay the glory of the LORD endure forever;\nmay the LORD be glad in his works!\nPleasing to him be my theme;\nI will be glad in the LORD.\nR. Lord, send out your Spirit, and renew the face of the earth.\nor:\nR. Alleluia.\nIf you take away their breath, they perish\nand return to their dust.\nWhen you send forth your spirit, they are created,\nand you renew the face of the earth.\nR. Lord, send out your Spirit, and renew the face of the earth.\nor:\nR. Alleluia.",
+    "secondReading": "1 Corinthians 12:3b-7, 12-13",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nCome, Holy Spirit, fill the hearts of your faithful\nand kindle in them the fire of your love.\nR. Alleluia, alleluia.",
+    "gospel": "John 20:19-23"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/052426-Day",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/05-24.json",
+  "additionalMasses": [
+    {
+      "name": "Pentecost Sunday - Vigil Mass",
+      "readings": {
+        "firstReading": "Genesis 11:1-9",
+        "psalm": "Psalm 104:1-2, 24, 35, 27-28, 29, 30",
+        "psalmRefrain": "Lord, send out your Spirit, and renew the face of the earth.",
+        "psalmText": "R. (cf. 30) Lord, send out your Spirit, and renew the face of the earth.\nor:\nR. Alleluia.\nBless the LORD, O my soul!\nO LORD, my God, you are great indeed!\nYou are clothed with majesty and glory,\nrobed in light as with a cloak.\nR. Lord, send out your Spirit, and renew the face of the earth.\nor:\nR. Alleluia.\nHow manifold are your works, O LORD!\nIn wisdom you have wrought them all --\nthe earth is full of your creatures;\nbless the LORD, O my soul! Alleluia.\nR. Lord, send out your Spirit, and renew the face of the earth.\nor:\nR. Alleluia.\nCreatures all look to you\nto give them food in due time.\nWhen you give it to them, they gather it;\nwhen you open your hand, they are filled with good things.\nR. Lord, send out your Spirit, and renew the face of the earth.\nor:\nR. Alleluia.\nIf you take away their breath, they perish\nand return to their dust.\nWhen you send forth your spirit, they are created,\nand you renew the face of the earth.\nR. Lord, send out your Spirit, and renew the face of the earth.\nor:\nR. Alleluia.",
+        "secondReading": "Romans 8:22-27",
+        "gospelAcclamationText": "R. Alleluia, alleluia.\nCome, Holy Spirit, fill the hearts of the faithful\nand kindle in them the fire of your love.\nR. Alleluia, alleluia.",
+        "gospel": "John 7:37-39"
+      }
+    }
+  ]
+}

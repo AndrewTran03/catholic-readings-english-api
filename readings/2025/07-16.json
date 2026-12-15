@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-16",
+  "monthDay": "7/16",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Fifteenth Week in Ordinary Time",
+  "lectionary": "391",
+  "readings": {
+    "firstReading": "Exodus 3:1-6, 9-12",
+    "psalm": "Psalm 103:1b-2, 3-4, 6-7",
+    "psalmRefrain": "The Lord is kind and merciful.",
+    "psalmText": "R. (8a) The Lord is kind and merciful.\nBless the LORD, O my soul;\nand all my being, bless his holy name.\nBless the LORD, O my soul,\nand forget not all his benefits.\nR. The Lord is kind and merciful.\nHe pardons all your iniquities,\nhe heals all your ills.\nHe redeems your life from destruction,\nhe crowns you with kindness and compassion.\nR. The Lord is kind and merciful.\nThe LORD secures justice\nand the rights of all the oppressed.\nHe has made known his ways to Moses,\nand his deeds to the children of Israel.\nR. The Lord is kind and merciful.",
+    "gospelAcclamation": "See Matthew 11:25",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, Father, Lord of heaven and earth;\nyou have revealed to little ones the mysteries of the Kingdom.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 11:25-27"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/071625.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-16.json"
+}

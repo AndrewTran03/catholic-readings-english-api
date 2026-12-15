@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-24",
+  "monthDay": "9/24",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Twenty-fifth Week in Ordinary Time",
+  "lectionary": "452",
+  "readings": {
+    "firstReading": "Ecclesiastes 1:2-11",
+    "psalm": "Psalm 90:3-4, 5-6, 12-13, 14, 17bc",
+    "psalmRefrain": "In every age, O Lord, you have been our refuge.",
+    "psalmText": "R. (1) In every age, O Lord, you have been our refuge.\nYou turn man back to dust,\nsaying, “Return, O children of men.”\nFor a thousand years in your sight\nare as yesterday, now that it is past,\nor as a watch of the night.\nR. In every age, O Lord, you have been our refuge.\nYou make an end of them in their sleep;\nthe next morning they are like the changing grass,\nWhich at dawn springs up anew,\nbut by evening wilts and fades.\nR. In every age, O Lord, you have been our refuge.\nTeach us to number our days aright,\nthat we may gain wisdom of heart.\nReturn, O LORD! How long?\nHave pity on your servants!\nR. In every age, O Lord, you have been our refuge.\nFill us at daybreak with your kindness,\nthat we may shout for joy and gladness all our days.\nProsper the work of our hands for us!\nProsper the work of our hands!\nR. In every age, O Lord, you have been our refuge.",
+    "gospelAcclamation": "John 14:6",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the way and the truth and the life, says the Lord;\nno one comes to the Father except through me.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 9:7-9"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/092426.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-24.json"
+}

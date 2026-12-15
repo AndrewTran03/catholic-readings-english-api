@@ -1,0 +1,20 @@
+{
+  "date": "2025-06-29",
+  "monthDay": "6/29",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Solemnity of Saints Peter and Paul, Apostles - Mass during the Day",
+  "lectionary": "591",
+  "readings": {
+    "firstReading": "Acts 12:1-11",
+    "psalm": "Psalm 34:2-3, 4-5, 6-7, 8-9",
+    "psalmRefrain": "The angel of the Lord will rescue those who fear him.",
+    "psalmText": "R. (5) The angel of the Lord will rescue those who fear him.\nI will bless the LORD at all times;\nhis praise shall be ever in my mouth.\nLet my soul glory in the LORD;\nthe lowly will hear me and be glad.\nR. The angel of the Lord will rescue those who fear him.\nGlorify the LORD with me,\nlet us together extol his name.\nI sought the LORD, and he answered me\nand delivered me from all my fears.\nR. The angel of the Lord will rescue those who fear him.\nLook to him that you may be radiant with joy,\nand your faces may not blush with shame.\nWhen the poor one called out, the LORD heard,\nand from all his distress he saved him.\nR. The angel of the Lord will rescue those who fear him.\nThe angel of the LORD encamps\naround those who fear him, and delivers them.\nTaste and see how good the LORD is;\nblessed the man who takes refuge in him.\nR. The angel of the Lord will rescue those who fear him.",
+    "secondReading": "2 Timothy 4:6-8, 17-18",
+    "gospelAcclamation": "Matthew 16:18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYou are Peter and upon this rock I will build my Church,\nand the gates of the netherworld shall not prevail against it.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 16:13-19"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/062925-Mass.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-29.json"
+}

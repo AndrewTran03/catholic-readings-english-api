@@ -1,0 +1,19 @@
+{
+  "date": "2026-05-28",
+  "monthDay": "5/28",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Eighth Week in Ordinary Time",
+  "lectionary": "350",
+  "readings": {
+    "firstReading": "1 Peter 2:2-5, 9-12",
+    "psalm": "Psalm 100:2, 3, 4, 5",
+    "psalmRefrain": "Come with joy into the presence of the Lord.",
+    "psalmText": "R. (2c) Come with joy into the presence of the Lord.\nSing joyfully to the LORD, all you lands;\nserve the LORD with gladness;\ncome before him with joyful song.\nR. Come with joy into the presence of the Lord.\nKnow that the LORD is God;\nhe made us, his we are;\nhis people, the flock he tends.\nR. Come with joy into the presence of the Lord.\nEnter his gates with thanksgiving,\nhis courts with praise;\nGive thanks to him;\nbless his name.\nR. Come with joy into the presence of the Lord.\nThe LORD is good:\nhis kindness endures forever,\nand his faithfulness, to all generations.\nR. Come with joy into the presence of the Lord.",
+    "gospelAcclamation": "John 8:12",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the light of the world, says the Lord;\nwhoever follows me will have the light of life.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 10:46-52"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/052826.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/05-28.json"
+}

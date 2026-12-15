@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-25",
+  "monthDay": "7/25",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Feast of Saint James, Apostle",
+  "lectionary": "605",
+  "readings": {
+    "firstReading": "2 Corinthians 4:7-15",
+    "psalm": "Psalm 126:1bc-2ab, 2cd-3, 4-5, 6",
+    "psalmRefrain": "Those who sow in tears shall reap rejoicing.",
+    "psalmText": "R. (5) Those who sow in tears shall reap rejoicing.\nWhen the LORD brought back the captives of Zion,\nwe were like men dreaming.\nThen our mouth was filled with laughter,\nand our tongue with rejoicing.\nR. Those who sow in tears shall reap rejoicing.\nThen they said among the nations,\n\"The LORD has done great things for them.\"\nThe LORD has done great things for us;\nwe are glad indeed.\nR. Those who sow in tears shall reap rejoicing.\nRestore our fortunes, O LORD,\nlike the torrents in the southern desert.\nThose that sow in tears\nshall reap rejoicing.\nR. Those who sow in tears shall reap rejoicing.\nAlthough they go forth weeping,\ncarrying the seed to be sown,\nThey shall come back rejoicing,\ncarrying their sheaves.\nR. Those who sow in tears shall reap rejoicing.",
+    "gospelAcclamation": "See John 15:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI chose you from the world,\nto go and bear fruit that will last, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 20:20-28"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/072525.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-25.json"
+}

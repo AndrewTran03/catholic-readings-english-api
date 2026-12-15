@@ -1,0 +1,19 @@
+{
+  "date": "2025-05-13",
+  "monthDay": "5/13",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Tuesday of the Fourth Week of Easter",
+  "lectionary": "280",
+  "readings": {
+    "firstReading": "Acts 11:19-26",
+    "psalm": "Psalm 87:1b-3, 4-5, 6-7",
+    "psalmRefrain": "All you nations, praise the Lord.",
+    "psalmText": "R. (117:1a) All you nations, praise the Lord.\nor:\nR. Alleluia.\nHis foundation upon the holy mountains\nthe LORD loves:\nThe gates of Zion,\nmore than any dwelling of Jacob.\nGlorious things are said of you,\nO city of God!\nR. All you nations, praise the Lord.\nor:\nR. Alleluia.\nI tell of Egypt and Babylon\namong those who know the LORD;\nOf Philistia, Tyre, Ethiopia:\n“This man was born there.”\nAnd of Zion they shall say:\n“One and all were born in her;\nAnd he who has established her\nis the Most High LORD.”\nR. All you nations, praise the Lord.\nor:\nR. Alleluia.\nThey shall note, when the peoples are enrolled:\n“This man was born there.”\nAnd all shall sing, in their festive dance:\n“My home is within you.”\nR. All you nations, praise the Lord.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 10:27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
+    "gospel": "John 10:22-30"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/051325.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/05-13.json"
+}

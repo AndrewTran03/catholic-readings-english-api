@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-27",
+  "monthDay": "6/27",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Twelfth Week in Ordinary Time",
+  "lectionary": "376",
+  "readings": {
+    "firstReading": "Lamentations 2:2, 10-14, 18-19",
+    "psalm": "Psalm 74:1b-2, 3-5, 6-7, 20-21",
+    "psalmRefrain": "Lord, forget not the souls of your poor ones.",
+    "psalmText": "R. (19b) Lord, forget not the souls of your poor ones.\nWhy, O God, have you cast us off forever?\nWhy does your anger smolder against the sheep of your pasture?\nRemember your flock which you built up of old,\nthe tribe you redeemed as your inheritance,\nMount Zion, where you took up your abode.\nR. Lord, forget not the souls of your poor ones.\nTurn your steps toward the utter ruins;\ntoward all the damage the enemy has done in the sanctuary.\nYour foes roar triumphantly in your shrine;\nthey have set up their tokens of victory.\nThey are like men coming up with axes to a clump of trees.\nR. Lord, forget not the souls of your poor ones.\nWith chisel and hammer they hack at all the paneling of the sanctuary.\nThey set your sanctuary on fire;\nthe place where your name abides they have razed and profaned.\nR. Lord, forget not the souls of your poor ones.\nLook to your covenant,\nfor the hiding places in the land and the plains are full of violence.\nMay the humble not retire in confusion;\nmay the afflicted and the poor praise your name.\nR. Lord, forget not the souls of your poor ones.",
+    "gospelAcclamation": "Matthew 8:17",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nChrist took away our infirmities\nand bore our diseases.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 8:5-17"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/062726.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-27.json"
+}

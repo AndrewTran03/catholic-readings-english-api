@@ -1,0 +1,20 @@
+{
+  "date": "2025-11-30",
+  "monthDay": "11/30",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "First Sunday of Advent",
+  "lectionary": "1",
+  "readings": {
+    "firstReading": "Isaiah 2:1-5",
+    "psalm": "Psalm 122: 1-2, 3-4, 4-5, 6-7, 8-9",
+    "psalmRefrain": "Let us go rejoicing to the house of the Lord.",
+    "psalmText": "R. Let us go rejoicing to the house of the Lord.\nI rejoiced because they said to me,\n\"We will go up to the house of the LORD.\"\nAnd now we have set foot\nwithin your gates, O Jerusalem.\nR. Let us go rejoicing to the house of the Lord.\nJerusalem, built as a city\nwith compact unity.\nTo it the tribes go up,\nthe tribes of the LORD.\nR. Let us go rejoicing to the house of the Lord.\nAccording to the decree for Israel,\nto give thanks to the name of the LORD.\nIn it are set up judgment seats,\nseats for the house of David.\nR. Let us go rejoicing to the house of the Lord.\nPray for the peace of Jerusalem!\nMay those who love you prosper!\nMay peace be within your walls,\nprosperity in your buildings.\nR. Let us go rejoicing to the house of the Lord.\nBecause of my brothers and friends\nI will say,\"Peace be within you!\"\nBecause of the house of the LORD, our God,\nI will pray for your good.\nR. Let us go rejoicing to the house of the Lord.",
+    "secondReading": "Romans 13:11-14",
+    "gospelAcclamation": "Cf. Psalm 85:8",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nShow us Lord, your love;\nand grant us your salvation.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 24:37-44"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/113025.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-30.json"
+}

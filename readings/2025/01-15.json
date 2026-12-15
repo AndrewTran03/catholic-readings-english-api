@@ -1,0 +1,19 @@
+{
+  "date": "2025-01-15",
+  "monthDay": "1/15",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the First Week in Ordinary Time",
+  "lectionary": "307",
+  "readings": {
+    "firstReading": "Hebrews 2:14-18",
+    "psalm": "Psalm 105:1-2, 3-4, 6-7, 8-9",
+    "psalmRefrain": "The Lord remembers his covenant for ever.",
+    "psalmText": "R. (8a) The Lord remembers his covenant for ever.\nor:\nR. Alleluia.\nGive thanks to the LORD, invoke his name;\nmake known among the nations his deeds.\nSing to him, sing his praise,\nproclaim all his wondrous deeds.\nR. (8a) The Lord remembers his covenant for ever.\nor:\nR. Alleluia.\nGlory in his holy name;\nrejoice, O hearts that seek the LORD!\nLook to the LORD in his strength;\nseek to serve him constantly.\nR. (8a) The Lord remembers his covenant for ever.\nor:\nR. Alleluia.\nYou descendants of Abraham, his servants,\nsons of Jacob, his chosen ones!\nHe, the LORD, is our God;\nthroughout the earth his judgments prevail.\nR. (8a) The Lord remembers his covenant for ever.\nor:\nR. Alleluia.\nHe remembers forever his covenant\nwhich he made binding for a thousand generations--\nWhich he entered into with Abraham\nand by his oath to Isaac.\nR. (8a) The Lord remembers his covenant for ever.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 10:27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord.\nI know them, and they follow me.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 1:29-39"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/011525.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-15.json"
+}

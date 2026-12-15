@@ -1,0 +1,19 @@
+{
+  "date": "2025-05-31",
+  "monthDay": "5/31",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Feast of the Visitation of the Blessed Virgin Mary",
+  "lectionary": "572",
+  "readings": {
+    "firstReading": "Zephaniah 3:14-18a",
+    "psalm": "Isaiah 12:2-3, 4bcd, 5-6",
+    "psalmRefrain": "Among you is the great and Holy One of Israel.",
+    "psalmText": "R. (6) Among you is the great and Holy One of Israel.\nGod indeed is my savior;\nI am confident and unafraid.\nMy strength and my courage is the LORD,\nand he has been my savior.\nWith joy you will draw water\nat the fountain of salvation.\nR. Among you is the great and Holy One of Israel.\nGive thanks to the LORD, acclaim his name;\namong the nations make known his deeds,\nproclaim how exalted is his name.\nR. Among you is the great and Holy One of Israel.\nSing praise to the LORD for his glorious achievement;\nlet this be known throughout all the earth.\nShout with exultation, O city of Zion,\nfor great in your midst\nis the Holy One of Israel!\nR. Among you is the great and Holy One of Israel.",
+    "gospelAcclamation": "See Luke 1:45",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, O Virgin Mary, who believed\nthat what was spoken to you by the Lord would be fulfilled.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 1:39-56"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/053125.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/05-31.json"
+}

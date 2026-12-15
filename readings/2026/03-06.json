@@ -1,0 +1,19 @@
+{
+  "date": "2026-03-06",
+  "monthDay": "3/6",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Friday of the Second Week of Lent",
+  "lectionary": "234",
+  "readings": {
+    "firstReading": "Genesis 37:3-4, 12-13a, 17b-28a",
+    "psalm": "Psalm 105:16-17, 18-19, 20-21",
+    "psalmRefrain": "Remember the marvels the Lord has done.",
+    "psalmText": "R. (5a) Remember the marvels the Lord has done.\nWhen the LORD called down a famine on the land\nand ruined the crop that sustained them,\nHe sent a man before them,\nJoseph, sold as a slave.\nR. Remember the marvels the Lord has done.\nThey had weighed him down with fetters,\nand he was bound with chains,\nTill his prediction came to pass\nand the word of the LORD proved him true.\nR. Remember the marvels the Lord has done.\nThe king sent and released him,\nthe ruler of the peoples set him free.\nHe made him lord of his house\nand ruler of all his possessions.\nR. Remember the marvels the Lord has done.",
+    "gospelAcclamation": "John 3:16",
+    "gospelAcclamationText": "God so loved the world that he gave his only-begotten Son;\nso that everyone who believes in him might have eternal life.",
+    "gospel": "Matthew 21:33-43, 45-46"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/030626.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/03-06.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2025-01-04",
+  "monthDay": "1/4",
+  "season": "Christmas",
+  "source": "usccb",
+  "title": "Memorial of Saint Elizabeth Ann Seton, Religious",
+  "lectionary": "207",
+  "readings": {
+    "firstReading": "1 John 3:7-10",
+    "psalm": "Psalm 98:1, 7-8, 9",
+    "psalmRefrain": "All the ends of the earth have seen the saving power of God.",
+    "psalmText": "R. (3cd) All the ends of the earth have seen the saving power of God.\nSing to the LORD a new song,\nfor he has done wondrous deeds;\nHis right hand has won victory for him,\nhis holy arm.\nR. All the ends of the earth have seen the saving power of God.\nLet the sea and what fills it resound,\nthe world and those who dwell in it;\nLet the rivers clap their hands,\nthe mountains shout with them for joy before the LORD.\nR. All the ends of the earth have seen the saving power of God.\nThe LORD comes;\nhe comes to rule the earth;\nHe will rule the world with justice\nand the peoples with equity.\nR. All the ends of the earth have seen the saving power of God.",
+    "gospelAcclamation": "Hebrews 1:1-2",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIn the past God spoke to our ancestors through the prophets:\nin these last days, he has spoken to us through the Son.\nR. Alleluia, alleluia.",
+    "gospel": "John 1:35-42"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/010425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-04.json"
+}

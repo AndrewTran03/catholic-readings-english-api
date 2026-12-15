@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-01",
+  "monthDay": "6/1",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Justin, Martyr",
+  "lectionary": "353",
+  "readings": {
+    "firstReading": "2 Peter 1:2-7",
+    "psalm": "Psalm 91:1-2, 14-15b, 15c-16",
+    "psalmRefrain": "In you, my God, I place my trust.",
+    "psalmText": "R. (see 2b) In you, my God, I place my trust.\nYou who dwell in the shelter of the Most High,\nwho abide in the shadow of the Almighty,\nSay to the LORD,\"My refuge and my fortress,\nmy God, in whom I trust.\"\nR. In you, my God, I place my trust.\nBecause he clings to me, I will deliver him;\nI will set him on high because he acknowledges my name.\nHe shall call upon me, and I will answer him;\nI will be with him in distress.\nR. In you, my God, I place my trust.\nI will deliver him and glorify him;\nwith length of days I will gratify him\nand will show him my salvation.\nR. In you, my God, I place my trust.",
+    "gospelAcclamation": "See Revelation 1:5ab",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nJesus Christ, you are the faithful witness,\nthe firstborn of the dead;\nyou have loved us and freed us from our sins by your Blood.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 12:1-12"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/060126.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-01.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-07-01",
+  "monthDay": "7/1",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Thirteenth Week in Ordinary Time",
+  "lectionary": "379",
+  "readings": {
+    "firstReading": "Amos 5:14-15, 21-24",
+    "psalm": "Psalm 50:7, 8-9, 10-11, 12-13, 16bc-17",
+    "psalmRefrain": "To the upright I will show the saving power of God.",
+    "psalmText": "R. (23b) To the upright I will show the saving power of God.\n“Hear, my people, and I will speak;\nIsrael, I will testify against you;\nGod, your God, am I.”\nR. To the upright I will show the saving power of God.\n“Not for your sacrifices do I rebuke you,\nfor your burnt offerings are before me always.\nI take from your house no bullock,\nno goats out of your fold.”\nR. To the upright I will show the saving power of God.\n“For mine are all the animals of the forests,\nbeasts by the thousand on my mountains.\nI know all the birds of the air,\nand whatever stirs in the plains, belongs to me.”\nR. To the upright I will show the saving power of God.\n“If I were hungry, I should not tell you,\nfor mine are the world and its fullness.\nDo I eat the flesh of strong bulls,\nor is the blood of goats my drink?”\nR. To the upright I will show the saving power of God.\n“Why do you recite my statutes,\nand profess my covenant with your mouth,\nThough you hate discipline\nand cast my words behind you?”\nR. To the upright I will show the saving power of God.",
+    "gospelAcclamation": "James 1:18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Father willed to give us birth by the word of truth\nthat we may be a kind of firstfruits of his creatures.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 8:28-34"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/070126.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-01.json"
+}

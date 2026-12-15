@@ -1,0 +1,19 @@
+{
+  "date": "2025-11-08",
+  "monthDay": "11/8",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Thirty-first Week in Ordinary Time",
+  "lectionary": "490",
+  "readings": {
+    "firstReading": "Romans 16:3-9, 16, 22-27",
+    "psalm": "Psalm 145:2-3, 4-5, 10-11",
+    "psalmRefrain": "I will praise your name for ever, Lord.",
+    "psalmText": "R. (1b) I will praise your name for ever, Lord.\nEvery day will I bless you,\nand I will praise your name forever and ever.\nGreat is the LORD and highly to be praised;\nhis greatness is unsearchable.\nR. I will praise your name for ever, Lord.\nGeneration after generation praises your works\nand proclaims your might.\nThey speak of the splendor of your glorious majesty\nand tell of your wondrous works.\nR. I will praise your name for ever, Lord.\nLet all your works give you thanks, O LORD,\nand let your faithful ones bless you.\nLet them discourse of the glory of your Kingdom\nand speak of your might.\nR. I will praise your name for ever, Lord.",
+    "gospelAcclamation": "2 Corinthians 8:9",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nJesus Christ became poor although he was rich,\nso that by his poverty you might become rich.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 16:9-15"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/110825.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-08.json"
+}

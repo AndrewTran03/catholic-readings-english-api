@@ -1,0 +1,20 @@
+{
+  "date": "2025-11-16",
+  "monthDay": "11/16",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thirty-third Sunday in Ordinary Time",
+  "lectionary": "159",
+  "readings": {
+    "firstReading": "Malachi 3:19-20a",
+    "psalm": "Psalm 98:5-6, 7-8, 9",
+    "psalmRefrain": "The Lord comes to rule the earth with justice.",
+    "psalmText": "R. (cf. 9) The Lord comes to rule the earth with justice.\nSing praise to the LORD with the harp,\nwith the harp and melodious song.\nWith trumpets and the sound of the horn\nsing joyfully before the King, the LORD.\nR. The Lord comes to rule the earth with justice.\nLet the sea and what fills it resound,\nthe world and those who dwell in it;\nlet the rivers clap their hands,\nthe mountains shout with them for joy.\nR. The Lord comes to rule the earth with justice.\nBefore the LORD, for he comes,\nfor he comes to rule the earth,\nhe will rule the world with justice\nand the peoples with equity.\nR. The Lord comes to rule the earth with justice.",
+    "secondReading": "2 Thessalonians 3:7-12",
+    "gospelAcclamation": "Luke 21:28",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nStand erect and raise your heads\nbecause your redemption is at hand.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 21:5-19"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/111625.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-16.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-05",
+  "monthDay": "9/5",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Twenty-second Week in Ordinary Time",
+  "lectionary": "436",
+  "readings": {
+    "firstReading": "1 Corinthians 4:6b-15",
+    "psalm": "Psalm 145:17-18, 19-20, 21",
+    "psalmRefrain": "The Lord is near to all who call upon him.",
+    "psalmText": "R. (18) The Lord is near to all who call upon him.\nThe LORD is just in all his ways\nand holy in all his works.\nThe LORD is near to all who call upon him,\nto all who call upon him in truth.\nR. The Lord is near to all who call upon him.\nHe fulfills the desire of those who fear him,\nhe hears their cry and saves them.\nThe LORD keeps all who love him,\nbut all the wicked he will destroy.\nR. The Lord is near to all who call upon him.\nMay my mouth speak the praise of the LORD,\nand may all flesh bless his holy name forever and ever.\nR. The Lord is near to all who call upon him.",
+    "gospelAcclamation": "John 14:6",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the way and the truth and the life, says the Lord;\nno one comes to the Father except through me.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 6:1-5"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/090526.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/09-05.json"
+}

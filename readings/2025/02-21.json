@@ -1,0 +1,19 @@
+{
+  "date": "2025-02-21",
+  "monthDay": "2/21",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Sixth Week in Ordinary Time",
+  "lectionary": "339",
+  "readings": {
+    "firstReading": "Genesis 11:1-9",
+    "psalm": "Psalm 33:10-11, 12-13, 14-15",
+    "psalmRefrain": "Blessed the people the Lord has chosen to be his own.",
+    "psalmText": "R. (12) Blessed the people the Lord has chosen to be his own.\nThe LORD brings to nought the plans of nations;\nhe foils the designs of peoples.\nBut the plan of the LORD stands forever;\nthe design of his heart, through all generations.\nR. Blessed the people the Lord has chosen to be his own.\nBlessed the nation whose God is the LORD,\nthe people he has chosen for his own inheritance.\nFrom heaven the LORD looks down;\nhe sees all mankind.\nR. Blessed the people the Lord has chosen to be his own.\nFrom his fixed throne he beholds\nall who dwell on the earth,\nHe who fashioned the heart of each,\nhe who knows all their works.\nR. Blessed the people the Lord has chosen to be his own.",
+    "gospelAcclamation": "John 15:15b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI call you my friends, says the Lord,\nfor I have made known to you all that the Father has told me.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 8:34—9:1"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/022125.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/02-21.json"
+}

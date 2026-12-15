@@ -1,0 +1,19 @@
+{
+  "date": "2026-04-15",
+  "monthDay": "4/15",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Wednesday of the Second Week of Easter",
+  "lectionary": "269",
+  "readings": {
+    "firstReading": "Acts 5:17-26",
+    "psalm": "Psalm 34:2-3, 4-5, 6-7, 8-9",
+    "psalmRefrain": "The Lord hears the cry of the poor.",
+    "psalmText": "R.(7a) The Lord hears the cry of the poor.\nor:\nR. Alleluia.\nI will bless the LORD at all times;\nhis praise shall be ever in my mouth.\nLet my soul glory in the LORD;\nthe lowly will hear me and be glad.\nR.The Lord hears the cry of the poor.\nor:\nR. Alleluia.\nGlorify the LORD with me,\nlet us together extol his name.\nI sought the LORD, and he answered me\nand delivered me from all my fears.\nR. The Lord hears the cry of the poor.\nor:\nR. Alleluia.\nLook to him that you may be radiant with joy,\nand your faces may not blush with shame.\nWhen the poor one called out, the LORD heard,\nand from all his distress he saved him.\nR. The Lord hears the cry of the poor.\nor:\nR. Alleluia.\nThe angel of the LORD encamps\naround those who fear him, and delivers them.\nTaste and see how good the LORD is;\nblessed the man who takes refuge in him.\nR. The Lord hears the cry of the poor.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 3:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nGod so loved the world that he gave his only-begotten Son,\nso that everyone who believes in him might have eternal life.\nR. Alleluia, alleluia.",
+    "gospel": "John 3:16-21"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/041526.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/04-15.json"
+}

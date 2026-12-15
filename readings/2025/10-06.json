@@ -1,0 +1,19 @@
+{
+  "date": "2025-10-06",
+  "monthDay": "10/6",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Twenty-seventh Week in Ordinary Time",
+  "lectionary": "461",
+  "readings": {
+    "firstReading": "Jonah 1:1–2:1-2, 11",
+    "psalm": "Jonah 2:3, 4, 5, 8",
+    "psalmRefrain": "You will rescue my life from the pit, O Lord.",
+    "psalmText": "R. (cf. 7) You will rescue my life from the pit, O Lord.\nOut of my distress I called to the LORD,\nand he answered me;\nFrom the midst of the nether world I cried for help,\nand you heard my voice.\nR. You will rescue my life from the pit, O Lord.\nFor you cast me into the deep, into the heart of the sea,\nand the flood enveloped me;\nAll your breakers and your billows\npassed over me.\nR. You will rescue my life from the pit, O Lord.\nThen I said,\"I am banished from your sight!\nyet would I again look upon your holy temple.\"\nR. You will rescue my life from the pit, O Lord.\nWhen my soul fainted within me,\nI remembered the LORD;\nMy prayer reached you\nin your holy temple.\nR. You will rescue my life from the pit, O Lord.",
+    "gospelAcclamation": "John 13:34",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI give you a new commandment:\nlove one another as I have loved you.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 10:25-37"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/100625.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/10-06.json"
+}

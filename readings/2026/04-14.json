@@ -1,0 +1,19 @@
+{
+  "date": "2026-04-14",
+  "monthDay": "4/14",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Tuesday of the Second Week of Easter",
+  "lectionary": "268",
+  "readings": {
+    "firstReading": "Acts 4:32-37",
+    "psalm": "Psalm 93:1ab, 1cd-2, 5",
+    "psalmRefrain": "The Lord is king; he is robed in majesty.",
+    "psalmText": "R. (1a) The Lord is king; he is robed in majesty.\nor:\nR. Alleluia.\nThe LORD is king, in splendor robed;\nrobed is the LORD and girt about with strength.\nR. The Lord is king; he is robed in majesty.\nor:\nR. Alleluia.\nAnd he has made the world firm,\nnot to be moved.\nYour throne stands firm from of old;\nfrom everlasting you are, O LORD.\nR. The Lord is king; he is robed in majesty.\nor:\nR. Alleluia.\nYour decrees are worthy of trust indeed:\nholiness befits your house,\nO LORD, for length of days.\nR. The Lord is king; he is robed in majesty.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 3:14-15",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Son of Man must be lifted up,\nso that everyone who believes in him\nmay have eternal life.\nR. Alleluia, alleluia.",
+    "gospel": "John 3:7b-15"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/041426.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/04-14.json"
+}

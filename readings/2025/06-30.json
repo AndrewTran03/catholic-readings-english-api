@@ -1,0 +1,19 @@
+{
+  "date": "2025-06-30",
+  "monthDay": "6/30",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Thirteenth Week in Ordinary Time",
+  "lectionary": "377",
+  "readings": {
+    "firstReading": "Genesis 18:16-33",
+    "psalm": "Psalm 103:1b-2, 3-4, 8-9, 10-11",
+    "psalmRefrain": "The Lord is kind and merciful.",
+    "psalmText": "R. (8a) The Lord is kind and merciful.\nBless the LORD, O my soul;\nand all my being, bless his holy name.\nBless the LORD, O my soul,\nand forget not all his benefits.\nR. The Lord is kind and merciful.\nHe pardons all your iniquities,\nhe heals all your ills.\nHe redeems your life from destruction,\nhe crowns you with kindness and compassion.\nR. The Lord is kind and merciful.\nMerciful and gracious is the LORD,\nslow to anger and abounding in kindness.\nHe will not always chide,\nnor does he keep his wrath forever.\nR. The Lord is kind and merciful.\nNot according to our sins does he deal with us,\nnor does he requite us according to our crimes.\nFor as the heavens are high above the earth,\nso surpassing is his kindness toward those who fear him.\nR. The Lord is kind and merciful.",
+    "gospelAcclamation": "Psalm 95:8",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIf today you hear his voice,\nharden not your hearts.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 8:18-22"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/063025.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-30.json"
+}

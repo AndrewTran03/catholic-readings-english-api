@@ -1,0 +1,19 @@
+{
+  "date": "2026-01-23",
+  "monthDay": "1/23",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Second Week in Ordinary Time",
+  "lectionary": "315",
+  "readings": {
+    "firstReading": "1 Samuel 24:3-21",
+    "psalm": "Psalm 57:2, 3-4, 6 and 11",
+    "psalmRefrain": "Have mercy on me, God, have mercy.",
+    "psalmText": "R. (2a) Have mercy on me, God, have mercy.\nHave mercy on me, O God; have mercy on me,\nfor in you I take refuge.\nIn the shadow of your wings I take refuge,\ntill harm pass by.\nR. Have mercy on me, God, have mercy.\nI call to God the Most High,\nto God, my benefactor.\nMay he send from heaven and save me;\nmay he make those a reproach who trample upon me;\nmay God send his mercy and his faithfulness.\nR. Have mercy on me, God, have mercy.\nBe exalted above the heavens, O God;\nabove all the earth be your glory!\nFor your mercy towers to the heavens,\nand your faithfulness to the skies.\nR. Have mercy on me, God, have mercy.",
+    "gospelAcclamation": "2 Corinthians 5:19",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nGod was reconciling the world to himself in Christ,\nand entrusting to us the message of reconciliation.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 3:13-19"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/012326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-23.json"
+}

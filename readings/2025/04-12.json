@@ -1,0 +1,19 @@
+{
+  "date": "2025-04-12",
+  "monthDay": "4/12",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Saturday of the Fifth Week of Lent",
+  "lectionary": "256",
+  "readings": {
+    "firstReading": "Ezekiel 37:21-28",
+    "psalm": "Jeremiah 31:10, 11-12abcd, 13",
+    "psalmRefrain": "The Lord will guard us, as a shepherd guards his flock.",
+    "psalmText": "R. (see 10d) The Lord will guard us, as a shepherd guards his flock.\nHear the word of the LORD, O nations,\nproclaim it on distant isles, and say:\nHe who scattered Israel, now gathers them together,\nhe guards them as a shepherd his flock.\nR. The Lord will guard us, as a shepherd guards his flock.\nThe LORD shall ransom Jacob,\nhe shall redeem him from the hand of his conqueror.\nShouting, they shall mount the heights of Zion,\nthey shall come streaming to the LORD’s blessings:\nThe grain, the wine, and the oil,\nthe sheep and the oxen.\nR. The Lord will guard us, as a shepherd guards his flock.\nThen the virgins shall make merry and dance,\nand young men and old as well.\nI will turn their mourning into joy,\nI will console and gladden them after their sorrows.\nR. The Lord will guard us, as a shepherd guards his flock.",
+    "gospelAcclamation": "Ezekiel 18:31",
+    "gospelAcclamationText": "Cast away from you all the crimes you have committed, says the LORD,\nand make for yourselves a new heart and a new spirit.",
+    "gospel": "John 11:45-56"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/041225.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/04-12.json"
+}

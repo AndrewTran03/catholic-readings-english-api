@@ -1,0 +1,19 @@
+{
+  "date": "2025-02-24",
+  "monthDay": "2/24",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Seventh Week in Ordinary Time",
+  "lectionary": "341",
+  "readings": {
+    "firstReading": "Sirach 1:1-10",
+    "psalm": "Psalm 93:1ab, 1cd-2, 5",
+    "psalmRefrain": "The Lord is king; he is robed in majesty.",
+    "psalmText": "R.(1a) The Lord is king; he is robed in majesty.\nThe LORD is king, in splendor robed;\nrobed is the LORD and girt about with strength.\nR.The Lord is king; he is robed in majesty.\nAnd he has made the world firm,\nnot to be moved.\nYour throne stands firm from of old;\nfrom everlasting you are, O LORD.\nR.The Lord is king; he is robed in majesty.\nYour decrees are worthy of trust indeed:\nholiness befits your house,\nO LORD, for length of days.\nR.The Lord is king; he is robed in majesty.",
+    "gospelAcclamation": "2 Timothy 1:10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOur Savior Jesus Christ has destroyed death\nand brought life to light through the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 9:14-29"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/022425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/02-24.json"
+}

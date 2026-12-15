@@ -1,0 +1,19 @@
+{
+  "date": "2025-01-18",
+  "monthDay": "1/18",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the First Week in Ordinary Time",
+  "lectionary": "310",
+  "readings": {
+    "firstReading": "Hebrews 4:12-16",
+    "psalm": "Psalm 19:8, 9, 10, 15",
+    "psalmRefrain": "Your words, Lord, are Spirit and life.",
+    "psalmText": "R. (see John 6:63c) Your words, Lord, are Spirit and life.\nThe law of the LORD is perfect,\nrefreshing the soul;\nThe decree of the LORD is trustworthy,\ngiving wisdom to the simple.\nR. Your words, Lord, are Spirit and life.\nThe precepts of the LORD are right,\nrejoicing the heart;\nThe command of the LORD is clear,\nenlightening the eye.\nR. Your words, Lord, are Spirit and life.\nThe fear of the LORD is pure,\nenduring forever;\nThe ordinances of the LORD are true,\nall of them just.\nR. Your words, Lord, are Spirit and life.\nLet the words of my mouth and the thought of my heart\nfind favor before you,\nO LORD, my rock and my redeemer.\nR. Your words, Lord, are Spirit and life.",
+    "gospelAcclamation": "Luke 4:18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Lord sent me to bring glad tidings to the poor\nand to proclaim liberty to captives.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 2:13-17"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/011825.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-18.json"
+}

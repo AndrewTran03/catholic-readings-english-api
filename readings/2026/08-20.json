@@ -1,0 +1,19 @@
+{
+  "date": "2026-08-20",
+  "monthDay": "8/20",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Bernard, Abbot and Doctor of the Church",
+  "lectionary": "422",
+  "readings": {
+    "firstReading": "Ezekiel 36:23-28",
+    "psalm": "Psalm 51:12-13, 14-15, 18-19",
+    "psalmRefrain": "I will pour clean water on you and wash away all your sins.",
+    "psalmText": "R. (Ezekiel 36:25) I will pour clean water on you and wash away all your sins.\nA clean heart create for me, O God,\nand a steadfast spirit renew within me.\nCast me not out from your presence,\nand your Holy Spirit take not from me.\nR. I will pour clean water on you and wash away all your sins.\nGive me back the joy of your salvation,\nand a willing spirit sustain in me.\nI will teach transgressors your ways,\nand sinners shall return to you.\nR. I will pour clean water on you and wash away all your sins.\nFor you are not pleased with sacrifices;\nshould I offer a burnt offering, you would not accept it.\nMy sacrifice, O God, is a contrite spirit;\na heart contrite and humbled, O God, you will not spurn.\nR. I will pour clean water on you and wash away all your sins.",
+    "gospelAcclamation": "Psalm 95:8",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIf today you hear his voice,\nharden not your hearts.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 22:1-14"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/082026.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-20.json"
+}

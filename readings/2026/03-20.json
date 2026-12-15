@@ -1,0 +1,19 @@
+{
+  "date": "2026-03-20",
+  "monthDay": "3/20",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Friday of the Fourth Week of Lent",
+  "lectionary": "248",
+  "readings": {
+    "firstReading": "Wisdom 2:1a, 12-22",
+    "psalm": "Psalm 34:17-18, 19-20, 21 and 23",
+    "psalmRefrain": "The Lord is close to the brokenhearted.",
+    "psalmText": "R. (19a) The Lord is close to the brokenhearted.\nThe LORD confronts the evildoers,\nto destroy remembrance of them from the earth.\nWhen the just cry out, the LORD hears them,\nand from all their distress he rescues them.\nR. The Lord is close to the brokenhearted.\nThe LORD is close to the brokenhearted;\nand those who are crushed in spirit he saves.\nMany are the troubles of the just man,\nbut out of them all the LORD delivers him.\nR. The Lord is close to the brokenhearted.\nHe watches over all his bones;\nnot one of them shall be broken.\nThe LORD redeems the lives of his servants;\nno one incurs guilt who takes refuge in him.\nR. The Lord is close to the brokenhearted.",
+    "gospelAcclamation": "Matthew 4:4b",
+    "gospelAcclamationText": "One does not live on bread alone,\nbut on every word that comes forth from the mouth of God.",
+    "gospel": "John 7:1-2, 10, 25-30"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/032026.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/03-20.json"
+}

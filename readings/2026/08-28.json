@@ -1,0 +1,19 @@
+{
+  "date": "2026-08-28",
+  "monthDay": "8/28",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Augustine, Bishop and Doctor of the Church",
+  "lectionary": "429",
+  "readings": {
+    "firstReading": "1 Corinthians 1:17-25",
+    "psalm": "Psalm 33:1-2, 4-5, 10-11",
+    "psalmRefrain": "The earth is full of the goodness of the Lord.",
+    "psalmText": "R. (5) The earth is full of the goodness of the Lord.\nExult, you just, in the LORD;\npraise from the upright is fitting.\nGive thanks to the LORD on the harp;\nwith the ten-stringed lyre chant his praises.\nR. The earth is full of the goodness of the Lord.\nFor upright is the word of the LORD,\nand all his works are trustworthy.\nHe loves justice and right;\nof the kindness of the Lord the earth is full.\nR. The earth is full of the goodness of the Lord.\nThe LORD brings to nought the plans of nations;\nhe foils the designs of peoples.\nBut the plan of the LORD stands forever;\nthe design of his heart, through all generations.\nR. The earth is full of the goodness of the Lord.",
+    "gospelAcclamation": "Luke 21:36",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBe vigilant at all times and pray,\nthat you may have the strength to stand before the Son of Man.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 25:1-13"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/082826.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-28.json"
+}

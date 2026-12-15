@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-09",
+  "monthDay": "6/9",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Tenth Week in Ordinary Time",
+  "lectionary": "360",
+  "readings": {
+    "firstReading": "1 Kings 17:7-16",
+    "psalm": "Psalm 4:2-3, 4-5, 7b-8",
+    "psalmRefrain": "Lord, let your face shine on us.",
+    "psalmText": "R. (7a) Lord, let your face shine on us.\nWhen I call, answer me, O my just God,\nyou who relieve me when I am in distress;\nHave pity on me, and hear my prayer!\nMen of rank, how long will you be dull of heart?\nWhy do you love what is vain and seek after falsehood?\nR. Lord, let your face shine on us.\nKnow that the LORD does wonders for his faithful one;\nthe LORD will hear me when I call upon him.\nTremble, and sin not;\nreflect, upon your beds, in silence.\nR. Lord, let your face shine on us.\nO LORD, let the light of your countenance shine upon us!\nYou put gladness into my heart,\nmore than when grain and wine abound.\nR. Lord, let your face shine on us.",
+    "gospelAcclamation": "Matthew 5:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nLet your light shine before others\nThat they may see your good deeds and glorify your heavenly Father.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 5:13-16"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/060926.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-09.json"
+}

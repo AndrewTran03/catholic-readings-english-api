@@ -1,0 +1,19 @@
+{
+  "date": "2026-05-19",
+  "monthDay": "5/19",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Tuesday of the Seventh Week of Easter",
+  "lectionary": "298",
+  "readings": {
+    "firstReading": "Acts 20:17-27",
+    "psalm": "Psalm 68:10-11, 20-21",
+    "psalmRefrain": "Sing to God, O kingdoms of the earth.",
+    "psalmText": "R. (33a) Sing to God, O kingdoms of the earth.\nor:\nR. Alleluia.\nA bountiful rain you showered down, O God, upon your inheritance;\nyou restored the land when it languished;\nYour flock settled in it;\nin your goodness, O God, you provided it for the needy.\nR. Sing to God, O kingdoms of the earth.\nor:\nR. Alleluia.\nBlessed day by day be the Lord,\nwho bears our burdens; God, who is our salvation.\nGod is a saving God for us;\nthe LORD, my Lord, controls the passageways of death.\nR. Sing to God, O kingdoms of the earth.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 14:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI will ask the Father\nand he will give you another Advocate\nto be with you always.\nR. Alleluia, alleluia.",
+    "gospel": "John 17:1-11a"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/051926.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/05-19.json"
+}

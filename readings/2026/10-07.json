@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-07",
+  "monthDay": "10/7",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Our Lady of the Rosary",
+  "lectionary": "463",
+  "readings": {
+    "firstReading": "Galatians 2:1-2, 7-14",
+    "psalm": "Psalm 117:1bc, 2",
+    "psalmRefrain": "Go out to all the world, and tell the Good News.",
+    "psalmText": "R. Go out to all the world, and tell the Good News.\nPraise the LORD, all you nations,\nglorify him, all you peoples!\nR. Go out to all the world, and tell the Good News.\nFor steadfast is his kindness toward us,\nand the fidelity of the LORD endures forever.\nR. Go out to all the world, and tell the Good News.",
+    "gospelAcclamation": "Romans 8:15bc",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYou have received a spirit of adoption as sons\nthrough which we cry: Abba! Father!\nR. Alleluia, alleluia.",
+    "gospel": "Luke 11:1-4"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/100726.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-07.json"
+}

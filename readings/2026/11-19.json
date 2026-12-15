@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-19",
+  "monthDay": "11/19",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Thirty-third Week in Ordinary Time",
+  "lectionary": "500",
+  "readings": {
+    "firstReading": "Revelation 5:1-10",
+    "psalm": "Psalm 149:1b-2, 3-4, 5-6b, 9b",
+    "psalmRefrain": "The Lamb has made us a kingdom of priests to serve our God.",
+    "psalmText": "R. (Rev. 5:10) The Lamb has made us a kingdom of priests to serve our God.\nor:\nR. Alleluia.\nSing to the LORD a new song\nof praise in the assembly of the faithful.\nLet Israel be glad in their maker,\nlet the children of Zion rejoice in their king.\nR. The Lamb has made us a kingdom of priests to serve our God.\nor:\nR. Alleluia.\nLet them praise his name in the festive dance,\nlet them sing praise to him with timbrel and harp.\nFor the LORD loves his people,\nand he adorns the lowly with victory.\nR. The Lamb has made us a kingdom of priests to serve our God.\nor:\nR. Alleluia.\nLet the faithful exult in glory;\nlet them sing for joy upon their couches;\nLet the high praises of God be in their throats.\nThis is the glory of all his faithful. Alleluia.\nR. The Lamb has made us a kingdom of priests to serve our God.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "Psalm 95:8",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIf today you hear his voice,\nharden not your hearts.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 19:41-44"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/111926.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/11-19.json"
+}

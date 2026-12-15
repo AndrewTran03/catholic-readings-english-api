@@ -1,0 +1,19 @@
+{
+  "date": "2026-08-14",
+  "monthDay": "8/14",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Maximilian Kolbe, Priest and Martyr",
+  "lectionary": "417",
+  "readings": {
+    "firstReading": "Ezekiel 16:1-15, 60, 63",
+    "psalm": "Isaiah 12:2-3, 4bcd, 5-6",
+    "psalmRefrain": "You have turned from your anger.",
+    "psalmText": "R. (1c) You have turned from your anger.\nGod indeed is my savior;\nI am confident and unafraid.\nMy strength and my courage is the LORD,\nand he has been my savior.\nWith joy you will draw water\nat the fountain of salvation.\nR. You have turned from your anger.\nGive thanks to the LORD, acclaim his name;\namong the nations make known his deeds,\nproclaim how exalted is his name.\nR. You have turned from your anger.\nSing praise to the LORD for his glorious achievement;\nlet this be known throughout all the earth.\nShout with exultation, O city of Zion,\nfor great in your midst\nis the Holy One of Israel!\nR. You have turned from your anger.",
+    "gospelAcclamation": "See 1 Thessalonians 2:13",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nReceive the word of God, not as the word of men,\nbut, as it truly is, the word of God.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 19:3-12"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/081426.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-14.json"
+}

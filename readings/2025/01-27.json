@@ -1,0 +1,19 @@
+{
+  "date": "2025-01-27",
+  "monthDay": "1/27",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Third Week in Ordinary Time",
+  "lectionary": "317",
+  "readings": {
+    "firstReading": "Hebrews 9:15, 24-28",
+    "psalm": "Psalm 98:1, 2-3ab, 3cd-4, 5-6",
+    "psalmRefrain": "Sing to the Lord a new song, for he has done marvelous deeds.",
+    "psalmText": "R. (1a) Sing to the Lord a new song, for he has done marvelous deeds.\nSing to the LORD a new song,\nfor he has done wondrous deeds;\nHis right hand has won victory for him,\nhis holy arm.\nR. Sing to the Lord a new song, for he has done marvelous deeds.\nThe LORD has made his salvation known:\nin the sight of the nations he has revealed his justice.\nHe has remembered his kindness and his faithfulness\ntoward the house of Israel.\nR. Sing to the Lord a new song, for he has done marvelous deeds.\nAll the ends of the earth have seen\nthe salvation by our God.\nSing joyfully to the LORD, all you lands;\nbreak into song; sing praise.\nR. Sing to the Lord a new song, for he has done marvelous deeds.\nSing praise to the LORD with the harp,\nwith the harp and melodious song.\nWith trumpets and the sound of the horn\nsing joyfully before the King, the LORD.\nR. Sing to the Lord a new song, for he has done marvelous deeds.",
+    "gospelAcclamation": "2 Timothy 1:10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOur Savior Jesus Christ has destroyed death\nand brought life to light through the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 3:22-30"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/012725.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/01-27.json"
+}

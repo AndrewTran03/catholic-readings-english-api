@@ -1,0 +1,19 @@
+{
+  "date": "2026-05-13",
+  "monthDay": "5/13",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Wednesday of the Sixth Week of Easter",
+  "lectionary": "293",
+  "readings": {
+    "firstReading": "Acts 17:15, 22—18:1",
+    "psalm": "Psalm 148:1-2, 11-12, 13, 14",
+    "psalmRefrain": "Heaven and earth are full of your glory.",
+    "psalmText": "R. Heaven and earth are full of your glory.\nor:\nR. Alleluia.\nPraise the LORD from the heavens;\npraise him in the heights.\nPraise him, all you his angels;\npraise him, all you his hosts.\nR. Heaven and earth are full of your glory.\nor:\nR. Alleluia.\nLet the kings of the earth and all peoples,\nthe princes and all the judges of the earth,\nYoung men too, and maidens,\nold men and boys.\nR. Heaven and earth are full of your glory.\nor:\nR. Alleluia.\nPraise the name of the LORD,\nfor his name alone is exalted;\nHis majesty is above earth and heaven.\nR. Heaven and earth are full of your glory.\nor:\nR. Alleluia.\nHe has lifted up the horn of his people;\nBe this his praise from all his faithful ones,\nfrom the children of Israel, the people close to him.\nAlleluia.\nR. Heaven and earth are full of your glory.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 14:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI will ask the Father\nand he will give you another Advocate\nto be with you always.\nR. Alleluia, alleluia.",
+    "gospel": "John 16:12-15"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/051326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/05-13.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-08-08",
+  "monthDay": "8/8",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Dominic, Priest",
+  "lectionary": "412",
+  "readings": {
+    "firstReading": "Habakkuk 1:12—2:4",
+    "psalm": "Psalm 9:8-9, 10-11, 12-13",
+    "psalmRefrain": "You forsake not those who seek you, O Lord.",
+    "psalmText": "R. (11b) You forsake not those who seek you, O Lord.\nThe LORD sits enthroned forever;\nhe has set up his throne for judgment.\nHe judges the world with justice;\nhe governs the peoples with equity.\nR. You forsake not those who seek you, O Lord.\nThe LORD is a stronghold for the oppressed,\na stronghold in times of distress.\nThey trust in you who cherish your name,\nfor you forsake not those who seek you, O LORD.\nR. You forsake not those who seek you, O Lord.\nSing praise to the LORD enthroned in Zion;\nproclaim among the nations his deeds;\nFor the avenger of blood has remembered;\nhe has not forgotten the cry of the poor.\nR. You forsake not those who seek you, O Lord.",
+    "gospelAcclamation": "2 Timothy 1:10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOur Savior Jesus Christ has destroyed death\nand brought life to light through the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 17:14-20"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/080826.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/08-08.json"
+}

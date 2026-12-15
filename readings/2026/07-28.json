@@ -1,0 +1,18 @@
+{
+  "date": "2026-07-28",
+  "monthDay": "7/28",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Seventeenth Week in Ordinary Time",
+  "lectionary": "402",
+  "readings": {
+    "firstReading": "Jeremiah 14:17-22",
+    "psalm": "Psalm 79:8, 9, 11 and 13",
+    "psalmRefrain": "For the glory of your name, O Lord, deliver us.",
+    "psalmText": "R. (9) For the glory of your name, O Lord, deliver us.\nRemember not against us the iniquities of the past;\nmay your compassion quickly come to us,\nfor we are brought very low.\nR. For the glory of your name, O Lord, deliver us.\nHelp us, O God our savior,\nbecause of the glory of your name;\nDeliver us and pardon our sins\nfor your name's sake.\nR. For the glory of your name, O Lord, deliver us.\nLet the prisoners' sighing come before you;\nwith your great power free those doomed to death.\nThen we, your people and the sheep of your pasture,\nwill give thanks to you forever;\nthrough all generations we will declare your praise.\nR. For the glory of your name, O Lord, deliver us.",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe seed is the word of God, Christ is the sower;\nall who come to him will live for ever.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 13:36-43"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/072826.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-28.json"
+}

@@ -1,0 +1,995 @@
+{
+  "version": "1.0",
+  "description": "Canonical 73-book Catholic Bible mapping for USCCB (NABRE) citations and USFM book codes.",
+  "books": [
+    {
+      "code": "GEN",
+      "enumKey": "GENESIS",
+      "testament": "OT",
+      "usccb": {
+        "name": "Genesis",
+        "aliases": [
+          "Genesis",
+          "Gn",
+          "Gen"
+        ],
+        "jsonFilename": "Genesis.json"
+      }
+    },
+    {
+      "code": "EXO",
+      "enumKey": "EXODUS",
+      "testament": "OT",
+      "usccb": {
+        "name": "Exodus",
+        "aliases": [
+          "Exodus",
+          "Ex",
+          "Exod"
+        ],
+        "jsonFilename": "Exodus.json"
+      }
+    },
+    {
+      "code": "LEV",
+      "enumKey": "LEVITICUS",
+      "testament": "OT",
+      "usccb": {
+        "name": "Leviticus",
+        "aliases": [
+          "Leviticus",
+          "Lv",
+          "Lev"
+        ],
+        "jsonFilename": "Leviticus.json"
+      }
+    },
+    {
+      "code": "NUM",
+      "enumKey": "NUMBERS",
+      "testament": "OT",
+      "usccb": {
+        "name": "Numbers",
+        "aliases": [
+          "Numbers",
+          "Nm",
+          "Num"
+        ],
+        "jsonFilename": "Numbers.json"
+      }
+    },
+    {
+      "code": "DEU",
+      "enumKey": "DEUTERONOMY",
+      "testament": "OT",
+      "usccb": {
+        "name": "Deuteronomy",
+        "aliases": [
+          "Deuteronomy",
+          "Dt",
+          "Deut"
+        ],
+        "jsonFilename": "Deuteronomy.json"
+      }
+    },
+    {
+      "code": "JOS",
+      "enumKey": "JOSHUA",
+      "testament": "OT",
+      "usccb": {
+        "name": "Joshua",
+        "aliases": [
+          "Joshua",
+          "Jos",
+          "Josh"
+        ],
+        "jsonFilename": "Joshua.json"
+      }
+    },
+    {
+      "code": "JDG",
+      "enumKey": "JUDGES",
+      "testament": "OT",
+      "usccb": {
+        "name": "Judges",
+        "aliases": [
+          "Judges",
+          "Jgs",
+          "Judg"
+        ],
+        "jsonFilename": "Judges.json"
+      }
+    },
+    {
+      "code": "RUT",
+      "enumKey": "RUTH",
+      "testament": "OT",
+      "usccb": {
+        "name": "Ruth",
+        "aliases": [
+          "Ruth",
+          "Ru"
+        ],
+        "jsonFilename": "Ruth.json"
+      }
+    },
+    {
+      "code": "1SA",
+      "enumKey": "FIRST_SAMUEL",
+      "testament": "OT",
+      "usccb": {
+        "name": "1 Samuel",
+        "aliases": [
+          "1 Samuel",
+          "1 Sm",
+          "1 Sam"
+        ],
+        "jsonFilename": "1Samuel.json"
+      }
+    },
+    {
+      "code": "2SA",
+      "enumKey": "SECOND_SAMUEL",
+      "testament": "OT",
+      "usccb": {
+        "name": "2 Samuel",
+        "aliases": [
+          "2 Samuel",
+          "2 Sm",
+          "2 Sam"
+        ],
+        "jsonFilename": "2Samuel.json"
+      }
+    },
+    {
+      "code": "1KI",
+      "enumKey": "FIRST_KINGS",
+      "testament": "OT",
+      "usccb": {
+        "name": "1 Kings",
+        "aliases": [
+          "1 Kings",
+          "1 Kgs"
+        ],
+        "jsonFilename": "1Kings.json"
+      }
+    },
+    {
+      "code": "2KI",
+      "enumKey": "SECOND_KINGS",
+      "testament": "OT",
+      "usccb": {
+        "name": "2 Kings",
+        "aliases": [
+          "2 Kings",
+          "2 Kgs"
+        ],
+        "jsonFilename": "2Kings.json"
+      }
+    },
+    {
+      "code": "1CH",
+      "enumKey": "FIRST_CHRONICLES",
+      "testament": "OT",
+      "usccb": {
+        "name": "1 Chronicles",
+        "aliases": [
+          "1 Chronicles",
+          "1 Chr"
+        ],
+        "jsonFilename": "1Chronicles.json"
+      }
+    },
+    {
+      "code": "2CH",
+      "enumKey": "SECOND_CHRONICLES",
+      "testament": "OT",
+      "usccb": {
+        "name": "2 Chronicles",
+        "aliases": [
+          "2 Chronicles",
+          "2 Chr"
+        ],
+        "jsonFilename": "2Chronicles.json"
+      }
+    },
+    {
+      "code": "EZR",
+      "enumKey": "EZRA",
+      "testament": "OT",
+      "usccb": {
+        "name": "Ezra",
+        "aliases": [
+          "Ezra",
+          "Ezr"
+        ],
+        "jsonFilename": "Ezra.json"
+      }
+    },
+    {
+      "code": "NEH",
+      "enumKey": "NEHEMIAH",
+      "testament": "OT",
+      "usccb": {
+        "name": "Nehemiah",
+        "aliases": [
+          "Nehemiah",
+          "Neh"
+        ],
+        "jsonFilename": "Nehemiah.json"
+      }
+    },
+    {
+      "code": "TOB",
+      "enumKey": "TOBIT",
+      "testament": "OT",
+      "usccb": {
+        "name": "Tobit",
+        "aliases": [
+          "Tobit",
+          "Tb",
+          "Tob"
+        ],
+        "jsonFilename": "Tobit.json"
+      }
+    },
+    {
+      "code": "JDT",
+      "enumKey": "JUDITH",
+      "testament": "OT",
+      "usccb": {
+        "name": "Judith",
+        "aliases": [
+          "Judith",
+          "Jdt"
+        ],
+        "jsonFilename": "Judith.json"
+      }
+    },
+    {
+      "code": "EST",
+      "enumKey": "ESTHER",
+      "testament": "OT",
+      "usccb": {
+        "name": "Esther",
+        "aliases": [
+          "Esther",
+          "Est"
+        ],
+        "jsonFilename": "Esther.json"
+      }
+    },
+    {
+      "code": "1MA",
+      "enumKey": "FIRST_MACCABEES",
+      "testament": "OT",
+      "usccb": {
+        "name": "1 Maccabees",
+        "aliases": [
+          "1 Maccabees",
+          "1 Mc",
+          "1 Macc"
+        ],
+        "jsonFilename": "1Maccabees.json"
+      }
+    },
+    {
+      "code": "2MA",
+      "enumKey": "SECOND_MACCABEES",
+      "testament": "OT",
+      "usccb": {
+        "name": "2 Maccabees",
+        "aliases": [
+          "2 Maccabees",
+          "2 Mc",
+          "2 Macc"
+        ],
+        "jsonFilename": "2Maccabees.json"
+      }
+    },
+    {
+      "code": "JOB",
+      "enumKey": "JOB",
+      "testament": "OT",
+      "usccb": {
+        "name": "Job",
+        "aliases": [
+          "Job",
+          "Jb"
+        ],
+        "jsonFilename": "Job.json"
+      }
+    },
+    {
+      "code": "PSA",
+      "enumKey": "PSALMS",
+      "testament": "OT",
+      "numberingSystem": {
+        "usccb": "hebrew",
+        "note": "USCCB (NABRE) uses Hebrew/Masoretic Psalm numbering (e.g. Psalm 67)."
+      },
+      "usccb": {
+        "name": "Psalms",
+        "aliases": [
+          "Psalms",
+          "Psalm",
+          "Ps"
+        ],
+        "jsonFilename": "Psalms.json"
+      }
+    },
+    {
+      "code": "PRO",
+      "enumKey": "PROVERBS",
+      "testament": "OT",
+      "usccb": {
+        "name": "Proverbs",
+        "aliases": [
+          "Proverbs",
+          "Prv",
+          "Prov"
+        ],
+        "jsonFilename": "Proverbs.json"
+      }
+    },
+    {
+      "code": "ECC",
+      "enumKey": "ECCLESIASTES",
+      "testament": "OT",
+      "usccb": {
+        "name": "Ecclesiastes",
+        "aliases": [
+          "Ecclesiastes",
+          "Eccl",
+          "Qoheleth"
+        ],
+        "jsonFilename": "Ecclesiastes.json"
+      }
+    },
+    {
+      "code": "SNG",
+      "enumKey": "SONG_OF_SONGS",
+      "testament": "OT",
+      "usccb": {
+        "name": "Song of Songs",
+        "aliases": [
+          "Song of Songs",
+          "Song of Solomon",
+          "Sg",
+          "Song"
+        ],
+        "jsonFilename": "SongofSongs.json"
+      }
+    },
+    {
+      "code": "WIS",
+      "enumKey": "WISDOM",
+      "testament": "OT",
+      "usccb": {
+        "name": "Wisdom",
+        "aliases": [
+          "Wisdom",
+          "Wisdom of Solomon",
+          "Wis"
+        ],
+        "jsonFilename": "Wisdom.json"
+      }
+    },
+    {
+      "code": "SIR",
+      "enumKey": "SIRACH",
+      "testament": "OT",
+      "usccb": {
+        "name": "Sirach",
+        "aliases": [
+          "Sirach",
+          "Ecclesiasticus",
+          "Sir"
+        ],
+        "jsonFilename": "Sirach.json"
+      }
+    },
+    {
+      "code": "ISA",
+      "enumKey": "ISAIAH",
+      "testament": "OT",
+      "usccb": {
+        "name": "Isaiah",
+        "aliases": [
+          "Isaiah",
+          "Is",
+          "Isa"
+        ],
+        "jsonFilename": "Isaiah.json"
+      }
+    },
+    {
+      "code": "JER",
+      "enumKey": "JEREMIAH",
+      "testament": "OT",
+      "usccb": {
+        "name": "Jeremiah",
+        "aliases": [
+          "Jeremiah",
+          "Jer"
+        ],
+        "jsonFilename": "Jeremiah.json"
+      }
+    },
+    {
+      "code": "LAM",
+      "enumKey": "LAMENTATIONS",
+      "testament": "OT",
+      "usccb": {
+        "name": "Lamentations",
+        "aliases": [
+          "Lamentations",
+          "Lam"
+        ],
+        "jsonFilename": "Lamentations.json"
+      }
+    },
+    {
+      "code": "BAR",
+      "enumKey": "BARUCH",
+      "testament": "OT",
+      "usccb": {
+        "name": "Baruch",
+        "aliases": [
+          "Baruch",
+          "Bar"
+        ],
+        "jsonFilename": "Baruch.json"
+      }
+    },
+    {
+      "code": "EZK",
+      "enumKey": "EZEKIEL",
+      "testament": "OT",
+      "usccb": {
+        "name": "Ezekiel",
+        "aliases": [
+          "Ezekiel",
+          "Ez",
+          "Ezek"
+        ],
+        "jsonFilename": "Ezekiel.json"
+      }
+    },
+    {
+      "code": "DAN",
+      "enumKey": "DANIEL",
+      "testament": "OT",
+      "usccb": {
+        "name": "Daniel",
+        "aliases": [
+          "Daniel",
+          "Dn",
+          "Dan"
+        ],
+        "jsonFilename": "Daniel.json"
+      }
+    },
+    {
+      "code": "HOS",
+      "enumKey": "HOSEA",
+      "testament": "OT",
+      "usccb": {
+        "name": "Hosea",
+        "aliases": [
+          "Hosea",
+          "Hos"
+        ],
+        "jsonFilename": "Hosea.json"
+      }
+    },
+    {
+      "code": "JOL",
+      "enumKey": "JOEL",
+      "testament": "OT",
+      "usccb": {
+        "name": "Joel",
+        "aliases": [
+          "Joel",
+          "Jl"
+        ],
+        "jsonFilename": "Joel.json"
+      }
+    },
+    {
+      "code": "AMO",
+      "enumKey": "AMOS",
+      "testament": "OT",
+      "usccb": {
+        "name": "Amos",
+        "aliases": [
+          "Amos",
+          "Am"
+        ],
+        "jsonFilename": "Amos.json"
+      }
+    },
+    {
+      "code": "OBA",
+      "enumKey": "OBADIAH",
+      "testament": "OT",
+      "usccb": {
+        "name": "Obadiah",
+        "aliases": [
+          "Obadiah",
+          "Ob"
+        ],
+        "jsonFilename": "Obadiah.json"
+      }
+    },
+    {
+      "code": "JON",
+      "enumKey": "JONAH",
+      "testament": "OT",
+      "usccb": {
+        "name": "Jonah",
+        "aliases": [
+          "Jonah",
+          "Jon"
+        ],
+        "jsonFilename": "Jonah.json"
+      }
+    },
+    {
+      "code": "MIC",
+      "enumKey": "MICAH",
+      "testament": "OT",
+      "usccb": {
+        "name": "Micah",
+        "aliases": [
+          "Micah",
+          "Mi",
+          "Mic"
+        ],
+        "jsonFilename": "Micah.json"
+      }
+    },
+    {
+      "code": "NAM",
+      "enumKey": "NAHUM",
+      "testament": "OT",
+      "usccb": {
+        "name": "Nahum",
+        "aliases": [
+          "Nahum",
+          "Na",
+          "Nah"
+        ],
+        "jsonFilename": "Nahum.json"
+      }
+    },
+    {
+      "code": "HAB",
+      "enumKey": "HABAKKUK",
+      "testament": "OT",
+      "usccb": {
+        "name": "Habakkuk",
+        "aliases": [
+          "Habakkuk",
+          "Hb",
+          "Hab"
+        ],
+        "jsonFilename": "Habakkuk.json"
+      }
+    },
+    {
+      "code": "ZEP",
+      "enumKey": "ZEPHANIAH",
+      "testament": "OT",
+      "usccb": {
+        "name": "Zephaniah",
+        "aliases": [
+          "Zephaniah",
+          "Zep",
+          "Zeph"
+        ],
+        "jsonFilename": "Zephaniah.json"
+      }
+    },
+    {
+      "code": "HAG",
+      "enumKey": "HAGGAI",
+      "testament": "OT",
+      "usccb": {
+        "name": "Haggai",
+        "aliases": [
+          "Haggai",
+          "Hg",
+          "Hag"
+        ],
+        "jsonFilename": "Haggai.json"
+      }
+    },
+    {
+      "code": "ZEC",
+      "enumKey": "ZECHARIAH",
+      "testament": "OT",
+      "usccb": {
+        "name": "Zechariah",
+        "aliases": [
+          "Zechariah",
+          "Zec",
+          "Zech"
+        ],
+        "jsonFilename": "Zechariah.json"
+      }
+    },
+    {
+      "code": "MAL",
+      "enumKey": "MALACHI",
+      "testament": "OT",
+      "usccb": {
+        "name": "Malachi",
+        "aliases": [
+          "Malachi",
+          "Mal"
+        ],
+        "jsonFilename": "Malachi.json"
+      }
+    },
+    {
+      "code": "MAT",
+      "enumKey": "MATTHEW",
+      "testament": "NT",
+      "usccb": {
+        "name": "Matthew",
+        "aliases": [
+          "Matthew",
+          "Mt",
+          "Matt"
+        ],
+        "jsonFilename": "Matthew.json"
+      }
+    },
+    {
+      "code": "MRK",
+      "enumKey": "MARK",
+      "testament": "NT",
+      "usccb": {
+        "name": "Mark",
+        "aliases": [
+          "Mark",
+          "Mk"
+        ],
+        "jsonFilename": "Mark.json"
+      }
+    },
+    {
+      "code": "LUK",
+      "enumKey": "LUKE",
+      "testament": "NT",
+      "usccb": {
+        "name": "Luke",
+        "aliases": [
+          "Luke",
+          "Lk"
+        ],
+        "jsonFilename": "Luke.json"
+      }
+    },
+    {
+      "code": "JHN",
+      "enumKey": "JOHN",
+      "testament": "NT",
+      "usccb": {
+        "name": "John",
+        "aliases": [
+          "John",
+          "Jn"
+        ],
+        "jsonFilename": "John.json"
+      }
+    },
+    {
+      "code": "ACT",
+      "enumKey": "ACTS",
+      "testament": "NT",
+      "usccb": {
+        "name": "Acts",
+        "aliases": [
+          "Acts",
+          "Acts of the Apostles"
+        ],
+        "jsonFilename": "Acts.json"
+      }
+    },
+    {
+      "code": "ROM",
+      "enumKey": "ROMANS",
+      "testament": "NT",
+      "usccb": {
+        "name": "Romans",
+        "aliases": [
+          "Romans",
+          "Rom"
+        ],
+        "jsonFilename": "Romans.json"
+      }
+    },
+    {
+      "code": "1CO",
+      "enumKey": "FIRST_CORINTHIANS",
+      "testament": "NT",
+      "usccb": {
+        "name": "1 Corinthians",
+        "aliases": [
+          "1 Corinthians",
+          "1 Cor"
+        ],
+        "jsonFilename": "1Corinthians.json"
+      }
+    },
+    {
+      "code": "2CO",
+      "enumKey": "SECOND_CORINTHIANS",
+      "testament": "NT",
+      "usccb": {
+        "name": "2 Corinthians",
+        "aliases": [
+          "2 Corinthians",
+          "2 Cor"
+        ],
+        "jsonFilename": "2Corinthians.json"
+      }
+    },
+    {
+      "code": "GAL",
+      "enumKey": "GALATIANS",
+      "testament": "NT",
+      "usccb": {
+        "name": "Galatians",
+        "aliases": [
+          "Galatians",
+          "Gal"
+        ],
+        "jsonFilename": "Galatians.json"
+      }
+    },
+    {
+      "code": "EPH",
+      "enumKey": "EPHESIANS",
+      "testament": "NT",
+      "usccb": {
+        "name": "Ephesians",
+        "aliases": [
+          "Ephesians",
+          "Eph"
+        ],
+        "jsonFilename": "Ephesians.json"
+      }
+    },
+    {
+      "code": "PHP",
+      "enumKey": "PHILIPPIANS",
+      "testament": "NT",
+      "usccb": {
+        "name": "Philippians",
+        "aliases": [
+          "Philippians",
+          "Phil"
+        ],
+        "jsonFilename": "Philippians.json"
+      }
+    },
+    {
+      "code": "COL",
+      "enumKey": "COLOSSIANS",
+      "testament": "NT",
+      "usccb": {
+        "name": "Colossians",
+        "aliases": [
+          "Colossians",
+          "Col"
+        ],
+        "jsonFilename": "Colossians.json"
+      }
+    },
+    {
+      "code": "1TH",
+      "enumKey": "FIRST_THESSALONIANS",
+      "testament": "NT",
+      "usccb": {
+        "name": "1 Thessalonians",
+        "aliases": [
+          "1 Thessalonians",
+          "1 Thes",
+          "1 Thess"
+        ],
+        "jsonFilename": "1Thessalonians.json"
+      }
+    },
+    {
+      "code": "2TH",
+      "enumKey": "SECOND_THESSALONIANS",
+      "testament": "NT",
+      "usccb": {
+        "name": "2 Thessalonians",
+        "aliases": [
+          "2 Thessalonians",
+          "2 Thes",
+          "2 Thess"
+        ],
+        "jsonFilename": "2Thessalonians.json"
+      }
+    },
+    {
+      "code": "1TI",
+      "enumKey": "FIRST_TIMOTHY",
+      "testament": "NT",
+      "usccb": {
+        "name": "1 Timothy",
+        "aliases": [
+          "1 Timothy",
+          "1 Tm",
+          "1 Tim"
+        ],
+        "jsonFilename": "1Timothy.json"
+      }
+    },
+    {
+      "code": "2TI",
+      "enumKey": "SECOND_TIMOTHY",
+      "testament": "NT",
+      "usccb": {
+        "name": "2 Timothy",
+        "aliases": [
+          "2 Timothy",
+          "2 Tm",
+          "2 Tim"
+        ],
+        "jsonFilename": "2Timothy.json"
+      }
+    },
+    {
+      "code": "TIT",
+      "enumKey": "TITUS",
+      "testament": "NT",
+      "usccb": {
+        "name": "Titus",
+        "aliases": [
+          "Titus",
+          "Ti",
+          "Tit"
+        ],
+        "jsonFilename": "Titus.json"
+      }
+    },
+    {
+      "code": "PHM",
+      "enumKey": "PHILEMON",
+      "testament": "NT",
+      "usccb": {
+        "name": "Philemon",
+        "aliases": [
+          "Philemon",
+          "Phlm"
+        ],
+        "jsonFilename": "Philemon.json"
+      }
+    },
+    {
+      "code": "HEB",
+      "enumKey": "HEBREWS",
+      "testament": "NT",
+      "usccb": {
+        "name": "Hebrews",
+        "aliases": [
+          "Hebrews",
+          "Heb"
+        ],
+        "jsonFilename": "Hebrews.json"
+      }
+    },
+    {
+      "code": "JAS",
+      "enumKey": "JAMES",
+      "testament": "NT",
+      "usccb": {
+        "name": "James",
+        "aliases": [
+          "James",
+          "Jas"
+        ],
+        "jsonFilename": "James.json"
+      }
+    },
+    {
+      "code": "1PE",
+      "enumKey": "FIRST_PETER",
+      "testament": "NT",
+      "usccb": {
+        "name": "1 Peter",
+        "aliases": [
+          "1 Peter",
+          "1 Pt",
+          "1 Pet"
+        ],
+        "jsonFilename": "1Peter.json"
+      }
+    },
+    {
+      "code": "2PE",
+      "enumKey": "SECOND_PETER",
+      "testament": "NT",
+      "usccb": {
+        "name": "2 Peter",
+        "aliases": [
+          "2 Peter",
+          "2 Pt",
+          "2 Pet"
+        ],
+        "jsonFilename": "2Peter.json"
+      }
+    },
+    {
+      "code": "1JN",
+      "enumKey": "FIRST_JOHN",
+      "testament": "NT",
+      "usccb": {
+        "name": "1 John",
+        "aliases": [
+          "1 John",
+          "1 Jn"
+        ],
+        "jsonFilename": "1John.json"
+      }
+    },
+    {
+      "code": "2JN",
+      "enumKey": "SECOND_JOHN",
+      "testament": "NT",
+      "usccb": {
+        "name": "2 John",
+        "aliases": [
+          "2 John",
+          "2 Jn"
+        ],
+        "jsonFilename": "2John.json"
+      }
+    },
+    {
+      "code": "3JN",
+      "enumKey": "THIRD_JOHN",
+      "testament": "NT",
+      "usccb": {
+        "name": "3 John",
+        "aliases": [
+          "3 John",
+          "3 Jn"
+        ],
+        "jsonFilename": "3John.json"
+      }
+    },
+    {
+      "code": "JUD",
+      "enumKey": "JUDE",
+      "testament": "NT",
+      "usccb": {
+        "name": "Jude",
+        "aliases": [
+          "Jude"
+        ],
+        "jsonFilename": "Jude.json"
+      }
+    },
+    {
+      "code": "REV",
+      "enumKey": "REVELATION",
+      "testament": "NT",
+      "usccb": {
+        "name": "Revelation",
+        "aliases": [
+          "Revelation",
+          "Rv",
+          "Rev"
+        ],
+        "jsonFilename": "Revelation.json"
+      }
+    }
+  ]
+}

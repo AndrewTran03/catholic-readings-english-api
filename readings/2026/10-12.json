@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-12",
+  "monthDay": "10/12",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Twenty-eighth Week in Ordinary Time",
+  "lectionary": "467",
+  "readings": {
+    "firstReading": "Galatians 4:22-24, 26-27, 31–5:1",
+    "psalm": "Psalm 113:1b-2, 3-4, 5a, 6-7",
+    "psalmRefrain": "Blessed be the name of the Lord forever.",
+    "psalmText": "R. (see 2) Blessed be the name of the Lord forever.\nor:\nR. Alleluia, alleluia.\nPraise, you servants of the LORD,\npraise the name of the LORD.\nBlessed be the name of the LORD\nboth now and forever.\nR. Blessed be the name of the Lord forever.\nor:\nR. Alleluia, alleluia.\nFrom the rising to the setting of the sun\nis the name of the LORD to be praised.\nHigh above all nations is the LORD;\nabove the heavens is his glory.\nR. Blessed be the name of the Lord forever.\nor:\nR. Alleluia, alleluia.\nWho is like the LORD, our God,\nwho looks upon the heavens and the earth below?\nHe raises up the lowly from the dust;\nfrom the dunghill he lifts up the poor.\nR. Blessed be the name of the Lord forever.\nor:\nR. Alleluia, alleluia.",
+    "gospelAcclamation": "Psalm 95:8",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIf today you hear his voice,\nharden not your hearts.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 11:29-32"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/101226.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-12.json"
+}

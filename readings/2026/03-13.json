@@ -1,0 +1,19 @@
+{
+  "date": "2026-03-13",
+  "monthDay": "3/13",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Friday of the Third Week of Lent",
+  "lectionary": "241",
+  "readings": {
+    "firstReading": "Hosea 14:2-10",
+    "psalm": "Psalm 81:6c-8a, 8bc-9, 10-11ab, 14 and 17",
+    "psalmRefrain": "I am the Lord your God: hear my voice.",
+    "psalmText": "R. (see 11 and 9a) I am the Lord your God: hear my voice.\nAn unfamiliar speech I hear:\n\"I relieved his shoulder of the burden;\nhis hands were freed from the basket.\nIn distress you called, and I rescued you.\"\nR. I am the Lord your God: hear my voice.\n\"Unseen, I answered you in thunder;\nI tested you at the waters of Meribah.\nHear, my people, and I will admonish you;\nO Israel, will you not hear me?\"\nR. I am the Lord your God: hear my voice.\n\"There shall be no strange god among you\nnor shall you worship any alien god.\nI, the LORD, am your God\nwho led you forth from the land of Egypt.\"\nR. I am the Lord your God: hear my voice.\n\"If only my people would hear me,\nand Israel walk in my ways,\nI would feed them with the best of wheat,\nand with honey from the rock I would fill them.\"\nR. I am the Lord your God: hear my voice.",
+    "gospelAcclamation": "Matthew 4:17",
+    "gospelAcclamationText": "Repent, says the Lord;\nthe Kingdom of heaven is at hand.",
+    "gospel": "Mark 12:28-34"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/031326.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/03-13.json"
+}

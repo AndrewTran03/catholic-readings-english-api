@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-18",
+  "monthDay": "10/18",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Twenty-ninth Sunday in Ordinary Time",
+  "lectionary": "145",
+  "readings": {
+    "firstReading": "Isaiah 45:1, 4-6",
+    "psalm": "Psalm 96:1, 3, 4-5, 7-8, 9-10",
+    "psalmRefrain": "Give the Lord glory and honor.",
+    "psalmText": "R. (7b) Give the Lord glory and honor.\nSing to the LORD a new song;\nsing to the LORD, all you lands.\nTell his glory among the nations;\namong all peoples, his wondrous deeds.\nR. Give the Lord glory and honor.\nFor great is the LORD and highly to be praised;\nawesome is he, beyond all gods.\nFor all the gods of the nations are things of nought,\nbut the LORD made the heavens.\nR. Give the Lord glory and honor.\nGive to the LORD, you families of nations,\ngive to the LORD glory and praise;\ngive to the LORD the glory due his name!\nBring gifts, and enter his courts.\nR. Give the Lord glory and honor.\nWorship the LORD, in holy attire;\ntremble before him, all the earth;\nsay among the nations: The LORD is king,\nhe governs the peoples with equity.\nR. Give the Lord glory and honor.",
+    "secondReading": "1 Thessalonians 1:1-5b",
+    "gospelAcclamation": "Philippians 2:15d, 16a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nShine like lights in the world\nas you hold on to the word of life.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 22:15-21"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/101826.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-18.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2025-08-04",
+  "monthDay": "8/4",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint John Vianney, Priest",
+  "lectionary": "407",
+  "readings": {
+    "firstReading": "Numbers 11:4b-15",
+    "psalm": "Psalm 81:12-13, 14-15, 16-17",
+    "psalmRefrain": "Sing with joy to God our help.",
+    "psalmText": "R. (2a) Sing with joy to God our help.\n\"My people heard not my voice,\nand Israel obeyed me not;\nSo I gave them up to the hardness of their hearts;\nthey walked according to their own counsels.\"\nR. Sing with joy to God our help.\n\"If only my people would hear me,\nand Israel walk in my ways,\nQuickly would I humble their enemies;\nagainst their foes I would turn my hand.\"\nR. Sing with joy to God our help.\n\"Those who hated the LORD would seek to flatter me,\nbut their fate would endure forever,\nWhile Israel I would feed with the best of wheat,\nand with honey from the rock I would fill them.\"\nR. Sing with joy to God our help.",
+    "gospelAcclamation": "Matthew 4:4",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOne does not live on bread alone,\nbut on every word that comes forth from the mouth of God.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 14:13-21"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/080425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-04.json"
+}

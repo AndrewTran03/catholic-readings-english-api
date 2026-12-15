@@ -1,0 +1,20 @@
+{
+  "date": "2026-05-31",
+  "monthDay": "5/31",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "The Solemnity of the Most Holy Trinity",
+  "lectionary": "164",
+  "readings": {
+    "firstReading": "Exodus 34:4b-6, 8-9",
+    "psalm": "Daniel 3:52, 53, 54, 55, 56",
+    "psalmRefrain": "Glory and praise for ever!",
+    "psalmText": "R. (52b) Glory and praise for ever!\nBlessed are you, O Lord, the God of our fathers,\npraiseworthy and exalted above all forever;\nAnd blessed is your holy and glorious name,\npraiseworthy and exalted above all for all ages.\nR. Glory and praise for ever!\nBlessed are you in the temple of your holy glory,\npraiseworthy and glorious above all forever.\nR. Glory and praise for ever!\nBlessed are you on the throne of your kingdom,\npraiseworthy and exalted above all forever.\nR. Glory and praise for ever!\nBlessed are you who look into the depths\nfrom your throne upon the cherubim,\npraiseworthy and exalted above all forever.\nR. Glory and praise for ever!",
+    "secondReading": "2 Corinthians 13:11-13",
+    "gospelAcclamation": "Cf. Revelation 1:8",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nGlory to the Father, the Son, and the Holy Spirit;\nto God who is, who was, and who is to come.\nR. Alleluia, alleluia.",
+    "gospel": "John 3:16-18"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/053126.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/05-31.json"
+}

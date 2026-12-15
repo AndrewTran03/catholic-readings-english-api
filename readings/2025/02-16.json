@@ -1,0 +1,20 @@
+{
+  "date": "2025-02-16",
+  "monthDay": "2/16",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Sixth Sunday in Ordinary Time",
+  "lectionary": "78",
+  "readings": {
+    "firstReading": "Jeremiah 17:5-8",
+    "psalm": "Psalm 1:1-2, 3, 4 & 6",
+    "psalmRefrain": "Blessed are they who hope in the Lord.",
+    "psalmText": "R (40:5a) Blessed are they who hope in the Lord.\nBlessed the man who follows not\nthe counsel of the wicked,\nnor walks in the way of sinners,\nnor sits in the company of the insolent,\nbut delights in the law of the LORD\nand meditates on his law day and night.\nR Blessed are they who hope in the Lord.\nHe is like a tree\nplanted near running water,\nthat yields its fruit in due season,\nand whose leaves never fade.\nWhatever he does, prospers.\nR Blessed are they who hope in the Lord.\nNot so the wicked, not so;\nthey are like chaff which the wind drives away.\nFor the LORD watches over the way of the just,\nbut the way of the wicked vanishes.\nR Blessed are they who hope in the Lord.",
+    "secondReading": "1 Corinthians 15:12, 16-20",
+    "gospelAcclamation": "Luke 6:23ab",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nRejoice and be glad;\nyour reward will be great in heaven.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 6:17, 20-26"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/021625.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/02-16.json"
+}

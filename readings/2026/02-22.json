@@ -1,0 +1,20 @@
+{
+  "date": "2026-02-22",
+  "monthDay": "2/22",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "First Sunday of Lent",
+  "lectionary": "22",
+  "readings": {
+    "firstReading": "Genesis 2:7-9; 3:1-7",
+    "psalm": "Psalm 51:3-4, 5-6, 12-13, 17",
+    "psalmRefrain": "Be merciful, O Lord, for we have sinned.",
+    "psalmText": "R. (cf. 3a) Be merciful, O Lord, for we have sinned.\nHave mercy on me, O God, in your goodness;\nin the greatness of your compassion wipe out my offense.\nThoroughly wash me from my guilt\nand of my sin cleanse me.\nR. Be merciful, O Lord, for we have sinned.\nFor I acknowledge my offense,\nand my sin is before me always:\n“Against you only have I sinned,\nand done what is evil in your sight.”\nR. Be merciful, O Lord, for we have sinned.\nA clean heart create for me, O God,\nand a steadfast spirit renew within me.\nCast me not out from your presence,\nand your Holy Spirit take not from me.\nR. Be merciful, O Lord, for we have sinned.\nGive me back the joy of your salvation,\nand a willing spirit sustain in me.\nO Lord, open my lips,\nand my mouth shall proclaim your praise.\nR. Be merciful, O Lord, for we have sinned.",
+    "secondReading": "Romans 5:12-19 or 5:12, 17-19",
+    "gospelAcclamation": "Matthew 4:4b",
+    "gospelAcclamationText": "One does not live on bread alone,\nbut on every word that comes forth from the mouth of God.",
+    "gospel": "Matthew 4:1-11"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/022226.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/02-22.json"
+}

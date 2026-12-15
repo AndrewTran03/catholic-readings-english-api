@@ -1,0 +1,19 @@
+{
+  "date": "2026-04-29",
+  "monthDay": "4/29",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Memorial of Saint Catherine of Siena, Virgin and Doctor of the Church",
+  "lectionary": "281",
+  "readings": {
+    "firstReading": "Acts 12:24—13:5a",
+    "psalm": "Psalm 67:2-3, 5, 6 and 8",
+    "psalmRefrain": "O God, let all the nations praise you!",
+    "psalmText": "R. (4) O God, let all the nations praise you!\nor:\nR. Alleluia.\nMay God have pity on us and bless us;\nmay he let his face shine upon us.\nSo may your way be known upon earth;\namong all nations, your salvation.\nR. O God, let all the nations praise you!\nor:\nR. Alleluia.\nMay the nations be glad and exult\nbecause you rule the peoples in equity;\nthe nations on the earth you guide.\nR. O God, let all the nations praise you!\nor:\nR. Alleluia.\nMay the peoples praise you, O God;\nmay all the peoples praise you!\nMay God bless us,\nand may all the ends of the earth fear him!\nR. O God, let all the nations praise you!\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 8:12",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the light of the world, says the Lord;\nwhoever follows me will have the light of life.\nR. Alleluia, alleluia.",
+    "gospel": "John 12:44-50"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/042926.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/04-29.json"
+}

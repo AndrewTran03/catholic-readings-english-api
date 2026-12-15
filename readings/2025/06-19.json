@@ -1,0 +1,19 @@
+{
+  "date": "2025-06-19",
+  "monthDay": "6/19",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Eleventh Week in Ordinary Time",
+  "lectionary": "368",
+  "readings": {
+    "firstReading": "2 Corinthians 11:1-11",
+    "psalm": "Psalm 111:1b-2, 3-4, 7-8",
+    "psalmRefrain": "Your works, O Lord, are justice and truth.",
+    "psalmText": "R.(7a) Your works, O Lord, are justice and truth.\nor:\nR. Alleluia.\nI will give thanks to the LORD with all my heart\nin the company and assembly of the just.\nGreat are the works of the LORD,\nexquisite in all their delights.\nR. Your works, O Lord, are justice and truth.\nor:\nR. Alleluia.\nMajesty and glory are his work,\nand his justice endures forever.\nHe has won renown for his wondrous deeds;\ngracious and merciful is the LORD.\nR. Your works, O Lord, are justice and truth.\nor:\nR. Alleluia.\nThe works of his hands are faithful and just;\nsure are all his precepts,\nReliable forever and ever,\nwrought in truth and equity.\nR. Your works, O Lord, are justice and truth.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "Romans 8:15bc",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYou have received a spirit of adoption as sons\nthrough which we cry: Abba! Father!\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 6:7-15"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/061925.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-19.json"
+}

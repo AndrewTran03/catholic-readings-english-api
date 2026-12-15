@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-19",
+  "monthDay": "10/19",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saints John de Brébeuf and Isaac Jogues, Priests, and Companions, Martyrs - [In the Dioceses of the United States]",
+  "lectionary": "473",
+  "readings": {
+    "firstReading": "Ephesians 2:1-10",
+    "psalm": "Psalm 100:1b-2, 3, 4ab, 4c-5",
+    "psalmRefrain": "The Lord made us, we belong to him.",
+    "psalmText": "R. (3b) The Lord made us, we belong to him.\nSing joyfully to the LORD all you lands;\nserve the LORD with gladness;\ncome before him with joyful song.\nR. The Lord made us, we belong to him.\nKnow that the LORD is God;\nhe made us, his we are;\nhis people, the flock he tends.\nR. The Lord made us, we belong to him.\nEnter his gates with thanksgiving,\nhis courts with praise.\nR. The Lord made us, we belong to him.\nGive thanks to him; bless his name, for he is good:\nthe LORD, whose kindness endures forever,\nand his faithfulness, to all generations.\nR. The Lord made us, we belong to him.",
+    "gospelAcclamation": "Matthew 5:3",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are the poor in spirit;\nfor theirs is the Kingdom of heaven.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 12:13-21"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/101926.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/10-19.json"
+}

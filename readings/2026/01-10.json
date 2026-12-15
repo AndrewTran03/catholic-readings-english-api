@@ -1,0 +1,19 @@
+{
+  "date": "2026-01-10",
+  "monthDay": "1/10",
+  "season": "Christmas",
+  "source": "usccb",
+  "title": "Saturday after Epiphany",
+  "lectionary": "217",
+  "readings": {
+    "firstReading": "1 John 5:14-21",
+    "psalm": "Psalm 149:1-2, 3-4, 5-6a and 9b",
+    "psalmRefrain": "The Lord takes delight in his people.",
+    "psalmText": "R. (see 4a) The Lord takes delight in his people.\nor:\nR. Alleluia.\nSing to the LORD a new song\nof praise in the assembly of the faithful.\nLet Israel be glad in their maker,\nlet the children of Zion rejoice in their king.\nR. The Lord takes delight in his people.\nor:\nR. Alleluia.\nLet them praise his name in the festive dance,\nlet them sing praise to him with timbrel and harp.\nFor the LORD loves his people,\nand he adorns the lowly with victory.\nR. The Lord takes delight in his people.\nor:\nR. Alleluia.\nLet the faithful exult in glory;\nlet them sing for joy upon their couches;\nLet the high praises of God be in their throats.\nThis is the glory of all his faithful. Alleluia.\nR. The Lord takes delight in his people.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "Matthew 4:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe people who sit in darkness have seen a great light,\non those dwelling in a land overshadowed by death\nlight has arisen.\nR. Alleluia, alleluia.",
+    "gospel": "John 3:22-30"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/011026.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/01-10.json"
+}

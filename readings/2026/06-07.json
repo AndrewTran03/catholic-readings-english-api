@@ -1,0 +1,20 @@
+{
+  "date": "2026-06-07",
+  "monthDay": "6/7",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "The Solemnity of the Most Holy Body and Blood of Christ",
+  "lectionary": "167",
+  "readings": {
+    "firstReading": "Deuteronomy 8:2-3, 14b-16a",
+    "psalm": "Psalm 147:12-13, 14-15, 19-20",
+    "psalmRefrain": "Praise the Lord, Jerusalem.",
+    "psalmText": "R. (12) Praise the Lord, Jerusalem.\nor:\nR. Alleluia.\nGlorify the LORD, O Jerusalem;\npraise your God, O Zion.\nFor he has strengthened the bars of your gates;\nhe has blessed your children within you.\nR. Praise the Lord, Jerusalem.\nor:\nR. Alleluia.\nHe has granted peace in your borders;\nwith the best of wheat he fills you.\nHe sends forth his command to the earth;\nswiftly runs his word!\nR. Praise the Lord, Jerusalem.\nor:\nR. Alleluia.\nHe has proclaimed his word to Jacob,\nhis statutes and his ordinances to Israel.\nHe has not done thus for any other nation;\nhis ordinances he has not made known to them. Alleluia.\nR. Praise the Lord, Jerusalem.\nor:\nR. Alleluia.",
+    "secondReading": "1 Corinthians 10:16-17",
+    "gospelAcclamation": "John 6:51",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the living bread that came down from heaven, says the Lord;\nwhoever eats this bread will live forever.\nR. Alleluia, alleluia.",
+    "gospel": "John 6:51-58"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/060726.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-07.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-24",
+  "monthDay": "7/24",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Sixteenth Week in Ordinary Time",
+  "lectionary": "398",
+  "readings": {
+    "firstReading": "Exodus 19:1-2, 9-11, 16-20b",
+    "psalm": "Daniel 3:52, 53, 54, 55, 56",
+    "psalmRefrain": "Glory and praise for ever!",
+    "psalmText": "R. (52b) Glory and praise for ever!\n\"Blessed are you, O Lord, the God of our fathers,\npraiseworthy and exalted above all forever;\nAnd blessed is your holy and glorious name,\npraiseworthy and exalted above all for all ages.\"\nR. Glory and praise for ever!\n\"Blessed are you in the temple of your holy glory,\npraiseworthy and glorious above all forever.\"\nR. Glory and praise for ever!\n\"Blessed are you on the throne of your Kingdom,\npraiseworthy and exalted above all forever.\"\nR. Glory and praise for ever!\n\"Blessed are you who look into the depths\nfrom your throne upon the cherubim,\npraiseworthy and exalted above all forever.\"\nR. Glory and praise for ever!\n\"Blessed are you in the firmament of heaven,\npraiseworthy and glorious forever.\"\nR. Glory and praise for ever!",
+    "gospelAcclamation": "See Matthew 11:25",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, Father, Lord of heaven and earth;\nyou have revealed to little ones the mysteries of the Kingdom.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 13:10-17"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/072425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-24.json"
+}

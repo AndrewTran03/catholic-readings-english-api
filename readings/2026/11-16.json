@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-16",
+  "monthDay": "11/16",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Thirty-third Week in Ordinary Time",
+  "lectionary": "497",
+  "readings": {
+    "firstReading": "Revelation 1:1-4; 2:1-5",
+    "psalm": "Psalm 1:1-2, 3, 4, 6",
+    "psalmRefrain": "Those who are victorious I will feed from the tree of life.",
+    "psalmText": "R. (Rev. 2:17) Those who are victorious I will feed from the tree of life.\nBlessed the man who follows not\nthe counsel of the wicked\nNor walks in the way of sinners,\nnor sits in the company of the insolent,\nBut delights in the law of the LORD\nand meditates on his law day and night.\nR. Those who are victorious I will feed from the tree of life.\nHe is like a tree\nplanted near running water,\nThat yields its fruit in due season,\nand whose leaves never fade.\nWhatever he does, prospers.\nR. Those who are victorious I will feed from the tree of life.\nNot so the wicked, not so;\nthey are like chaff which the wind drives away.\nFor the LORD watches over the way of the just,\nbut the way of the wicked vanishes.\nR. Those who are victorious I will feed from the tree of life.",
+    "gospelAcclamation": "John 8:12",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the light of the world, says the Lord;\nwhoever follows me will have the light of life.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 18:35-43"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/111626.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/11-16.json"
+}

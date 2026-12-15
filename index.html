@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catholic-Readings English API (Main-Page)</title>
+    <link rel="canonical" href="https://github.io" />
+    <script>
+      // Redirects '/index.html' to '/'
+      if (window.location.pathname.endsWith("/index.html")) {
+        window.location.replace(
+          window.location.href.replace(/\/index\.html$/, "/"),
+        );
+      }
+    </script>
+  </head>
+  <body>
+    <div id="frontpage-placeholder"></div>
+
+    <script>
+      fetch("./static/front-page.html")
+        .then((response) => {
+          if (!response.ok) {
+            throw new Error(`HTTP error: ${response.status}`);
+          }
+          return response.text();
+        })
+        .then((data) => {
+          const doc = new DOMParser().parseFromString(data, "text/html");
+          document.getElementById("frontpage-placeholder").innerHTML =
+            doc.body.innerHTML;
+
+          const styles = document.createElement("link");
+          styles.rel = "stylesheet";
+          styles.href = "./static/styles.css";
+          document.head.appendChild(styles);
+
+          const script = document.createElement("script");
+          script.src = "./static/app.js";
+          document.body.appendChild(script);
+        })
+        .catch((error) =>
+          console.error("Failed to load front-page.html:", error),
+        );
+    </script>
+  </body>
+</html>

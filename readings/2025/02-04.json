@@ -1,0 +1,19 @@
+{
+  "date": "2025-02-04",
+  "monthDay": "2/4",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Fourth Week in Ordinary Time",
+  "lectionary": "324",
+  "readings": {
+    "firstReading": "Hebrews 12:1-4",
+    "psalm": "Psalm 22:26b-27, 28 and 30, 31-32",
+    "psalmRefrain": "They will praise you, Lord, who long for you.",
+    "psalmText": "R. (see 27b) They will praise you, Lord, who long for you.\nI will fulfill my vows before those who fear him.\nThe lowly shall eat their fill;\nthey who seek the LORD shall praise him:\n“May your hearts be ever merry!”\nR. They will praise you, Lord, who long for you.\nAll the ends of the earth\nshall remember and turn to the LORD;\nAll the families of the nations\nshall bow down before him.\nTo him alone shall bow down\nall who sleep in the earth;\nBefore him shall bend\nall who go down into the dust.\nR. They will praise you, Lord, who long for you.\nAnd to him my soul shall live;\nmy descendants shall serve him.\nLet the coming generation be told of the LORD\nthat they may proclaim to a people yet to be born\nthe justice he has shown.\nR. They will praise you, Lord, who long for you.",
+    "gospelAcclamation": "Matthew 8:17",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nChrist took away our infirmities\nand bore our diseases.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 5:21-43"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/020425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/02-04.json"
+}

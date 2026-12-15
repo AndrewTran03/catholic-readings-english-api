@@ -1,0 +1,19 @@
+{
+  "date": "2025-02-03",
+  "monthDay": "2/3",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Fourth Week in Ordinary Time",
+  "lectionary": "323",
+  "readings": {
+    "firstReading": "Hebrews 11:32-40",
+    "psalm": "Psalm 31:20, 21, 22, 23, 24",
+    "psalmRefrain": "Let your hearts take comfort, all who hope in the Lord.",
+    "psalmText": "R. (25) Let your hearts take comfort, all who hope in the Lord.\nHow great is the goodness, O LORD,\nwhich you have in store for those who fear you,\nAnd which, toward those who take refuge in you,\nyou show in the sight of the children of men.\nR. Let your hearts take comfort, all who hope in the Lord.\nYou hide them in the shelter of your presence\nfrom the plottings of men;\nYou screen them within your abode\nfrom the strife of tongues.\nR. Let your hearts take comfort, all who hope in the Lord.\nBlessed be the LORD whose wondrous mercy\nhe has shown me in a fortified city.\nR. Let your hearts take comfort, all who hope in the Lord.\nOnce I said in my anguish,\n“I am cut off from your sight”;\nYet you heard the sound of my pleading\nwhen I cried out to you.\nR. Let your hearts take comfort, all who hope in the Lord.\nLove the LORD, all you his faithful ones!\nThe LORD keeps those who are constant,\nbut more than requites those who act proudly.\nR. Let your hearts take comfort, all who hope in the Lord.",
+    "gospelAcclamation": "Luke 7:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nA great prophet has arisen in our midst\nand God has visited his people.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 5:1-20"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/020325.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/02-03.json"
+}

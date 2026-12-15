@@ -1,0 +1,19 @@
+{
+  "date": "2025-05-16",
+  "monthDay": "5/16",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Friday of the Fourth Week of Easter",
+  "lectionary": "283",
+  "readings": {
+    "firstReading": "Acts 13:26-33",
+    "psalm": "Psalm 2:6-7, 8-9, 10-11ab",
+    "psalmRefrain": "You are my Son; this day I have begotten you.",
+    "psalmText": "R.(7bc) You are my Son; this day I have begotten you.\nor:\nR. Alleluia.\n\"I myself have set up my king\non Zion, my holy mountain.\"\nI will proclaim the decree of the LORD:\nThe LORD said to me,\"You are my Son;\nthis day I have begotten you.\"\nR. You are my Son; this day I have begotten you.\nor:\nR. Alleluia.\n\"Ask of me and I will give you\nthe nations for an inheritance\nand the ends of the earth for your possession.\nYou shall rule them with an iron rod;\nyou shall shatter them like an earthen dish.\"\nR. You are my Son; this day I have begotten you.\nor:\nR. Alleluia.\nAnd now, O kings, give heed;\ntake warning, you rulers of the earth.\nServe the LORD with fear, and rejoice before him;\nwith trembling rejoice.\nR. You are my Son; this day I have begotten you.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 14:6",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the way and the truth and the life, says the Lord;\nno one comes to the Father except through me.\nR. Alleluia, alleluia.",
+    "gospel": "John 14:1-6"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/051625.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/05-16.json"
+}

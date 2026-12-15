@@ -1,0 +1,19 @@
+{
+  "date": "2025-09-06",
+  "monthDay": "9/6",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Twenty-second Week in Ordinary Time",
+  "lectionary": "436",
+  "readings": {
+    "firstReading": "Colossians 1:21-23",
+    "psalm": "Psalm 54:3-4, 6 and 8",
+    "psalmRefrain": "God himself is my help.",
+    "psalmText": "R. (6) God himself is my help.\nO God, by your name save me,\nand by your might defend my cause.\nO God, hear my prayer;\nhearken to the words of my mouth.\nR. God himself is my help.\nBehold, God is my helper;\nthe Lord sustains my life.\nFreely will I offer you sacrifice;\nI will praise your name, O LORD, for its goodness.\nR. God himself is my help.",
+    "gospelAcclamation": "John 14:6",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the way and the truth and the life, says the Lord;\nno one comes to the Father except through me.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 6:1-5"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/090625.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/09-06.json"
+}

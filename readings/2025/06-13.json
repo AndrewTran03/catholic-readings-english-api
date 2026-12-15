@@ -1,0 +1,19 @@
+{
+  "date": "2025-06-13",
+  "monthDay": "6/13",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Anthony of Padua, Priest and Doctor of the Church",
+  "lectionary": "363",
+  "readings": {
+    "firstReading": "2 Corinthians 4:7-15",
+    "psalm": "Psalm 116:10-11, 15-16, 17-18",
+    "psalmRefrain": "To you, Lord, I will offer a sacrifice of praise.",
+    "psalmText": "R.(17a) To you, Lord, I will offer a sacrifice of praise.\nor:\nR. Alleluia.\nI believed, even when I said,\n\"I am greatly afflicted\";\nI said in my alarm,\n\"No man is dependable.\"\nR. To you, Lord, I will offer a sacrifice of praise.\nor:\nR. Alleluia.\nPrecious in the eyes of the LORD\nis the death of his faithful ones.\nO LORD, I am your servant;\nI am your servant, the son of your handmaid;\nyou have loosed my bonds.\nR. To you, Lord, I will offer a sacrifice of praise.\nor:\nR. Alleluia.\nTo you will I offer sacrifice of thanksgiving,\nand I will call upon the name of the LORD.\nMy vows to the LORD I will pay\nin the presence of all his people.\nR. To you, Lord, I will offer a sacrifice of praise.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "Philippians 2:15d, 16a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nShine like lights in the world,\nas you hold on to the word of life.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 5:27-32"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/061325.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/06-13.json"
+}

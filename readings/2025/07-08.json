@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-08",
+  "monthDay": "7/8",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Fourteenth Week in Ordinary Time",
+  "lectionary": "384",
+  "readings": {
+    "firstReading": "Genesis 32:23-33",
+    "psalm": "Psalm 17:1b, 2-3, 6-7ab, 8b and 15",
+    "psalmRefrain": "In justice, I shall behold your face, O Lord.",
+    "psalmText": "R. (15a) In justice, I shall behold your face, O Lord.\nHear, O LORD, a just suit;\nattend to my outcry;\nhearken to my prayer from lips without deceit.\nR. In justice, I shall behold your face, O Lord.\nFrom you let my judgment come;\nyour eyes behold what is right.\nThough you test my heart, searching it in the night,\nthough you try me with fire, you shall find no malice in me.\nR. In justice, I shall behold your face, O Lord.\nI call upon you, for you will answer me, O God;\nincline your ear to me; hear my word.\nShow your wondrous mercies,\nO savior of those who flee from their foes.\nR. In justice, I shall behold your face, O Lord.\nHide me in the shadow of your wings.\nI in justice shall behold your face;\non waking, I shall be content in your presence.\nR. In justice, I shall behold your face, O Lord.",
+    "gospelAcclamation": "John 10:14",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the good shepherd, says the Lord;\nI know my sheep, and mine know me.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 9:32-38"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/070825.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-08.json"
+}

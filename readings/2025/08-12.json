@@ -1,0 +1,19 @@
+{
+  "date": "2025-08-12",
+  "monthDay": "8/12",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Nineteenth Week in Ordinary Time",
+  "lectionary": "414",
+  "readings": {
+    "firstReading": "Deuteronomy 31:1-8",
+    "psalm": "Deuteronomy 32:3-4ab, 7, 8, 9 and 12",
+    "psalmRefrain": "The portion of the Lord is his people.",
+    "psalmText": "R.(9a) The portion of the Lord is his people.\nFor I will sing the LORD's renown.\nOh, proclaim the greatness of our God!\nThe Rock–how faultless are his deeds,\nhow right all his ways!\nR. The portion of the Lord is his people.\nThink back on the days of old,\nreflect on the years of age upon age.\nAsk your father and he will inform you,\nask your elders and they will tell you.\nR. The portion of the Lord is his people.\nWhen the Most High assigned the nations their heritage,\nwhen he parceled out the descendants of Adam,\nHe set up the boundaries of the peoples\nafter the number of the sons of Israel.\nR. The portion of the Lord is his people.\nWhile the LORD's own portion was Jacob,\nhis hereditary share was Israel.\nThe LORD alone was their leader,\nno strange god was with him.\nR. The portion of the Lord is his people.",
+    "gospelAcclamation": "Matthew 11:29ab",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nTake my yoke upon you and learn from me,\nfor I am meek and humble of heart.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 18:1-5, 10, 12-14"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/081225.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-12.json"
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2025-05-18",
+  "monthDay": "5/18",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Fifth Sunday of Easter",
+  "lectionary": "54",
+  "readings": {
+    "firstReading": "Acts 14:21-27",
+    "psalm": "Psalm 145:8-9, 10-11, 12-13",
+    "psalmRefrain": "I will praise your name for ever, my king and my God.",
+    "psalmText": "R (cf. 1) I will praise your name for ever, my king and my God.\nor:\nR Alleluia.\nThe LORD is gracious and merciful,\nslow to anger and of great kindness.\nThe LORD is good to all\nand compassionate toward all his works.\nR I will praise your name for ever, my king and my God.\nor:\nR Alleluia.\nLet all your works give you thanks, O LORD,\nand let your faithful ones bless you.\nLet them discourse of the glory of your kingdom\nand speak of your might.\nR I will praise your name for ever, my king and my God.\nor:\nR Alleluia.\nLet them make known your might to the children of Adam,\nand the glorious splendor of your kingdom.\nYour kingdom is a kingdom for all ages,\nand your dominion endures through all generations.\nR I will praise your name for ever, my king and my God.\nor:\nR Alleluia.",
+    "secondReading": "Revelation 21:1-5a",
+    "gospelAcclamation": "John 13:34",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI give you a new commandment, says the Lord:\nlove one another as I have loved you.\nR. Alleluia, alleluia.",
+    "gospel": "John 13:31-33a, 34-35"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/051825.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/05-18.json"
+}

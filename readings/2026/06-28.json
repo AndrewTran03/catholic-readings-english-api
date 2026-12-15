@@ -1,0 +1,20 @@
+{
+  "date": "2026-06-28",
+  "monthDay": "6/28",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thirteenth Sunday in Ordinary Time",
+  "lectionary": "97",
+  "readings": {
+    "firstReading": "2 Kings 4:8-11, 14-16a",
+    "psalm": "Psalm 89:2-3, 16-17, 18-19",
+    "psalmRefrain": "Forever I will sing the goodness of the Lord.",
+    "psalmText": "R. (2a) Forever I will sing the goodness of the Lord.\nThe promises of the LORD I will sing forever,\nthrough all generations my mouth shall proclaim your faithfulness.\nFor you have said, “My kindness is established forever;”\nin heaven you have confirmed your faithfulness.\nR. Forever I will sing the goodness of the Lord.\nBlessed the people who know the joyful shout;\nin the light of your countenance, O LORD, they walk.\nAt your name they rejoice all the day,\nand through your justice they are exalted.\nR. Forever I will sing the goodness of the Lord.\nYou are the splendor of their strength,\nand by your favor our horn is exalted.\nFor to the LORD belongs our shield,\nand the Holy One of Israel, our king.\nR. Forever I will sing the goodness of the Lord.",
+    "secondReading": "Romans 6:3-4, 8-11",
+    "gospelAcclamation": "1 Peter 2:9",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYou are a chosen race, a royal priesthood, a holy nation;\nannounce the praises of him who called you out of darkness into his wonderful light.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 10:37-42"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/062826.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-28.json"
+}

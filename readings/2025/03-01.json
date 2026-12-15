@@ -1,0 +1,19 @@
+{
+  "date": "2025-03-01",
+  "monthDay": "3/1",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Seventh Week in Ordinary Time",
+  "lectionary": "346",
+  "readings": {
+    "firstReading": "Sirach 17:1-15",
+    "psalm": "Psalm 103:13-14, 15-16, 17-18",
+    "psalmRefrain": "The Lord's kindness is everlasting to those who fear him.",
+    "psalmText": "R. (see 17) The Lord's kindness is everlasting to those who fear him.\nAs a father has compassion on his children,\nso the LORD has compassion on those who fear him,\nFor he knows how we are formed;\nhe remembers that we are dust.\nR. The Lord's kindness is everlasting to those who fear him.\nMan's days are like those of grass;\nlike a flower of the field he blooms;\nThe wind sweeps over him and he is gone,\nand his place knows him no more.\nR. The Lord's kindness is everlasting to those who fear him.\nBut the kindness of the LORD is from eternity\nto eternity toward those who fear him,\nAnd his justice toward children's children\namong those who keep his covenant.\nR. The Lord's kindness is everlasting to those who fear him.",
+    "gospelAcclamation": "Matthew 11:25",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, Father, Lord of heaven and earth;\nyou have revealed to little ones the mysteries of the Kingdom.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 10:13-16"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/030125.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/03-01.json"
+}

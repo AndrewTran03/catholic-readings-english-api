@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-01",
+  "monthDay": "7/1",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Thirteenth Week in Ordinary Time",
+  "lectionary": "378",
+  "readings": {
+    "firstReading": "Genesis 19:15-29",
+    "psalm": "Psalm 26:2-3, 9-10, 11-12",
+    "psalmRefrain": "O Lord, your mercy is before my eyes.",
+    "psalmText": "R.(3a) O Lord, your mercy is before my eyes.\nSearch me, O LORD, and try me;\ntest my soul and my heart.\nFor your mercy is before my eyes,\nand I walk in your truth.\nR. O Lord, your mercy is before my eyes.\nGather not my soul with those of sinners,\nnor with men of blood my life.\nOn their hands are crimes,\nand their right hands are full of bribes.\nR. O Lord, your mercy is before my eyes.\nBut I walk in integrity;\nredeem me, and have mercy on me.\nMy foot stands on level ground;\nin the assemblies I will bless the LORD.\nR. O Lord, your mercy is before my eyes.",
+    "gospelAcclamation": "Psalm 130:5",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI trust in the LORD;\nmy soul trusts in his word.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 8:23-27"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/070125.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-01.json"
+}

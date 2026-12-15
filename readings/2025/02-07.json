@@ -1,0 +1,19 @@
+{
+  "date": "2025-02-07",
+  "monthDay": "2/7",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Fourth Week in Ordinary Time",
+  "lectionary": "327",
+  "readings": {
+    "firstReading": "Hebrews 13:1-8",
+    "psalm": "Psalm 27:1, 3, 5, 8b-9abc",
+    "psalmRefrain": "The Lord is my light and my salvation.",
+    "psalmText": "R. (1a) The Lord is my light and my salvation.\nThe LORD is my light and my salvation;\nwhom should I fear?\nThe LORD is my life's refuge;\nof whom should I be afraid?\nR. The Lord is my light and my salvation.\nThough an army encamp against me,\nmy heart will not fear;\nThough war be waged upon me,\neven then will I trust.\nR. The Lord is my light and my salvation.\nFor he will hide me in his abode\nin the day of trouble;\nHe will conceal me in the shelter of his tent,\nhe will set me high upon a rock.\nR. The Lord is my light and my salvation.\nYour presence, O LORD, I seek.\nHide not your face from me;\ndo not in anger repel your servant.\nYou are my helper: cast me not off.\nR. The Lord is my light and my salvation.",
+    "gospelAcclamation": "Luke 8:15",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are they who have kept the word with a generous heart,\nand yield a harvest through perseverance.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 6:14-29"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/020725.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/02-07.json"
+}

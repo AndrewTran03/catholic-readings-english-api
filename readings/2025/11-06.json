@@ -1,0 +1,19 @@
+{
+  "date": "2025-11-06",
+  "monthDay": "11/6",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Thirty-first Week in Ordinary Time",
+  "lectionary": "488",
+  "readings": {
+    "firstReading": "Romans 14:7-12",
+    "psalm": "Psalm 27:1bcde, 4, 13-14",
+    "psalmRefrain": "I believe that I shall see the good things of the Lord in the land of the living.",
+    "psalmText": "R. (13) I believe that I shall see the good things of the Lord in the land of the living.\nThe LORD is my light and my salvation;\nwhom should I fear?\nThe LORD is my life's refuge;\nof whom should I be afraid?\nR. I believe that I shall see the good things of the Lord in the land of the living.\nOne thing I ask of the LORD;\nthis I seek:\nTo dwell in the house of the LORD\nall the days of my life,\nThat I may gaze on the loveliness of the LORD\nand contemplate his temple.\nR. I believe that I shall see the good things of the Lord in the land of the living.\nI believe that I shall see the bounty of the LORD\nin the land of the living.\nWait for the LORD with courage;\nbe stouthearted, and wait for the LORD.\nR. I believe that I shall see the good things of the Lord in the land of the living.",
+    "gospelAcclamation": "Matthew 11:28",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nCome to me, all you who labor and are burdened,\nand I will give you rest, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 15:1-10"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/110625.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/11-06.json"
+}

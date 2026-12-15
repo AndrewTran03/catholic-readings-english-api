@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-14",
+  "monthDay": "7/14",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Kateri Tekakwitha, Virgin [In the Dioceses of the United States]",
+  "lectionary": "389",
+  "readings": {
+    "firstReading": "Exodus 1:8-14, 22",
+    "psalm": "Psalm 124:1b-3, 4-6, 7-8",
+    "psalmRefrain": "Our help is in the name of the Lord.",
+    "psalmText": "R. (8a) Our help is in the name of the Lord.\nHad not the LORD been with us–\nlet Israel say, had not the LORD been with us–\nWhen men rose up against us,\nthen would they have swallowed us alive,\nWhen their fury was inflamed against us.\nR. Our help is in the name of the Lord.\nThen would the waters have overwhelmed us;\nThe torrent would have swept over us;\nover us then would have swept\nthe raging waters.\nBlessed be the LORD, who did not leave us\na prey to their teeth.\nR. Our help is in the name of the Lord.\nWe were rescued like a bird\nfrom the fowlers' snare;\nBroken was the snare,\nand we were freed.\nOur help is in the name of the LORD,\nwho made heaven and earth.\nR. Our help is in the name of the Lord.",
+    "gospelAcclamation": "Matthew 5:10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are they who are persecuted for the sake of righteousness,\nfor theirs is the Kingdom of heaven.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 10:34—11:1"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/071425.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-14.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-31",
+  "monthDay": "7/31",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Ignatius of Loyola, Priest",
+  "lectionary": "404",
+  "readings": {
+    "firstReading": "Exodus 40:16-21, 34-38",
+    "psalm": "Psalm 84:3, 4, 5-6a and 8a, 11",
+    "psalmRefrain": "How lovely is your dwelling place, O Lord, mighty God!",
+    "psalmText": "R. (2) How lovely is your dwelling place, O Lord, mighty God!\nMy soul yearns and pines\nfor the courts of the LORD.\nMy heart and my flesh\ncry out for the living God.\nR. How lovely is your dwelling place, O Lord, mighty God!\nEven the sparrow finds a home,\nand the swallow a nest\nin which she puts her young–\nYour altars, O LORD of hosts,\nmy king and my God!\nR. How lovely is your dwelling place, O Lord, mighty God!\nBlessed they who dwell in your house!\ncontinually they praise you.\nBlessed the men whose strength you are!\nThey go from strength to strength.\nR. How lovely is your dwelling place, O Lord, mighty God!\nI had rather one day in your courts\nthan a thousand elsewhere;\nI had rather lie at the threshold of the house of my God\nthan dwell in the tents of the wicked.\nR. How lovely is your dwelling place, O Lord, mighty God!",
+    "gospelAcclamation": "See Acts 16:14b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOpen our hearts, O Lord,\nto listen to the words of your Son.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 13:47-53"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/073125.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/07-31.json"
+}

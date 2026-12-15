@@ -1,0 +1,19 @@
+{
+  "date": "2026-04-25",
+  "monthDay": "4/25",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Feast of Saint Mark, evangelist",
+  "lectionary": "555",
+  "readings": {
+    "firstReading": "1 Peter 5:5b-14",
+    "psalm": "Psalm 89:2-3, 6-7, 16-17",
+    "psalmRefrain": "For ever I will sing the goodness of the Lord.",
+    "psalmText": "R. (2) For ever I will sing the goodness of the Lord.\nor:\nR. Alleluia.\nThe favors of the LORD I will sing forever;\nthrough all generations my mouth shall proclaim your faithfulness.\nFor you have said, “My kindness is established forever”;\nin heaven you have confirmed your faithfulness.\nR. For ever I will sing the goodness of the Lord.\nor:\nR. Alleluia.\nThe heavens proclaim your wonders, O LORD,\nand your faithfulness, in the assembly of the holy ones.\nFor who in the skies can rank with the LORD?\nWho is like the LORD among the sons of God?\nR. For ever I will sing the goodness of the Lord.\nor:\nR. Alleluia.\nBlessed the people who know the joyful shout;\nin the light of your countenance, O LORD, they walk.\nAt your name they rejoice all the day,\nand through your justice they are exalted.\nR. For ever I will sing the goodness of the Lord.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "1 Corinthians 1:23a-24b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWe proclaim Christ crucified;\nhe is the power of God and the wisdom of God.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 16:15-20"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/042526.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/04-25.json"
+}

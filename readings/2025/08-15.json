@@ -1,0 +1,19 @@
+{
+  "date": "2025-08-15",
+  "monthDay": "8/15",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Solemnity of the Assumption of the Blessed Virgin Mary - Mass during the Day",
+  "lectionary": "622",
+  "readings": {
+    "firstReading": "Revelation 11:19A; 12:1-6A, 10AB",
+    "psalm": "Psalm 45:10, 11, 12, 16",
+    "psalmRefrain": "The queen stands at your right hand, arrayed in gold.",
+    "psalmText": "R. (10bc) The queen stands at your right hand, arrayed in gold.\nThe queen takes her place at your right hand in gold of Ophir.\nR. The queen stands at your right hand, arrayed in gold.\nHear, O daughter, and see; turn your ear,\nforget your people and your father’s house.\nR. The queen stands at your right hand, arrayed in gold.\nSo shall the king desire your beauty;\nfor he is your lord.\nR. The queen stands at your right hand, arrayed in gold.\nThey are borne in with gladness and joy;\nthey enter the palace of the king.\nR. The queen stands at your right hand, arrayed in gold.",
+    "secondReading": "1 Corinthians 15:20-27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMary is taken up to heaven;\na chorus of angels exults.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 1:39-56"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/081525-Mass.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-15.json"
+}

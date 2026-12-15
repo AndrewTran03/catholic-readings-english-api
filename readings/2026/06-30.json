@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-30",
+  "monthDay": "6/30",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Thirteenth Week in Ordinary Time",
+  "lectionary": "378",
+  "readings": {
+    "firstReading": "Amos 3:1-8; 4:11-12",
+    "psalm": "Psalm 5:4b-6a, 6b-7, 8",
+    "psalmRefrain": "Lead me in your justice, Lord.",
+    "psalmText": "R. (9a) Lead me in your justice, Lord.\nAt dawn I bring my plea expectantly before you.\nFor you, O God, delight not in wickedness;\nno evil man remains with you;\nthe arrogant may not stand in your sight.\nR. Lead me in your justice, Lord.\nYou hate all evildoers;\nyou destroy all who speak falsehood;\nThe bloodthirsty and the deceitful\nthe Lord abhors.\nR. Lead me in your justice, Lord.\nBut I, because of your abundant mercy,\nwill enter your house;\nI will worship at your holy temple\nin fear of you, O Lord.\nR. Lead me in your justice, Lord.",
+    "gospelAcclamation": "Psalm 130:5",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI trust in the Lord;\nmy soul trusts in his word.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 8:23-27"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/063026",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/06-30.json"
+}

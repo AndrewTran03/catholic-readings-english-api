@@ -1,0 +1,19 @@
+{
+  "date": "2026-07-07",
+  "monthDay": "7/7",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Fourteenth Week in Ordinary Time",
+  "lectionary": "384",
+  "readings": {
+    "firstReading": "Hosea 8:4-7, 11-13",
+    "psalm": "Psalm 115:3-4, 5-6, 7ab-8, 9-10",
+    "psalmRefrain": "The house of Israel trusts in the Lord.",
+    "psalmText": "R. (9a) The house of Israel trusts in the Lord.\nor:\nR. Alleluia.\nOur God is in heaven;\nwhatever he wills, he does.\nTheir idols are silver and gold,\nthe handiwork of men.\nR. The house of Israel trusts in the Lord.\nor:\nR. Alleluia.\nThey have mouths but speak not;\nthey have eyes but see not;\nThey have ears but hear not;\nthey have noses but smell not.\nR. The house of Israel trusts in the Lord.\nor:\nR. Alleluia.\nThey have hands but feel not;\nthey have feet but walk not.\nTheir makers shall be like them,\neveryone that trusts in them.\nR. The house of Israel trusts in the Lord.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 10:14",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the good shepherd, says the Lord;\nI know my sheep, and mine know me.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 9:32-38"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/070726.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2026/07-07.json"
+}

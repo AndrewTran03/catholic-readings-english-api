@@ -1,0 +1,20 @@
+{
+  "date": "2025-05-25",
+  "monthDay": "5/25",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Sixth Sunday of Easter",
+  "lectionary": "57",
+  "readings": {
+    "firstReading": "Acts 15:1-2, 22-29",
+    "psalm": "Psalm 67:2-3, 5, 6, 8",
+    "psalmRefrain": "O God, let all the nations praise you!",
+    "psalmText": "R (4) O God, let all the nations praise you!\nor:\nR Alleluia.\nMay God have pity on us and bless us;\nmay he let his face shine upon us.\nSo may your way be known upon earth;\namong all nations, your salvation.\nR O God, let all the nations praise you!\nor:\nR Alleluia.\nMay the nations be glad and exult\nbecause you rule the peoples in equity;\nthe nations on the earth you guide.\nR O God, let all the nations praise you!\nor:\nR Alleluia.\nMay the peoples praise you, O God;\nmay all the peoples praise you!\nMay God bless us,\nand may all the ends of the earth fear him!\nR O God, let all the nations praise you!\nor:\nR Alleluia.",
+    "secondReading": "Revelation 21:10-14, 22-23",
+    "gospelAcclamation": "John 14:23",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever loves me will keep my word, says the Lord,\nand my Father will love him and we will come to him.\nR. Alleluia, alleluia.",
+    "gospel": "John 14:23-29"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/052525.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/05-25.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2025-04-03",
+  "monthDay": "4/3",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Thursday of the Fourth Week of Lent",
+  "lectionary": "247",
+  "readings": {
+    "firstReading": "Exodus 32:7-14",
+    "psalm": "Psalm 106:19-20, 21-22, 23",
+    "psalmRefrain": "Remember us, O Lord, as you favor your people.",
+    "psalmText": "R. (4a) Remember us, O Lord, as you favor your people.\nOur fathers made a calf in Horeb\nand adored a molten image;\nThey exchanged their glory\nfor the image of a grass-eating bullock.\nR. Remember us, O Lord, as you favor your people.\nThey forgot the God who had saved them,\nwho had done great deeds in Egypt,\nWondrous deeds in the land of Ham,\nterrible things at the Red Sea.\nR. Remember us, O Lord, as you favor your people.\nThen he spoke of exterminating them,\nbut Moses, his chosen one,\nWithstood him in the breach\nto turn back his destructive wrath.\nR. Remember us, O Lord, as you favor your people.",
+    "gospelAcclamation": "John 3:16",
+    "gospelAcclamationText": "God so loved the world that he gave his only-begotten Son,\nso that everyone who believes in him might have eternal life.",
+    "gospel": "John 5:31-47"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/040325.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/04-03.json"
+}

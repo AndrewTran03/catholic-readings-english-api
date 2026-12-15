@@ -1,0 +1,19 @@
+{
+  "date": "2025-02-20",
+  "monthDay": "2/20",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Sixth Week in Ordinary Time",
+  "lectionary": "338",
+  "readings": {
+    "firstReading": "Genesis 9:1-13",
+    "psalm": "Psalm 102:16-18, 19-21, 29 and 22-23",
+    "psalmRefrain": "From heaven the Lord looks down on the earth.",
+    "psalmText": "R. (20b) From heaven the Lord looks down on the earth.\nThe nations shall revere your name, O LORD,\nand all the kings of the earth your glory,\nWhen the LORD has rebuilt Zion\nand appeared in his glory;\nWhen he has regarded the prayer of the destitute,\nand not despised their prayer.\nR. From heaven the Lord looks down on the earth.\nLet this be written for the generation to come,\nand let his future creatures praise the LORD:\n“The LORD looked down from his holy height,\nfrom heaven he beheld the earth,\nTo hear the groaning of the prisoners,\nto release those doomed to die.”\nR. From heaven the Lord looks down on the earth.\nThe children of your servants shall abide,\nand their posterity shall continue in your presence,\nThat the name of the LORD may be declared in Zion,\nand his praise, in Jerusalem,\nWhen the peoples gather together,\nand the kingdoms, to serve the LORD.\nR. From heaven the Lord looks down on the earth.",
+    "gospelAcclamation": "John 6:63c, 68c",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYour words, Lord, are Spirit and life;\nyou have the words of everlasting life.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 8:27-33"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/022025.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/02-20.json"
+}

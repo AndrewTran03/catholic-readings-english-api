@@ -1,0 +1,19 @@
+{
+  "date": "2025-08-19",
+  "monthDay": "8/19",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Twentieth Week in Ordinary Time",
+  "lectionary": "420",
+  "readings": {
+    "firstReading": "Judges 6:11-24a",
+    "psalm": "Psalm 85:9, 11-12, 13-14",
+    "psalmRefrain": "The Lord speaks of peace to his people.",
+    "psalmText": "R. (see 9b) The Lord speaks of peace to his people.\nI will hear what God proclaims;\nthe LORD–for he proclaims peace\nTo his people, and to his faithful ones,\nand to those who put in him their hope.\nR. The Lord speaks of peace to his people.\nKindness and truth shall meet;\njustice and peace shall kiss.\nTruth shall spring out of the earth,\nand justice shall look down from heaven.\nR. The Lord speaks of peace to his people.\nThe LORD himself will give his benefits;\nour land shall yield its increase.\nJustice shall walk before him,\nand salvation, along the way of his steps.\nR. The Lord speaks of peace to his people.",
+    "gospelAcclamation": "2 Corinthians 8:9",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nJesus Christ became poor although he was rich\nso that by his poverty you might become rich.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 19:23-30"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/081925.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/08-19.json"
+}

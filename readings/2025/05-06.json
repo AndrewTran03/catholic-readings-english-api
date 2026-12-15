@@ -1,0 +1,19 @@
+{
+  "date": "2025-05-06",
+  "monthDay": "5/6",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Tuesday of the Third Week of Easter",
+  "lectionary": "274",
+  "readings": {
+    "firstReading": "Acts 7:51—8:1a",
+    "psalm": "Psalm 31:3cd-4, 6 and 7b and 8a, 17 and 21ab",
+    "psalmRefrain": "Into your hands, O Lord, I commend my spirit.",
+    "psalmText": "R. (6a) Into your hands, O Lord, I commend my spirit.\nor:\nR. Alleluia.\nBe my rock of refuge,\na stronghold to give me safety.\nYou are my rock and my fortress;\nfor your name’s sake you will lead and guide me.\nR. Into your hands, O Lord, I commend my spirit.\nor:\nR. Alleluia.\nInto your hands I commend my spirit;\nyou will redeem me, O LORD, O faithful God.\nMy trust is in the LORD;\nI will rejoice and be glad of your mercy.\nR. Into your hands, O Lord, I commend my spirit.\nor:\nR. Alleluia.\nLet your face shine upon your servant;\nsave me in your kindness.\nYou hide them in the shelter of your presence\nfrom the plottings of men.\nR. Into your hands, O Lord, I commend my spirit.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 6:35ab",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the bread of life, says the Lord;\nwhoever comes to me will never hunger.\nR. Alleluia, alleluia.",
+    "gospel": "John 6:30-35"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/050625.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2025/05-06.json"
+}
