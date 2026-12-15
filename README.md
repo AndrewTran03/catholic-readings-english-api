@@ -14,7 +14,7 @@ Free static JSON REST API for daily English Catholic Mass readings hosted on Git
 - **Software Development (Technical):** `Tr. Andrew Tran` (**`Tech-Lead`**)
 - **Consultants:**
   - **Ủy Viên `Ban Ơn Gọi`:** `Tr. Dan Dinh`
-  - (And) All members of ``Ban Chấp Hành Trung Ương (BCHTU) Ban Phụng Vụ`
+  - (And) All members of `Ban Chấp Hành Trung Ương (BCHTU) Ban Phụng Vụ`
 
 ## Endpoints
 
