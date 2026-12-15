@@ -1,5 +1,5 @@
 attrs==25.3.0
-beautifulsoup4==4.13.5
+beautifulsoup4==4.15.0
 certifi==2026.10.23
 fastjsonschema==2.21.2
 jsonschema==4.25.1
@@ -8,10 +8,12 @@ jupyter_core==5.8.1
 nbformat==5.10.4
 platformdirs==4.4.0
 pycparser==3.12
+pytest==8.3.5
 referencing==0.36.2
+requests==2.34.2
 rpds-py==0.27.1
+ruff==0.17.5
 soupsieve==2.8
 traitlets==5.14.3
 typing_extensions==4.15.0
 wheel==0.48.0
-ruff==0.17.5
