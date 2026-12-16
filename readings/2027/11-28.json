@@ -1,0 +1,23 @@
+{
+  "date": "2027-11-28",
+  "monthDay": "11/28",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "First Sunday of Advent",
+  "lectionary": "3",
+  "readings": {
+    "firstReading": "Jeremiah 33:14-16",
+    "firstReadingText": "The days are coming, says the LORD,\nwhen I will fulfill the promise\nI made to the house of Israel and Judah.\nIn those days, in that time,\nI will raise up for David a just shoot;\nhe shall do what is right and just in the land.\nIn those days Judah shall be safe\nand Jerusalem shall dwell secure;\nthis is what they shall call her:\n“The LORD our justice.”",
+    "psalm": "Psalm 25:4-5, 8-9, 10, 14",
+    "psalmRefrain": "To you, O Lord, I lift my soul.",
+    "psalmText": "R. (1b) To you, O Lord, I lift my soul.\nYour ways, O LORD, make known to me;\nteach me your paths,\nGuide me in your truth and teach me,\nfor you are God my savior,\nand for you I wait all the day.\nR. To you, O Lord, I lift my soul.\nGood and upright is the LORD;\nthus he shows sinners the way.\nHe guides the humble to justice,\nand teaches the humble his way.\nR. To you, O Lord, I lift my soul.\nAll the paths of the LORD are kindness and constancy\ntoward those who keep his covenant and his decrees.\nThe friendship of the LORD is with those who fear him,\nand his covenant, for their instruction.\nR. To you, O Lord, I lift my soul.",
+    "secondReading": "1 Thessalonians 3:12—4:2",
+    "secondReadingText": "Brothers and sisters:\nMay the Lord make you increase and abound in love\nfor one another and for all,\njust as we have for you,\nso as to strengthen your hearts,\nto be blameless in holiness before our God and Father\nat the coming of our Lord Jesus with all his holy ones. Amen.\nFinally, brothers and sisters,\nwe earnestly ask and exhort you in the Lord Jesus that,\nas you received from us\nhow you should conduct yourselves to please God\nand as you are conducting yourselves\nyou do so even more.\nFor you know what instructions we gave you through the Lord Jesus.",
+    "gospelAcclamation": "Psalm 85:8",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nShow us, Lord, your love;\nand grant us your salvation.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 21:25-28, 34-36",
+    "gospelText": "Jesus said to his disciples:\n“There will be signs in the sun, the moon, and the stars,\nand on earth nations will be in dismay,\nperplexed by the roaring of the sea and the waves.\nPeople will die of fright\nin anticipation of what is coming upon the world,\nfor the powers of the heavens will be shaken.\nAnd then they will see the Son of Man\ncoming in a cloud with power and great glory.\nBut when these signs begin to happen,\nstand erect and raise your heads\nbecause your redemption is at hand.\n“Beware that your hearts do not become drowsy\nfrom carousing and drunkenness\nand the anxieties of daily life,\nand that day catch you by surprise like a trap.\nFor that day will assault everyone\nwho lives on the face of the earth.\nBe vigilant at all times\nand pray that you have the strength\nto escape the tribulations that are imminent\nand to stand before the Son of Man.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/112827.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/11-28.json"
+}

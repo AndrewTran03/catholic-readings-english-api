@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-26",
+  "monthDay": "1/26",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saints Timothy and Titus, Bishops",
+  "lectionary": "520/318",
+  "readings": {
+    "firstReading": "2 Timothy 1:1-8",
+    "firstReadingText": "Paul, an Apostle of Christ Jesus by the will of God\nfor the promise of life in Christ Jesus,\nto Timothy, my dear child:\ngrace, mercy, and peace from God the Father\nand Christ Jesus our Lord.\nI am grateful to God,\nwhom I worship with a clear conscience as my ancestors did,\nas I remember you constantly in my prayers, night and day.\nI yearn to see you again, recalling your tears,\nso that I may be filled with joy,\nas I recall your sincere faith\nthat first lived in your grandmother Lois\nand in your mother Eunice\nand that I am confident lives also in you.\nFor this reason, I remind you to stir into flame\nthe gift of God that you have through the imposition of my hands.\nFor God did not give us a spirit of cowardice\nbut rather of power and love and self-control.\nSo do not be ashamed of your testimony to our Lord,\nnor of me, a prisoner for his sake;\nbut bear your share of hardship for the Gospel\nwith the strength that comes from God.\nOR:\nTitus 1:1-5\nPaul, a slave of God and Apostle of Jesus Christ\nfor the sake of the faith of God’s chosen ones\nand the recognition of religious truth,\nin the hope of eternal life\nthat God, who does not lie, promised before time began,\nwho indeed at the proper time revealed his word\nin the proclamation with which I was entrusted\nby the command of God our savior,\nto Titus, my true child in our common faith:\ngrace and peace from God the Father and Christ Jesus our savior.\nFor this reason I left you in Crete\nso that you might set right what remains to be done\nand appoint presbyters in every town, as I directed you.",
+    "psalm": "Psalm 96:1-2a, 2b-3, 7-8a, 10",
+    "psalmRefrain": "Proclaim God’s marvelous deeds to all the nations.",
+    "psalmText": "R. (3) Proclaim God’s marvelous deeds to all the nations.\nSing to the LORD a new song;\nsing to the LORD, all you lands.\nSing to the LORD; bless his name.\nR. Proclaim God’s marvelous deeds to all the nations.\nAnnounce his salvation, day after day.\nTell his glory among the nations;\namong all peoples, his wondrous deeds.\nR. Proclaim God’s marvelous deeds to all the nations.\nGive to the LORD, you families of nations,\ngive to the LORD glory and praise;\ngive to the LORD the glory due his name!\nR. Proclaim God’s marvelous deeds to all the nations.\nSay among the nations: The LORD is king.\nHe has made the world firm, not to be moved;\nhe governs the peoples with equity.\nR. Proclaim God’s marvelous deeds to all the nations.",
+    "gospelAcclamation": "See Matthew 11:25",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, Father, Lord of heaven and earth;\nyou have revealed to little ones the mysteries of the Kingdom.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 3:31-35",
+    "gospelText": "The mother of Jesus and his brothers arrived at the house.\nStanding outside, they sent word to Jesus and called him.\nA crowd seated around him told him,\n“Your mother and your brothers and your sisters\nare outside asking for you.”\nBut he said to them in reply,\n“Who are my mother and my brothers?”\nAnd looking around at those seated in the circle he said,\n“Here are my mother and my brothers.\nFor whoever does the will of God\nis my brother and sister and mother.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/012627.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/01-26.json"
+}

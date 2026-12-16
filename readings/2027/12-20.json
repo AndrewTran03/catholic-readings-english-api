@@ -1,0 +1,20 @@
+{
+  "date": "2027-12-20",
+  "monthDay": "12/20",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Monday of the Third Week of Advent",
+  "lectionary": "196",
+  "readings": {
+    "firstReading": "Isaiah 7:10-14",
+    "firstReadingText": "The LORD spoke to Ahaz:\nAsk for a sign from the LORD, your God;\nlet it be deep as the nether world, or high as the sky!\nBut Ahaz answered,\n“I will not ask! I will not tempt the LORD!”\nThen Isaiah said:\nListen, O house of David!\nIs it not enough for you to weary men,\nmust you also weary my God?\nTherefore the Lord himself will give you this sign:\nthe virgin shall conceive and bear a son,\nand shall name him Emmanuel.",
+    "psalm": "Psalm 24:1-2, 3-4ab, 5-6",
+    "psalmRefrain": "Let the Lord enter; he is the king of glory.",
+    "psalmText": "R. (see 7c and 10b) Let the Lord enter; he is the king of glory.\nThe LORD’s are the earth and its fullness;\nthe world and those who dwell in it.\nFor he founded it upon the seas\nand established it upon the rivers.\nR. Let the Lord enter; he is the king of glory.\nWho can ascend the mountain of the LORD?\nor who may stand in his holy place?\nHe whose hands are sinless, whose heart is clean,\nwho desires not what is vain.\nR. Let the Lord enter; he is the king of glory.\nHe shall receive a blessing from the LORD,\na reward from God his savior.\nSuch is the race that seeks for him,\nthat seeks the face of the God of Jacob.\nR. Let the Lord enter; he is the king of glory.",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nO Key of David,\nopening the gates of God's eternal Kingdom:\ncome and free the prisoners of darkness!\nR. Alleluia, alleluia.",
+    "gospel": "Luke 1:26-38",
+    "gospelText": "In the sixth month,\nthe angel Gabriel was sent from God\nto a town of Galilee called Nazareth,\nto a virgin betrothed to a man named Joseph,\nof the house of David,\nand the virgin’s name was Mary.\nAnd coming to her, he said,\n“Hail, full of grace! The Lord is with you.”\nBut she was greatly troubled at what was said\nand pondered what sort of greeting this might be.\nThen the angel said to her,\n“Do not be afraid, Mary,\nfor you have found favor with God.\nBehold, you will conceive in your womb and bear a son,\nand you shall name him Jesus.\nHe will be great and will be called Son of the Most High,\nand the Lord God will give him the throne of David his father,\nand he will rule over the house of Jacob forever,\nand of his Kingdom there will be no end.”\nBut Mary said to the angel,\n“How can this be,\nsince I have no relations with a man?”\nAnd the angel said to her in reply,\n“The Holy Spirit will come upon you,\nand the power of the Most High will overshadow you.\nTherefore the child to be born\nwill be called holy, the Son of God.\nAnd behold, Elizabeth, your relative,\nhas also conceived a son in her old age,\nand this is the sixth month for her who was called barren;\nfor nothing will be impossible for God.”\nMary said, “Behold, I am the handmaid of the Lord.\nMay it be done to me according to your word.”\nThen the angel departed from her."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/122027.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/12-20.json"
+}

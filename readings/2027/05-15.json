@@ -1,0 +1,21 @@
+{
+  "date": "2027-05-15",
+  "monthDay": "5/15",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Saturday of the Seventh Week of Easter - Mass in the Morning",
+  "lectionary": "302",
+  "readings": {
+    "firstReading": "Acts 28:16-20, 30-31",
+    "firstReadingText": "When he entered Rome, Paul was allowed to live by himself,\nwith the soldier who was guarding him.\nThree days later he called together the leaders of the Jews.\nWhen they had gathered he said to them,\"My brothers,\nalthough I had done nothing against our people\nor our ancestral customs,\nI was handed over to the Romans as a prisoner from Jerusalem.\nAfter trying my case the Romans wanted to release me,\nbecause they found nothing against me deserving the death penalty.\nBut when the Jews objected, I was obliged to appeal to Caesar,\neven though I had no accusation to make against my own nation.\nThis is the reason, then, I have requested to see you\nand to speak with you, for it is on account of the hope of Israel\nthat I wear these chains.\"\nHe remained for two full years in his lodgings.\nHe received all who came to him, and with complete assurance\nand without hindrance he proclaimed the Kingdom of God\nand taught about the Lord Jesus Christ.",
+    "psalm": "Psalm 11:4, 5 and 7",
+    "psalmRefrain": "The just will gaze on your face, O Lord.",
+    "psalmText": "R. (see 7b) The just will gaze on your face, O Lord.\nor:\nR. Alleluia.\nThe LORD is in his holy temple;\nthe LORD's throne is in heaven.\nHis eyes behold,\nhis searching glance is on mankind.\nR. The just will gaze on your face, O Lord.\nor:\nR. Alleluia.\nThe LORD searches the just and the wicked;\nthe lover of violence he hates.\nFor the LORD is just, he loves just deeds;\nthe upright shall see his face.\nR. The just will gaze on your face, O Lord.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 16:7, 13",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI will send to you the Spirit of truth, says the Lord;\nhe will guide you to all truth.\nR. Alleluia, alleluia.",
+    "gospel": "John 21:20-25",
+    "gospelText": "Peter turned and saw the disciple following whom Jesus loved,\nthe one who had also reclined upon his chest during the supper\nand had said,\"Master, who is the one who will betray you?\"\nWhen Peter saw him, he said to Jesus,\"Lord, what about him?\"\nJesus said to him,\"What if I want him to remain until I come?\nWhat concern is it of yours?\nYou follow me.\"\nSo the word spread among the brothers that that disciple would not die.\nBut Jesus had not told him that he would not die,\njust\"What if I want him to remain until I come?\nWhat concern is it of yours?\"\nIt is this disciple who testifies to these things\nand has written them, and we know that his testimony is true.\nThere are also many other things that Jesus did,\nbut if these were to be described individually,\nI do not think the whole world would contain the books\nthat would be written."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/051527.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/05-15.json"
+}

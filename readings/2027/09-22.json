@@ -1,0 +1,21 @@
+{
+  "date": "2027-09-22",
+  "monthDay": "9/22",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Twenty-fifth Week in Ordinary Time",
+  "lectionary": "451",
+  "readings": {
+    "firstReading": "Ezra 9:5-9",
+    "firstReadingText": "At the time of the evening sacrifice, I, Ezra, rose in my wretchedness,\nand with cloak and mantle torn I fell on my knees,\nstretching out my hands to the LORD, my God.\nI said: “My God, I am too ashamed and confounded to raise my face to you,\nO my God, for our wicked deeds are heaped up above our heads\nand our guilt reaches up to heaven.\nFrom the time of our fathers even to this day\ngreat has been our guilt,\nand for our wicked deeds we have been delivered up,\nwe and our kings and our priests,\nto the will of the kings of foreign lands,\nto the sword, to captivity, to pillage, and to disgrace,\nas is the case today.\n“And now, but a short time ago, mercy came to us from the LORD, our God,\nwho left us a remnant and gave us a stake in his holy place;\nthus our God has brightened our eyes\nand given us relief in our servitude.\nFor slaves we are, but in our servitude our God has not abandoned us;\nrather, he has turned the good will\nof the kings of Persia toward us.\nThus he has given us new life\nto raise again the house of our God and restore its ruins,\nand has granted us a fence in Judah and Jerusalem.”",
+    "psalm": "Tobit 13:2, 3-4a, 4befghn, 7-8",
+    "psalmRefrain": "Blessed be God, who lives for ever.",
+    "psalmText": "R. (1b) Blessed be God, who lives for ever.\nHe scourges and then has mercy;\nhe casts down to the depths of the nether world,\nand he brings up from the great abyss.\nNo one can escape his hand.\nR. Blessed be God, who lives for ever.\nPraise him, you children of Israel, before the Gentiles,\nfor though he has scattered you among them,\nhe has shown you his greatness even there.\nR. Blessed be God, who lives for ever.\nSo now consider what he has done for you,\nand praise him with full voice.\nBless the Lord of righteousness,\nand exalt the King of ages.\nR. Blessed be God, who lives for ever.\nIn the land of my exile I praise him\nand show his power and majesty to a sinful nation.\nR. Blessed be God, who lives for ever.\nBless the Lord, all you his chosen ones,\nand may all of you praise his majesty.\nCelebrate days of gladness, and give him praise.\nR. Blessed be God, who lives for ever.",
+    "gospelAcclamation": "Mark 1:15",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Kingdom of God is at hand;\nrepent and believe in the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 9:1-6",
+    "gospelText": "Jesus summoned the Twelve and gave them power and authority\nover all demons and to cure diseases,\nand he sent them to proclaim the Kingdom of God\nand to heal the sick.\nHe said to them, “Take nothing for the journey,\nneither walking stick, nor sack, nor food, nor money,\nand let no one take a second tunic.\nWhatever house you enter, stay there and leave from there.\nAnd as for those who do not welcome you,\nwhen you leave that town,\nshake the dust from your feet in testimony against them.”\nThen they set out and went from village to village\nproclaiming the good news and curing diseases everywhere."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/092227.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/09-22.json"
+}

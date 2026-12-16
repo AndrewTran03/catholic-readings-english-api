@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-05",
+  "monthDay": "1/5",
+  "season": "Christmas",
+  "source": "usccb",
+  "title": "Memorial of Saint John Neumann, Bishop",
+  "lectionary": "213",
+  "readings": {
+    "firstReading": "1 John 4:7-10",
+    "firstReadingText": "Beloved, let us love one another,\nbecause love is of God;\neveryone who loves is begotten by God and knows God.\nWhoever is without love does not know God, for God is love.\nIn this way the love of God was revealed to us:\nGod sent his only-begotten Son into the world\nso that we might have life through him.\nIn this is love:\nnot that we have loved God, but that he loved us\nand sent his Son as expiation for our sins.",
+    "psalm": "Psalm 72:1-2, 3-4, 7-8",
+    "psalmRefrain": "Lord, every nation on earth will adore you.",
+    "psalmText": "R. (see 11) Lord, every nation on earth will adore you.\nO God, with your judgment endow the king,\nand with your justice, the king’s son;\nHe shall govern your people with justice\nand your afflicted ones with judgment.\nR. Lord, every nation on earth will adore you.\nThe mountains shall yield peace for the people,\nand the hills justice.\nHe shall defend the afflicted among the people,\nsave the children of the poor.\nR. Lord, every nation on earth will adore you.\nJustice shall flower in his days,\nand profound peace, till the moon be no more.\nMay he rule from sea to sea,\nand from the River to the ends of the earth.\nR. Lord, every nation on earth will adore you.",
+    "gospelAcclamation": "Luke 4:18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Lord has sent me to bring glad tidings to the poor\nand to proclaim liberty to captives.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 6:34-44",
+    "gospelText": "When Jesus saw the vast crowd, his heart was moved with pity for them,\nfor they were like sheep without a shepherd;\nand he began to teach them many things.\nBy now it was already late and his disciples approached him and said,\n“This is a deserted place and it is already very late.\nDismiss them so that they can go\nto the surrounding farms and villages\nand buy themselves something to eat.”\nHe said to them in reply,\n“Give them some food yourselves.”\nBut they said to him,\n“Are we to buy two hundred days’ wages worth of food\nand give it to them to eat?”\nHe asked them, “How many loaves do you have? Go and see.”\nAnd when they had found out they said,\n“Five loaves and two fish.”\nSo he gave orders to have them sit down in groups on the green grass.\nThe people took their places in rows by hundreds and by fifties.\nThen, taking the five loaves and the two fish and looking up to heaven,\nhe said the blessing, broke the loaves, and gave them to his disciples\nto set before the people;\nhe also divided the two fish among them all.\nThey all ate and were satisfied.\nAnd they picked up twelve wicker baskets full of fragments\nand what was left of the fish.\nThose who ate of the loaves were five thousand men."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/010527.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/01-05.json"
+}

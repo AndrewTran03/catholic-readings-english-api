@@ -1,0 +1,21 @@
+{
+  "date": "2027-07-20",
+  "monthDay": "7/20",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Sixteenth Week in Ordinary Time",
+  "lectionary": "396",
+  "readings": {
+    "firstReading": "Exodus 14:21—15:1",
+    "firstReadingText": "Moses stretched out his hand over the sea,\nand the LORD swept the sea\nwith a strong east wind throughout the night\nand so turned it into dry land.\nWhen the water was thus divided,\nthe children of Israel marched into the midst of the sea on dry land,\nwith the water like a wall to their right and to their left.\nThe Egyptians followed in pursuit;\nall Pharaoh’s horses and chariots and charioteers went after them\nright into the midst of the sea.\nIn the night watch just before dawn\nthe LORD cast through the column of the fiery cloud\nupon the Egyptian force a glance that threw it into a panic;\nand he so clogged their chariot wheels\nthat they could hardly drive.\nWith that the Egyptians sounded the retreat before Israel,\nbecause the LORD was fighting for them against the Egyptians.\nThen the LORD told Moses, “Stretch out your hand over the sea,\nthat the water may flow back upon the Egyptians,\nupon their chariots and their charioteers.”\nSo Moses stretched out his hand over the sea,\nand at dawn the sea flowed back to its normal depth.\nThe Egyptians were fleeing head on toward the sea,\nwhen the LORD hurled them into its midst.\nAs the water flowed back,\nit covered the chariots and the charioteers of Pharaoh’s whole army\nthat had followed the children of Israel into the sea.\nNot a single one of them escaped.\nBut the children of Israel had marched on dry land\nthrough the midst of the sea,\nwith the water like a wall to their right and to their left.\nThus the LORD saved Israel on that day\nfrom the power of the Egyptians.\nWhen Israel saw the Egyptians lying dead on the seashore\nand beheld the great power that the LORD\nhad shown against the Egyptians,\nthey feared the LORD and believed in him and in his servant Moses.\nThen Moses and the children of Israel sang this song to the LORD:\nI will sing to the LORD, for he is gloriously triumphant;\nhorse and chariot he has cast into the sea.",
+    "psalm": "Exodus 15:8-9, 10 and 12, 17",
+    "psalmRefrain": "Let us sing to the Lord; he has covered himself in glory.",
+    "psalmText": "R. (1b) Let us sing to the Lord; he has covered himself in glory.\nAt the breath of your anger the waters piled up,\nthe flowing waters stood like a mound,\nthe flood waters congealed in the midst of the sea.\nThe enemy boasted, “I will pursue and overtake them;\nI will divide the spoils and have my fill of them;\nI will draw my sword; my hand shall despoil them!”\nR. Let us sing to the Lord; he has covered himself in glory.\nWhen your wind blew, the sea covered them;\nlike lead they sank in the mighty waters.\nWhen you stretched out your right hand, the earth swallowed them!\nR. Let us sing to the Lord; he has covered himself in glory.\nAnd you brought them in and planted them on the mountain of your inheritance—\nthe place where you made your seat, O LORD,\nthe sanctuary, O LORD, which your hands established.\nR. Let us sing to the Lord; he has covered himself in glory.",
+    "gospelAcclamation": "John 14:23",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever loves me will keep my word,\nand my Father will love him\nand we will come to him.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 12:46-50",
+    "gospelText": "While Jesus was speaking to the crowds,\nhis mother and his brothers appeared outside,\nwishing to speak with him.\nSomeone told him, “Your mother and your brothers are standing outside,\nasking to speak with you.”\nBut he said in reply to the one who told him,\n“Who is my mother? Who are my brothers?”\nAnd stretching out his hand toward his disciples, he said,\n“Here are my mother and my brothers.\nFor whoever does the will of my heavenly Father\nis my brother, and sister, and mother.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/072027.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/07-20.json"
+}

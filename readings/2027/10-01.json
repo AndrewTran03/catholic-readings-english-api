@@ -1,0 +1,21 @@
+{
+  "date": "2027-10-01",
+  "monthDay": "10/1",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Thérèse of the Child Jesus, Virgin and Doctor of the Church",
+  "lectionary": "459",
+  "readings": {
+    "firstReading": "Baruch 1:15-22",
+    "firstReadingText": "During the Babylonian captivity, the exiles prayed:\n\"Justice is with the Lord, our God;\nand we today are flushed with shame,\nwe men of Judah and citizens of Jerusalem,\nthat we, with our kings and rulers\nand priests and prophets, and with our ancestors,\nhave sinned in the Lord's sight and disobeyed him.\nWe have neither heeded the voice of the Lord, our God,\nnor followed the precepts which the Lord set before us.\nFrom the time the Lord led our ancestors out of the land of Egypt\nuntil the present day,\nwe have been disobedient to the Lord, our God,\nand only too ready to disregard his voice.\nAnd the evils and the curse that the Lord enjoined upon Moses, his servant,\nat the time he led our ancestors forth from the land of Egypt\nto give us the land flowing with milk and honey,\ncling to us even today.\nFor we did not heed the voice of the Lord, our God,\nin all the words of the prophets whom he sent us,\nbut each one of us went off\nafter the devices of his own wicked heart,\nserved other gods,\nand did evil in the sight of the Lord, our God.\"",
+    "psalm": "Psalm 79:1b-2, 3-5, 8, 9",
+    "psalmRefrain": "For the glory of your name, O Lord, deliver us.",
+    "psalmText": "R. (9) For the glory of your name, O Lord, deliver us.\nO God, the nations have come into your inheritance;\nthey have defiled your holy temple,\nthey have laid Jerusalem in ruins.\nThey have given the corpses of your servants\nas food to the birds of heaven,\nthe flesh of your faithful ones to the beasts of the earth.\nR. For the glory of your name, O Lord, deliver us.\nThey have poured out their blood like water\nround about Jerusalem,\nand there is no one to bury them.\nWe have become the reproach of our neighbors,\nthe scorn and derision of those around us.\nO LORD, how long? Will you be angry forever?\nWill your jealousy burn like fire?\nR. For the glory of your name, O Lord, deliver us.\nRemember not against us the iniquities of the past;\nmay your compassion quickly come to us,\nfor we are brought very low.\nR. For the glory of your name, O Lord, deliver us.\nHelp us, O God our savior,\nbecause of the glory of your name;\nDeliver us and pardon our sins\nfor your name's sake.\nR. For the glory of your name, O Lord, deliver us.",
+    "gospelAcclamation": "Psalm 95:8",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIf today you hear his voice,\nharden not your hearts.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 10:13-16",
+    "gospelText": "Jesus said to them,\n\"Woe to you, Chorazin! Woe to you, Bethsaida!\nFor if the mighty deeds done in your midst\nhad been done in Tyre and Sidon,\nthey would long ago have repented,\nsitting in sackcloth and ashes.\nBut it will be more tolerable for Tyre and Sidon\nat the judgment than for you.\nAnd as for you, Capernaum, 'Will you be exalted to heaven?\nYou will go down to the netherworld.'\nWhoever listens to you listens to me.\nWhoever rejects you rejects me.\nAnd whoever rejects me rejects the one who sent me.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/100127.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/10-01.json"
+}

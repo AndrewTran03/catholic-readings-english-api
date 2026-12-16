@@ -1,0 +1,21 @@
+{
+  "date": "2027-12-11",
+  "monthDay": "12/11",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Saturday of the Second Week of Advent",
+  "lectionary": "186",
+  "readings": {
+    "firstReading": "Sirach 48:1-4, 9-11",
+    "firstReadingText": "In those days,\nlike a fire there appeared the prophet Elijah\nwhose words were as a flaming furnace.\nTheir staff of bread he shattered,\nin his zeal he reduced them to straits;\nBy the Lord's word he shut up the heavens\nand three times brought down fire.\nHow awesome are you, Elijah, in your wondrous deeds!\nWhose glory is equal to yours?\nYou were taken aloft in a whirlwind of fire,\nin a chariot with fiery horses.\nYou were destined, it is written, in time to come\nto put an end to wrath before the day of the LORD,\nTo turn back the hearts of fathers toward their sons,\nand to re-establish the tribes of Jacob.\nBlessed is he who shall have seen you\nand who falls asleep in your friendship.",
+    "psalm": "Psalm 80:2ac and 3b, 15-16, 18-19",
+    "psalmRefrain": "Lord, make us turn to you; let us see your face and we shall be saved.",
+    "psalmText": "R. (4) Lord, make us turn to you; let us see your face and we shall be saved.\nO shepherd of Israel, hearken,\nFrom your throne upon the cherubim, shine forth.\nRouse your power.\nR. Lord, make us turn to you; let us see your face and we shall be saved.\nOnce again, O LORD of hosts,\nlook down from heaven, and see;\nTake care of this vine,\nand protect what your right hand has planted\nthe son of man whom you yourself made strong.\nR. Lord, make us turn to you; let us see your face and we shall be saved.\nMay your help be with the man of your right hand,\nwith the son of man whom you yourself made strong.\nThen we will no more withdraw from you;\ngive us new life, and we will call upon your name.\nR. Lord, make us turn to you; let us see your face and we shall be saved.",
+    "gospelAcclamation": "Luke 3:4, 6",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nPrepare the way of the Lord, make straight his paths:\nAll flesh shall see the salvation of God.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 17:9a, 10-13",
+    "gospelText": "As they were coming down from the mountain,\nthe disciples asked Jesus,\n\"Why do the scribes say that Elijah must come first?\"\nHe said in reply,\"Elijah will indeed come and restore all things;\nbut I tell you that Elijah has already come,\nand they did not recognize him but did to him whatever they pleased.\nSo also will the Son of Man suffer at their hands.\"\nThen the disciples understood\nthat he was speaking to them of John the Baptist."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/121127.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/12-11.json"
+}

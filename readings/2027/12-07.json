@@ -1,0 +1,20 @@
+{
+  "date": "2027-12-07",
+  "monthDay": "12/7",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Memorial of Saint Ambrose, Bishop and Doctor of the Church",
+  "lectionary": "182",
+  "readings": {
+    "firstReading": "Isaiah 40:1-11",
+    "firstReadingText": "Comfort, give comfort to my people,\nsays your God.\nSpeak tenderly to Jerusalem, and proclaim to her\nthat her service is at an end,\nher guilt is expiated;\nIndeed, she has received from the hand of the LORD\ndouble for all her sins.\nA voice cries out:\nIn the desert prepare the way of the LORD!\nMake straight in the wasteland a highway for our God!\nEvery valley shall be filled in,\nevery mountain and hill shall be made low;\nThe rugged land shall be made a plain,\nthe rough country, a broad valley.\nThen the glory of the LORD shall be revealed,\nand all people shall see it together;\nfor the mouth of the LORD has spoken.\nA voice says,\"Cry out!\"\nI answer,\"What shall I cry out?\"\n\"All flesh is grass,\nand all their glory like the flower of the field.\nThe grass withers, the flower wilts,\nwhen the breath of the LORD blows upon it.\nSo then, the people is the grass.\nThough the grass withers and the flower wilts,\nthe word of our God stands forever.\"\nGo up onto a high mountain,\nZion, herald of glad tidings;\nCry out at the top of your voice,\nJerusalem, herald of good news!\nFear not to cry out\nand say to the cities of Judah:\nHere is your God!\nHere comes with power\nthe Lord GOD,\nwho rules by his strong arm;\nHere is his reward with him,\nhis recompense before him.\nLike a shepherd he feeds his flock;\nin his arms he gathers the lambs,\nCarrying them in his bosom,\nand leading the ewes with care.",
+    "psalm": "Psalm 96:1-2, 3 and 10ac, 11-12, 13",
+    "psalmRefrain": "The Lord our God comes with power.",
+    "psalmText": "R.(see Isaiah 40:10ab) The Lord our God comes with power.\nSing to the LORD a new song;\nsing to the LORD, all you lands.\nSing to the LORD; bless his name;\nannounce his salvation, day after day.\nR. The Lord our God comes with power.\nTell his glory among the nations;\namong all peoples, his wondrous deeds.\nSay among the nations: The LORD is king;\nhe governs the peoples with equity.\nR. The Lord our God comes with power.\nLet the heavens be glad and the earth rejoice;\nlet the sea and what fills it resound;\nlet the plains be joyful and all that is in them!\nThen let all the trees of the forest rejoice.\nR. The Lord our God comes with power.\nThey shall exult before the LORD, for he comes;\nfor he comes to rule the earth.\nHe shall rule the world with justice\nand the peoples with his constancy.\nR. The Lord our God comes with power.",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe day of the Lord is near;\nBehold, he comes to save us.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 18:12-14",
+    "gospelText": "Jesus said to his disciples:\n\"What is your opinion?\nIf a man has a hundred sheep and one of them goes astray,\nwill he not leave the ninety-nine in the hills\nand go in search of the stray?\nAnd if he finds it, amen, I say to you, he rejoices more over it\nthan over the ninety-nine that did not stray.\nIn just the same way, it is not the will of your heavenly Father\nthat one of these little ones be lost.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/120727.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/12-07.json"
+}

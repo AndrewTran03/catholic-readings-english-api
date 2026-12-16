@@ -1,0 +1,20 @@
+{
+  "date": "2027-12-23",
+  "monthDay": "12/23",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Thursday of the Fourth Week of Advent",
+  "lectionary": "199",
+  "readings": {
+    "firstReading": "Malachi 3:1-4, 23-24",
+    "firstReadingText": "Thus says the Lord GOD:\nLo, I am sending my messenger\nto prepare the way before me;\nAnd suddenly there will come to the temple\nthe LORD whom you seek,\nAnd the messenger of the covenant whom you desire.\nYes, he is coming, says the LORD of hosts.\nBut who will endure the day of his coming?\nAnd who can stand when he appears?\nFor he is like the refiner’s fire,\nor like the fuller’s lye.\nHe will sit refining and purifying silver,\nand he will purify the sons of Levi,\nRefining them like gold or like silver\nthat they may offer due sacrifice to the LORD.\nThen the sacrifice of Judah and Jerusalem\nwill please the LORD,\nas in the days of old, as in years gone by.\nLo, I will send you\nElijah, the prophet,\nBefore the day of the LORD comes,\nthe great and terrible day,\nTo turn the hearts of the fathers to their children,\nand the hearts of the children to their fathers,\nLest I come and strike\nthe land with doom.",
+    "psalm": "Psalm 25:4-5ab, 8-9, 10 and 14",
+    "psalmRefrain": "Lift up your heads and see; your redemption is near at hand.",
+    "psalmText": "R. (see Luke 21:28) Lift up your heads and see; your redemption is near at hand.\nYour ways, O LORD, make known to me;\nteach me your paths,\nGuide me in your truth and teach me,\nfor you are God my savior.\nR. Lift up your heads and see; your redemption is near at hand.\nGood and upright is the LORD;\nthus he shows sinners the way.\nHe guides the humble to justice,\nhe teaches the humble his way.\nR. Lift up your heads and see; your redemption is near at hand.\nAll the paths of the LORD are kindness and constancy\ntoward those who keep his covenant and his decrees.\nThe friendship of the LORD is with those who fear him,\nand his covenant, for their instruction.\nR. Lift up your heads and see; your redemption is near at hand.",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nO King of all nations and keystone of the Church;\ncome and save man, whom you formed from the dust!\nR. Alleluia, alleluia.",
+    "gospel": "Luke 1:57-66",
+    "gospelText": "When the time arrived for Elizabeth to have her child\nshe gave birth to a son.\nHer neighbors and relatives heard\nthat the Lord had shown his great mercy toward her,\nand they rejoiced with her.\nWhen they came on the eighth day to circumcise the child,\nthey were going to call him Zechariah after his father,\nbut his mother said in reply,\n“No. He will be called John.”\nBut they answered her,\n“There is no one among your relatives who has this name.”\nSo they made signs, asking his father what he wished him to be called.\nHe asked for a tablet and wrote, “John is his name,”\nand all were amazed.\nImmediately his mouth was opened, his tongue freed,\nand he spoke blessing God.\nThen fear came upon all their neighbors,\nand all these matters were discussed\nthroughout the hill country of Judea.\nAll who heard these things took them to heart, saying,\n“What, then, will this child be?\nFor surely the hand of the Lord was with him.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/122327.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/12-23.json"
+}

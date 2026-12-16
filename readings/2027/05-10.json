@@ -1,0 +1,21 @@
+{
+  "date": "2027-05-10",
+  "monthDay": "5/10",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Monday of the Seventh Week of Easter",
+  "lectionary": "297",
+  "readings": {
+    "firstReading": "Acts 19:1-8",
+    "firstReadingText": "While Apollos was in Corinth,\nPaul traveled through the interior of the country\nand down to Ephesus where he found some disciples.\nHe said to them,\n\"Did you receive the Holy Spirit when you became believers?\"\nThey answered him,\n\"We have never even heard that there is a Holy Spirit.\"\nHe said,\"How were you baptized?\"\nThey replied,\"With the baptism of John.\"\nPaul then said,\"John baptized with a baptism of repentance,\ntelling the people to believe in the one who was to come after him,\nthat is, in Jesus.\"\nWhen they heard this,\nthey were baptized in the name of the Lord Jesus.\nAnd when Paul laid his hands on them,\nthe Holy Spirit came upon them,\nand they spoke in tongues and prophesied.\nAltogether there were about twelve men.\nHe entered the synagogue, and for three months debated boldly\nwith persuasive arguments about the Kingdom of God.",
+    "psalm": "Psalm 68:2-3ab, 4-5acd, 6-7ab",
+    "psalmRefrain": "Sing to God, O kingdoms of the earth.",
+    "psalmText": "R. (33a) Sing to God, O kingdoms of the earth.\nor:\nR. Alleluia.\nGod arises; his enemies are scattered,\nand those who hate him flee before him.\nAs smoke is driven away, so are they driven;\nas wax melts before the fire.\nR. Sing to God, O kingdoms of the earth.\nor:\nR. Alleluia.\nBut the just rejoice and exult before God;\nthey are glad and rejoice.\nSing to God, chant praise to his name;\nwhose name is the LORD.\nR. Sing to God, O kingdoms of the earth.\nor:\nR. Alleluia.\nThe father of orphans and the defender of widows\nis God in his holy dwelling.\nGod gives a home to the forsaken;\nhe leads forth prisoners to prosperity.\nR. Sing to God, O kingdoms of the earth.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "Colossians 3:1",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIf then you were raised with Christ,\nseek what is above,\nwhere Christ is seated at the right hand of God.\nR. Alleluia, alleluia.",
+    "gospel": "John 16:29-33",
+    "gospelText": "The disciples said to Jesus,\n\"Now you are talking plainly, and not in any figure of speech.\nNow we realize that you know everything\nand that you do not need to have anyone question you.\nBecause of this we believe that you came from God.\"\nJesus answered them,\"Do you believe now?\nBehold, the hour is coming and has arrived\nwhen each of you will be scattered to his own home\nand you will leave me alone.\nBut I am not alone, because the Father is with me.\nI have told you this so that you might have peace in me.\nIn the world you will have trouble,\nbut take courage, I have conquered the world.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/051027.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/05-10.json"
+}

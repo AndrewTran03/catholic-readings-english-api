@@ -1,0 +1,21 @@
+{
+  "date": "2027-07-28",
+  "monthDay": "7/28",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Seventeenth Week in Ordinary Time",
+  "lectionary": "403",
+  "readings": {
+    "firstReading": "Exodus 34:29-35",
+    "firstReadingText": "As Moses came down from Mount Sinai\nwith the two tablets of the commandments in his hands,\nhe did not know that the skin of his face had become radiant\nwhile he conversed with the LORD.\nWhen Aaron, then, and the other children of Israel saw Moses\nand noticed how radiant the skin of his face had become,\nthey were afraid to come near him.\nOnly after Moses called to them did Aaron\nand all the rulers of the community come back to him.\nMoses then spoke to them.\nLater on, all the children of Israel came up to him,\nand he enjoined on them all that the LORD\nhad told him on Mount Sinai.\nWhen he finished speaking with them,\nhe put a veil over his face.\nWhenever Moses entered the presence of the LORD to converse with him,\nhe removed the veil until he came out again.\nOn coming out, he would tell the children of Israel\nall that had been commanded.\nThen the children of Israel would see\nthat the skin of Moses' face was radiant;\nso he would again put the veil over his face\nuntil he went in to converse with the LORD.",
+    "psalm": "Psalm 99:5, 6, 7, 9",
+    "psalmRefrain": "Holy is the Lord our God.",
+    "psalmText": "R. (see 9c) Holy is the Lord our God.\nExtol the LORD, our God,\nand worship at his footstool;\nholy is he!\nR. Holy is the Lord our God.\nMoses and Aaron were among his priests,\nand Samuel, among those who called upon his name;\nthey called upon the LORD, and he answered them.\nR. Holy is the Lord our God.\nFrom the pillar of cloud he spoke to them;\nthey heard his decrees and the law he gave them.\nR. Holy is the Lord our God.\nExtol the LORD, our God,\nand worship at his holy mountain;\nfor holy is the LORD, our God.\nR. Holy is the Lord our God.",
+    "gospelAcclamation": "John 15:15b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI call you my friends, says the Lord,\nfor I have made known to you all that the Father has told me.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 13:44-46",
+    "gospelText": "Jesus said to his disciples:\n\"The Kingdom of heaven is like a treasure buried in a field,\nwhich a person finds and hides again,\nand out of joy goes and sells all that he has and buys that field.\nAgain, the Kingdom of heaven is like a merchant\nsearching for fine pearls.\nWhen he finds a pearl of great price,\nhe goes and sells all that he has and buys it.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/072827.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/07-28.json"
+}

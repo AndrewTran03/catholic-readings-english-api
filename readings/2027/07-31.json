@@ -1,0 +1,21 @@
+{
+  "date": "2027-07-31",
+  "monthDay": "7/31",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Ignatius of Loyola, Priest",
+  "lectionary": "406",
+  "readings": {
+    "firstReading": "Leviticus 25:1, 8-17",
+    "firstReadingText": "The LORD said to Moses on Mount Sinai,\n\"Seven weeks of years shall you count–seven times seven years–\nso that the seven cycles amount to forty-nine years.\nThen, on the tenth day of the seventh month, let the trumpet resound;\non this, the Day of Atonement, the trumpet blast shall re-echo\nthroughout your land.\nThis fiftieth year you shall make sacred\nby proclaiming liberty in the land for all its inhabitants.\nIt shall be a jubilee for you,\nwhen every one of you shall return to his own property,\nevery one to his own family estate.\nIn this fiftieth year, your year of jubilee,\nyou shall not sow, nor shall you reap the aftergrowth\nor pick the grapes from the untrimmed vines.\nSince this is the jubilee, which shall be sacred for you,\nyou may not eat of its produce,\nexcept as taken directly from the field.\n\"In this year of jubilee, then,\nevery one of you shall return to his own property.\nTherefore, when you sell any land to your neighbor\nor buy any from him, do not deal unfairly.\nOn the basis of the number of years since the last jubilee\nshall you purchase the land from your neighbor;\nand so also, on the basis of the number of years for crops,\nshall he sell it to you.\nWhen the years are many, the price shall be so much the more;\nwhen the years are few, the price shall be so much the less.\nFor it is really the number of crops that he sells you.\nDo not deal unfairly, then; but stand in fear of your God.\nI, the LORD, am your God.\"",
+    "psalm": "Psalm 67:2-3, 5, 7-8",
+    "psalmRefrain": "O God, let all the nations praise you!",
+    "psalmText": "R. (4) O God, let all the nations praise you!\nMay God have pity on us and bless us;\nmay he let his face shine upon us.\nSo may your way be known upon earth;\namong all nations, your salvation.\nR. O God, let all the nations praise you!\nMay the nations be glad and exult\nbecause you rule the peoples in equity;\nthe nations on the earth you guide.\nR. O God, let all the nations praise you!\nThe earth has yielded its fruits;\nGod, our God, has blessed us.\nMay God bless us,\nand may all the ends of the earth fear him!\nR. O God, let all the nations praise you!",
+    "gospelAcclamation": "Matthew 5:10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are they who are persecuted for the sake of righteousness\nfor theirs is the Kingdom of heaven.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 14:1-12",
+    "gospelText": "Herod the tetrarch heard of the reputation of Jesus\nand said to his servants,\"This man is John the Baptist.\nHe has been raised from the dead;\nthat is why mighty powers are at work in him.\"\nNow Herod had arrested John, bound him, and put him in prison\non account of Herodias, the wife of his brother Philip,\nfor John had said to him,\n\"It is not lawful for you to have her.\"\nAlthough he wanted to kill him, he feared the people,\nfor they regarded him as a prophet.\nBut at a birthday celebration for Herod,\nthe daughter of Herodias performed a dance before the guests\nand delighted Herod so much\nthat he swore to give her whatever she might ask for.\nPrompted by her mother, she said,\n\"Give me here on a platter the head of John the Baptist.\"\nThe king was distressed,\nbut because of his oaths and the guests who were present,\nhe ordered that it be given, and he had John beheaded in the prison.\nHis head was brought in on a platter and given to the girl,\nwho took it to her mother.\nHis disciples came and took away the corpse\nand buried him; and they went and told Jesus."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/073127.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/07-31.json"
+}

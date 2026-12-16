@@ -1,0 +1,21 @@
+{
+  "date": "2027-11-30",
+  "monthDay": "11/30",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Feast of Saint Andrew, Apostle",
+  "lectionary": "684",
+  "readings": {
+    "firstReading": "Romans 10:9-18",
+    "firstReadingText": "Brothers and sisters:\nIf you confess with your mouth that Jesus is Lord\nand believe in your heart that God raised him from the dead,\nyou will be saved.\nFor one believes with the heart and so is justified,\nand one confesses with the mouth and so is saved.\nThe Scripture says,\nNo one who believes in him will be put to shame.\nThere is no distinction between Jew and Greek;\nthe same Lord is Lord of all,\nenriching all who call upon him.\nFor everyone who calls on the name of the Lord will be saved.\nBut how can they call on him in whom they have not believed?\nAnd how can they believe in him of whom they have not heard?\nAnd how can they hear without someone to preach?\nAnd how can people preach unless they are sent?\nAs it is written,\nHow beautiful are the feet of those who bring the good news!\nBut not everyone has heeded the good news;\nfor Isaiah says, Lord, who has believed what was heard from us?\nThus faith comes from what is heard,\nand what is heard comes through the word of Christ.\nBut I ask, did they not hear?\nCertainly they did; for\nTheir voice has gone forth to all the earth,\nand their words to the ends of the world.",
+    "psalm": "Psalm 19:8, 9, 10, 11",
+    "psalmRefrain": "The judgments of the Lord are true, and all of them are just.",
+    "psalmText": "R. (10) The judgments of the Lord are true, and all of them are just.\nor:\nR. (John 6:63) Your words, Lord, are Spirit and life.\nThe law of the LORD is perfect,\nrefreshing the soul;\nThe decree of the LORD is trustworthy,\ngiving wisdom to the simple.\nR. The judgments of the Lord are true, and all of them are just.\nor:\nR. Your words, Lord, are Spirit and life.\nThe precepts of the LORD are right,\nrejoicing the heart;\nThe command of the LORD is clear,\nenlightening the eye.\nR. The judgments of the Lord are true, and all of them are just.\nor:\nR. Your words, Lord, are Spirit and life.\nThe fear of the LORD is pure,\nenduring forever;\nThe ordinances of the LORD are true,\nall of them just.\nR. The judgments of the Lord are true, and all of them are just.\nor:\nR. Your words, Lord, are Spirit and life.\nThey are more precious than gold,\nthan a heap of purest gold;\nSweeter also than syrup\nor honey from the comb.\nR. The judgments of the Lord are true, and all of them are just.\nor:\nR. Your words, Lord, are Spirit and life.",
+    "gospelAcclamation": "Matthew 4:19",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nCome after me, says the Lord,\nand I will make you fishers of men.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 4:18-22",
+    "gospelText": "As Jesus was walking by the Sea of Galilee, he saw two brothers,\nSimon who is called Peter, and his brother Andrew,\ncasting a net into the sea; they were fishermen.\nHe said to them,\n“Come after me, and I will make you fishers of men.”\nAt once they left their nets and followed him.\nHe walked along from there and saw two other brothers,\nJames, the son of Zebedee, and his brother John.\nThey were in a boat, with their father Zebedee, mending their nets.\nHe called them, and immediately they left their boat and their father\nand followed him."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/113027.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/11-30.json"
+}

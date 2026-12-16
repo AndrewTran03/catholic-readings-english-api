@@ -1,0 +1,21 @@
+{
+  "date": "2027-06-07",
+  "monthDay": "6/7",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Tenth Week in Ordinary Time",
+  "lectionary": "359",
+  "readings": {
+    "firstReading": "2 Corinthians 1:1-7",
+    "firstReadingText": "Paul, an Apostle of Christ Jesus by the will of God,\nand Timothy our brother,\nto the Church of God that is at Corinth,\nwith all the holy ones throughout Achaia:\ngrace to you and peace from God our Father and the Lord Jesus Christ.\nBlessed be the God and Father of our Lord Jesus Christ,\nthe Father of compassion and the God of all encouragement,\nwho encourages us in our every affliction,\nso that we may be able to encourage\nthose who are in any affliction\nwith the encouragement with which we ourselves are encouraged by God.\nFor as Christ's sufferings overflow to us,\nso through Christ does our encouragement also overflow.\nIf we are afflicted,\nit is for your encouragement and salvation;\nif we are encouraged,\nit is for your encouragement,\nwhich enables you to endure the same sufferings that we suffer.\nOur hope for you is firm,\nfor we know that as you share in the sufferings,\nyou also share in the encouragement.",
+    "psalm": "Psalm 34:2-3, 4-5, 6-7, 8-9",
+    "psalmRefrain": "Taste and see the goodness of the Lord.",
+    "psalmText": "R. (9a) Taste and see the goodness of the Lord.\nI will bless the LORD at all times;\nhis praise shall be ever in my mouth.\nLet my soul glory in the LORD;\nthe lowly will hear me and be glad.\nR. Taste and see the goodness of the Lord.\nGlorify the LORD with me,\nlet us together extol his name.\nI sought the LORD, and he answered me\nand delivered me from all my fears.\nR. Taste and see the goodness of the Lord.\nLook to him that you may be radiant with joy,\nand your faces may not blush with shame.\nWhen the poor one called out, the LORD heard,\nand from all his distress he saved him.\nR. Taste and see the goodness of the Lord.\nThe angel of the LORD encamps\naround those who fear him, and delivers them.\nTaste and see how good the LORD is;\nblessed the man who takes refuge in him.\nR. Taste and see the goodness of the Lord.",
+    "gospelAcclamation": "Matthew 5:12a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nRejoice and be glad;\nfor your reward will be great in heaven.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 5:1-12",
+    "gospelText": "When Jesus saw the crowds, he went up the mountain,\nand after he had sat down, his disciples came to him.\nHe began to teach them, saying:\n\"Blessed are the poor in spirit,\nfor theirs is the Kingdom of heaven.\nBlessed are they who mourn,\nfor they will be comforted.\nBlessed are the meek,\nfor they will inherit the land.\nBlessed are they who hunger and thirst for righteousness,\nfor they will be satisfied.\nBlessed are the merciful,\nfor they will be shown mercy.\nBlessed are the clean of heart,\nfor they will see God.\nBlessed are the peacemakers,\nfor they will be called children of God.\nBlessed are they who are persecuted for the sake of righteousness,\nfor theirs is the Kingdom of heaven.\nBlessed are you when they insult you and persecute you\nand utter every kind of evil against you falsely because of me.\nRejoice and be glad,\nfor your reward will be great in heaven.\nThus they persecuted the prophets who were before you.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/060727.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/06-07.json"
+}

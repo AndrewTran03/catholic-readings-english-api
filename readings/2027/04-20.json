@@ -1,0 +1,21 @@
+{
+  "date": "2027-04-20",
+  "monthDay": "4/20",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Tuesday of the Fourth Week of Easter",
+  "lectionary": "280",
+  "readings": {
+    "firstReading": "Acts 11:19-26",
+    "firstReadingText": "Those who had been scattered by the persecution\nthat arose because of Stephen\nwent as far as Phoenicia, Cyprus, and Antioch,\npreaching the word to no one but Jews.\nThere were some Cypriots and Cyrenians among them, however,\nwho came to Antioch and began to speak to the Greeks as well,\nproclaiming the Lord Jesus.\nThe hand of the Lord was with them\nand a great number who believed turned to the Lord.\nThe news about them reached the ears of the Church in Jerusalem,\nand they sent Barnabas to go to Antioch.\nWhen he arrived and saw the grace of God,\nhe rejoiced and encouraged them all\nto remain faithful to the Lord in firmness of heart,\nfor he was a good man, filled with the Holy Spirit and faith.\nAnd a large number of people was added to the Lord.\nThen he went to Tarsus to look for Saul,\nand when he had found him he brought him to Antioch.\nFor a whole year they met with the Church\nand taught a large number of people,\nand it was in Antioch that the disciples\nwere first called Christians.",
+    "psalm": "Psalm 87:1b-3, 4-5, 6-7",
+    "psalmRefrain": "All you nations, praise the Lord.",
+    "psalmText": "R. (117:1a) All you nations, praise the Lord.\nor:\nR. Alleluia.\nHis foundation upon the holy mountains\nthe LORD loves:\nThe gates of Zion,\nmore than any dwelling of Jacob.\nGlorious things are said of you,\nO city of God!\nR. All you nations, praise the Lord.\nor:\nR. Alleluia.\nI tell of Egypt and Babylon\namong those who know the LORD;\nOf Philistia, Tyre, Ethiopia:\n“This man was born there.”\nAnd of Zion they shall say:\n“One and all were born in her;\nAnd he who has established her\nis the Most High LORD.”\nR. All you nations, praise the Lord.\nor:\nR. Alleluia.\nThey shall note, when the peoples are enrolled:\n“This man was born there.”\nAnd all shall sing, in their festive dance:\n“My home is within you.”\nR. All you nations, praise the Lord.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 10:27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
+    "gospel": "John 10:22-30",
+    "gospelText": "The feast of the Dedication was taking place in Jerusalem.\nIt was winter.\nAnd Jesus walked about in the temple area on the Portico of Solomon.\nSo the Jews gathered around him and said to him,\n“How long are you going to keep us in suspense?\nIf you are the Christ, tell us plainly.”\nJesus answered them, “I told you and you do not believe.\nThe works I do in my Father’s name testify to me.\nBut you do not believe, because you are not among my sheep.\nMy sheep hear my voice;\nI know them, and they follow me.\nI give them eternal life, and they shall never perish.\nNo one can take them out of my hand.\nMy Father, who has given them to me, is greater than all,\nand no one can take them out of the Father’s hand.\nThe Father and I are one.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/042027.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/04-20.json"
+}

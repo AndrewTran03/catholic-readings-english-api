@@ -1,0 +1,21 @@
+{
+  "date": "2027-11-29",
+  "monthDay": "11/29",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Monday of the First Week of Advent",
+  "lectionary": "175",
+  "readings": {
+    "firstReading": "Isaiah 4:2-6",
+    "firstReadingText": "On that day,\nThe branch of the LORD will be luster and glory,\nand the fruit of the earth will be honor and splendor\nfor the survivors of Israel.\nHe who remains in Zion\nand he who is left in Jerusalem\nWill be called holy:\nevery one marked down for life in Jerusalem.\nWhen the LORD washes away\nthe filth of the daughters of Zion,\nAnd purges Jerusalem's blood from her midst\nwith a blast of searing judgment,\nThen will the LORD create,\nover the whole site of Mount Zion\nand over her place of assembly,\nA smoking cloud by day\nand a light of flaming fire by night.\nFor over all, the LORD's glory will be shelter and protection:\nshade from the parching heat of day,\nrefuge and cover from storm and rain.",
+    "psalm": "Psalm 122:1-2, 3-4b, 4cd-5, 6-7, 8-9",
+    "psalmRefrain": "Let us go rejoicing to the house of the Lord.",
+    "psalmText": "R. Let us go rejoicing to the house of the Lord.\nI rejoiced because they said to me,\n\"We will go up to the house of the LORD.\"\nAnd now we have set foot\nwithin your gates, O Jerusalem.\nR. Let us go rejoicing to the house of the Lord.\nJerusalem, built as a city\nwith compact unity.\nTo it the tribes go up,\nthe tribes of the LORD.\nR. Let us go rejoicing to the house of the Lord.\nAccording to the decree for Israel,\nto give thanks to the name of the LORD.\nIn it are set up judgment seats,\nseats for the house of David.\nR. Let us go rejoicing to the house of the Lord.\nPray for the peace of Jerusalem!\nMay those who love you prosper!\nMay peace be within your walls,\nprosperity in your buildings.\nR. Let us go rejoicing to the house of the Lord.\nBecause of my relatives and friends\nI will say,\"Peace be within you!\"\nBecause of the house of the LORD, our God,\nI will pray for your good.\nR. Let us go rejoicing to the house of the Lord.",
+    "gospelAcclamation": "See Psalm 80:4",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nCome and save us, LORD our God;\nLet your face shine upon us, that we may be saved.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 8:5-11",
+    "gospelText": "When Jesus entered Capernaum,\na centurion approached him and appealed to him, saying,\n\"Lord, my servant is lying at home paralyzed, suffering dreadfully.\"\nHe said to him,\"I will come and cure him.\"\nThe centurion said in reply,\n\"Lord, I am not worthy to have you enter under my roof;\nonly say the word and my servant will be healed.\nFor I too am a man subject to authority,\nwith soldiers subject to me.\nAnd I say to one, 'Go,' and he goes;\nand to another, 'Come here,' and he comes;\nand to my slave, 'Do this,' and he does it.\"\nWhen Jesus heard this, he was amazed and said to those following him,\n\"Amen, I say to you, in no one in Israel have I found such faith.\nI say to you, many will come from the east and the west,\nand will recline with Abraham, Isaac, and Jacob\nat the banquet in the Kingdom of heaven.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/112927.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/11-29.json"
+}

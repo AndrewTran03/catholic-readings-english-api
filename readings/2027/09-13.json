@@ -1,0 +1,21 @@
+{
+  "date": "2027-09-13",
+  "monthDay": "9/13",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint John Chrysostom, Bishop and Doctor of the Church",
+  "lectionary": "443",
+  "readings": {
+    "firstReading": "1 Timothy 2:1-8",
+    "firstReadingText": "Beloved:\nFirst of all, I ask that supplications, prayers,\npetitions, and thanksgivings be offered for everyone,\nfor kings and for all in authority,\nthat we may lead a quiet and tranquil life\nin all devotion and dignity.\nThis is good and pleasing to God our savior,\nwho wills everyone to be saved\nand to come to knowledge of the truth.\nFor there is one God.\nThere is also one mediator between God and men,\nthe man Christ Jesus,\nwho gave himself as ransom for all.\nThis was the testimony at the proper time.\nFor this I was appointed preacher and Apostle\n(I am speaking the truth, I am not lying),\nteacher of the Gentiles in faith and truth.\nIt is my wish, then, that in every place the men should pray,\nlifting up holy hands, without anger or argument.",
+    "psalm": "Psalm 28:2, 7, 8-9",
+    "psalmRefrain": "Blessed be the Lord, for he has heard my prayer.",
+    "psalmText": "R. (6) Blessed be the Lord, for he has heard my prayer.\nHear the sound of my pleading, when I cry to you,\nlifting up my hands toward your holy shrine.\nR. Blessed be the Lord, for he has heard my prayer.\nThe LORD is my strength and my shield.\nIn him my heart trusts, and I find help;\nthen my heart exults, and with my song I give him thanks.\nR. Blessed be the Lord, for he has heard my prayer.\nThe LORD is the strength of his people,\nthe saving refuge of his anointed.\nSave your people, and bless your inheritance;\nfeed them, and carry them forever!\nR. Blessed be the Lord, for he has heard my prayer.",
+    "gospelAcclamation": "John 3:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nGod so loved the world that he gave his only-begotten Son,\nso that everyone who believes in him might have eternal life.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 7:1-10",
+    "gospelText": "When Jesus had finished all his words to the people,\nhe entered Capernaum.\nA centurion there had a slave who was ill and about to die,\nand he was valuable to him.\nWhen he heard about Jesus, he sent elders of the Jews to him,\nasking him to come and save the life of his slave.\nThey approached Jesus and strongly urged him to come, saying,\n\"He deserves to have you do this for him,\nfor he loves our nation and he built the synagogue for us.\"\nAnd Jesus went with them,\nbut when he was only a short distance from the house,\nthe centurion sent friends to tell him,\n\"Lord, do not trouble yourself,\nfor I am not worthy to have you enter under my roof.\nTherefore, I did not consider myself worthy to come to you;\nbut say the word and let my servant be healed.\nFor I too am a person subject to authority,\nwith soldiers subject to me.\nAnd I say to one, Go, and he goes;\nand to another, Come here, and he comes;\nand to my slave, Do this, and he does it.\"\nWhen Jesus heard this he was amazed at him\nand, turning, said to the crowd following him,\n\"I tell you, not even in Israel have I found such faith.\"\nWhen the messengers returned to the house,\nthey found the slave in good health."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/091327.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/09-13.json"
+}

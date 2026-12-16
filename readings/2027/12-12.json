@@ -1,0 +1,23 @@
+{
+  "date": "2027-12-12",
+  "monthDay": "12/12",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Third Sunday of Advent",
+  "lectionary": "9",
+  "readings": {
+    "firstReading": "Zephaniah 3:14-18a",
+    "firstReadingText": "Shout for joy, O daughter Zion!\nSing joyfully, O Israel!\nBe glad and exult with all your heart,\nO daughter Jerusalem!\nThe LORD has removed the judgment against you\nhe has turned away your enemies;\nthe King of Israel, the LORD, is in your midst,\nyou have no further misfortune to fear.\nOn that day, it shall be said to Jerusalem:\nFear not, O Zion, be not discouraged!\nThe LORD, your God, is in your midst,\na mighty savior;\nhe will rejoice over you with gladness,\nand renew you in his love,\nhe will sing joyfully because of you,\nas one sings at festivals.",
+    "psalm": "Isaiah 12:2-3, 4, 5-6.",
+    "psalmRefrain": "Cry out with joy and gladness: for among you is the great and Holy One of Israel.",
+    "psalmText": "R. (6) Cry out with joy and gladness: for among you is the great and Holy One of Israel.\nGod indeed is my savior;\nI am confident and unafraid.\nMy strength and my courage is the LORD,\nand he has been my savior.\nWith joy you will draw water\nat the fountain of salvation.\nR. Cry out with joy and gladness: for among you is the great and Holy One of Israel.\nGive thanks to the LORD, acclaim his name;\namong the nations make known his deeds,\nproclaim how exalted is his name.\nR. Cry out with joy and gladness: for among you is the great and Holy One of Israel.\nSing praise to the LORD for his glorious achievement;\nlet this be known throughout all the earth.\nShout with exultation, O city of Zion,\nfor great in your midst\nis the Holy One of Israel!\nR. Cry out with joy and gladness: for among you is the great and Holy One of Israel.",
+    "secondReading": "Philippians 4:4-7",
+    "secondReadingText": "Brothers and sisters:\nRejoice in the Lord always.\nI shall say it again: rejoice!\nYour kindness should be known to all.\nThe Lord is near.\nHave no anxiety at all, but in everything,\nby prayer and petition, with thanksgiving,\nmake your requests known to God.\nThen the peace of God that surpasses all understanding\nwill guard your hearts and minds in Christ Jesus.",
+    "gospelAcclamation": "Isaiah 61:1 (cited in Luke 4:18)",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Spirit of the Lord is upon me,\nbecause he has anointed me\nto bring glad tidings to the poor.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 3:10-18",
+    "gospelText": "The crowds asked John the Baptist,\n“What should we do?”\nHe said to them in reply,\n“Whoever has two cloaks\nshould share with the person who has none.\nAnd whoever has food should do likewise.”\nEven tax collectors came to be baptized and they said to him,\n“Teacher, what should we do?”\nHe answered them,\n“Stop collecting more than what is prescribed.”\nSoldiers also asked him,\n“And what is it that we should do?”\nHe told them,\n“Do not practice extortion,\ndo not falsely accuse anyone,\nand be satisfied with your wages.”\nNow the people were filled with expectation,\nand all were asking in their hearts\nwhether John might be the Christ.\nJohn answered them all, saying,\n“I am baptizing you with water,\nbut one mightier than I is coming.\nI am not worthy to loosen the thongs of his sandals.\nHe will baptize you with the Holy Spirit and fire.\nHis winnowing fan is in his hand to clear his threshing floor\nand to gather the wheat into his barn,\nbut the chaff he will burn with unquenchable fire.”\nExhorting them in many other ways,\nhe preached good news to the people."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/121227.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/12-12.json"
+}

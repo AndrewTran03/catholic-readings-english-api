@@ -1,0 +1,21 @@
+{
+  "date": "2027-10-19",
+  "monthDay": "10/19",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saints John de Brébeuf and Isaac Jogues, Priests, and Companions, Martyrs",
+  "lectionary": "474",
+  "readings": {
+    "firstReading": "Romans 5:12, 15b, 17-19, 20b-21",
+    "firstReadingText": "Brothers and sisters:\nThrough one man sin entered the world,\nand through sin, death,\nand thus death came to all men, inasmuch as all sinned.\nIf by that one person's transgression the many died,\nhow much more did the grace of God\nand the gracious gift of the one man Jesus Christ\noverflow for the many.\nFor if, by the transgression of the one,\ndeath came to reign through that one,\nhow much more will those who receive the abundance of grace\nand the gift of justification\ncome to reign in life through the one Jesus Christ.\nIn conclusion, just as through one transgression\ncondemnation came upon all,\nso, through one righteous act\nacquittal and life came to all.\nFor just as through the disobedience of one man\nthe many were made sinners,\nso, through the obedience of the one\nthe many will be made righteous.\nWhere sin increased, grace overflowed all the more,\nso that, as sin reigned in death,\ngrace also might reign through justification\nfor eternal life through Jesus Christ our Lord.",
+    "psalm": "Psalm 40:7-8a, 8b-9, 10, 17",
+    "psalmRefrain": "Here I am, Lord; I come to do your will.",
+    "psalmText": "R. (8a and 9a) Here I am, Lord; I come to do your will.\nSacrifice or oblation you wished not,\nbut ears open to obedience you gave me.\nBurnt offerings or sin offerings you sought not;\nthen said I,\"Behold I come.\"\nR. Here I am, Lord; I come to do your will.\n\"In the written scroll it is prescribed for me,\nTo do your will, O my God, is my delight,\nand your law is within my heart!\"\nR. Here I am, Lord; I come to do your will.\nI announced your justice in the vast assembly;\nI did not restrain my lips, as you, O LORD, know.\nR. Here I am, Lord; I come to do your will.\nMay all who seek you\nexult and be glad in you,\nAnd may those who love your salvation\nsay ever,\"The LORD be glorified.\"\nR. Here I am, Lord; I come to do your will.",
+    "gospelAcclamation": "Luke 21:36",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBe vigilant at all times and pray\nthat you may have the strength to stand before the Son of Man.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 12:35-38",
+    "gospelText": "Jesus said to his disciples:\n\"Gird your loins and light your lamps\nand be like servants who await their master's return from a wedding,\nready to open immediately when he comes and knocks.\nBlessed are those servants\nwhom the master finds vigilant on his arrival.\nAmen, I say to you, he will gird himself,\nhave them recline at table, and proceed to wait on them.\nAnd should he come in the second or third watch\nand find them prepared in this way,\nblessed are those servants.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/101927.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/10-19.json"
+}

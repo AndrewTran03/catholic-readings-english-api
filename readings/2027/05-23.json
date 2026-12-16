@@ -1,0 +1,23 @@
+{
+  "date": "2027-05-23",
+  "monthDay": "5/23",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "The Solemnity of the Most Holy Trinity",
+  "lectionary": "165",
+  "readings": {
+    "firstReading": "Deuteronomy 4:32-34, 39-40",
+    "firstReadingText": "Moses said to the people:\n\"Ask now of the days of old, before your time,\never since God created man upon the earth;\nask from one end of the sky to the other:\nDid anything so great ever happen before?\nWas it ever heard of?\nDid a people ever hear the voice of God\nspeaking from the midst of fire, as you did, and live?\nOr did any god venture to go and take a nation for himself\nfrom the midst of another nation,\nby testings, by signs and wonders, by war,\nwith strong hand and outstretched arm, and by great terrors,\nall of which the LORD, your God,\ndid for you in Egypt before your very eyes?\nThis is why you must now know,\nand fix in your heart, that the LORD is God\nin the heavens above and on earth below,\nand that there is no other.\nYou must keep his statutes and commandments that I enjoin on you today,\nthat you and your children after you may prosper,\nand that you may have long life on the land\nwhich the LORD, your God, is giving you forever.\"",
+    "psalm": "Psalm 33:4-5, 6, 9, 18-19, 20, 22",
+    "psalmRefrain": "Blessed the people the Lord has chosen to be his own.",
+    "psalmText": "R. (12b) Blessed the people the Lord has chosen to be his own.\nUpright is the word of the LORD,\nand all his works are trustworthy.\nHe loves justice and right;\nof the kindness of the Lord the earth is full.\nR. Blessed the people the Lord has chosen to be his own.\nBy the word of the LORD the heavens were made;\nby the breath of his mouth all their host.\nFor he spoke, and it was made;\nhe commanded, and it stood forth.\nR. Blessed the people the Lord has chosen to be his own.\nSee, the eyes of the LORD are upon those who fear him,\nupon those who hope for his kindness,\nTo deliver them from death\nand preserve them in spite of famine.\nR. Blessed the people the Lord has chosen to be his own.\nOur soul waits for the LORD,\nwho is our help and our shield.\nMay your kindness, O LORD, be upon us\nwho have put our hope in you.\nR. Blessed the people the Lord has chosen to be his own.",
+    "secondReading": "Romans 8:14-17",
+    "secondReadingText": "Brothers and sisters:\nFor those who are led by the Spirit of God are sons of God.\nFor you did not receive a spirit of slavery to fall back into fear,\nbut you received a Spirit of adoption,\nthrough whom we cry,\"Abba, Father!\"\nThe Spirit himself bears witness with our spirit\nthat we are children of God,\nand if children, then heirs,\nheirs of God and joint heirs with Christ,\nif only we suffer with him\nso that we may also be glorified with him.",
+    "gospelAcclamation": "Revelation 1:8",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nGlory to the Father, the Son, and the Holy Spirit;\nto God who is, who was, and who is to come.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 28:16-20",
+    "gospelText": "The eleven disciples went to Galilee,\nto the mountain to which Jesus had ordered them.\nWhen they all saw him, they worshiped, but they doubted.\nThen Jesus approached and said to them,\n\"All power in heaven and on earth has been given to me.\nGo, therefore, and make disciples of all nations,\nbaptizing them in the name of the Father,\nand of the Son, and of the Holy Spirit,\nteaching them to observe all that I have commanded you.\nAnd behold, I am with you always, until the end of the age.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/052327.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/05-23.json"
+}

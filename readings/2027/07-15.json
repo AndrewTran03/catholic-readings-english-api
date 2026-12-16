@@ -1,0 +1,21 @@
+{
+  "date": "2027-07-15",
+  "monthDay": "7/15",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Bonaventure, Bishop and Doctor of the Church",
+  "lectionary": "392",
+  "readings": {
+    "firstReading": "Exodus 3:13-20",
+    "firstReadingText": "Moses, hearing the voice of the LORD from the burning bush, said to him,\n\"When I go to the children of Israel and say to them,\n'The God of your fathers has sent me to you,'\nif they ask me, 'What is his name?' what am I to tell them?\"\nGod replied,\"I am who am.\"\nThen he added,\"This is what you shall tell the children of Israel:\nI AM sent me to you.\"\nGod spoke further to Moses,\"Thus shall you say to the children of Israel:\nThe LORD, the God of your fathers,\nthe God of Abraham, the God of Isaac, the God of Jacob,\nhas sent me to you.\n\"This is my name forever;\nthis my title for all generations.\n\"Go and assemble the elders of Israel, and tell them:\nThe LORD, the God of your fathers,\nthe God of Abraham, Isaac, and Jacob,\nhas appeared to me and said:\nI am concerned about you\nand about the way you are being treated in Egypt;\nso I have decided to lead you up out of the misery of Egypt\ninto the land of the Canaanites, Hittites, Amorites,\nPerizzites, Hivites, and Jebusites,\na land flowing with milk and honey.\n\"Thus they will heed your message.\nThen you and the elders of Israel\nshall go to the king of Egypt and say to him:\n\"The LORD, the God of the Hebrews, has sent us word.\nPermit us, then, to go a three-days' journey in the desert,\nthat we may offer sacrifice to the LORD, our God.\n\"Yet I know that the king of Egypt will not allow you to go\nunless he is forced.\nI will stretch out my hand, therefore,\nand smite Egypt by doing all kinds of wondrous deeds there.\nAfter that he will send you away.\"",
+    "psalm": "Psalm 105:1 and 5, 8-9, 24-25, 26-27",
+    "psalmRefrain": "Alleluia.",
+    "psalmText": "R.(8a) The Lord remembers his covenant for ever.\nor:\nR. Alleluia.\nGive thanks to the LORD, invoke his name;\nmake known among the nations his deeds.\nRecall the wondrous deeds that he has wrought,\nhis portents, and the judgments he has uttered.\nR. The Lord remembers his covenant for ever.\nor:\nR. Alleluia.\nHe remembers forever his covenant\nwhich he made binding for a thousand generations--\nWhich he entered into with Abraham\nand by his oath to Isaac.\nR. The Lord remembers his covenant for ever.\nor:\nR. Alleluia.\nHe greatly increased his people\nand made them stronger than their foes,\nWhose hearts he changed, so that they hated his people,\nand dealt deceitfully with his servants.\nR. The Lord remembers his covenant for ever.\nor:\nR. Alleluia.\nHe sent Moses his servant;\nAaron, whom he had chosen.\nThey wrought his signs among them,\nand wonders in the land of Ham.\nR. The Lord remembers his covenant for ever.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "Matthew 11:28",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nCome to me, all you who labor and are burdened,\nand I will give you rest, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 11:28-30",
+    "gospelText": "Jesus said:\n\"Come to me, all you who labor and are burdened,\nand I will give you rest.\nTake my yoke upon you and learn from me,\nfor I am meek and humble of heart;\nand you will find rest for yourselves.\nFor my yoke is easy, and my burden light.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/071527.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/07-15.json"
+}

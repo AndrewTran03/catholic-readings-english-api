@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-21",
+  "monthDay": "1/21",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Agnes, Virgin and Martyr",
+  "lectionary": "314",
+  "readings": {
+    "firstReading": "Hebrews 7:25—8:6",
+    "firstReadingText": "Jesus is always able to save those who approach God through him,\nsince he lives forever to make intercession for them.\nIt was fitting that we should have such a high priest:\nholy, innocent, undefiled, separated from sinners,\nhigher than the heavens.\nHe has no need, as did the high priests,\nto offer sacrifice day after day,\nfirst for his own sins and then for those of the people;\nhe did that once for all when he offered himself.\nFor the law appoints men subject to weakness to be high priests,\nbut the word of the oath, which was taken after the law,\nappoints a son, who has been made perfect forever.\nThe main point of what has been said is this:\nwe have such a high priest,\nwho has taken his seat at the right hand of the throne\nof the Majesty in heaven, a minister of the sanctuary\nand of the true tabernacle that the Lord, not man, set up.\nNow every high priest is appointed to offer gifts and sacrifices;\nthus the necessity for this one also to have something to offer.\nIf then he were on earth, he would not be a priest,\nsince there are those who offer gifts according to the law.\nThey worship in a copy and shadow of the heavenly sanctuary,\nas Moses was warned when he was about to erect the tabernacle.\nFor God says, “See that you make everything\naccording to the pattern shown you on the mountain.”\nNow he has obtained so much more excellent a ministry\nas he is mediator of a better covenant,\nenacted on better promises.",
+    "psalm": "Psalm 40:7-8a, 8b-9, 10, 17",
+    "psalmRefrain": "Here am I, Lord; I come to do your will.",
+    "psalmText": "R. (8a and 9a) Here am I, Lord; I come to do your will.\nSacrifice or oblation you wished not,\nbut ears open to obedience you gave me.\nBurnt offerings or sin-offerings you sought not;\nthen said I, “Behold I come.”\nR. Here am I, Lord; I come to do your will.\n“In the written scroll it is prescribed for me,\nTo do your will, O my God, is my delight,\nand your law is within my heart!”\nR. Here am I, Lord; I come to do your will.\nI announced your justice in the vast assembly;\nI did not restrain my lips, as you, O LORD, know.\nR. Here am I, Lord; I come to do your will.\nMay all who seek you\nexult and be glad in you,\nAnd may those who love your salvation\nsay ever, “The LORD be glorified.”\nR. Here am I, Lord; I come to do your will.",
+    "gospelAcclamation": "2 Timothy 1:10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOur Savior Jesus Christ has destroyed death\nand brought life to light through the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 3:7-12",
+    "gospelText": "Jesus withdrew toward the sea with his disciples.\nA large number of people followed from Galilee and from Judea.\nHearing what he was doing,\na large number of people came to him also from Jerusalem,\nfrom Idumea, from beyond the Jordan,\nand from the neighborhood of Tyre and Sidon.\nHe told his disciples to have a boat ready for him because of the crowd,\nso that they would not crush him.\nHe had cured many and, as a result, those who had diseases\nwere pressing upon him to touch him.\nAnd whenever unclean spirits saw him they would fall down before him\nand shout, “You are the Son of God.”\nHe warned them sternly not to make him known."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/012127.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/01-21.json"
+}

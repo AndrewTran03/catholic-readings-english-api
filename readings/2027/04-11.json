@@ -1,0 +1,23 @@
+{
+  "date": "2027-04-11",
+  "monthDay": "4/11",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Third Sunday of Easter",
+  "lectionary": "47",
+  "readings": {
+    "firstReading": "Acts 3:13-15, 17-19",
+    "firstReadingText": "Peter said to the people:\n\"The God of Abraham,\nthe God of Isaac, and the God of Jacob,\nthe God of our fathers, has glorified his servant Jesus,\nwhom you handed over and denied in Pilate's presence\nwhen he had decided to release him.\nYou denied the Holy and Righteous One\nand asked that a murderer be released to you.\nThe author of life you put to death,\nbut God raised him from the dead; of this we are witnesses.\nNow I know, brothers,\nthat you acted out of ignorance, just as your leaders did;\nbut God has thus brought to fulfillment\nwhat he had announced beforehand\nthrough the mouth of all the prophets,\nthat his Christ would suffer.\nRepent, therefore, and be converted, that your sins may be wiped away.\"",
+    "psalm": "Psalm 4:2, 4, 7-8, 9",
+    "psalmRefrain": "Lord, let your face shine on us.",
+    "psalmText": "R. (7a) Lord, let your face shine on us.\nor:\nR. Alleluia.\nWhen I call, answer me, O my just God,\nyou who relieve me when I am in distress;\nhave pity on me, and hear my prayer!\nR. Lord, let your face shine on us.\nor:\nR. Alleluia.\nKnow that the LORD does wonders for his faithful one;\nthe LORD will hear me when I call upon him.\nR. Lord, let your face shine on us.\nor:\nR. Alleluia.\nO LORD, let the light of your countenance shine upon us!\nYou put gladness into my heart.\nR. Lord, let your face shine on us.\nor:\nR. Alleluia.\nAs soon as I lie down, I fall peacefully asleep,\nfor you alone, O LORD,\nbring security to my dwelling.\nR. Lord, let your face shine on us.\nor:\nR. Alleluia.",
+    "secondReading": "1 John 2:1-5a",
+    "secondReadingText": "My children, I am writing this to you\nso that you may not commit sin.\nBut if anyone does sin, we have an Advocate with the Father,\nJesus Christ the righteous one.\nHe is expiation for our sins,\nand not for our sins only but for those of the whole world.\nThe way we may be sure that we know him is to keep\nhis commandments.\nThose who say,\"I know him,\"but do not keep his commandments\nare liars, and the truth is not in them.\nBut whoever keeps his word,\nthe love of God is truly perfected in him.",
+    "gospelAcclamation": "Cf. Luke 24:32",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nLord Jesus, open the Scriptures to us;\nmake our hearts burn while you speak to us.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 24:35-48",
+    "gospelText": "The two disciples recounted what had taken place on the way,\nand how Jesus was made known to them\nin the breaking of bread.\nWhile they were still speaking about this,\nhe stood in their midst and said to them,\n\"Peace be with you.\"\nBut they were startled and terrified\nand thought that they were seeing a ghost.\nThen he said to them,\"Why are you troubled?\nAnd why do questions arise in your hearts?\nLook at my hands and my feet, that it is I myself.\nTouch me and see, because a ghost does not have flesh and bones\nas you can see I have.\"\nAnd as he said this,\nhe showed them his hands and his feet.\nWhile they were still incredulous for joy and were amazed,\nhe asked them,\"Have you anything here to eat?\"\nThey gave him a piece of baked fish;\nhe took it and ate it in front of them.\nHe said to them,\n\"These are my words that I spoke to you while I was still with you,\nthat everything written about me in the law of Moses\nand in the prophets and psalms must be fulfilled.\"\nThen he opened their minds to understand the Scriptures.\nAnd he said to them,\n\"Thus it is written that the Christ would suffer\nand rise from the dead on the third day\nand that repentance, for the forgiveness of sins,\nwould be preached in his name\nto all the nations, beginning from Jerusalem.\nYou are witnesses of these things.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/041127.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/04-11.json"
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2027-05-25",
+  "monthDay": "5/25",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Eighth Week in Ordinary Time",
+  "lectionary": "348",
+  "readings": {
+    "firstReading": "Sirach 35:1-12",
+    "firstReadingText": "To keep the law is a great oblation,\nand he who observes the\ncommandments sacrifices a peace offering.\nIn works of charity one offers fine flour,\nand when he gives alms he presents his sacrifice of praise.\nTo refrain from evil pleases the LORD,\nand to avoid injustice is an atonement.\nAppear not before the LORD empty-handed,\nfor all that you offer is in fulfillment of the precepts.\nThe just one's offering enriches the altar\nand rises as a sweet odor before the Most High.\nThe just one's sacrifice is most pleasing,\nnor will it ever be forgotten.\nIn a generous spirit pay homage to the LORD,\nbe not sparing of freewill gifts.\nWith each contribution show a cheerful countenance,\nand pay your tithes in a spirit of joy.\nGive to the Most High as he has given to you,\ngenerously, according to your means.\nFor the LORD is one who always repays,\nand he will give back to you sevenfold.\nBut offer no bribes, these he does not accept!\nTrust not in sacrifice of the fruits of extortion.\nFor he is a God of justice,\nwho knows no favorites.",
+    "psalm": "Psalm 50:5-6, 7-8, 14, 23",
+    "psalmRefrain": "To the upright I will show the saving power of God.",
+    "psalmText": "R. (23b) To the upright I will show the saving power of God.\n\"Gather my faithful ones before me,\nthose who have made a covenant with me by sacrifice.\"\nAnd the heavens proclaim his justice;\nfor God himself is the judge.\nR. To the upright I will show the saving power of God.\n\"Hear, my people, and I will speak;\nIsrael, I will testify against you;\nGod, your God, am I.\nNot for your sacrifices do I rebuke you,\nfor your burnt offerings are before me always.\"\nR. To the upright I will show the saving power of God.\n\"Offer to God praise as your sacrifice\nand fulfill your vows to the Most High.\nHe that offers praise as a sacrifice glorifies me;\nand to him that goes the right way I will show the salvation of God.\"\nR. To the upright I will show the saving power of God.",
+    "gospelAcclamation": "Matthew 11:25",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, Father, Lord of heaven and earth;\nyou have revealed to little ones the mysteries of the Kingdom.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 10:28-31",
+    "gospelText": "Peter began to say to Jesus,\n'We have given up everything and followed you.\"\nJesus said,\"Amen, I say to you,\nthere is no one who has given up house or brothers or sisters\nor mother or father or children or lands\nfor my sake and for the sake of the Gospel\nwho will not receive a hundred times more now in this present age:\nhouses and brothers and sisters\nand mothers and children and lands,\nwith persecutions, and eternal life in the age to come.\nBut many that are first will be last, and the last will be first.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/052527.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/05-25.json"
+}

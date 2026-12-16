@@ -1,0 +1,21 @@
+{
+  "date": "2027-04-15",
+  "monthDay": "4/15",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Thursday of the Third Week of Easter",
+  "lectionary": "276",
+  "readings": {
+    "firstReading": "Acts 8:26-40",
+    "firstReadingText": "The angel of the Lord spoke to Philip,\n\"Get up and head south on the road\nthat goes down from Jerusalem to Gaza, the desert route.\"\nSo he got up and set out.\nNow there was an Ethiopian eunuch,\na court official of the Candace,\nthat is, the queen of the Ethiopians,\nin charge of her entire treasury,\nwho had come to Jerusalem to worship, and was returning home.\nSeated in his chariot, he was reading the prophet Isaiah.\nThe Spirit said to Philip,\n\"Go and join up with that chariot.\"\nPhilip ran up and heard him reading Isaiah the prophet and said,\n\"Do you understand what you are reading?\"\nHe replied,\n\"How can I, unless someone instructs me?\"\nSo he invited Philip to get in and sit with him.\nThis was the Scripture passage he was reading:\nLike a sheep he was led to the slaughter,\nand as a lamb before its shearer is silent,\nso he opened not his mouth.\nIn his humiliation justice was denied him.\nWho will tell of his posterity?\nFor his life is taken from the earth.\nThen the eunuch said to Philip in reply,\n\"I beg you, about whom is the prophet saying this?\nAbout himself, or about someone else?\"\nThen Philip opened his mouth and, beginning with this Scripture passage,\nhe proclaimed Jesus to him.\nAs they traveled along the road\nthey came to some water,\nand the eunuch said,\"Look, there is water.\nWhat is to prevent my being baptized?\"\nThen he ordered the chariot to stop,\nand Philip and the eunuch both went down into the water,\nand he baptized him.\nWhen they came out of the water,\nthe Spirit of the Lord snatched Philip away,\nand the eunuch saw him no more,\nbut continued on his way rejoicing.\nPhilip came to Azotus, and went about proclaiming the good news\nto all the towns until he reached Caesarea.",
+    "psalm": "Psalm 66:8-9, 16-17, 20",
+    "psalmRefrain": "Alleluia.",
+    "psalmText": "R.(1) Let all the earth cry out to God with joy.\nor:\nR. Alleluia.\nBless our God, you peoples,\nloudly sound his praise;\nHe has given life to our souls,\nand has not let our feet slip.\nR. Let all the earth cry out to God with joy.\nor:\nR. Alleluia.\nHear now, all you who fear God, while I declare\nwhat he has done for me.\nWhen I appealed to him in words,\npraise was on the tip of my tongue.\nR. Let all the earth cry out to God with joy.\nor:\nR. Alleluia.\nBlessed be God who refused me not\nmy prayer or his kindness!\nR. Let all the earth cry out to God with joy.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 6:51",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the living bread that came down from heaven, says the Lord;\nwhoever eats this bread will live forever.\nR. Alleluia, alleluia.",
+    "gospel": "John 6:44-51",
+    "gospelText": "Jesus said to the crowds:\n\"No one can come to me unless the Father who sent me draw him,\nand I will raise him on the last day.\nIt is written in the prophets:\nThey shall all be taught by God.\nEveryone who listens to my Father and learns from him comes to me.\nNot that anyone has seen the Father\nexcept the one who is from God;\nhe has seen the Father.\nAmen, amen, I say to you,\nwhoever believes has eternal life.\nI am the bread of life.\nYour ancestors ate the manna in the desert, but they died;\nthis is the bread that comes down from heaven\nso that one may eat it and not die.\nI am the living bread that came down from heaven;\nwhoever eats this bread will live forever;\nand the bread that I will give\nis my Flesh for the life of the world.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/041527.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/04-15.json"
+}

@@ -1,0 +1,23 @@
+{
+  "date": "2027-08-29",
+  "monthDay": "8/29",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Twenty-second Sunday in Ordinary Time",
+  "lectionary": "125",
+  "readings": {
+    "firstReading": "Deuteronomy 4:1-2, 6-8",
+    "firstReadingText": "Moses said to the people:\n\"Now, Israel, hear the statutes and decrees\nwhich I am teaching you to observe,\nthat you may live, and may enter in and take possession of the land\nwhich the LORD, the God of your fathers, is giving you.\nIn your observance of the commandments of the LORD, your God,\nwhich I enjoin upon you,\nyou shall not add to what I command you nor subtract from it.\nObserve them carefully,\nfor thus will you give evidence\nof your wisdom and intelligence to the nations,\nwho will hear of all these statutes and say,\n'This great nation is truly a wise and intelligent people.'\nFor what great nation is there\nthat has gods so close to it as the LORD, our God, is to us\nwhenever we call upon him?\nOr what great nation has statutes and decrees\nthat are as just as this whole law\nwhich I am setting before you today?\"",
+    "psalm": "Psalm 15:2-3, 3-4, 4-5",
+    "psalmRefrain": "The one who does justice will live in the presence of the Lord.",
+    "psalmText": "R. (1a) The one who does justice will live in the presence of the Lord.\nWhoever walks blamelessly and does justice;\nwho thinks the truth in his heart\nand slanders not with his tongue.\nR. The one who does justice will live in the presence of the Lord.\nWho harms not his fellow man,\nnor takes up a reproach against his neighbor;\nby whom the reprobate is despised,\nwhile he honors those who fear the LORD.\nR. The one who does justice will live in the presence of the Lord.\nWho lends not his money at usury\nand accepts no bribe against the innocent.\nWhoever does these things\nshall never be disturbed.\nR. The one who does justice will live in the presence of the Lord.",
+    "secondReading": "James 1:17-18, 21b-22, 27",
+    "secondReadingText": "Dearest brothers and sisters:\nAll good giving and every perfect gift is from above,\ncoming down from the Father of lights,\nwith whom there is no alteration or shadow caused by change.\nHe willed to give us birth by the word of truth\nthat we may be a kind of firstfruits of his creatures.\nHumbly welcome the word that has been planted in you\nand is able to save your souls.\nBe doers of the word and not hearers only, deluding yourselves.\nReligion that is pure and undefiled before God and the Father is this:\nto care for orphans and widows in their affliction\nand to keep oneself unstained by the world.",
+    "gospelAcclamation": "James 1:18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Father willed to give us birth by the word of truth\nthat we may be a kind of firstfruits of his creatures.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 7:1-8, 14-15, 21-23",
+    "gospelText": "When the Pharisees with some scribes who had come from Jerusalem\ngathered around Jesus,\nthey observed that some of his disciples ate their meals\nwith unclean, that is, unwashed, hands.\n—For the Pharisees and, in fact, all Jews,\ndo not eat without carefully washing their hands,\nkeeping the tradition of the elders.\nAnd on coming from the marketplace\nthey do not eat without purifying themselves.\nAnd there are many other things that they have traditionally observed,\nthe purification of cups and jugs and kettles and beds. —\nSo the Pharisees and scribes questioned him,\n\"Why do your disciples not follow the tradition of the elders\nbut instead eat a meal with unclean hands?\"\nHe responded,\n\"Well did Isaiah prophesy about you hypocrites, as it is written:\nThis people honors me with their lips,\nbut their hearts are far from me;\nin vain do they worship me,\nteaching as doctrines human precepts.\nYou disregard God's commandment but cling to human tradition.\"\nHe summoned the crowd again and said to them,\n\"Hear me, all of you, and understand.\nNothing that enters one from outside can defile that person;\nbut the things that come out from within are what defile.\n\"From within people, from their hearts,\ncome evil thoughts, unchastity, theft, murder,\nadultery, greed, malice, deceit,\nlicentiousness, envy, blasphemy, arrogance, folly.\nAll these evils come from within and they defile.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/082927.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/08-29.json"
+}

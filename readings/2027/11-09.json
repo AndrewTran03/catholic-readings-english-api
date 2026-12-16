@@ -1,0 +1,23 @@
+{
+  "date": "2027-11-09",
+  "monthDay": "11/9",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Feast of the Dedication of the Lateran Basilica in Rome",
+  "lectionary": "671",
+  "readings": {
+    "firstReading": "Ezekiel 47:1-2, 8-9, 12",
+    "firstReadingText": "The angel brought me\nback to the entrance of the temple,\nand I saw water flowing out\nfrom beneath the threshold of the temple toward the east,\nfor the façade of the temple was toward the east;\nthe water flowed down from the southern side of the temple,\nsouth of the altar.\nHe led me outside by the north gate,\nand around to the outer gate facing the east,\nwhere I saw water trickling from the southern side.\nHe said to me,\n\"This water flows into the eastern district down upon the Arabah,\nand empties into the sea, the salt waters, which it makes fresh.\nWherever the river flows,\nevery sort of living creature that can multiply shall live,\nand there shall be abundant fish,\nfor wherever this water comes the sea shall be made fresh.\nAlong both banks of the river, fruit trees of every kind shall grow;\ntheir leaves shall not fade, nor their fruit fail.\nEvery month they shall bear fresh fruit,\nfor they shall be watered by the flow from the sanctuary.\nTheir fruit shall serve for food, and their leaves for medicine.\"",
+    "psalm": "Psalm 46:2-3, 5-6, 8-9",
+    "psalmRefrain": "The waters of the river gladden the city of God, the holy dwelling of the Most High!",
+    "psalmText": "R. (5) The waters of the river gladden the city of God, the holy dwelling of the Most High!\nGod is our refuge and our strength,\nan ever-present help in distress.\nTherefore, we fear not, though the earth be shaken\nand mountains plunge into the depths of the sea.\nR. The waters of the river gladden the city of God, the holy dwelling of the Most High!\nThere is a stream whose runlets gladden the city of God,\nthe holy dwelling of the Most High.\nGod is in its midst; it shall not be disturbed;\nGod will help it at the break of dawn.\nR. The waters of the river gladden the city of God, the holy dwelling of the Most High!\nThe LORD of hosts is with us;\nour stronghold is the God of Jacob.\nCome! behold the deeds of the LORD,\nthe astounding things he has wrought on earth.\nR. The waters of the river gladden the city of God, the holy dwelling of the Most High!",
+    "secondReading": "1 Corinthians 3:9c-11, 16-17",
+    "secondReadingText": "Brothers and sisters:\nYou are God's building.\nAccording to the grace of God given to me,\nlike a wise master builder I laid a foundation,\nand another is building upon it.\nBut each one must be careful how he builds upon it,\nfor no one can lay a foundation other than the one that is there,\nnamely, Jesus Christ.\nDo you not know that you are the temple of God,\nand that the Spirit of God dwells in you?\nIf anyone destroys God's temple,\nGod will destroy that person;\nfor the temple of God, which you are, is holy.",
+    "gospelAcclamation": "2 Chronicles 7:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI have chosen and consecrated this house, says the Lord,\nthat my name may be there forever.\nR. Alleluia, alleluia.",
+    "gospel": "John 2:13-22",
+    "gospelText": "Since the Passover of the Jews was near,\nJesus went up to Jerusalem.\nHe found in the temple area those who sold oxen, sheep, and doves,\nas well as the money-changers seated there.\nHe made a whip out of cords\nand drove them all out of the temple area, with the sheep and oxen,\nand spilled the coins of the money-changers\nand overturned their tables,\nand to those who sold doves he said,\n\"Take these out of here,\nand stop making my Father's house a marketplace.\"\nHis disciples recalled the words of Scripture,\nZeal for your house will consume me.\nAt this the Jews answered and said to him,\n\"What sign can you show us for doing this?\"\nJesus answered and said to them,\n\"Destroy this temple and in three days I will raise it up.\"\nThe Jews said,\n\"This temple has been under construction for forty-six years,\nand you will raise it up in three days?\"\nBut he was speaking about the temple of his Body.\nTherefore, when he was raised from the dead,\nhis disciples remembered that he had said this,\nand they came to believe the Scripture\nand the word Jesus had spoken."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/110927.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/11-09.json"
+}

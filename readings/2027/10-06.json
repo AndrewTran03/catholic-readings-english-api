@@ -1,0 +1,21 @@
+{
+  "date": "2027-10-06",
+  "monthDay": "10/6",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Twenty-seventh Week in Ordinary Time",
+  "lectionary": "463",
+  "readings": {
+    "firstReading": "Jonah 4:1-11",
+    "firstReadingText": "Jonah was greatly displeased\nand became angry that God did not carry out the evil\nhe threatened against Nineveh.\nHe prayed,\"I beseech you, LORD,\nis not this what I said while I was still in my own country?\nThis is why I fled at first to Tarshish.\nI knew that you are a gracious and merciful God,\nslow to anger, rich in clemency, loath to punish.\nAnd now, LORD, please take my life from me;\nfor it is better for me to die than to live.\"\nBut the LORD asked,\"Have you reason to be angry?\"\nJonah then left the city for a place to the east of it,\nwhere he built himself a hut and waited under it in the shade,\nto see what would happen to the city.\nAnd when the LORD God provided a gourd plant\nthat grew up over Jonah's head,\ngiving shade that relieved him of any discomfort,\nJonah was very happy over the plant.\nBut the next morning at dawn\nGod sent a worm that attacked the plant,\nso that it withered.\nAnd when the sun arose, God sent a burning east wind;\nand the sun beat upon Jonah's head till he became faint.\nThen Jonah asked for death, saying,\n\"I would be better off dead than alive.\"\nBut God said to Jonah,\n\"Have you reason to be angry over the plant?\"\n\"I have reason to be angry,\"Jonah answered,\"angry enough to die.\"\nThen the LORD said,\n\"You are concerned over the plant which cost you no labor\nand which you did not raise;\nit came up in one night and in one night it perished.\nAnd should I not be concerned over Nineveh, the great city,\nin which there are more than a hundred and twenty thousand persons\nwho cannot distinguish their right hand from their left,\nnot to mention the many cattle?\"",
+    "psalm": "Psalm 86:3-4, 5-6, 9-10",
+    "psalmRefrain": "Lord, you are merciful and gracious.",
+    "psalmText": "R. (15) Lord, you are merciful and gracious.\nHave mercy on me, O Lord,\nfor to you I call all the day.\nGladden the soul of your servant,\nfor to you, O Lord, I lift up my soul.\nR. Lord, you are merciful and gracious.\nFor you, O Lord, are good and forgiving,\nabounding in kindness to all who call upon you.\nHearken, O LORD, to my prayer\nand attend to the sound of my pleading.\nR. Lord, you are merciful and gracious.\nAll the nations you have made shall come\nand worship you, O Lord,\nand glorify your name.\nFor you are great, and you do wondrous deeds;\nyou alone are God.\nR. Lord, you are merciful and gracious.",
+    "gospelAcclamation": "Romans 8:15bc",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYou have received a spirit of adoption as sons\nthrough which we cry: Abba! Father!\nR. Alleluia, alleluia.",
+    "gospel": "Luke 11:1-4",
+    "gospelText": "Jesus was praying in a certain place, and when he had finished,\none of his disciples said to him,\n\"Lord, teach us to pray just as John taught his disciples.\"\nHe said to them,\"When you pray, say:\nFather, hallowed be your name,\nyour Kingdom come.\nGive us each day our daily bread\nand forgive us our sins\nfor we ourselves forgive everyone in debt to us,\nand do not subject us to the final test.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/100627.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/10-06.json"
+}

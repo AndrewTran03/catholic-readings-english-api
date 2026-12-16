@@ -1,0 +1,21 @@
+{
+  "date": "2027-10-20",
+  "monthDay": "10/20",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Twenty-ninth Week in Ordinary Time",
+  "lectionary": "475",
+  "readings": {
+    "firstReading": "Romans 6:12-18",
+    "firstReadingText": "Brothers and sisters:\nSin must not reign over your mortal bodies\nso that you obey their desires.\nAnd do not present the parts of your bodies to sin\nas weapons for wickedness,\nbut present yourselves to God as raised from the dead to life\nand the parts of your bodies to God\nas weapons for righteousness.\nFor sin is not to have any power over you,\nsince you are not under the law but under grace.\nWhat then? Shall we sin because we are not under the law\nbut under grace?\nOf course not!\nDo you not know that if you present yourselves\nto someone as obedient slaves,\nyou are slaves of the one you obey,\neither of sin, which leads to death,\nor of obedience, which leads to righteousness?\nBut thanks be to God that, although you were once slaves of sin,\nyou have become obedient from the heart\nto the pattern of teaching to which you were entrusted.\nFreed from sin, you have become slaves of righteousness.",
+    "psalm": "Psalm 124:1b-3, 4-6, 7-8",
+    "psalmRefrain": "Our help is in the name of the Lord.",
+    "psalmText": "R. (8a) Our help is in the name of the Lord.\nHad not the LORD been with us,\nlet Israel say, had not the LORD been with us–\nWhen men rose up against us,\nthen would they have swallowed us alive;\nWhen their fury was inflamed against us.\nR. Our help is in the name of the Lord.\nThen would the waters have overwhelmed us;\nThe torrent would have swept over us;\nover us then would have swept the raging waters.\nBlessed be the LORD, who did not leave us\na prey to their teeth.\nR. Our help is in the name of the Lord.\nWe were rescued like a bird\nfrom the fowlers' snare;\nBroken was the snare,\nand we were freed.\nOur help is in the name of the LORD,\nwho made heaven and earth.\nR. Our help is in the name of the Lord.",
+    "gospelAcclamation": "Matthew 24:42a, 44",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nStay awake!\nFor you do not know when the Son of Man will come.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 12:39-48",
+    "gospelText": "Jesus said to his disciples:\n\"Be sure of this:\nif the master of the house had known the hour\nwhen the thief was coming,\nhe would not have let his house be broken into.\nYou also must be prepared,\nfor at an hour you do not expect, the Son of Man will come.\"\nThen Peter said,\n\"Lord, is this parable meant for us or for everyone?\"\nAnd the Lord replied,\n\"Who, then, is the faithful and prudent steward\nwhom the master will put in charge of his servants\nto distribute the food allowance at the proper time?\nBlessed is that servant whom his master on arrival finds doing so.\nTruly, I say to you, he will put him\nin charge of all his property.\nBut if that servant says to himself,\n'My master is delayed in coming,'\nand begins to beat the menservants and the maidservants,\nto eat and drink and get drunk,\nthen that servant's master will come\non an unexpected day and at an unknown hour\nand will punish the servant severely\nand assign him a place with the unfaithful.\nThat servant who knew his master's will\nbut did not make preparations nor act in accord with his will\nshall be beaten severely;\nand the servant who was ignorant of his master's will\nbut acted in a way deserving of a severe beating\nshall be beaten only lightly.\nMuch will be required of the person entrusted with much,\nand still more will be demanded of the person entrusted with more.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/102027.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/10-20.json"
+}

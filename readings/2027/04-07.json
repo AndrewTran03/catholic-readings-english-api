@@ -1,0 +1,21 @@
+{
+  "date": "2027-04-07",
+  "monthDay": "4/7",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Memorial of Saint John Baptist de la Salle, Priest",
+  "lectionary": "269",
+  "readings": {
+    "firstReading": "Acts 5:17-26",
+    "firstReadingText": "The high priest rose up and all his companions,\nthat is, the party of the Sadducees,\nand, filled with jealousy,\nlaid hands upon the Apostles and put them in the public jail.\nBut during the night, the angel of the Lord opened the doors of the prison,\nled them out, and said,\n\"Go and take your place in the temple area,\nand tell the people everything about this life.\"\nWhen they heard this,\nthey went to the temple early in the morning and taught.\nWhen the high priest and his companions arrived,\nthey convened the Sanhedrin,\nthe full senate of the children of Israel,\nand sent to the jail to have them brought in.\nBut the court officers who went did not find them in the prison,\nso they came back and reported,\n\"We found the jail securely locked\nand the guards stationed outside the doors,\nbut when we opened them, we found no one inside.\"\nWhen the captain of the temple guard and the chief priests heard this report,\nthey were at a loss about them,\nas to what this would come to.\nThen someone came in and reported to them,\n\"The men whom you put in prison are in the temple area\nand are teaching the people.\"\nThen the captain and the court officers went and brought them,\nbut without force,\nbecause they were afraid of being stoned by the people.",
+    "psalm": "Psalm 34:2-3, 4-5, 6-7, 8-9",
+    "psalmRefrain": "Alleluia.",
+    "psalmText": "R.(7a) The Lord hears the cry of the poor.\nor:\nR. Alleluia.\nI will bless the LORD at all times;\nhis praise shall be ever in my mouth.\nLet my soul glory in the LORD;\nthe lowly will hear me and be glad.\nR.The Lord hears the cry of the poor.\nor:\nR. Alleluia.\nGlorify the LORD with me,\nlet us together extol his name.\nI sought the LORD, and he answered me\nand delivered me from all my fears.\nR. The Lord hears the cry of the poor.\nor:\nR. Alleluia.\nLook to him that you may be radiant with joy,\nand your faces may not blush with shame.\nWhen the poor one called out, the LORD heard,\nand from all his distress he saved him.\nR. The Lord hears the cry of the poor.\nor:\nR. Alleluia.\nThe angel of the LORD encamps\naround those who fear him, and delivers them.\nTaste and see how good the LORD is;\nblessed the man who takes refuge in him.\nR. The Lord hears the cry of the poor.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 3:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nGod so loved the world that he gave his only-begotten Son,\nso that everyone who believes in him might have eternal life.\nR. Alleluia, alleluia.",
+    "gospel": "John 3:16-21",
+    "gospelText": "God so loved the world that he gave his only-begotten Son,\nso that everyone who believes in him might not perish\nbut might have eternal life.\nFor God did not send his Son into the world to condemn the world,\nbut that the world might be saved through him.\nWhoever believes in him will not be condemned,\nbut whoever does not believe has already been condemned,\nbecause he has not believed in the name of the only-begotten Son of God.\nAnd this is the verdict,\nthat the light came into the world,\nbut people preferred darkness to light,\nbecause their works were evil.\nFor everyone who does wicked things hates the light\nand does not come toward the light,\nso that his works might not be exposed.\nBut whoever lives the truth comes to the light,\nso that his works may be clearly seen as done in God."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/040727.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/04-07.json"
+}

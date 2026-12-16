@@ -1,0 +1,21 @@
+{
+  "date": "2027-05-26",
+  "monthDay": "5/26",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Philip Neri, Priest",
+  "lectionary": "349",
+  "readings": {
+    "firstReading": "Sirach 36:1, 4-5a, 10-17",
+    "firstReadingText": "Come to our aid, O God of the universe,\nlook upon us, show us the light of your mercies,\nand put all the nations in dread of you!\nThus they will know, as we know,\nthat there is no God but you, O Lord.\nGive new signs and work new wonders.\nGather all the tribes of Jacob,\nthat they may inherit the land as of old,\nShow mercy to the people called by your name;\nIsrael, whom you named your firstborn.\nTake pity on your holy city,\nJerusalem, your dwelling place.\nFill Zion with your majesty,\nyour temple with your glory.\nGive evidence of your deeds of old;\nfulfill the prophecies spoken in your name,\nReward those who have hoped in you,\nand let your prophets be proved true.\nHear the prayer of your servants,\nfor you are ever gracious to your people;\nand lead us in the way of justice.\nThus it will be known to the very ends of the earth\nthat you are the eternal God.",
+    "psalm": "Psalm 79:8, 9, 11 and 13",
+    "psalmRefrain": "Show us, O Lord, the light of your kindness.",
+    "psalmText": "R. (Sirach 36:1b) Show us, O Lord, the light of your kindness.\nRemember not against us the iniquities of the past;\nmay your compassion quickly come to us,\nfor we are brought very low.\nR. Show us, O Lord, the light of your kindness.\nHelp us, O God our savior,\nbecause of the glory of your name;\nDeliver us and pardon our sins\nfor your name’s sake.\nR. Show us, O Lord, the light of your kindness.\nLet the prisoners’ sighing come before you;\nwith your great power free those doomed to death.\nThen we, your people and the sheep of your pasture,\nwill give thanks to you forever;\nthrough all generations we will declare your praise.\nR. Show us, O Lord, the light of your kindness.",
+    "gospelAcclamation": "Mark 10:45",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Son of Man came to serve,\nand to give his life as a ransom for many.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 10:32-45",
+    "gospelText": "The disciples were on the way, going up to Jerusalem,\nand Jesus went ahead of them.\nThey were amazed, and those who followed were afraid.\nTaking the Twelve aside again, he began to tell them\nwhat was going to happen to him.\n“Behold, we are going up to Jerusalem, and the Son of Man\nwill be handed over to the chief priests and the scribes,\nand they will condemn him to death\nand hand him over to the Gentiles who will mock him,\nspit upon him, scourge him, and put him to death,\nbut after three days he will rise.”\nThen James and John, the sons of Zebedee,\ncame to Jesus and said to him,\n‘Teacher, we want you to do for us whatever we ask of you.”\nHe replied, ‘What do you wish me to do for you?”\nThey answered him,\n“Grant that in your glory\nwe may sit one at your right and the other at your left.”\nJesus said to them, “You do not know what you are asking.\nCan you drink the chalice that I drink\nor be baptized with the baptism with which I am baptized?”\nThey said to him, ‘We can.”\nJesus said to them, “The chalice that I drink, you will drink,\nand with the baptism with which I am baptized, you will be baptized;\nbut to sit at my right or at my left is not mine to give\nbut is for those for whom it has been prepared.”\nWhen the ten heard this, they became indignant at James and John.\nJesus summoned them and said to them,\n“You know that those who are recognized as rulers over the Gentiles\nlord it over them,\nand their great ones make their authority over them felt.\nBut it shall not be so among you.\nRather, whoever wishes to be great among you will be your servant;\nwhoever wishes to be first among you will be the slave of all.\nFor the Son of Man did not come to be served but to serve\nand to give his life as a ransom for many.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/052627.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/05-26.json"
+}

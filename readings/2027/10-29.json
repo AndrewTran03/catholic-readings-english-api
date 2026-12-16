@@ -1,0 +1,21 @@
+{
+  "date": "2027-10-29",
+  "monthDay": "10/29",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Thirtieth Week in Ordinary Time",
+  "lectionary": "483",
+  "readings": {
+    "firstReading": "Romans 9:1-5",
+    "firstReadingText": "Brothers and sisters:\nI speak the truth in Christ, I do not lie;\nmy conscience joins with the Holy Spirit in bearing me witness\nthat I have great sorrow and constant anguish in my heart.\nFor I could wish that I myself were accursed and cut off from Christ\nfor the sake of my own people,\nmy kindred according to the flesh.\nThey are children of Israel;\ntheirs the adoption, the glory, the covenants,\nthe giving of the law, the worship, and the promises;\ntheirs the patriarchs, and from them,\naccording to the flesh, is the Christ,\nwho is over all, God blessed forever. Amen.",
+    "psalm": "Psalm 147:12-13, 14-15, 19-20",
+    "psalmRefrain": "Praise the Lord, Jerusalem.",
+    "psalmText": "R. Praise the Lord, Jerusalem.\nGlorify the LORD, O Jerusalem;\npraise your God, O Zion.\nFor he has strengthened the bars of your gates;\nhe has blessed your children within you.\nR. Praise the Lord, Jerusalem.\nHe has granted peace in your borders;\nwith the best of wheat he fills you.\nHe sends forth his command to the earth;\nswiftly runs his word!\nR. Praise the Lord, Jerusalem.\nHe has proclaimed his word to Jacob,\nhis statutes and his ordinances to Israel.\nHe has not done thus for any other nation;\nhis ordinances he has not made known to them. Alleluia.\nR. Praise the Lord, Jerusalem.",
+    "gospelAcclamation": "John 10:27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 14:1-6",
+    "gospelText": "On a sabbath Jesus went to dine\nat the home of one of the leading Pharisees,\nand the people there were observing him carefully.\nIn front of him there was a man suffering from dropsy.\nJesus spoke to the scholars of the law and Pharisees in reply, asking,\n\"Is it lawful to cure on the sabbath or not?\"\nBut they kept silent; so he took the man and,\nafter he had healed him, dismissed him.\nThen he said to them\n\"Who among you, if your son or ox falls into a cistern,\nwould not immediately pull him out on the sabbath day?\"\nBut they were unable to answer his question."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/102927.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/10-29.json"
+}

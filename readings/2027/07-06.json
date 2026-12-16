@@ -1,0 +1,21 @@
+{
+  "date": "2027-07-06",
+  "monthDay": "7/6",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Fourteenth Week in Ordinary Time",
+  "lectionary": "384",
+  "readings": {
+    "firstReading": "Genesis 32:23-33",
+    "firstReadingText": "In the course of the night, Jacob arose, took his two wives,\nwith the two maidservants and his eleven children,\nand crossed the ford of the Jabbok.\nAfter he had taken them across the stream\nand had brought over all his possessions,\nJacob was left there alone.\nThen some man wrestled with him until the break of dawn.\nWhen the man saw that he could not prevail over him,\nhe struck Jacob’s hip at its socket,\nso that the hip socket was wrenched as they wrestled.\nThe man then said, “Let me go, for it is daybreak.”\nBut Jacob said, “I will not let you go until you bless me.”\nThe man asked, “What is your name?”\nHe answered, “Jacob.”\nThen the man said,\n“You shall no longer be spoken of as Jacob, but as Israel,\nbecause you have contended with divine and human beings\nand have prevailed.”\nJacob then asked him, “Do tell me your name, please.”\nHe answered, “Why should you want to know my name?”\nWith that, he bade him farewell.\nJacob named the place Peniel,\n“Because I have seen God face to face,” he said,\n“yet my life has been spared.”\nAt sunrise, as he left Penuel,\nJacob limped along because of his hip.\nThat is why, to this day, the children of Israel do not eat\nthe sciatic muscle that is on the hip socket,\ninasmuch as Jacob’s hip socket was struck at the sciatic muscle.",
+    "psalm": "Psalm 17:1b, 2-3, 6-7ab, 8b and 15",
+    "psalmRefrain": "In justice, I shall behold your face, O Lord.",
+    "psalmText": "R. (15a) In justice, I shall behold your face, O Lord.\nHear, O LORD, a just suit;\nattend to my outcry;\nhearken to my prayer from lips without deceit.\nR. In justice, I shall behold your face, O Lord.\nFrom you let my judgment come;\nyour eyes behold what is right.\nThough you test my heart, searching it in the night,\nthough you try me with fire, you shall find no malice in me.\nR. In justice, I shall behold your face, O Lord.\nI call upon you, for you will answer me, O God;\nincline your ear to me; hear my word.\nShow your wondrous mercies,\nO savior of those who flee from their foes.\nR. In justice, I shall behold your face, O Lord.\nHide me in the shadow of your wings.\nI in justice shall behold your face;\non waking, I shall be content in your presence.\nR. In justice, I shall behold your face, O Lord.",
+    "gospelAcclamation": "John 10:14",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the good shepherd, says the Lord;\nI know my sheep, and mine know me.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 9:32-38",
+    "gospelText": "A demoniac who could not speak was brought to Jesus,\nand when the demon was driven out the mute man spoke.\nThe crowds were amazed and said,\n“Nothing like this has ever been seen in Israel.”\nBut the Pharisees said,\n“He drives out demons by the prince of demons.”\nJesus went around to all the towns and villages,\nteaching in their synagogues,\nproclaiming the Gospel of the Kingdom,\nand curing every disease and illness.\nAt the sight of the crowds, his heart was moved with pity for them\nbecause they were troubled and abandoned,\nlike sheep without a shepherd.\nThen he said to his disciples,\n“The harvest is abundant but the laborers are few;\nso ask the master of the harvest\nto send out laborers for his harvest.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/070627.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/07-06.json"
+}

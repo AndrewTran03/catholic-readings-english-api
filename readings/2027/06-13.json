@@ -1,0 +1,22 @@
+{
+  "date": "2027-06-13",
+  "monthDay": "6/13",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Eleventh Sunday in Ordinary Time",
+  "lectionary": "92",
+  "readings": {
+    "firstReading": "Ezekiel 17:22-24",
+    "firstReadingText": "Thus says the Lord GOD:\nI, too, will take from the crest of the cedar,\nfrom its topmost branches tear off a tender shoot,\nand plant it on a high and lofty mountain;\non the mountain heights of Israel I will plant it.\nIt shall put forth branches and bear fruit,\nand become a majestic cedar.\nBirds of every kind shall dwell beneath it,\nevery winged thing in the shade of its boughs.\nAnd all the trees of the field shall know\nthat I, the LORD,\nbring low the high tree,\nlift high the lowly tree,\nwither up the green tree,\nand make the withered tree bloom.\nAs I, the LORD, have spoken, so will I do.",
+    "psalm": "Psalm 92:2-3, 13-14, 15-16",
+    "psalmRefrain": "Lord, it is good to give thanks to you.",
+    "psalmText": "R. (cf. 2a) Lord, it is good to give thanks to you.\nIt is good to give thanks to the LORD,\nto sing praise to your name, Most High,\nTo proclaim your kindness at dawn\nand your faithfulness throughout the night.\nR. Lord, it is good to give thanks to you.\nThe just one shall flourish like the palm tree,\nlike a cedar of Lebanon shall he grow.\nThey that are planted in the house of the LORD\nshall flourish in the courts of our God.\nR. Lord, it is good to give thanks to you.\nThey shall bear fruit even in old age;\nvigorous and sturdy shall they be,\nDeclaring how just is the LORD,\nmy rock, in whom there is no wrong.\nR. Lord, it is good to give thanks to you.",
+    "secondReading": "2 Corinthians 5:6-10",
+    "secondReadingText": "Brothers and sisters:\nWe are always courageous,\nalthough we know that while we are at home in the body\nwe are away from the Lord,\nfor we walk by faith, not by sight.\nYet we are courageous,\nand we would rather leave the body and go home to the Lord.\nTherefore, we aspire to please him,\nwhether we are at home or away.\nFor we must all appear before the judgment seat of Christ,\nso that each may receive recompense,\naccording to what he did in the body, whether good or evil.",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe seed is the word of God, Christ is the sower.\nAll who come to him will live forever.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 4:26-34",
+    "gospelText": "Jesus said to the crowds:\n“This is how it is with the kingdom of God;\nit is as if a man were to scatter seed on the land\nand would sleep and rise night and day\nand through it all the seed would sprout and grow,\nhe knows not how.\nOf its own accord the land yields fruit,\nfirst the blade, then the ear, then the full grain in the ear.\nAnd when the grain is ripe, he wields the sickle at once,\nfor the harvest has come.”\nHe said,\n“To what shall we compare the kingdom of God,\nor what parable can we use for it?\nIt is like a mustard seed that, when it is sown in the ground,\nis the smallest of all the seeds on the earth.\nBut once it is sown, it springs up and becomes the largest of plants\nand puts forth large branches,\nso that the birds of the sky can dwell in its shade.”\nWith many such parables\nhe spoke the word to them as they were able to understand it.\nWithout parables he did not speak to them,\nbut to his own disciples he explained everything in private."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/061327.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/06-13.json"
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-16",
+  "monthDay": "1/16",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the First Week in Ordinary Time",
+  "lectionary": "310",
+  "readings": {
+    "firstReading": "Hebrews 4:12-16",
+    "firstReadingText": "The word of God is living and effective,\nsharper than any two-edged sword,\npenetrating even between soul and spirit,\njoints and marrow,\nand able to discern reflections and thoughts of the heart.\nNo creature is concealed from him,\nbut everything is naked and exposed to the eyes of him\nto whom we must render an account.\nSince we have a great high priest who has passed through the heavens,\nJesus, the Son of God,\nlet us hold fast to our confession.\nFor we do not have a high priest\nwho is unable to sympathize with our weaknesses,\nbut one who has similarly been tested in every way,\nyet without sin.\nSo let us confidently approach the throne of grace\nto receive mercy and to find grace for timely help.",
+    "psalm": "Psalm 19:8, 9, 10, 15",
+    "psalmRefrain": "Your words, Lord, are Spirit and life.",
+    "psalmText": "R. (see John 6:63c) Your words, Lord, are Spirit and life.\nThe law of the LORD is perfect,\nrefreshing the soul;\nThe decree of the LORD is trustworthy,\ngiving wisdom to the simple.\nR. Your words, Lord, are Spirit and life.\nThe precepts of the LORD are right,\nrejoicing the heart;\nThe command of the LORD is clear,\nenlightening the eye.\nR. Your words, Lord, are Spirit and life.\nThe fear of the LORD is pure,\nenduring forever;\nThe ordinances of the LORD are true,\nall of them just.\nR. Your words, Lord, are Spirit and life.\nLet the words of my mouth and the thought of my heart\nfind favor before you,\nO LORD, my rock and my redeemer.\nR. Your words, Lord, are Spirit and life.",
+    "gospelAcclamation": "Luke 4:18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Lord sent me to bring glad tidings to the poor\nand to proclaim liberty to captives.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 2:13-17",
+    "gospelText": "Jesus went out along the sea.\nAll the crowd came to him and he taught them.\nAs he passed by, he saw Levi, son of Alphaeus,\nsitting at the customs post.\nJesus said to him, “Follow me.”\nAnd he got up and followed Jesus.\nWhile he was at table in his house,\nmany tax collectors and sinners sat with Jesus and his disciples;\nfor there were many who followed him.\nSome scribes who were Pharisees saw that Jesus was eating with sinners\nand tax collectors and said to his disciples,\n“Why does he eat with tax collectors and sinners?”\nJesus heard this and said to them,\n“Those who are well do not need a physician, but the sick do.\nI did not come to call the righteous but sinners.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/011627.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/01-16.json"
+}

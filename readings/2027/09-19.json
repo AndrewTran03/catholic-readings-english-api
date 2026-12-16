@@ -1,0 +1,23 @@
+{
+  "date": "2027-09-19",
+  "monthDay": "9/19",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Twenty-fifth Sunday in Ordinary Time",
+  "lectionary": "134",
+  "readings": {
+    "firstReading": "Wisdom 2:12, 17-20",
+    "firstReadingText": "The wicked say:\nLet us beset the just one, because he is obnoxious to us;\nhe sets himself against our doings,\nreproaches us for transgressions of the law\nand charges us with violations of our training.\nLet us see whether his words be true;\nlet us find out what will happen to him.\nFor if the just one be the son of God, God will defend him\nand deliver him from the hand of his foes.\nWith revilement and torture let us put the just one to the test\nthat we may have proof of his gentleness\nand try his patience.\nLet us condemn him to a shameful death;\nfor according to his own words, God will take care of him.",
+    "psalm": "Psalm 54:3-4, 5, 6 and 8",
+    "psalmRefrain": "The Lord upholds my life.",
+    "psalmText": "R. (6b) The Lord upholds my life.\nO God, by your name save me,\nand by your might defend my cause.\nO God, hear my prayer;\nhearken to the words of my mouth.\nR. The Lord upholds my life.\nFor the haughty men have risen up against me,\nthe ruthless seek my life;\nthey set not God before their eyes.\nR. The Lord upholds my life.\nBehold, God is my helper;\nthe Lord sustains my life.\nFreely will I offer you sacrifice;\nI will praise your name, O LORD, for its goodness.\nR. The Lord upholds my life.",
+    "secondReading": "James 3:16—4:3",
+    "secondReadingText": "Beloved:\nWhere jealousy and selfish ambition exist,\nthere is disorder and every foul practice.\nBut the wisdom from above is first of all pure,\nthen peaceable, gentle, compliant,\nfull of mercy and good fruits,\nwithout inconstancy or insincerity.\nAnd the fruit of righteousness is sown in peace\nfor those who cultivate peace.\nWhere do the wars\nand where do the conflicts among you come from?\nIs it not from your passions\nthat make war within your members?\nYou covet but do not possess.\nYou kill and envy but you cannot obtain;\nyou fight and wage war.\nYou do not possess because you do not ask.\nYou ask but do not receive,\nbecause you ask wrongly, to spend it on your passions.",
+    "gospelAcclamation": "Cf. 2 Thessalonians 2:14",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nGod has called us through the Gospel\nto possess the glory of our Lord Jesus Christ.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 9:30-37",
+    "gospelText": "Jesus and his disciples left from there and began a journey through Galilee,\nbut he did not wish anyone to know about it.\nHe was teaching his disciples and telling them,\n“The Son of Man is to be handed over to men\nand they will kill him,\nand three days after his death the Son of Man will rise.”\nBut they did not understand the saying,\nand they were afraid to question him.\nThey came to Capernaum and, once inside the house,\nhe began to ask them,\n“What were you arguing about on the way?”\nBut they remained silent.\nThey had been discussing among themselves on the way\nwho was the greatest.\nThen he sat down, called the Twelve, and said to them,\n“If anyone wishes to be first,\nhe shall be the last of all and the servant of all.”\nTaking a child, he placed it in their midst,\nand putting his arms around it, he said to them,\n“Whoever receives one child such as this in my name, receives me;\nand whoever receives me,\nreceives not me but the One who sent me.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/091927.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/09-19.json"
+}

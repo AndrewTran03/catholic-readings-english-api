@@ -1,0 +1,23 @@
+{
+  "date": "2027-01-31",
+  "monthDay": "1/31",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Fourth Sunday in Ordinary Time",
+  "lectionary": "71",
+  "readings": {
+    "firstReading": "Deuteronomy 18:15-20",
+    "firstReadingText": "Moses spoke to all the people, saying:\n\"A prophet like me will the LORD, your God, raise up for you\nfrom among your own kin;\nto him you shall listen.\nThis is exactly what you requested of the LORD, your God, at Horeb\non the day of the assembly, when you said,\n'Let us not again hear the voice of the LORD, our God,\nnor see this great fire any more, lest we die.'\nAnd the LORD said to me, 'This was well said.\nI will raise up for them a prophet like you from among their kin,\nand will put my words into his mouth;\nhe shall tell them all that I command him.\nWhoever will not listen to my words which he speaks in my name,\nI myself will make him answer for it.\nBut if a prophet presumes to speak in my name\nan oracle that I have not commanded him to speak,\nor speaks in the name of other gods, he shall die.'\"",
+    "psalm": "Psalm 95:1-2, 6-7, 7-9",
+    "psalmRefrain": "If today you hear his voice, harden not your hearts.",
+    "psalmText": "R. (8) If today you hear his voice, harden not your hearts.\nCome, let us sing joyfully to the LORD;\nlet us acclaim the rock of our salvation.\nLet us come into his presence with thanksgiving;\nlet us joyfully sing psalms to him.\nR. If today you hear his voice, harden not your hearts.\nCome, let us bow down in worship;\nlet us kneel before the LORD who made us.\nFor he is our God,\nand we are the people he shepherds, the flock he guides.\nR. If today you hear his voice, harden not your hearts.\nOh, that today you would hear his voice:\n\"Harden not your hearts as at Meribah,\nas in the day of Massah in the desert,\nWhere your fathers tempted me;\nthey tested me though they had seen my works.\"\nR. If today you hear his voice, harden not your hearts.",
+    "secondReading": "1 Corinthians 7:32-35",
+    "secondReadingText": "Brothers and sisters:\nI should like you to be free of anxieties.\nAn unmarried man is anxious about the things of the Lord,\nhow he may please the Lord.\nBut a married man is anxious about the things of the world,\nhow he may please his wife, and he is divided.\nAn unmarried woman or a virgin is anxious about the things of the Lord,\nso that she may be holy in both body and spirit.\nA married woman, on the other hand,\nis anxious about the things of the world,\nhow she may please her husband.\nI am telling you this for your own benefit,\nnot to impose a restraint upon you,\nbut for the sake of propriety\nand adherence to the Lord without distraction.",
+    "gospelAcclamation": "Matthew 4:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe people who sit in darkness have seen a great light;\non those dwelling in a land overshadowed by death,\nlight has arisen.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 1:21-28",
+    "gospelText": "Then they came to Capernaum,\nand on the sabbath Jesus entered the synagogue and taught.\nThe people were astonished at his teaching,\nfor he taught them as one having authority and not as the scribes.\nIn their synagogue was a man with an unclean spirit;\nhe cried out,\"What have you to do with us, Jesus of Nazareth?\nHave you come to destroy us?\nI know who you are—the Holy One of God!\"\nJesus rebuked him and said,\n\"Quiet! Come out of him!\"\nThe unclean spirit convulsed him and with a loud cry came out of him.\nAll were amazed and asked one another,\n\"What is this?\nA new teaching with authority.\nHe commands even the unclean spirits and they obey him.\"\nHis fame spread everywhere throughout the whole region of Galilee."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/013127.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/01-31.json"
+}

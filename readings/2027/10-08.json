@@ -1,0 +1,21 @@
+{
+  "date": "2027-10-08",
+  "monthDay": "10/8",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Twenty-seventh Week in Ordinary Time",
+  "lectionary": "465",
+  "readings": {
+    "firstReading": "Joel 1:13-15; 2:1-2",
+    "firstReadingText": "Gird yourselves and weep, O priests!\nwail, O ministers of the altar!\nCome, spend the night in sackcloth,\nO ministers of my God!\nThe house of your God is deprived\nof offering and libation.\nProclaim a fast,\ncall an assembly;\nGather the elders,\nall who dwell in the land,\nInto the house of the LORD, your God,\nand cry to the LORD!\nAlas, the day!\nfor near is the day of the LORD,\nand it comes as ruin from the Almighty.\nBlow the trumpet in Zion,\nsound the alarm on my holy mountain!\nLet all who dwell in the land tremble,\nfor the day of the LORD is coming;\nYes, it is near, a day of darkness and of gloom,\na day of clouds and somberness!\nLike dawn spreading over the mountains,\na people numerous and mighty!\nTheir like has not been from of old,\nnor will it be after them,\neven to the years of distant generations.",
+    "psalm": "Psalm 9:2-3, 6 and 16, 8-9",
+    "psalmRefrain": "The Lord will judge the world with justice.",
+    "psalmText": "R. (9) The Lord will judge the world with justice.\nI will give thanks to you, O LORD, with all my heart;\nI will declare all your wondrous deeds.\nI will be glad and exult in you;\nI will sing praise to your name, Most High.\nR. The Lord will judge the world with justice.\nYou rebuked the nations and destroyed the wicked;\ntheir name you blotted out forever and ever.\nThe nations are sunk in the pit they have made;\nin the snare they set, their foot is caught.\nR. The Lord will judge the world with justice.\nBut the LORD sits enthroned forever;\nhe has set up his throne for judgment.\nHe judges the world with justice;\nhe governs the peoples with equity.\nR. The Lord will judge the world with justice.",
+    "gospelAcclamation": "John 12:31b-32",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe prince of this world will now be cast out,\nand when I am lifted up from the earth\nI will draw all to myself, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 11:15-26",
+    "gospelText": "When Jesus had driven out a demon, some of the crowd said:\n“By the power of Beelzebul, the prince of demons,\nhe drives out demons.”\nOthers, to test him, asked him for a sign from heaven.\nBut he knew their thoughts and said to them,\n“Every kingdom divided against itself will be laid waste\nand house will fall against house.\nAnd if Satan is divided against himself, how will his kingdom stand?\nFor you say that it is by Beelzebul that I drive out demons.\nIf I, then, drive out demons by Beelzebul,\nby whom do your own people drive them out?\nTherefore they will be your judges.\nBut if it is by the finger of God that I drive out demons,\nthen the Kingdom of God has come upon you.\nWhen a strong man fully armed guards his palace,\nhis possessions are safe.\nBut when one stronger than he attacks and overcomes him,\nhe takes away the armor on which he relied\nand distributes the spoils.\nWhoever is not with me is against me,\nand whoever does not gather with me scatters.\n“When an unclean spirit goes out of someone,\nit roams through arid regions searching for rest\nbut, finding none, it says,\n‘I shall return to my home from which I came.’\nBut upon returning, it finds it swept clean and put in order.\nThen it goes and brings back seven other spirits\nmore wicked than itself who move in and dwell there,\nand the last condition of that man is worse than the first.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/100827.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/10-08.json"
+}

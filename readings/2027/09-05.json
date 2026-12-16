@@ -1,0 +1,23 @@
+{
+  "date": "2027-09-05",
+  "monthDay": "9/5",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Twenty-third Sunday in Ordinary Time",
+  "lectionary": "128",
+  "readings": {
+    "firstReading": "Isaiah 35:4-7a",
+    "firstReadingText": "Thus says the LORD:\nSay to those whose hearts are frightened:\nBe strong, fear not!\nHere is your God,\nhe comes with vindication;\nwith divine recompense\nhe comes to save you.\nThen will the eyes of the blind be opened,\nthe ears of the deaf be cleared;\nthen will the lame leap like a stag,\nthen the tongue of the mute will sing.\nStreams will burst forth in the desert,\nand rivers in the steppe.\nThe burning sands will become pools,\nand the thirsty ground, springs of water.",
+    "psalm": "Psalm 146:6-7, 8-9, 9-10",
+    "psalmRefrain": "Praise the Lord, my soul!",
+    "psalmText": "R. (1b) Praise the Lord, my soul!\nor:\nR. Alleluia.\nThe God of Jacob keeps faith forever,\nsecures justice for the oppressed,\ngives food to the hungry.\nThe LORD sets captives free.\nR. Praise the Lord, my soul!\nor:\nR. Alleluia.\nThe LORD gives sight to the blind;\nthe LORD raises up those who were bowed down.\nThe LORD loves the just;\nthe LORD protects strangers.\nR. Praise the Lord, my soul!\nor:\nR. Alleluia.\nThe fatherless and the widow the LORD sustains,\nbut the way of the wicked he thwarts.\nThe LORD shall reign forever;\nyour God, O Zion, through all generations.\nAlleluia.\nR. Praise the Lord, my soul!\nor:\nR. Alleluia.",
+    "secondReading": "James 2:1-5",
+    "secondReadingText": "My brothers and sisters, show no partiality\nas you adhere to the faith in our glorious Lord Jesus Christ.\nFor if a man with gold rings and fine clothes\ncomes into your assembly,\nand a poor person in shabby clothes also comes in,\nand you pay attention to the one wearing the fine clothes\nand say, “Sit here, please,”\nwhile you say to the poor one, “Stand there,” or “Sit at my feet,”\nhave you not made distinctions among yourselves\nand become judges with evil designs?\nListen, my beloved brothers and sisters.\nDid not God choose those who are poor in the world\nto be rich in faith and heirs of the kingdom\nthat he promised to those who love him?",
+    "gospelAcclamation": "Cf. Matthew 4:23",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nJesus proclaimed the Gospel of the kingdom\nand cured every disease among the people.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 7:31-37",
+    "gospelText": "Again Jesus left the district of Tyre\nand went by way of Sidon to the Sea of Galilee,\ninto the district of the Decapolis.\nAnd people brought to him a deaf man who had a speech impediment\nand begged him to lay his hand on him.\nHe took him off by himself away from the crowd.\nHe put his finger into the man’s ears\nand, spitting, touched his tongue;\nthen he looked up to heaven and groaned, and said to him,\n“Ephphatha!”— that is, “Be opened!” —\nAnd immediately the man’s ears were opened,\nhis speech impediment was removed,\nand he spoke plainly.\nHe ordered them not to tell anyone.\nBut the more he ordered them not to,\nthe more they proclaimed it.\nThey were exceedingly astonished and they said,\n“He has done all things well.\nHe makes the deaf hear and the mute speak.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/090527.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/09-05.json"
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2027-07-29",
+  "monthDay": "7/29",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saints Martha, Mary, and Lazarus",
+  "lectionary": "404/607",
+  "readings": {
+    "firstReading": "Exodus 40:16-21, 34-38",
+    "firstReadingText": "Moses did exactly as the LORD had commanded him.\nOn the first day of the first month of the second year\nthe Dwelling was erected.\nIt was Moses who erected the Dwelling.\nHe placed its pedestals, set up its boards, put in its bars,\nand set up its columns.\nHe spread the tent over the Dwelling\nand put the covering on top of the tent,\nas the LORD had commanded him.\nHe took the commandments and put them in the ark;\nhe placed poles alongside the ark and set the propitiatory upon it.\nHe brought the ark into the Dwelling and hung the curtain veil,\nthus screening off the ark of the commandments,\nas the LORD had commanded him.\nThen the cloud covered the meeting tent,\nand the glory of the LORD filled the Dwelling.\nMoses could not enter the meeting tent,\nbecause the cloud settled down upon it\nand the glory of the LORD filled the Dwelling.\nWhenever the cloud rose from the Dwelling,\nthe children of Israel would set out on their journey.\nBut if the cloud did not lift, they would not go forward;\nonly when it lifted did they go forward.\nIn the daytime the cloud of the LORD was seen over the Dwelling;\nwhereas at night, fire was seen in the cloud\nby the whole house of Israel\nin all the stages of their journey.",
+    "psalm": "Psalm 84:3, 4, 5-6a and 8a, 11",
+    "psalmRefrain": "How lovely is your dwelling place, O Lord, mighty God!",
+    "psalmText": "R. (2) How lovely is your dwelling place, O Lord, mighty God!\nMy soul yearns and pines\nfor the courts of the LORD.\nMy heart and my flesh\ncry out for the living God.\nR. How lovely is your dwelling place, O Lord, mighty God!\nEven the sparrow finds a home,\nand the swallow a nest\nin which she puts her young–\nYour altars, O LORD of hosts,\nmy king and my God!\nR. How lovely is your dwelling place, O Lord, mighty God!\nBlessed they who dwell in your house!\ncontinually they praise you.\nBlessed the men whose strength you are!\nThey go from strength to strength.\nR. How lovely is your dwelling place, O Lord, mighty God!\nI had rather one day in your courts\nthan a thousand elsewhere;\nI had rather lie at the threshold of the house of my God\nthan dwell in the tents of the wicked.\nR. How lovely is your dwelling place, O Lord, mighty God!",
+    "gospelAcclamation": "John 8:12",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the light of the world, says the Lord;\nwhoever follows me will have the light of life.\nR. Alleluia, alleluia.",
+    "gospel": "John 11:19-27",
+    "gospelText": "Many of the Jews had come to Martha and Mary\nto comfort them about their brother [Lazarus, who had died].\nWhen Martha heard that Jesus was coming,\nshe went to meet him;\nbut Mary sat at home.\nMartha said to Jesus,\n“Lord, if you had been here,\nmy brother would not have died.\nBut even now I know that whatever you ask of God,\nGod will give you.”\nJesus said to her,\n“Your brother will rise.”\nMartha said to him,\n“I know he will rise,\nin the resurrection on the last day.”\nJesus told her,\n“I am the resurrection and the life;\nwhoever believes in me, even if he dies, will live,\nand anyone who lives and believes in me will never die.\nDo you believe this?”\nShe said to him, “Yes, Lord.\nI have come to believe that you are the Christ, the Son of God,\nthe one who is coming into the world.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/072927.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/07-29.json"
+}

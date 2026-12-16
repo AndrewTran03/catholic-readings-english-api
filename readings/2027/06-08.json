@@ -1,0 +1,21 @@
+{
+  "date": "2027-06-08",
+  "monthDay": "6/8",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Tenth Week in Ordinary Time",
+  "lectionary": "360",
+  "readings": {
+    "firstReading": "2 Corinthians 1:18-22",
+    "firstReadingText": "Brothers and sisters:\nAs God is faithful, our word to you is not\"yes\"and\"no.\"\nFor the Son of God, Jesus Christ, who was proclaimed to you by us,\nSilvanus and Timothy and me,\nwas not\"yes\"and\"no,\"but\"yes\"has been in him.\nFor however many are the promises of God, their Yes is in him;\ntherefore, the Amen from us also goes through him to God for glory.\nBut the one who gives us security with you in Christ\nand who anointed us is God;\nhe has also put his seal upon us\nand given the Spirit in our hearts as a first installment.",
+    "psalm": "Psalm 119:129, 130, 131, 132, 133, 135",
+    "psalmRefrain": "Lord, let your face shine on me.",
+    "psalmText": "R. (135a) Lord, let your face shine on me.\nWonderful are your decrees;\ntherefore I observe them.\nR. Lord, let your face shine on me.\nThe revelation of your words sheds light,\ngives understanding to the simple.\nR. Lord, let your face shine on me.\nI gasp with open mouth\nin my yearning for your commands.\nR. Lord, let your face shine on me.\nTurn to me in pity\nas you turn to those who love your name.\nR. Lord, let your face shine on me.\nSteady my footsteps according to your promise,\nand let no iniquity rule over me.\nR. Lord, let your face shine on me.\nLet your countenance shine upon your servant,\nand teach me your statutes.\nR. Lord, let your face shine on me.",
+    "gospelAcclamation": "Matthew 5:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nLet your light shine before others\nthat they may see your good deeds and glorify your heavenly Father.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 5:13-16",
+    "gospelText": "Jesus said to his disciples:\n\"You are the salt of the earth.\nBut if salt loses its taste, with what can it be seasoned?\nIt is no longer good for anything\nbut to be thrown out and trampled underfoot.\nYou are the light of the world.\nA city set on a mountain cannot be hidden.\nNor do they light a lamp and then put it under a bushel basket;\nit is set on a lampstand,\nwhere it gives light to all in the house.\nJust so, your light must shine before others,\nthat they may see your good deeds\nand glorify your heavenly Father.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/060827.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/06-08.json"
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2027-06-09",
+  "monthDay": "6/9",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Tenth Week in Ordinary Time",
+  "lectionary": "361",
+  "readings": {
+    "firstReading": "2 Corinthians 3:4-11",
+    "firstReadingText": "Brothers and sisters:\nSuch confidence we have through Christ toward God.\nNot that of ourselves we are qualified to take credit\nfor anything as coming from us;\nrather, our qualification comes from God,\nwho has indeed qualified us as ministers of a new covenant,\nnot of letter but of spirit;\nfor the letter brings death, but the Spirit gives life.\nNow if the ministry of death, carved in letters on stone, was so glorious\nthat the children of Israel could not look intently at the face of Moses\nbecause of its glory that was going to fade,\nhow much more will the ministry of the Spirit be glorious?\nFor if the ministry of condemnation was glorious,\nthe ministry of righteousness will abound much more in glory.\nIndeed, what was endowed with glory\nhas come to have no glory in this respect\nbecause of the glory that surpasses it.\nFor if what was going to fade was glorious,\nhow much more will what endures be glorious.",
+    "psalm": "Psalm 99:5, 6, 7, 8, 9",
+    "psalmRefrain": "Holy is the Lord our God.",
+    "psalmText": "R. (see 9c) Holy is the Lord our God.\nExtol the LORD, our God,\nand worship at his footstool;\nholy is he!\nR. Holy is the Lord our God.\nMoses and Aaron were among his priests,\nand Samuel, among those who called upon his name;\nthey called upon the LORD, and he answered them.\nR. Holy is the Lord our God.\nFrom the pillar of cloud he spoke to them;\nthey heard his decrees and the law he gave them.\nR. Holy is the Lord our God.\nO LORD, our God, you answered them;\na forgiving God you were to them,\nthough requiting their misdeeds.\nR. Holy is the Lord our God.\nExtol the LORD, our God,\nand worship at his holy mountain;\nfor holy is the LORD, our God.\nR. Holy is the Lord our God.",
+    "gospelAcclamation": "Psalm 25:4b, 5a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nTeach me your paths, my God,\nand guide me in your truth.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 5:17-19",
+    "gospelText": "Jesus said to his disciples:\n\"Do not think that I have come to abolish the law or the prophets.\nI have come not to abolish but to fulfill.\nAmen, I say to you, until heaven and earth pass away,\nnot the smallest letter or the smallest part of a letter\nwill pass from the law,\nuntil all things have taken place.\nTherefore, whoever breaks one of the least of these commandments\nand teaches others to do so\nwill be called least in the Kingdom of heaven.\nBut whoever obeys and teaches these commandments\nwill be called greatest in the Kingdom of heaven.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/060927.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/06-09.json"
+}

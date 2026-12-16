@@ -1,0 +1,21 @@
+{
+  "date": "2027-05-04",
+  "monthDay": "5/4",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Tuesday of the Sixth Week of Easter",
+  "lectionary": "292",
+  "readings": {
+    "firstReading": "Acts 16:22-34",
+    "firstReadingText": "The crowd in Philippi joined in the attack on Paul and Silas,\nand the magistrates had them stripped\nand ordered them to be beaten with rods.\nAfter inflicting many blows on them,\nthey threw them into prison\nand instructed the jailer to guard them securely.\nWhen he received these instructions, he put them in the innermost cell\nand secured their feet to a stake.\nAbout midnight, while Paul and Silas were praying\nand singing hymns to God as the prisoners listened,\nthere was suddenly such a severe earthquake\nthat the foundations of the jail shook;\nall the doors flew open, and the chains of all were pulled loose.\nWhen the jailer woke up and saw the prison doors wide open,\nhe drew his sword and was about to kill himself,\nthinking that the prisoners had escaped.\nBut Paul shouted out in a loud voice,\n\"Do no harm to yourself; we are all here.\"\nHe asked for a light and rushed in and,\ntrembling with fear, he fell down before Paul and Silas.\nThen he brought them out and said,\n\"Sirs, what must I do to be saved?\"\nAnd they said,\"Believe in the Lord Jesus\nand you and your household will be saved.\"\nSo they spoke the word of the Lord to him and to everyone in his house.\nHe took them in at that hour of the night and bathed their wounds;\nthen he and all his family were baptized at once.\nHe brought them up into his house and provided a meal\nand with his household rejoiced at having come to faith in God.",
+    "psalm": "Psalm 138:1-2ab, 2cde-3, 7c-8",
+    "psalmRefrain": "Your right hand saves me, O Lord.",
+    "psalmText": "R. (7c) Your right hand saves me, O Lord.\nor:\nR. Alleluia.\nI will give thanks to you, O LORD, with all my heart,\nfor you have heard the words of my mouth;\nin the presence of the angels I will sing your praise;\nI will worship at your holy temple,\nand give thanks to your name.\nR. Your right hand saves me, O Lord.\nor:\nR. Alleluia.\nBecause of your kindness and your truth,\nyou have made great above all things\nyour name and your promise.\nWhen I called, you answered me;\nyou built up strength within me.\nR. Your right hand saves me, O Lord.\nor:\nR. Alleluia.\nYour right hand saves me.\nThe LORD will complete what he has done for me;\nyour kindness, O LORD, endures forever;\nforsake not the work of your hands.\nR. Your right hand saves me, O Lord.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "See John 16:7, 13",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI will send to you the Spirit of truth, says the Lord;\nhe will guide you to all truth.\nR. Alleluia, alleluia.",
+    "gospel": "John 16:5-11",
+    "gospelText": "Jesus said to his disciples:\n\"Now I am going to the one who sent me,\nand not one of you asks me, 'Where are you going?'\nBut because I told you this, grief has filled your hearts.\nBut I tell you the truth, it is better for you that I go.\nFor if I do not go, the Advocate will not come to you.\nBut if I go, I will send him to you.\nAnd when he comes he will convict the world\nin regard to sin and righteousness and condemnation:\nsin, because they do not believe in me;\nrighteousness, because I am going to the Father\nand you will no longer see me;\ncondemnation, because the ruler of this world has been condemned.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/050427.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/05-04.json"
+}

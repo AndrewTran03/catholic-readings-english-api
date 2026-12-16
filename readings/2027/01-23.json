@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-23",
+  "monthDay": "1/23",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Second Week in Ordinary Time",
+  "lectionary": "316",
+  "readings": {
+    "firstReading": "Hebrews 9:2-3, 11-14",
+    "firstReadingText": "A tabernacle was constructed, the outer one,\nin which were the lampstand, the table, and the bread of offering;\nthis is called the Holy Place.\nBehind the second veil was the tabernacle called the Holy of Holies.\nBut when Christ came as high priest of the good things that have come to be,\npassing through the greater and more perfect tabernacle not made by hands,\nthat is, not belonging to this creation,\nhe entered once for all into the sanctuary,\nnot with the blood of goats and calves but with his own Blood,\nthus obtaining eternal redemption.\nFor if the blood of goats and bulls and the sprinkling of a heifer’s ashes\ncan sanctify those who are defiled\nso that their flesh is cleansed,\nhow much more will the Blood of Christ,\nwho through the eternal spirit offered himself unblemished to God,\ncleanse our consciences from dead works to worship the living God.",
+    "psalm": "Psalm 47:2-3, 6-7, 8-9",
+    "psalmRefrain": "God mounts his throne to shouts of joy: a blare of trumpets for the Lord.",
+    "psalmText": "R. (6) God mounts his throne to shouts of joy: a blare of trumpets for the Lord.\nAll you peoples, clap your hands,\nshout to God with cries of gladness,\nFor the LORD, the Most High, the awesome,\nis the great king over all the earth.\nR. God mounts his throne to shouts of joy: a blare of trumpets for the Lord.\nGod mounts his throne amid shouts of joy;\nthe LORD, amid trumpet blasts.\nSing praise to God, sing praise;\nsing praise to our king, sing praise.\nR. God mounts his throne to shouts of joy: a blare of trumpets for the Lord.\nFor king of all the earth is God:\nsing hymns of praise.\nGod reigns over the nations,\nGod sits upon his holy throne.\nR. God mounts his throne to shouts of joy: a blare of trumpets for the Lord.",
+    "gospelAcclamation": "See Acts 16:14b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOpen our hearts, O Lord,\nto listen to the words of your Son.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 3:20-21",
+    "gospelText": "Jesus came with his disciples into the house.\nAgain the crowd gathered,\nmaking it impossible for them even to eat.\nWhen his relatives heard of this they set out to seize him,\nfor they said, “He is out of his mind.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/012327.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/01-23.json"
+}

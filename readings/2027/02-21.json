@@ -1,0 +1,23 @@
+{
+  "date": "2027-02-21",
+  "monthDay": "2/21",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Second Sunday of Lent",
+  "lectionary": "26",
+  "readings": {
+    "firstReading": "Genesis 22:1-2, 9a, 10-13, 15-18",
+    "firstReadingText": "God put Abraham to the test.\nHe called to him,\"Abraham!\"\n\"Here I am!\"he replied.\nThen God said:\n\"Take your son Isaac, your only one, whom you love,\nand go to the land of Moriah.\nThere you shall offer him up as a holocaust\non a height that I will point out to you.\"\nWhen they came to the place of which God had told him,\nAbraham built an altar there and arranged the wood on it.\nThen he reached out and took the knife to slaughter his son.\nBut the LORD's messenger called to him from heaven,\n\"Abraham, Abraham!\"\n\"Here I am!\"he answered.\n\"Do not lay your hand on the boy,\"said the messenger.\n\"Do not do the least thing to him.\nI know now how devoted you are to God,\nsince you did not withhold from me your own beloved son.\"\nAs Abraham looked about,\nhe spied a ram caught by its horns in the thicket.\nSo he went and took the ram\nand offered it up as a holocaust in place of his son.\nAgain the LORD's messenger called to Abraham from heaven and said:\n\"I swear by myself, declares the LORD,\nthat because you acted as you did\nin not withholding from me your beloved son,\nI will bless you abundantly\nand make your descendants as countless\nas the stars of the sky and the sands of the seashore;\nyour descendants shall take possession\nof the gates of their enemies,\nand in your descendants all the nations of the earth\nshall find blessing—\nall this because you obeyed my command.\"",
+    "psalm": "Psalm 116:10, 15, 16-17, 18-19",
+    "psalmRefrain": "I will walk before the Lord, in the land of the living.",
+    "psalmText": "R. (116:9) I will walk before the Lord, in the land of the living.\nI believed, even when I said,\n\"I am greatly afflicted.\"\nPrecious in the eyes of the LORD\nis the death of his faithful ones.\nR. I will walk before the Lord, in the land of the living.\nO LORD, I am your servant;\nI am your servant, the son of your handmaid;\nyou have loosed my bonds.\nTo you will I offer sacrifice of thanksgiving,\nand I will call upon the name of the LORD.\nR. I will walk before the Lord, in the land of the living.\nMy vows to the LORD I will pay\nin the presence of all his people,\nIn the courts of the house of the LORD,\nin your midst, O Jerusalem.\nR. I will walk before the Lord, in the land of the living.",
+    "secondReading": "Romans 8:31b-34",
+    "secondReadingText": "Brothers and sisters:\nIf God is for us, who can be against us?\nHe who did not spare his own Son\nbut handed him over for us all,\nhow will he not also give us everything else along with him?\nWho will bring a charge against God's chosen ones?\nIt is God who acquits us, who will condemn?\nChrist Jesus it is who died—or, rather, was raised—\nwho also is at the right hand of God,\nwho indeed intercedes for us.",
+    "gospelAcclamation": "Cf. Matthew 17:5",
+    "gospelAcclamationText": "From the shining cloud the Father's voice is heard:\nThis is my beloved Son, listen to him.",
+    "gospel": "Mark 9:2-10",
+    "gospelText": "Jesus took Peter, James, and John\nand led them up a high mountain apart by themselves.\nAnd he was transfigured before them,\nand his clothes became dazzling white,\nsuch as no fuller on earth could bleach them.\nThen Elijah appeared to them along with Moses,\nand they were conversing with Jesus.\nThen Peter said to Jesus in reply,\n\"Rabbi, it is good that we are here!\nLet us make three tents:\none for you, one for Moses, and one for Elijah.\"\nHe hardly knew what to say, they were so terrified.\nThen a cloud came, casting a shadow over them;\nfrom the cloud came a voice,\n\"This is my beloved Son. Listen to him.\"\nSuddenly, looking around, they no longer saw anyone\nbut Jesus alone with them.\nAs they were coming down from the mountain,\nhe charged them not to relate what they had seen to anyone,\nexcept when the Son of Man had risen from the dead.\nSo they kept the matter to themselves,\nquestioning what rising from the dead meant."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/022127.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/02-21.json"
+}

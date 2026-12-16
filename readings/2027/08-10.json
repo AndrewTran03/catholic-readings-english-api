@@ -1,0 +1,21 @@
+{
+  "date": "2027-08-10",
+  "monthDay": "8/10",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Feast of Saint Lawrence, Deacon and Martyr",
+  "lectionary": "618",
+  "readings": {
+    "firstReading": "2 Corinthians 9:6-10",
+    "firstReadingText": "Brothers and sisters:\nWhoever sows sparingly will also reap sparingly,\nand whoever sows bountifully will also reap bountifully.\nEach must do as already determined, without sadness or compulsion,\nfor God loves a cheerful giver.\nMoreover, God is able to make every grace abundant for you,\nso that in all things, always having all you need,\nyou may have an abundance for every good work.\nAs it is written:\nHe scatters abroad, he gives to the poor;\nhis righteousness endures forever.\nThe one who supplies seed to the sower and bread for food\nwill supply and multiply your seed\nand increase the harvest of your righteousness.",
+    "psalm": "Psalm 112:1-2, 5-6, 7-8, 9",
+    "psalmRefrain": "Blessed the man who is gracious and lends to those in need.",
+    "psalmText": "R. (5) Blessed the man who is gracious and lends to those in need.\nBlessed the man who fears the LORD,\nwho greatly delights in his commands.\nHis posterity shall be mighty upon the earth;\nthe upright generation shall be blessed.\nR. Blessed the man who is gracious and lends to those in need.\nWell for the man who is gracious and lends,\nwho conducts his affairs with justice;\nHe shall never be moved;\nthe just one shall be in everlasting remembrance.\nR. Blessed the man who is gracious and lends to those in need.\nAn evil report he shall not fear;\nhis heart is firm, trusting in the LORD.\nHis heart is steadfast; he shall not fear\ntill he looks down upon his foes.\nR. Blessed the man who is gracious and lends to those in need.\nLavishly he gives to the poor,\nhis generosity shall endure forever;\nhis horn shall be exalted in glory.\nR. Blessed the man who is gracious and lends to those in need.",
+    "gospelAcclamation": "John 8:12",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever follows me will not walk in darkness\nbut will have the light of life, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "John 12:24-26",
+    "gospelText": "Jesus said to his disciples:\n“Amen, amen, I say to you,\nunless a grain of wheat falls to the ground and dies,\nit remains just a grain of wheat;\nbut if it dies, it produces much fruit.\nWhoever loves his life loses it,\nand whoever hates his life in this world\nwill preserve it for eternal life.\nWhoever serves me must follow me,\nand where I am, there also will my servant be.\nThe Father will honor whoever serves me.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/081027.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/08-10.json"
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2027-12-16",
+  "monthDay": "12/16",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Thursday of the Third Week in Advent",
+  "lectionary": "190",
+  "readings": {
+    "firstReading": "Isaiah 54:1-10",
+    "firstReadingText": "Raise a glad cry, you barren one who did not bear,\nBreak forth in jubilant song, you who were not in labor,\nFor more numerous are the children of the deserted wife\nthan the children of her who has a husband,\nsays the Lord.\nEnlarge the space for your tent,\nspread out your tent cloths unsparingly;\nlengthen your ropes and make firm your stakes.\nFor you shall spread abroad to the right and to the left;\nyour descendants shall dispossess the nations\nand shall people the desolate cities.\nFear not, you shall not be put to shame;\nyou need not blush, for you shall not be disgraced.\nThe shame of your youth you shall forget,\nthe reproach of your widowhood no longer remember.\nFor he who has become your husband is your Maker;\nhis name is the Lord of hosts;\nYour redeemer is the Holy One of Israel,\ncalled God of all the earth.\nThe Lord calls you back,\nlike a wife forsaken and grieved in spirit,\nA wife married in youth and then cast off,\nsays your God.\nFor a brief moment I abandoned you,\nbut with great tenderness I will take you back.\nIn an outburst of wrath, for a moment\nI hid my face from you;\nBut with enduring love I take pity on you,\nsays the Lord, your redeemer.\nThis is for me like the days of Noah,\nwhen I swore that the waters of Noah\nshould never again deluge the earth;\nSo I have sworn not to be angry with you,\nor to rebuke you.\nThough the mountains leave their place\nand the hills be shaken,\nMy love shall never leave you\nnor my covenant of peace be shaken,\nsays the Lord, who has mercy on you.",
+    "psalm": "Psalm 30:2 and 4, 5-6, 11-12a and 13b",
+    "psalmRefrain": "I will praise you, Lord, for you have rescued me.",
+    "psalmText": "R. (2a) I will praise you, Lord, for you have rescued me.\nI will extol you, O Lord, for you drew me clear\nand did not let my enemies rejoice over me.\nO Lord, you brought me up from the nether world;\nyou preserved me from among those going down into the pit.\nR. I will praise you, Lord, for you have rescued me.\nSing praise to the Lord, you his faithful ones,\nand give thanks to his holy name.\nFor his anger lasts but a moment;\na lifetime, his good will.\nAt nightfall, weeping enters in,\nbut with the dawn, rejoicing.\nR. I will praise you, Lord, for you have rescued me.\n“Hear, O Lord, and have pity on me;\nO Lord, be my helper.”\nYou changed my mourning into dancing;\nO Lord, my God, forever will I give you thanks.\nR. I will praise you, Lord, for you have rescued me.",
+    "gospelAcclamation": "Luke 3:4, 6",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nPrepare the way of the Lord, make straight his paths:\nAll flesh shall see the salvation of God.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 7:24-30",
+    "gospelText": "When the messengers of John the Baptist had left,\nJesus began to speak to the crowds about John.\n“What did you go out to the desert to see -- a reed swayed by the wind?\nThen what did you go out to see?\nSomeone dressed in fine garments?\nThose who dress luxuriously and live sumptuously\nare found in royal palaces.\nThen what did you go out to see?\nA prophet? Yes, I tell you, and more than a prophet.\nThis is the one about whom Scripture says:\nBehold, I am sending my messenger ahead of you,\nhe will prepare your way before you.\nI tell you,\namong those born of women, no one is greater than John;\nyet the least in the Kingdom of God is greater than he.”\n(All the people who listened, including the tax collectors,\nwho were baptized with the baptism of John,\nacknowledged the righteousness of God;\nbut the Pharisees and scholars of the law,\nwho were not baptized by him,\nrejected the plan of God for themselves.)"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/121627.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/12-16.json"
+}

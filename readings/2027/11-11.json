@@ -1,0 +1,21 @@
+{
+  "date": "2027-11-11",
+  "monthDay": "11/11",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Martin of Tours, Bishop",
+  "lectionary": "494",
+  "readings": {
+    "firstReading": "Wisdom 7:22b–8:1",
+    "firstReadingText": "In Wisdom is a spirit\nintelligent, holy, unique,\nManifold, subtle, agile,\nclear, unstained, certain,\nNot baneful, loving the good, keen,\nunhampered, beneficent, kindly,\nFirm, secure, tranquil,\nall-powerful, all-seeing,\nAnd pervading all spirits,\nthough they be intelligent, pure and very subtle.\nFor Wisdom is mobile beyond all motion,\nand she penetrates and pervades all things by reason of her purity.\nFor she is an aura of the might of God\nand a pure effusion of the glory of the Almighty;\ntherefore nought that is sullied enters into her.\nFor she is the refulgence of eternal light,\nthe spotless mirror of the power of God,\nthe image of his goodness.\nAnd she, who is one, can do all things,\nand renews everything while herself perduring;\nAnd passing into holy souls from age to age,\nshe produces friends of God and prophets.\nFor there is nought God loves, be it not one who dwells with Wisdom.\nFor she is fairer than the sun\nand surpasses every constellation of the stars.\nCompared to light, she takes precedence;\nfor that, indeed, night supplants,\nbut wickedness prevails not over Wisdom.\nIndeed, she reaches from end to end mightily\nand governs all things well.",
+    "psalm": "Psalm 119:89, 90, 91, 130, 135, 175",
+    "psalmRefrain": "Your word is for ever, O Lord.",
+    "psalmText": "R. (89a) Your word is for ever, O Lord.\nYour word, O LORD, endures forever;\nit is firm as the heavens.\nR. Your word is for ever, O Lord.\nThrough all generations your truth endures;\nyou have established the earth, and it stands firm.\nR. Your word is for ever, O Lord.\nAccording to your ordinances they still stand firm:\nall things serve you.\nR. Your word is for ever, O Lord.\nThe revelation of your words sheds light,\ngiving understanding to the simple.\nR. Your word is for ever, O Lord.\nLet your countenance shine upon your servant,\nand teach me your statutes.\nR. Your word is for ever, O Lord.\nLet my soul live to praise you,\nand may your ordinances help me.\nR. Your word is for ever, O Lord.",
+    "gospelAcclamation": "John 15:5",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the vine, you are the branches, says the Lord:\nwhoever remains in me and I in him will bear much fruit.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 17:20-25",
+    "gospelText": "Asked by the Pharisees when the Kingdom of God would come,\nJesus said in reply,\n\"The coming of the Kingdom of God cannot be observed,\nand no one will announce, 'Look, here it is,' or, 'There it is.'\nFor behold, the Kingdom of God is among you.\"\nThen he said to his disciples,\n\"The days will come when you will long to see\none of the days of the Son of Man, but you will not see it.\nThere will be those who will say to you,\n'Look, there he is,' or 'Look, here he is.'\nDo not go off, do not run in pursuit.\nFor just as lightning flashes\nand lights up the sky from one side to the other,\nso will the Son of Man be in his day.\nBut first he must suffer greatly and be rejected by this generation.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/111127.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/11-11.json"
+}

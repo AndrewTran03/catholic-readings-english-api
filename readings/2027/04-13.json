@@ -1,0 +1,21 @@
+{
+  "date": "2027-04-13",
+  "monthDay": "4/13",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Tuesday of the Third Week of Easter",
+  "lectionary": "274",
+  "readings": {
+    "firstReading": "Acts 7:51—8:1a",
+    "firstReadingText": "Stephen said to the people, the elders, and the scribes:\n“You stiff-necked people, uncircumcised in heart and ears,\nyou always oppose the Holy Spirit;\nyou are just like your ancestors.\nWhich of the prophets did your ancestors not persecute?\nThey put to death those who foretold the coming of the righteous one,\nwhose betrayers and murderers you have now become.\nYou received the law as transmitted by angels,\nbut you did not observe it.”\nWhen they heard this, they were infuriated,\nand they ground their teeth at him.\nBut Stephen, filled with the Holy Spirit,\nlooked up intently to heaven and saw the glory of God\nand Jesus standing at the right hand of God,\nand Stephen said, “Behold, I see the heavens opened\nand the Son of Man standing at the right hand of God.”\nBut they cried out in a loud voice,\ncovered their ears, and rushed upon him together.\nThey threw him out of the city, and began to stone him.\nThe witnesses laid down their cloaks\nat the feet of a young man named Saul.\nAs they were stoning Stephen, he called out,\n“Lord Jesus, receive my spirit.”\nThen he fell to his knees and cried out in a loud voice,\n“Lord, do not hold this sin against them”;\nand when he said this, he fell asleep.\nNow Saul was consenting to his execution.",
+    "psalm": "Psalm 31:3cd-4, 6 and 7b and 8a, 17 and 21ab",
+    "psalmRefrain": "Into your hands, O Lord, I commend my spirit.",
+    "psalmText": "R. (6a) Into your hands, O Lord, I commend my spirit.\nor:\nR. Alleluia.\nBe my rock of refuge,\na stronghold to give me safety.\nYou are my rock and my fortress;\nfor your name’s sake you will lead and guide me.\nR. Into your hands, O Lord, I commend my spirit.\nor:\nR. Alleluia.\nInto your hands I commend my spirit;\nyou will redeem me, O LORD, O faithful God.\nMy trust is in the LORD;\nI will rejoice and be glad of your mercy.\nR. Into your hands, O Lord, I commend my spirit.\nor:\nR. Alleluia.\nLet your face shine upon your servant;\nsave me in your kindness.\nYou hide them in the shelter of your presence\nfrom the plottings of men.\nR. Into your hands, O Lord, I commend my spirit.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 6:35ab",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the bread of life, says the Lord;\nwhoever comes to me will never hunger.\nR. Alleluia, alleluia.",
+    "gospel": "John 6:30-35",
+    "gospelText": "The crowd said to Jesus:\n“What sign can you do, that we may see and believe in you?\nWhat can you do?\nOur ancestors ate manna in the desert, as it is written:\nHe gave them bread from heaven to eat.”\nSo Jesus said to them,\n“Amen, amen, I say to you,\nit was not Moses who gave the bread from heaven;\nmy Father gives you the true bread from heaven.\nFor the bread of God is that which comes down from heaven\nand gives life to the world.”\nSo they said to Jesus,\n“Sir, give us this bread always.”\nJesus said to them, “I am the bread of life;\nwhoever comes to me will never hunger,\nand whoever believes in me will never thirst.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/041327.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/04-13.json"
+}

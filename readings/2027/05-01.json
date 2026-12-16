@@ -1,0 +1,21 @@
+{
+  "date": "2027-05-01",
+  "monthDay": "5/1",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Saturday of the Fifth Week of Easter",
+  "lectionary": "290",
+  "readings": {
+    "firstReading": "Acts 16:1-10",
+    "firstReadingText": "Paul reached also Derbe and Lystra\nwhere there was a disciple named Timothy,\nthe son of a Jewish woman who was a believer,\nbut his father was a Greek.\nThe brothers in Lystra and Iconium spoke highly of him,\nand Paul wanted him to come along with him.\nOn account of the Jews of that region, Paul had him circumcised,\nfor they all knew that his father was a Greek.\nAs they traveled from city to city,\nthey handed on to the people for observance the decisions\nreached by the Apostles and presbyters in Jerusalem.\nDay after day the churches grew stronger in faith\nand increased in number.\nThey traveled through the Phrygian and Galatian territory\nbecause they had been prevented by the Holy Spirit\nfrom preaching the message in the province of Asia.\nWhen they came to Mysia, they tried to go on into Bithynia,\nbut the Spirit of Jesus did not allow them,\nso they crossed through Mysia and came down to Troas.\nDuring the night Paul had a vision.\nA Macedonian stood before him and implored him with these words,\n\"Come over to Macedonia and help us.\"\nWhen he had seen the vision,\nwe sought passage to Macedonia at once,\nconcluding that God had called us to proclaim the Good News to them.",
+    "psalm": "Psalm 100:1b-2, 3, 5",
+    "psalmRefrain": "Let all the earth cry out to God with joy.",
+    "psalmText": "R. (2a) Let all the earth cry out to God with joy.\nor:\nR. Alleluia.\nSing joyfully to the LORD, all you lands;\nserve the LORD with gladness;\ncome before him with joyful song.\nR. Let all the earth cry out to God with joy.\nor:\nR. Alleluia.\nKnow that the LORD is God;\nhe made us, his we are;\nhis people, the flock he tends.\nR. Let all the earth cry out to God with joy.\nor:\nR. Alleluia.\nThe LORD is good:\nhis kindness endures forever,\nand his faithfulness, to all generations.\nR. Let all the earth cry out to God with joy.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "Colossians 3:1",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIf then you were raised with Christ,\nseek what is above,\nwhere Christ is seated at the right hand of God.\nR. Alleluia, alleluia.",
+    "gospel": "John 15:18-21",
+    "gospelText": "Jesus said to his disciples:\n\"If the world hates you, realize that it hated me first.\nIf you belonged to the world, the world would love its own;\nbut because you do not belong to the world,\nand I have chosen you out of the world,\nthe world hates you.\nRemember the word I spoke to you,\n'No slave is greater than his master.'\nIf they persecuted me, they will also persecute you.\nIf they kept my word, they will also keep yours.\nAnd they will do all these things to you on account of my name,\nbecause they do not know the one who sent me.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/050127.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/05-01.json"
+}

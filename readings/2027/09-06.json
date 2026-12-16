@@ -1,0 +1,21 @@
+{
+  "date": "2027-09-06",
+  "monthDay": "9/6",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Twenty-third Week in Ordinary Time",
+  "lectionary": "437",
+  "readings": {
+    "firstReading": "Colossians 1:24–2:3",
+    "firstReadingText": "Brothers and sisters:\nI rejoice in my sufferings for your sake,\nand in my flesh I am filling up\nwhat is lacking in the afflictions of Christ\non behalf of his Body, which is the Church,\nof which I am a minister\nin accordance with God's stewardship given to me\nto bring to completion for you the word of God,\nthe mystery hidden from ages and from generations past.\nBut now it has been manifested to his holy ones,\nto whom God chose to make known the riches of the glory\nof this mystery among the Gentiles;\nit is Christ in you, the hope for glory.\nIt is he whom we proclaim,\nadmonishing everyone and teaching everyone with all wisdom,\nthat we may present everyone perfect in Christ.\nFor this I labor and struggle,\nin accord with the exercise of his power working within me.\nFor I want you to know how great a struggle I am having for you\nand for those in Laodicea\nand all who have not seen me face to face,\nthat their hearts may be encouraged\nas they are brought together in love,\nto have all the richness of assured understanding,\nfor the knowledge of the mystery of God, Christ,\nin whom are hidden all the treasures of wisdom and knowledge.",
+    "psalm": "Psalm 62:6-7, 9",
+    "psalmRefrain": "In God is my safety and my glory.",
+    "psalmText": "R. (8) In God is my safety and my glory.\nOnly in God be at rest, my soul,\nfor from him comes my hope.\nHe only is my rock and my salvation,\nmy stronghold; I shall not be disturbed.\nR. In God is my safety and my glory.\nTrust in him at all times, O my people!\nPour out your hearts before him;\nGod is our refuge!\nR. In God is my safety and my glory.",
+    "gospelAcclamation": "John 10:27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 6:6-11",
+    "gospelText": "On a certain sabbath Jesus went into the synagogue and taught,\nand there was a man there whose right hand was withered.\nThe scribes and the Pharisees watched him closely\nto see if he would cure on the sabbath\nso that they might discover a reason to accuse him.\nBut he realized their intentions\nand said to the man with the withered hand,\n\"Come up and stand before us.\"\nAnd he rose and stood there.\nThen Jesus said to them,\n\"I ask you, is it lawful to do good on the sabbath\nrather than to do evil,\nto save life rather than to destroy it?\"\nLooking around at them all, he then said to him,\n\"Stretch out your hand.\"\nHe did so and his hand was restored.\nBut they became enraged\nand discussed together what they might do to Jesus."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/090627.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/09-06.json"
+}

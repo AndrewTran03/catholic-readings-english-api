@@ -1,0 +1,21 @@
+{
+  "date": "2027-07-24",
+  "monthDay": "7/24",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Sixteenth Week in Ordinary Time",
+  "lectionary": "400",
+  "readings": {
+    "firstReading": "Exodus 24:3-8",
+    "firstReadingText": "When Moses came to the people\nand related all the words and ordinances of the LORD,\nthey all answered with one voice,\n“We will do everything that the LORD has told us.”\nMoses then wrote down all the words of the LORD and,\nrising early the next day,\nhe erected at the foot of the mountain an altar\nand twelve pillars for the twelve tribes of Israel.\nThen, having sent certain young men of the children of Israel\nto offer burnt offerings and sacrifice young bulls\nas peace offerings to the LORD,\nMoses took half of the blood and put it in large bowls;\nthe other half he splashed on the altar.\nTaking the book of the covenant, he read it aloud to the people,\nwho answered, “All that the LORD has said, we will heed and do.”\nThen he took the blood and sprinkled it on the people, saying,\n“This is the blood of the covenant\nthat the LORD has made with you\nin accordance with all these words of his.”",
+    "psalm": "Psalm 50:1b-2, 5-6, 14-15",
+    "psalmRefrain": "Offer to God a sacrifice of praise.",
+    "psalmText": "R. (14a) Offer to God a sacrifice of praise.\nGod the LORD has spoken and summoned the earth,\nfrom the rising of the sun to its setting.\nFrom Zion, perfect in beauty,\nGod shines forth.\nR. Offer to God a sacrifice of praise.\n“Gather my faithful ones before me,\nthose who have made a covenant with me by sacrifice.”\nAnd the heavens proclaim his justice;\nfor God himself is the judge.\nR. Offer to God a sacrifice of praise.\n“Offer to God praise as your sacrifice\nand fulfill your vows to the Most High;\nThen call upon me in time of distress;\nI will rescue you, and you shall glorify me.”\nR. Offer to God a sacrifice of praise.",
+    "gospelAcclamation": "James 1:21bc",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nHumbly welcome the word that has been planted in you\nand is able to save your souls.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 13:24-30",
+    "gospelText": "Jesus proposed a parable to the crowds.\n“The Kingdom of heaven may be likened to a man\nwho sowed good seed in his field.\nWhile everyone was asleep his enemy came\nand sowed weeds all through the wheat, and then went off.\nWhen the crop grew and bore fruit, the weeds appeared as well.\nThe slaves of the householder came to him and said,\n‘Master, did you not sow good seed in your field?\nWhere have the weeds come from?’\nHe answered, ‘An enemy has done this.’\nHis slaves said to him, ‘Do you want us to go and pull them up?’\nHe replied, ‘No, if you pull up the weeds\nyou might uproot the wheat along with them.\nLet them grow together until harvest;\nthen at harvest time I will say to the harvesters,\n“First collect the weeds and tie them in bundles for burning;\nbut gather the wheat into my barn.”’”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/072427.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/07-24.json"
+}

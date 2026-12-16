@@ -1,0 +1,21 @@
+{
+  "date": "2027-06-16",
+  "monthDay": "6/16",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Eleventh Week in Ordinary Time",
+  "lectionary": "367",
+  "readings": {
+    "firstReading": "2 Corinthians 9:6-11",
+    "firstReadingText": "Brothers and sisters, consider this:\nwhoever sows sparingly will also reap sparingly,\nand whoever sows bountifully will also reap bountifully.\nEach must do as already determined, without sadness or compulsion,\nfor God loves a cheerful giver.\nMoreover, God is able to make every grace abundant for you,\nso that in all things, always having all you need,\nyou may have an abundance for every good work.\nAs it is written:\nHe scatters abroad, he gives to the poor;\nhis righteousness endures forever.\nThe one who supplies seed to the sower and bread for food\nwill supply and multiply your seed\nand increase the harvest of your righteousness.\nYou are being enriched in every way for all generosity,\nwhich through us produces thanksgiving to God.",
+    "psalm": "Psalm 112:1bc-2, 3-4, 9",
+    "psalmRefrain": "Blessed the man who fears the Lord.",
+    "psalmText": "R. (1b) Blessed the man who fears the Lord.\nor:\nR. Alleluia.\nBlessed the man who fears the LORD,\nwho greatly delights in his commands.\nHis posterity shall be mighty upon the earth;\nthe upright generation shall be blessed.\nR. Blessed the man who fears the Lord.\nor:\nR. Alleluia.\nWealth and riches shall be in his house;\nhis generosity shall endure forever.\nLight shines through the darkness for the upright;\nhe is gracious and merciful and just.\nR. Blessed the man who fears the Lord.\nor:\nR. Alleluia.\nLavishly he gives to the poor;\nhis generosity shall endure forever;\nhis horn shall be exalted in glory.\nR. Blessed the man who fears the Lord.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 14:23",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever loves me will keep my word,\nand my Father will love him\nand we will come to him.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 6:1-6, 16-18",
+    "gospelText": "Jesus said to his disciples:\n“Take care not to perform righteous deeds\nin order that people may see them;\notherwise, you will have no recompense from your heavenly Father.\nWhen you give alms, do not blow a trumpet before you,\nas the hypocrites do in the synagogues and in the streets\nto win the praise of others.\nAmen, I say to you, they have received their reward.\nBut when you give alms,\ndo not let your left hand know what your right is doing,\nso that your almsgiving may be secret.\nAnd your Father who sees in secret will repay you.\n“When you pray, do not be like the hypocrites,\nwho love to stand and pray in the synagogues and on street corners\nso that others may see them.\nAmen, I say to you, they have received their reward.\nBut when you pray, go to your inner room, close the door,\nand pray to your Father in secret.\nAnd your Father who sees in secret will repay you.\n“When you fast, do not look gloomy like the hypocrites.\nThey neglect their appearance,\nso that they may appear to others to be fasting.\nAmen, I say to you, they have received their reward.\nBut when you fast, anoint your head and wash your face,\nso that you may not appear to others to be fasting,\nexcept to your Father who is hidden.\nAnd your Father who sees what is hidden will repay you.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/061627.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/06-16.json"
+}

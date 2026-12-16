@@ -1,0 +1,21 @@
+{
+  "date": "2027-05-24",
+  "monthDay": "5/24",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Eighth Week in Ordinary Time",
+  "lectionary": "347",
+  "readings": {
+    "firstReading": "Sirach 17:20-24",
+    "firstReadingText": "To the penitent God provides a way back,\nhe encourages those who are losing hope\nand has chosen for them the lot of truth.\nReturn to him and give up sin,\npray to the LORD and make your offenses few.\nTurn again to the Most High and away from your sin,\nhate intensely what he loathes,\nand know the justice and judgments of God,\nStand firm in the way set before you,\nin prayer to the Most High God.\nWho in the nether world can glorify the Most High\nin place of the living who offer their praise?\nDwell no longer in the error of the ungodly,\nbut offer your praise before death.\nNo more can the dead give praise\nthan those who have never lived;\nYou who are alive and well\nshall praise and glorify God in his mercies.\nHow great the mercy of the LORD,\nhis forgiveness of those who return to him!",
+    "psalm": "Psalm 32:1-2, 5, 6, 7",
+    "psalmRefrain": "Let the just exult and rejoice in the Lord.",
+    "psalmText": "R. (11a) Let the just exult and rejoice in the Lord.\nBlessed is he whose fault is taken away,\nwhose sin is covered.\nBlessed the man to whom the LORD imputes not guilt,\nin whose spirit there is no guile.\nR. Let the just exult and rejoice in the Lord.\nThen I acknowledged my sin to you,\nmy guilt I covered not.\nI said,\"I confess my faults to the LORD,\"\nand you took away the guilt of my sin.\nR. Let the just exult and rejoice in the Lord.\nFor this shall every faithful man pray to you\nin time of stress.\nThough deep waters overflow,\nthey shall not reach him.\nR. Let the just exult and rejoice in the Lord.\nYou are my shelter; from distress you will preserve me;\nwith glad cries of freedom you will ring me round.\nR. Let the just exult and rejoice in the Lord.",
+    "gospelAcclamation": "2 Corinthians 8:9",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nJesus Christ became poor although he was rich,\nso that by his poverty you might become rich.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 10:17-27",
+    "gospelText": "As Jesus was setting out on a journey, a man ran up,\nknelt down before him, and asked him,\n\"Good teacher, what must I do to inherit eternal life?\"\nJesus answered him,\"Why do you call me good?\nNo one is good but God alone.\nYou know the commandments: You shall not kill;\nyou shall not commit adultery;\nyou shall not steal;\nyou shall not bear false witness;\nyou shall not defraud;\nhonor your father and your mother.\"\nHe replied and said to him,\n\"Teacher, all of these I have observed from my youth.\"\nJesus, looking at him, loved him and said to him,\n\"You are lacking in one thing.\nGo, sell what you have, and give to the poor\nand you will have treasure in heaven; then come, follow me.\"\nAt that statement, his face fell,\nand he went away sad, for he had many possessions.\nJesus looked around and said to his disciples,\n\"How hard it is for those who have wealth\nto enter the Kingdom of God!\"\nThe disciples were amazed at his words.\nSo Jesus again said to them in reply,\n\"Children, how hard it is to enter the Kingdom of God!\nIt is easier for a camel to pass through the eye of a needle.\nthan for one who is rich to enter the Kingdom of God.”\nThey were exceedingly astonished and said among themselves,\n“Then who can be saved?”\nJesus looked at them and said,\n“For men it is impossible, but not for God.\nAll things are possible for God.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/052427.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/05-24.json"
+}

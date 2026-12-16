@@ -1,0 +1,23 @@
+{
+  "date": "2027-11-07",
+  "monthDay": "11/7",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thirty-second Sunday in Ordinary Time",
+  "lectionary": "155",
+  "readings": {
+    "firstReading": "1 Kings 17:10-16",
+    "firstReadingText": "In those days, Elijah the prophet went to Zarephath.\nAs he arrived at the entrance of the city,\na widow was gathering sticks there; he called out to her,\n\"Please bring me a small cupful of water to drink.\"\nShe left to get it, and he called out after her,\n\"Please bring along a bit of bread.\"\nShe answered,\"As the LORD, your God, lives,\nI have nothing baked; there is only a handful of flour in my jar\nand a little oil in my jug.\nJust now I was collecting a couple of sticks,\nto go in and prepare something for myself and my son;\nwhen we have eaten it, we shall die.\"\nElijah said to her,\"Do not be afraid.\nGo and do as you propose.\nBut first make me a little cake and bring it to me.\nThen you can prepare something for yourself and your son.\nFor the LORD, the God of Israel, says,\n'The jar of flour shall not go empty,\nnor the jug of oil run dry,\nuntil the day when the LORD sends rain upon the earth.'\"\nShe left and did as Elijah had said.\nShe was able to eat for a year, and he and her son as well;\nthe jar of flour did not go empty,\nnor the jug of oil run dry,\nas the LORD had foretold through Elijah.",
+    "psalm": "Psalm 146:7, 8-9, 9-10",
+    "psalmRefrain": "Praise the Lord, my soul!",
+    "psalmText": "R. (1b) Praise the Lord, my soul!\nor:\nR. Alleluia.\nThe LORD keeps faith forever,\nsecures justice for the oppressed,\ngives food to the hungry.\nThe LORD sets captives free.\nR. Praise the Lord, my soul!\nor:\nR. Alleluia.\nThe LORD gives sight to the blind.\nThe LORD raises up those who were bowed down;\nthe LORD loves the just.\nThe LORD protects strangers.\nR. Praise the Lord, my soul!\nor:\nR. Alleluia.\nThe fatherless and the widow he sustains,\nbut the way of the wicked he thwarts.\nThe LORD shall reign forever;\nyour God, O Zion, through all generations. Alleluia.\nR. Praise the Lord, my soul!\nor:\nR. Alleluia.",
+    "secondReading": "Hebrews 9:24-28",
+    "secondReadingText": "Christ did not enter into a sanctuary made by hands,\na copy of the true one, but heaven itself,\nthat he might now appear before God on our behalf.\nNot that he might offer himself repeatedly,\nas the high priest enters each year into the sanctuary\nwith blood that is not his own;\nif that were so, he would have had to suffer repeatedly\nfrom the foundation of the world.\nBut now once for all he has appeared at the end of the ages\nto take away sin by his sacrifice.\nJust as it is appointed that human beings die once,\nand after this the judgment, so also Christ,\noffered once to take away the sins of many,\nwill appear a second time, not to take away sin\nbut to bring salvation to those who eagerly await him.",
+    "gospelAcclamation": "Matthew 5:3",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are the poor in spirit,\nfor theirs is the kingdom of heaven.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 12:38-44 or 12:41-44",
+    "gospelText": "In the course of his teaching Jesus said to the crowds,\n\"Beware of the scribes, who like to go around in long robes\nand accept greetings in the marketplaces,\nseats of honor in synagogues,\nand places of honor at banquets.\nThey devour the houses of widows and, as a pretext\nrecite lengthy prayers.\nThey will receive a very severe condemnation.\"\nHe sat down opposite the treasury\nand observed how the crowd put money into the treasury.\nMany rich people put in large sums.\nA poor widow also came and put in two small coins worth a few cents.\nCalling his disciples to himself, he said to them,\n\"Amen, I say to you, this poor widow put in more\nthan all the other contributors to the treasury.\nFor they have all contributed from their surplus wealth,\nbut she, from her poverty, has contributed all she had,\nher whole livelihood.\"\nOR:\nJesus sat down opposite the treasury\nand observed how the crowd put money into the treasury.\nMany rich people put in large sums.\nA poor widow also came and put in two small coins worth a few cents.\nCalling his disciples to himself, he said to them,\n\"Amen, I say to you, this poor widow put in more\nthan all the other contributors to the treasury.\nFor they have all contributed from their surplus wealth,\nbut she, from her poverty, has contributed all she had,\nher whole livelihood.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/110727.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/11-07.json"
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-19",
+  "monthDay": "1/19",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Second Week in Ordinary Time",
+  "lectionary": "312",
+  "readings": {
+    "firstReading": "Hebrews 6:10-20",
+    "firstReadingText": "Brothers and sisters:\nGod is not unjust so as to overlook your work\nand the love you have demonstrated for his name\nby having served and continuing to serve the holy ones.\nWe earnestly desire each of you to demonstrate the same eagerness\nfor the fulfillment of hope until the end,\nso that you may not become sluggish, but imitators of those who,\nthrough faith and patience, are inheriting the promises.\nWhen God made the promise to Abraham,\nsince he had no one greater by whom to swear, he swore by himself,\nand said, I will indeed bless you and multiply you.\nAnd so, after patient waiting, Abraham obtained the promise.\nNow, men swear by someone greater than themselves;\nfor them an oath serves as a guarantee\nand puts an end to all argument.\nSo when God wanted to give the heirs of his promise\nan even clearer demonstration of the immutability of his purpose,\nhe intervened with an oath,\nso that by two immutable things,\nin which it was impossible for God to lie,\nwe who have taken refuge might be strongly encouraged\nto hold fast to the hope that lies before us.\nThis we have as an anchor of the soul,\nsure and firm, which reaches into the interior behind the veil,\nwhere Jesus has entered on our behalf as forerunner,\nbecoming high priest forever\naccording to the order of Melchizedek.",
+    "psalm": "Psalm 111:1-2, 4-5, 9, 10c",
+    "psalmRefrain": "The Lord will remember his covenant for ever.",
+    "psalmText": "R. (5) The Lord will remember his covenant for ever.\nor:\nR. Alleluia.\nI will give thanks to the LORD with all my heart\nin the company and assembly of the just.\nGreat are the works of the LORD,\nexquisite in all their delights.\nR. The Lord will remember his covenant for ever.\nor:\nR. Alleluia.\nHe has won renown for his wondrous deeds;\ngracious and merciful is the LORD.\nHe has given food to those who fear him;\nhe will forever be mindful of his covenant.\nR. The Lord will remember his covenant for ever.\nor:\nR. Alleluia.\nHe has sent deliverance to his people;\nhe has ratified his covenant forever;\nholy and awesome is his name.\nHis praise endures forever.\nR. The Lord will remember his covenant for ever.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "Ephesians 1:17-18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMay the Father of our Lord Jesus Christ\nenlighten the eyes of our hearts,\nthat we may know what is the hope\nthat belongs to our call.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 2:23-28",
+    "gospelText": "As Jesus was passing through a field of grain on the sabbath,\nhis disciples began to make a path while picking the heads of grain.\nAt this the Pharisees said to him,\n“Look, why are they doing what is unlawful on the sabbath?”\nHe said to them,\n“Have you never read what David did\nwhen he was in need and he and his companions were hungry?\nHow he went into the house of God when Abiathar was high priest\nand ate the bread of offering that only the priests could lawfully eat,\nand shared it with his companions?”\nThen he said to them,\n“The sabbath was made for man, not man for the sabbath.\nThat is why the Son of Man is lord even of the sabbath.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/011927.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/01-19.json"
+}

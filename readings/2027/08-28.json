@@ -1,0 +1,21 @@
+{
+  "date": "2027-08-28",
+  "monthDay": "8/28",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Augustine, Bishop and Doctor of the Church",
+  "lectionary": "430",
+  "readings": {
+    "firstReading": "1 Thessalonians 4:9-11",
+    "firstReadingText": "Brothers and sisters:\nOn the subject of fraternal charity\nyou have no need for anyone to write you,\nfor you yourselves have been taught by God to love one another.\nIndeed, you do this for all the brothers throughout Macedonia.\nNevertheless we urge you, brothers and sisters, to progress even more,\nand to aspire to live a tranquil life,\nto mind your own affairs,\nand to work with your own hands,\nas we instructed you.",
+    "psalm": "Psalm 98:1, 7-8, 9",
+    "psalmRefrain": "The Lord comes to rule the earth with justice.",
+    "psalmText": "R. (9) The Lord comes to rule the earth with justice.\nSing to the LORD a new song,\nfor he has done wondrous deeds;\nHis right hand has won victory for him,\nhis holy arm.\nR. The Lord comes to rule the earth with justice.\nLet the sea and what fills it resound,\nthe world and those who dwell in it;\nLet the rivers clap their hands,\nthe mountains shout with them for joy.\nR. The Lord comes to rule the earth with justice.\nBefore the LORD, for he comes,\nfor he comes to rule the earth;\nHe will rule the world with justice\nand the peoples with equity.\nR. The Lord comes to rule the earth with justice.",
+    "gospelAcclamation": "John 13:34",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI give you a new commandment:\nlove one another as I have loved you.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 25:14-30",
+    "gospelText": "Jesus told his disciples this parable:\n\"A man going on a journey\ncalled in his servants and entrusted his possessions to them.\nTo one he gave five talents; to another, two; to a third, one–\nto each according to his ability.\nThen he went away.\nImmediately the one who received five talents went and traded with them,\nand made another five.\nLikewise, the one who received two made another two.\nBut the man who received one went off and dug a hole in the ground\nand buried his master's money.\nAfter a long time\nthe master of those servants came back and settled accounts with them.\nThe one who had received five talents\ncame forward bringing the additional five.\nHe said, 'Master, you gave me five talents.\nSee, I have made five more.'\nHis master said to him, 'Well done, my good and faithful servant.\nSince you were faithful in small matters,\nI will give you great responsibilities.\nCome, share your master's joy.'\nThen the one who had received two talents also came forward and said,\n'Master, you gave me two talents.\nSee, I have made two more.'\nHis master said to him, 'Well done, my good and faithful servant.\nSince you were faithful in small matters,\nI will give you great responsibilities.\nCome, share your master's joy.'\nThen the one who had received the one talent came forward and said,\n'Master, I knew you were a demanding person,\nharvesting where you did not plant\nand gathering where you did not scatter;\nso out of fear I went off and buried your talent in the ground.\nHere it is back.'\nHis master said to him in reply, 'You wicked, lazy servant!\nSo you knew that I harvest where I did not plant\nand gather where I did not scatter?\nShould you not then have put my money in the bank\nso that I could have got it back with interest on my return?\nNow then! Take the talent from him and give it to the one with ten.\nFor to everyone who has,\nmore will be given and he will grow rich;\nbut from the one who has not,\neven what he has will be taken away.\nAnd throw this useless servant into the darkness outside,\nwhere there will be wailing and grinding of teeth.'\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/082827.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/08-28.json"
+}

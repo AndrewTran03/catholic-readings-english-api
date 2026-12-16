@@ -1,0 +1,20 @@
+{
+  "date": "2027-12-14",
+  "monthDay": "12/14",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Memorial of Saint John of the Cross, Priest and Doctor of the Church",
+  "lectionary": "188",
+  "readings": {
+    "firstReading": "Zephaniah 3:1-2, 9-13",
+    "firstReadingText": "Thus says the LORD:\nWoe to the city, rebellious and polluted,\nto the tyrannical city!\nShe hears no voice,\naccepts no correction;\nIn the LORD she has not trusted,\nto her God she has not drawn near.\nFor then I will change and purify\nthe lips of the peoples,\nThat they all may call upon the name of the LORD,\nto serve him with one accord;\nFrom beyond the rivers of Ethiopia\nand as far as the recesses of the North,\nthey shall bring me offerings.\nOn that day\nYou need not be ashamed\nof all your deeds,\nyour rebellious actions against me;\nFor then will I remove from your midst\nthe proud braggarts,\nAnd you shall no longer exalt yourself\non my holy mountain.\nBut I will leave as a remnant in your midst\na people humble and lowly,\nWho shall take refuge in the name of the LORD:\nthe remnant of Israel.\nThey shall do no wrong\nand speak no lies;\nNor shall there be found in their mouths\na deceitful tongue;\nThey shall pasture and couch their flocks\nwith none to disturb them.",
+    "psalm": "Psalm 34:2-3, 6-7, 17-18, 19 and 23",
+    "psalmRefrain": "The Lord hears the cry of the poor.",
+    "psalmText": "R. (7a) The Lord hears the cry of the poor.\nI will bless the LORD at all times;\nhis praise shall be ever in my mouth.\nLet my soul glory in the LORD;\nthe lowly will hear me and be glad.\nR. The Lord hears the cry of the poor.\nLook to him that you may be radiant with joy,\nand your faces may not blush with shame.\nWhen the poor one called out, the LORD heard,\nand from all his distress he saved him.\nR. The Lord hears the cry of the poor.\nThe LORD confronts the evildoers,\nto destroy remembrance of them from the earth.\nWhen the just cry out, the LORD hears them,\nand from all their distress he rescues them.\nR. The Lord hears the cry of the poor.\nThe LORD is close to the brokenhearted;\nand those who are crushed in spirit he saves.\nThe LORD redeems the lives of his servants;\nno one incurs guilt who takes refuge in him.\nR. The Lord hears the cry of the poor.",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nCome, O Lord, do not delay;\nforgive the sins of your people.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 21:28-32",
+    "gospelText": "Jesus said to the chief priests and the elders of the people:\n“What is your opinion?\nA man had two sons.\nHe came to the first and said,\n‘Son, go out and work in the vineyard today.’\nThe son said in reply, ‘I will not,’\nbut afterwards he changed his mind and went.\nThe man came to the other son and gave the same order.\nHe said in reply, ‘Yes, sir,’ but did not go.\nWhich of the two did his father’s will?”\nThey answered, “The first.”\nJesus said to them, “Amen, I say to you,\ntax collectors and prostitutes\nare entering the Kingdom of God before you.\nWhen John came to you in the way of righteousness,\nyou did not believe him;\nbut tax collectors and prostitutes did.\nYet even when you saw that,\nyou did not later change your minds and believe him.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/121427.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/12-14.json"
+}

@@ -1,0 +1,23 @@
+{
+  "date": "2027-02-14",
+  "monthDay": "2/14",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "First Sunday of Lent",
+  "lectionary": "23",
+  "readings": {
+    "firstReading": "Genesis 9:8-15",
+    "firstReadingText": "God said to Noah and to his sons with him:\n\"See, I am now establishing my covenant with you\nand your descendants after you\nand with every living creature that was with you:\nall the birds, and the various tame and wild animals\nthat were with you and came out of the ark.\nI will establish my covenant with you,\nthat never again shall all bodily creatures be destroyed\nby the waters of a flood;\nthere shall not be another flood to devastate the earth.\"\nGod added:\n\"This is the sign that I am giving for all ages to come,\nof the covenant between me and you\nand every living creature with you:\nI set my bow in the clouds to serve as a sign\nof the covenant between me and the earth.\nWhen I bring clouds over the earth,\nand the bow appears in the clouds,\nI will recall the covenant I have made\nbetween me and you and all living beings,\nso that the waters shall never again become a flood\nto destroy all mortal beings.\"",
+    "psalm": "Psalm 25:4-5, 6-7, 8-9.",
+    "psalmRefrain": "Your ways, O Lord, are love and truth to those who keep your covenant.",
+    "psalmText": "R. (cf. 10) Your ways, O Lord, are love and truth to those who keep your covenant.\nYour ways, O LORD, make known to me;\nteach me your paths,\nGuide me in your truth and teach me,\nfor you are God my savior.\nR. Your ways, O Lord, are love and truth to those who keep your covenant.\nRemember that your compassion, O LORD,\nand your love are from of old.\nIn your kindness remember me,\nbecause of your goodness, O LORD.\nR. Your ways, O Lord, are love and truth to those who keep your covenant.\nGood and upright is the LORD,\nthus he shows sinners the way.\nHe guides the humble to justice,\nand he teaches the humble his way.\nR. Your ways, O Lord, are love and truth to those who keep your covenant.",
+    "secondReading": "1 Peter 3:18-22",
+    "secondReadingText": "Beloved:\nChrist suffered for sins once,\nthe righteous for the sake of the unrighteous,\nthat he might lead you to God.\nPut to death in the flesh,\nhe was brought to life in the Spirit.\nIn it he also went to preach to the spirits in prison,\nwho had once been disobedient\nwhile God patiently waited in the days of Noah\nduring the building of the ark,\nin which a few persons, eight in all,\nwere saved through water.\nThis prefigured baptism, which saves you now.\nIt is not a removal of dirt from the body\nbut an appeal to God for a clear conscience,\nthrough the resurrection of Jesus Christ,\nwho has gone into heaven\nand is at the right hand of God,\nwith angels, authorities, and powers subject to him.",
+    "gospelAcclamation": "Matthew 4:4b",
+    "gospelAcclamationText": "One does not live on bread alone,\nbut on every word that comes forth from the mouth of God.",
+    "gospel": "Mark 1:12-15",
+    "gospelText": "The Spirit drove Jesus out into the desert,\nand he remained in the desert for forty days,\ntempted by Satan.\nHe was among wild beasts,\nand the angels ministered to him.\nAfter John had been arrested,\nJesus came to Galilee proclaiming the gospel of God:\n\"This is the time of fulfillment.\nThe kingdom of God is at hand.\nRepent, and believe in the gospel.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/021427.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/02-14.json"
+}

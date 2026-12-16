@@ -1,0 +1,21 @@
+{
+  "date": "2027-10-30",
+  "monthDay": "10/30",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Thirtieth Week in Ordinary Time",
+  "lectionary": "484",
+  "readings": {
+    "firstReading": "Romans 11:1-2a, 11-12, 25-29",
+    "firstReadingText": "Brothers and sisters:\nI ask, then, has God rejected his people?\nOf course not!\nFor I too am a child of Israel, a descendant of Abraham,\nof the tribe of Benjamin.\nGod has not rejected his people whom he foreknew.\nDo you not know what the Scripture says about Elijah,\nhow he pleads with God against Israel?\nHence I ask, did they stumble so as to fall?\nOf course not!\nBut through their transgression\nsalvation has come to the Gentiles,\nso as to make them jealous.\nNow if their transgression is enrichment for the world,\nand if their diminished number is enrichment for the Gentiles,\nhow much more their full number.\nI do not want you to be unaware of this mystery, brothers and sisters,\nso that you will not become wise in your own estimation:\na hardening has come upon Israel in part,\nuntil the full number of the Gentiles comes in,\nand thus all Israel will be saved, as it is written:\nThe deliverer will come out of Zion,\nhe will turn away godlessness from Jacob;\nand this is my covenant with them\nwhen I take away their sins.\nIn respect to the Gospel, they are enemies on your account;\nbut in respect to election,\nthey are beloved because of the patriarch.\nFor the gifts and the call of God are irrevocable.",
+    "psalm": "Psalm 94:12-13a, 14-15, 17-18",
+    "psalmRefrain": "The Lord will not abandon his people.",
+    "psalmText": "R. (14a) The Lord will not abandon his people.\nBlessed the man whom you instruct, O LORD,\nwhom by your law you teach,\nGiving him rest from evil days.\nR. The Lord will not abandon his people.\nFor the LORD will not cast off his people,\nnor abandon his inheritance;\nBut judgment shall again be with justice,\nand all the upright of heart shall follow it.\nR. The Lord will not abandon his people.\nWere not the LORD my help,\nmy soul would soon dwell in the silent grave.\nWhen I say,\"My foot is slipping,\"\nyour mercy, O LORD, sustains me.\nR. The Lord will not abandon his people.",
+    "gospelAcclamation": "Matthew 11:29ab",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nTake my yoke upon you and learn from me,\nFor I am meek and humble of heart.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 14:1, 7-11",
+    "gospelText": "On a sabbath Jesus went to dine\nat the home of one of the leading Pharisees,\nand the people there were observing him carefully.\nHe told a parable to those who had been invited,\nnoticing how they were choosing the places of honor at the table.\n\"When you are invited by someone to a wedding banquet,\ndo not recline at table in the place of honor.\nA more distinguished guest than you may have been invited by him,\nand the host who invited both of you may approach you and say,\n'Give your place to this man,'\nand then you would proceed with embarrassment\nto take the lowest place.\nRather, when you are invited,\ngo and take the lowest place\nso that when the host comes to you he may say,\n'My friend, move up to a higher position.'\nThen you will enjoy the esteem of your companions at the table.\nFor everyone who exalts himself will be humbled,\nbut the one who humbles himself will be exalted.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/103027.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/10-30.json"
+}

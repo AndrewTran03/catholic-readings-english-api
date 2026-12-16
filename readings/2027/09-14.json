@@ -1,0 +1,22 @@
+{
+  "date": "2027-09-14",
+  "monthDay": "9/14",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Feast of the Exaltation of the Holy Cross",
+  "lectionary": "638",
+  "readings": {
+    "firstReading": "Numbers 21:4b-9",
+    "firstReadingText": "With their patience worn out by the journey,\nthe people complained against God and Moses,\n\"Why have you brought us up from Egypt to die in this desert,\nwhere there is no food or water?\nWe are disgusted with this wretched food!\"\nIn punishment the LORD sent among the people saraph serpents,\nwhich bit the people so that many of them died.\nThen the people came to Moses and said,\n\"We have sinned in complaining against the LORD and you.\nPray the LORD to take the serpents from us.\"\nSo Moses prayed for the people, and the LORD said to Moses,\n\"Make a saraph and mount it on a pole,\nand if any who have been bitten look at it, they will live.\"\nMoses accordingly made a bronze serpent and mounted it on a pole,\nand whenever anyone who had been bitten by a serpent\nlooked at the bronze serpent, he lived.",
+    "psalm": "Psalm 78:1bc-2, 34-35, 36-37, 38",
+    "psalmRefrain": "Do not forget the works of the Lord!",
+    "psalmText": "R. (see 7b) Do not forget the works of the Lord!\nHearken, my people, to my teaching;\nincline your ears to the words of my mouth.\nI will open my mouth in a parable,\nI will utter mysteries from of old.\nR. Do not forget the works of the Lord!\nWhile he slew them they sought him\nand inquired after God again,\nRemembering that God was their rock\nand the Most High God, their redeemer.\nR. Do not forget the works of the Lord!\nBut they flattered him with their mouths\nand lied to him with their tongues,\nThough their hearts were not steadfast toward him,\nnor were they faithful to his covenant.\nR. Do not forget the works of the Lord!\nBut he, being merciful, forgave their sin\nand destroyed them not;\nOften he turned back his anger\nand let none of his wrath be roused.\nR. Do not forget the works of the Lord!",
+    "secondReading": "Philippians 2:6-11",
+    "secondReadingText": "Brothers and sisters:\nChrist Jesus, though he was in the form of God,\ndid not regard equality with God something to be grasped.\nRather, he emptied himself,\ntaking the form of a slave,\ncoming in human likeness;\nand found human in appearance,\nhe humbled himself,\nbecoming obedient to death,\neven death on a cross.\nBecause of this, God greatly exalted him\nand bestowed on him the name\nthat is above every name,\nthat at the name of Jesus\nevery knee should bend,\nof those in heaven and on earth and under the earth,\nand every tongue confess that\nJesus Christ is Lord,\nto the glory of God the Father.",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWe adore you, O Christ, and we bless you,\nbecause by your Cross you have redeemed the world.\nR. Alleluia, alleluia.",
+    "gospel": "John 3:13-17",
+    "gospelText": "Jesus said to Nicodemus:\n\"No one has gone up to heaven\nexcept the one who has come down from heaven, the Son of Man.\nAnd just as Moses lifted up the serpent in the desert,\nso must the Son of Man be lifted up,\nso that everyone who believes in him may have eternal life.\"\nFor God so loved the world that he gave his only Son,\nso that everyone who believes in him might not perish\nbut might have eternal life.\nFor God did not send his Son into the world to condemn the world,\nbut that the world might be saved through him."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/091427.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/09-14.json"
+}

@@ -1,0 +1,23 @@
+{
+  "date": "2027-09-26",
+  "monthDay": "9/26",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Twenty-sixth Sunday in Ordinary Time",
+  "lectionary": "137",
+  "readings": {
+    "firstReading": "Numbers 11:25-29",
+    "firstReadingText": "The LORD came down in the cloud and spoke to Moses.\nTaking some of the spirit that was on Moses,\nthe LORD bestowed it on the seventy elders;\nand as the spirit came to rest on them, they prophesied.\nNow two men, one named Eldad and the other Medad,\nwere not in the gathering but had been left in the camp.\nThey too had been on the list, but had not gone out to the tent;\nyet the spirit came to rest on them also,\nand they prophesied in the camp.\nSo, when a young man quickly told Moses,\n\"Eldad and Medad are prophesying in the camp,\"\nJoshua, son of Nun, who from his youth had been Moses' aide, said,\n\"Moses, my lord, stop them.\"\nBut Moses answered him,\n\"Are you jealous for my sake?\nWould that all the people of the LORD were prophets!\nWould that the LORD might bestow his spirit on them all!\"",
+    "psalm": "Psalm 19:8, 10, 12-13, 14",
+    "psalmRefrain": "The precepts of the Lord give joy to the heart.",
+    "psalmText": "R. (9a) The precepts of the Lord give joy to the heart.\nThe law of the LORD is perfect,\nrefreshing the soul;\nthe decree of the LORD is trustworthy,\ngiving wisdom to the simple.\nR. The precepts of the Lord give joy to the heart.\nThe fear of the LORD is pure,\nenduring forever;\nthe ordinances of the LORD are true,\nall of them just.\nR. The precepts of the Lord give joy to the heart.\nThough your servant is careful of them,\nvery diligent in keeping them,\nyet who can detect failings?\nCleanse me from my unknown faults!\nR. The precepts of the Lord give joy to the heart.\nFrom wanton sin especially, restrain your servant;\nlet it not rule over me.\nThen shall I be blameless and innocent\nof serious sin.\nR. The precepts of the Lord give joy to the heart.",
+    "secondReading": "James 5:1-6",
+    "secondReadingText": "Come now, you rich, weep and wail over your impending miseries.\nYour wealth has rotted away, your clothes have become moth-eaten,\nyour gold and silver have corroded,\nand that corrosion will be a testimony against you;\nit will devour your flesh like a fire.\nYou have stored up treasure for the last days.\nBehold, the wages you withheld from the workers\nwho harvested your fields are crying aloud;\nand the cries of the harvesters\nhave reached the ears of the Lord of hosts.\nYou have lived on earth in luxury and pleasure;\nyou have fattened your hearts for the day of slaughter.\nYou have condemned;\nyou have murdered the righteous one;\nhe offers you no resistance.",
+    "gospelAcclamation": "Cf. John 17:17b, 17a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYour word, O Lord, is truth;\nconsecrate us in the truth.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 9:38-43, 45, 47-48",
+    "gospelText": "At that time, John said to Jesus,\n\"Teacher, we saw someone driving out demons in your name,\nand we tried to prevent him because he does not follow us.\"\nJesus replied,\"Do not prevent him.\nThere is no one who performs a mighty deed in my name\nwho can at the same time speak ill of me.\nFor whoever is not against us is for us.\nAnyone who gives you a cup of water to drink\nbecause you belong to Christ,\namen, I say to you, will surely not lose his reward.\n\"Whoever causes one of these little ones who believe in me to sin,\nit would be better for him if a great millstone\nwere put around his neck\nand he were thrown into the sea.\nIf your hand causes you to sin, cut it off.\nIt is better for you to enter into life maimed\nthan with two hands to go into Gehenna,\ninto the unquenchable fire.\nAnd if your foot causes you to sin, cut it off.\nIt is better for you to enter into life crippled\nthan with two feet to be thrown into Gehenna.\nAnd if your eye causes you to sin, pluck it out.\nBetter for you to enter into the kingdom of God with one eye\nthan with two eyes to be thrown into Gehenna,\nwhere 'their worm does not die, and the fire is not quenched.'\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/092627.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/09-26.json"
+}

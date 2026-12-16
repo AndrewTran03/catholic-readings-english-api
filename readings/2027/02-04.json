@@ -1,0 +1,21 @@
+{
+  "date": "2027-02-04",
+  "monthDay": "2/4",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Fourth Week in Ordinary Time",
+  "lectionary": "326",
+  "readings": {
+    "firstReading": "Hebrews 12:18-19, 21-24",
+    "firstReadingText": "Brothers and sisters:\nYou have not approached that which could be touched\nand a blazing fire and gloomy darkness\nand storm and a trumpet blast\nand a voice speaking words such that those who heard\nbegged that no message be further addressed to them.\nIndeed, so fearful was the spectacle that Moses said,\n“I am terrified and trembling.”\nNo, you have approached Mount Zion\nand the city of the living God, the heavenly Jerusalem,\nand countless angels in festal gathering,\nand the assembly of the firstborn enrolled in heaven,\nand God the judge of all,\nand the spirits of the just made perfect,\nand Jesus, the mediator of a new covenant,\nand the sprinkled Blood that speaks more eloquently\nthan that of Abel.",
+    "psalm": "Psalm 48:2-3ab, 3cd-4, 9, 10-11",
+    "psalmRefrain": "O God, we ponder your mercy within your temple.",
+    "psalmText": "R. (see 10) O God, we ponder your mercy within your temple.\nGreat is the LORD and wholly to be praised\nin the city of our God.\nHis holy mountain, fairest of heights,\nis the joy of all the earth.\nR. O God, we ponder your mercy within your temple.\nMount Zion, “the recesses of the North,”\nthe city of the great King.\nGod is with her castles;\nrenowned is he as a stronghold.\nR. O God, we ponder your mercy within your temple.\nAs we had heard, so have we seen\nin the city of the LORD of hosts,\nIn the city of our God;\nGod makes it firm forever.\nR. O God, we ponder your mercy within your temple.\nO God, we ponder your mercy\nwithin your temple.\nAs your name, O God, so also your praise\nreaches to the ends of the earth.\nOf justice your right hand is full.\nR. O God, we ponder your mercy within your temple.",
+    "gospelAcclamation": "Mark 1:15",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Kingdom of God is at hand;\nrepent and believe in the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 6:7-13",
+    "gospelText": "Jesus summoned the Twelve and began to send them out two by two\nand gave them authority over unclean spirits.\nHe instructed them to take nothing for the journey but a walking stick\n–no food, no sack, no money in their belts.\nThey were, however, to wear sandals but not a second tunic.\nHe said to them,\n“Wherever you enter a house, stay there until you leave from there.\nWhatever place does not welcome you or listen to you,\nleave there and shake the dust off your feet\nin testimony against them.”\nSo they went off and preached repentance.\nThe Twelve drove out many demons,\nand they anointed with oil many who were sick and cured them."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/020427.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/02-04.json"
+}

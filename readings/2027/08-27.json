@@ -1,0 +1,21 @@
+{
+  "date": "2027-08-27",
+  "monthDay": "8/27",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Monica",
+  "lectionary": "429",
+  "readings": {
+    "firstReading": "1 Thessalonians 4:1-8",
+    "firstReadingText": "Brothers and sisters,\nwe earnestly ask and exhort you in the Lord Jesus that,\nas you received from us\nhow you should conduct yourselves to please God–\nand as you are conducting yourselves–\nyou do so even more.\nFor you know what instructions we gave you through the Lord Jesus.\nThis is the will of God, your holiness:\nthat you refrain from immorality,\nthat each of you know how to acquire a wife for himself\nin holiness and honor, not in lustful passion\nas do the Gentiles who do not know God;\nnot to take advantage of or exploit a brother or sister in this matter,\nfor the Lord is an avenger in all these things,\nas we told you before and solemnly affirmed.\nFor God did not call us to impurity but to holiness.\nTherefore, whoever disregards this,\ndisregards not a human being but God,\nwho also gives his Holy Spirit to you.",
+    "psalm": "Psalm 97:1 and 2b, 5-6, 10, 11-12",
+    "psalmRefrain": "Rejoice in the Lord, you just!",
+    "psalmText": "R. (12a) Rejoice in the Lord, you just!\nThe LORD is king; let the earth rejoice;\nlet the many isles be glad.\nJustice and judgment are the foundation of his throne.\nR. Rejoice in the Lord, you just!\nThe mountains melt like wax before the LORD,\nbefore the LORD of all the earth.\nThe heavens proclaim his justice,\nand all peoples see his glory.\nR. Rejoice in the Lord, you just!\nThe LORD loves those who hate evil;\nhe guards the lives of his faithful ones;\nfrom the hand of the wicked he delivers them.\nR. Rejoice in the Lord, you just!\nLight dawns for the just;\nand gladness, for the upright of heart.\nBe glad in the LORD, you just,\nand give thanks to his holy name.\nR. Rejoice in the Lord, you just!",
+    "gospelAcclamation": "Luke 21:36",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBe vigilant at all times and pray,\nthat you may have the strength to stand before the Son of Man.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 25:1-13",
+    "gospelText": "Jesus told his disciples this parable:\n“The Kingdom of heaven will be like ten virgins\nwho took their lamps and went out to meet the bridegroom.\nFive of them were foolish and five were wise.\nThe foolish ones, when taking their lamps,\nbrought no oil with them,\nbut the wise brought flasks of oil with their lamps.\nSince the bridegroom was long delayed,\nthey all became drowsy and fell asleep.\nAt midnight, there was a cry,\n‘Behold, the bridegroom! Come out to meet him!’\nThen all those virgins got up and trimmed their lamps.\nThe foolish ones said to the wise,\n‘Give us some of your oil,\nfor our lamps are going out.’\nBut the wise ones replied,\n‘No, for there may not be enough for us and you.\nGo instead to the merchants and buy some for yourselves.’\nWhile they went off to buy it,\nthe bridegroom came\nand those who were ready went into the wedding feast with him.\nThen the door was locked.\nAfterwards the other virgins came and said,\n‘Lord, Lord, open the door for us!’\nBut he said in reply,\n‘Amen, I say to you, I do not know you.’\nTherefore, stay awake,\nfor you know neither the day nor the hour.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/082727.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/08-27.json"
+}

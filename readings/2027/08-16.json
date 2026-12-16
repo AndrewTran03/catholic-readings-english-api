@@ -1,0 +1,21 @@
+{
+  "date": "2027-08-16",
+  "monthDay": "8/16",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Twentieth Week in Ordinary Time",
+  "lectionary": "419",
+  "readings": {
+    "firstReading": "Judges 2:11-19",
+    "firstReadingText": "The children of Israel offended the LORD by serving the Baals.\nAbandoning the LORD, the God of their fathers,\nwho led them out of the land of Egypt,\nthey followed the other gods of the various nations around them,\nand by their worship of these gods provoked the LORD.\nBecause they had thus abandoned him and served Baal and the Ashtaroth,\nthe anger of the LORD flared up against Israel,\nand he delivered them over to plunderers who despoiled them.\nHe allowed them to fall into the power of their enemies round about\nwhom they were no longer able to withstand.\nWhatever they undertook, the LORD turned into disaster for them,\nas in his warning he had sworn he would do,\ntill they were in great distress.\nEven when the LORD raised up judges to deliver them\nfrom the power of their despoilers,\nthey did not listen to their judges,\nbut abandoned themselves to the worship of other gods.\nThey were quick to stray from the way their fathers had taken,\nand did not follow their example of obedience\nto the commandments of the LORD.\nWhenever the LORD raised up judges for them, he would be with the judge\nand save them from the power of their enemies\nas long as the judge lived;\nit was thus the LORD took pity on their distressful cries\nof affliction under their oppressors.\nBut when the judge died,\nthey would relapse and do worse than their ancestors,\nfollowing other gods in service and worship,\nrelinquishing none of their evil practices or stubborn conduct.",
+    "psalm": "Psalm 106:34-35, 36-37, 39-40, 43ab and 44",
+    "psalmRefrain": "Remember us, O Lord, as you favor your people.",
+    "psalmText": "R. (4a) Remember us, O Lord, as you favor your people.\nThey did not exterminate the peoples,\nas the LORD had commanded them,\nBut mingled with the nations\nand learned their works.\nR. Remember us, O Lord, as you favor your people.\nThey served their idols,\nwhich became a snare for them.\nThey sacrificed their sons\nand their daughters to demons.\nR. Remember us, O Lord, as you favor your people.\nThey became defiled by their works,\nand wanton in their crimes.\nAnd the LORD grew angry with his people,\nand abhorred his inheritance.\nR. Remember us, O Lord, as you favor your people.\nMany times did he rescue them,\nbut they embittered him with their counsels.\nYet he had regard for their affliction\nwhen he heard their cry.\nR. Remember us, O Lord, as you favor your people.",
+    "gospelAcclamation": "Matthew 5:3",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are the poor in spirit;\nfor theirs is the Kingdom of heaven.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 19:16-22",
+    "gospelText": "A young man approached Jesus and said,\n“Teacher, what good must I do to gain eternal life?”\nHe answered him, “Why do you ask me about the good?\nThere is only One who is good.\nIf you wish to enter into life, keep the commandments.”\nHe asked him, “Which ones?”\nAnd Jesus replied, “You shall not kill;\nyou shall not commit adultery;\nyou shall not steal;\nyou shall not bear false witness;\nhonor your father and your mother;\nand you shall love your neighbor as yourself.”\nThe young man said to him,\n“All of these I have observed. What do I still lack?”\nJesus said to him, “If you wish to be perfect, go,\nsell what you have and give to the poor,\nand you will have treasure in heaven.\nThen come, follow me.”\nWhen the young man heard this statement, he went away sad,\nfor he had many possessions."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/081627.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/08-16.json"
+}
