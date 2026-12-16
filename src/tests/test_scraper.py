@@ -538,3 +538,69 @@ def test_reading_texts_skip_or_headers_preserve_nested_blocks_and_validate_warni
     assert errs == []
     assert "Missing firstReadingText" in warns
     assert "Missing gospelText" in warns
+
+
+@pytest.mark.unit()
+def test_2027_overrides_and_additional_masses_isolation(monkeypatch):
+    monkeypatch.setattr("src.scraper.time.sleep", lambda s: None)
+    year_b_html = (
+        "<html><head><title>Fourth Sunday of Lent - Year B</title></head><body>"
+        '<div class="b-lectionary"><h2>Fourth Sunday of Lent - Year B</h2><p>Lectionary: 32</p></div>'
+        '<a href="/bible/readings/030727-YearA.cfm">Fourth Sunday of Lent</a>'
+        '<div class="b-verse"><div class="innerblock">'
+        '<header class="content-header"><h3 class="name">Reading I</h3>'
+        '<p class="address"><a>2 Chronicles 36:14-16, 19-23</a></p></header><p>In those days...</p>'
+        '<header class="content-header"><h3 class="name">Responsorial Psalm</h3>'
+        '<p class="address"><a>137:1-2, 3, 4-5, 6</a></p></header><p>R. Let my tongue be silenced.</p>'
+        '<header class="content-header"><h3 class="name">Gospel</h3>'
+        '<p class="address"><a>John 3:14-21</a></p></header><p>Jesus said to Nicodemus...</p>'
+        "</div></div></body></html>"
+    )
+    year_a_html = (
+        "<html><head><title>Fourth Sunday of Lent</title></head><body>"
+        '<div class="b-lectionary"><h2>Fourth Sunday of Lent</h2><p>Lectionary: 31</p></div>'
+        '<div class="b-verse"><div class="innerblock">'
+        '<header class="content-header"><h3 class="name">Reading I</h3>'
+        '<p class="address"><a>1 Samuel 16:1b, 6-7, 10-13a</a></p></header><p>The LORD said to Samuel...</p>'
+        '<header class="content-header"><h3 class="name">Responsorial Psalm</h3>'
+        '<p class="address"><a>Psalm 23:1-3a, 3b-4, 5, 6</a></p></header><p>R. The Lord is my shepherd.</p>'
+        '<header class="content-header"><h3 class="name">Gospel</h3>'
+        '<p class="address"><a>John 9:1-41</a></p></header><p>As Jesus passed by...</p>'
+        "</div></div></body></html>"
+    )
+    may_20_html = (
+        "<html><head><title>Thursday</title></head><body>"
+        '<div class="b-lectionary"><h2>Thursday of the Seventh Week in Ordinary Time</h2></div>'
+        '<div class="b-verse"><div class="innerblock">'
+        '<header class="content-header"><h3 class="name">Reading I</h3>'
+        '<p class="address"><a>Sirarch 5:1-8</a></p></header><p>Rely not on your wealth...</p>'
+        '<header class="content-header"><h3 class="name">Responsorial Psalm</h3>'
+        '<p class="address"><a>Psalm 1:1-4, 6</a></p></header><p>R. Blessed are they.</p>'
+        '<header class="content-header"><h3 class="name">Gospel</h3>'
+        '<p class="address"><a>Mark 9:41-50</a></p></header><p>Jesus said...</p>'
+        "</div></div></body></html>"
+    )
+
+    class FakeResp:
+        def __init__(self, text: str):
+            self.text = text
+
+    def fake_request(session, method, url, retries=3, **kwargs):
+        if url.endswith("030727.cfm"):
+            return FakeResp(year_b_html)
+        if url.endswith("030727-YearA.cfm"):
+            return FakeResp(year_a_html)
+        if url.endswith("052027.cfm"):
+            return FakeResp(may_20_html)
+        return None
+
+    monkeypatch.setattr("src.scraper._request_with_retry", fake_request)
+
+    rec_mar = scrape_date(date(2027, 3, 7), session=object(), delay=0.0)  # type: ignore[arg-type]
+    assert rec_mar is not None
+    assert rec_mar["readings"]["psalm"] == "Psalm 137:1-2, 3, 4-5, 6"
+    assert rec_mar["additionalMasses"][0]["readings"]["psalm"] == "Psalm 23:1-3a, 3b-4, 5, 6"
+
+    rec_may = scrape_date(date(2027, 5, 20), session=object(), delay=0.0)  # type: ignore[arg-type]
+    assert rec_may is not None
+    assert rec_may["readings"]["firstReading"] == "Sirach 5:1-8"

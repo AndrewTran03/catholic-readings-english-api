@@ -8,6 +8,20 @@
       "expectedRaw": "Sirarch 5:1-8",
       "override": "Sirach 5:1-8",
       "reason": "Upstream USCCB heading typo ('Sirarch' instead of 'Sirach')."
+    },
+    {
+      "date": "2027-03-07",
+      "field": "psalm",
+      "expectedRaw": "137:1-2, 3, 4-5, 6",
+      "override": "Psalm 137:1-2, 3, 4-5, 6",
+      "reason": "Upstream USCCB psalm citation missing 'Psalm' book name prefix."
+    },
+    {
+      "date": "2027-05-20",
+      "field": "firstReading",
+      "expectedRaw": "Sirarch 5:1-8",
+      "override": "Sirach 5:1-8",
+      "reason": "Upstream USCCB heading typo ('Sirarch' instead of 'Sirach')."
     }
   ]
 }

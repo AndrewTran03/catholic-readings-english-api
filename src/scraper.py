@@ -672,6 +672,7 @@ def parse_usccb_html(
     html: str,
     target_date: date,
     source_url: Optional[str] = None,
+    apply_overrides: bool = True,
 ) -> Optional[Dict[str, Any]]:
     """Parse a USCCB `MMDDYY.cfm` HTML page into a daily reading JSON record."""
     if is_interstitial_html(html):
@@ -685,23 +686,24 @@ def parse_usccb_html(
 
     # Apply declarative overrides and warn if an upstream page appears to have been fixed.
     iso_date = target_date.isoformat()
-    for entry in load_override_entries():
-        if str(entry.get("date")) != iso_date:
-            continue
-        ov_field = str(entry["field"])
-        expected_raw = entry.get("expectedRaw")
-        is_additional = ov_field in ADDITIONAL_READING_KEYS
-        target = readings.setdefault("additionalReadings", {}) if is_additional else readings
-        current_val = target.get(ov_field)
-        if expected_raw is None and current_val is not None:
-            print(f"  [WARN] Stale override {iso_date}.{ov_field}: upstream now has {current_val!r}")
-        elif expected_raw is not None and current_val != normalize_citation(str(expected_raw)):
-            if current_val and resolve_book(current_val, source="usccb") is not None:
-                print(
-                    f"  [WARN] Stale override {iso_date}.{ov_field}: "
-                    f"expected {expected_raw!r}, upstream now has {current_val!r}"
-                )
-        target[ov_field] = normalize_citation(str(entry["override"])) or str(entry["override"])
+    if apply_overrides:
+        for entry in load_override_entries():
+            if str(entry.get("date")) != iso_date:
+                continue
+            ov_field = str(entry["field"])
+            expected_raw = entry.get("expectedRaw")
+            is_additional = ov_field in ADDITIONAL_READING_KEYS
+            target = readings.setdefault("additionalReadings", {}) if is_additional else readings
+            current_val = target.get(ov_field)
+            if expected_raw is None and current_val is not None:
+                print(f"  [WARN] Stale override {iso_date}.{ov_field}: upstream now has {current_val!r}")
+            elif expected_raw is not None and current_val != normalize_citation(str(expected_raw)):
+                if current_val and resolve_book(current_val, source="usccb") is not None:
+                    print(
+                        f"  [WARN] Stale override {iso_date}.{ov_field}: "
+                        f"expected {expected_raw!r}, upstream now has {current_val!r}"
+                    )
+            target[ov_field] = normalize_citation(str(entry["override"])) or str(entry["override"])
 
     readings = _order_readings(readings)
     season = liturgical_season(target_date, title=title)
@@ -840,7 +842,7 @@ def scrape_date(
                 continue
             if alt_res is None:
                 continue
-            alt_rec = parse_usccb_html(alt_res.text, target_date, source_url=alt_url)
+            alt_rec = parse_usccb_html(alt_res.text, target_date, source_url=alt_url, apply_overrides=False)
             if alt_rec and alt_rec["readings"].get("firstReading") and alt_rec["readings"].get("gospel"):
                 additional.append({"name": mass_name, "readings": alt_rec["readings"]})
         if additional:
