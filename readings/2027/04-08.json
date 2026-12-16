@@ -1,0 +1,21 @@
+{
+  "date": "2027-04-08",
+  "monthDay": "4/8",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Thursday of the Second Week of Easter",
+  "lectionary": "270",
+  "readings": {
+    "firstReading": "Acts 5:27-33",
+    "firstReadingText": "When the court officers had brought the Apostles in\nand made them stand before the Sanhedrin,\nthe high priest questioned them,\n\"We gave you strict orders did we not,\nto stop teaching in that name.\nYet you have filled Jerusalem with your teaching\nand want to bring this man's blood upon us.\"\nBut Peter and the Apostles said in reply,\n\"We must obey God rather than men.\nThe God of our ancestors raised Jesus,\nthough you had him killed by hanging him on a tree.\nGod exalted him at his right hand as leader and savior\nto grant Israel repentance and forgiveness of sins.\nWe are witnesses of these things,\nas is the Holy Spirit whom God has given to those who obey him.\"\nWhen they heard this,\nthey became infuriated and wanted to put them to death.",
+    "psalm": "Psalm 34:2 and 9, 17-18, 19-20",
+    "psalmRefrain": "The Lord hears the cry of the poor.",
+    "psalmText": "R. (7a) The Lord hears the cry of the poor.\nor:\nR. Alleluia.\nI will bless the LORD at all times;\nhis praise shall be ever in my mouth.\nTaste and see how good the LORD is;\nblessed the man who takes refuge in him.\nR. The Lord hears the cry of the poor.\nor:\nR. Alleluia.\nThe LORD confronts the evildoers,\nto destroy remembrance of them from the earth.\nWhen the just cry out, the LORD hears them,\nand from all their distress he rescues them.\nR. The Lord hears the cry of the poor.\nor:\nR. Alleluia.\nThe LORD is close to the brokenhearted;\nand those who are crushed in spirit he saves.\nMany are the troubles of the just man,\nbut out of them all the LORD delivers him.\nR. The Lord hears the cry of the poor.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 20:29",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYou believe in me, Thomas, because you have seen me, says the Lord;\nblessed are those who have not seen, but still believe!\nR. Alleluia, alleluia.",
+    "gospel": "John 3:31-36",
+    "gospelText": "The one who comes from above is above all.\nThe one who is of the earth is earthly and speaks of earthly things.\nBut the one who comes from heaven is above all.\nHe testifies to what he has seen and heard,\nbut no one accepts his testimony.\nWhoever does accept his testimony certifies that God is trustworthy.\nFor the one whom God sent speaks the words of God.\nHe does not ration his gift of the Spirit.\nThe Father loves the Son and has given everything over to him.\nWhoever believes in the Son has eternal life,\nbut whoever disobeys the Son will not see life,\nbut the wrath of God remains upon him."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/040827.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/04-08.json"
+}

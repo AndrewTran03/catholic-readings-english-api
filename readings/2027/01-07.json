@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-07",
+  "monthDay": "1/7",
+  "season": "Christmas",
+  "source": "usccb",
+  "title": "Thursday after Epiphany",
+  "lectionary": "215",
+  "readings": {
+    "firstReading": "1 John 4:19–5:4",
+    "firstReadingText": "Beloved, we love God because\nhe first loved us.\nIf anyone says, “I love God,”\nbut hates his brother, he is a liar;\nfor whoever does not love a brother whom he has seen\ncannot love God whom he has not seen.\nThis is the commandment we have from him:\nWhoever loves God must also love his brother.\nEveryone who believes that Jesus is the Christ is begotten by God,\nand everyone who loves the Father\nloves also the one begotten by him.\nIn this way we know that we love the children of God\nwhen we love God and obey his commandments.\nFor the love of God is this,\nthat we keep his commandments.\nAnd his commandments are not burdensome,\nfor whoever is begotten by God conquers the world.\nAnd the victory that conquers the world is our faith.",
+    "psalm": "Psalm 72:1-2, 14 and 15bc, 17",
+    "psalmRefrain": "Lord, every nation on earth will adore you.",
+    "psalmText": "R. (see 11) Lord, every nation on earth will adore you.\nO God, with your judgment endow the king,\nand with your justice, the king’s son;\nHe shall govern your people with justice\nand your afflicted ones with judgment.\nR. Lord, every nation on earth will adore you.\nFrom fraud and violence he shall redeem them,\nand precious shall their blood be in his sight.\nMay they be prayed for continually;\nday by day shall they bless him.\nR. Lord, every nation on earth will adore you.\nMay his name be blessed forever;\nas long as the sun his name shall remain.\nIn him shall all the tribes of the earth be blessed;\nall the nations shall proclaim his happiness.\nR. Lord, every nation on earth will adore you.",
+    "gospelAcclamation": "Luke 4:18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Lord has sent me to bring glad tidings to the poor\nand to proclaim liberty to captives.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 4:14-22",
+    "gospelText": "Jesus returned to Galilee in the power of the Spirit,\nand news of him spread throughout the whole region.\nHe taught in their synagogues and was praised by all.\nHe came to Nazareth, where he had grown up,\nand went according to his custom\ninto the synagogue on the sabbath day.\nHe stood up to read and was handed a scroll of the prophet Isaiah.\nHe unrolled the scroll and found the passage where it was written:\nThe Spirit of the Lord is upon me,\nbecause he has anointed me\nto bring glad tidings to the poor.\nHe has sent me to proclaim liberty to captives\nand recovery of sight to the blind,\nto let the oppressed go free,\nand to proclaim a year acceptable to the Lord.\nRolling up the scroll, he handed it back to the attendant and sat down,\nand the eyes of all in the synagogue looked intently at him.\nHe said to them,\n“Today this Scripture passage is fulfilled in your hearing.”\nAnd all spoke highly of him\nand were amazed at the gracious words that came from his mouth."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/010727.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/01-07.json"
+}

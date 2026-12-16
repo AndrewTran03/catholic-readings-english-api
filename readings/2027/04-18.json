@@ -1,0 +1,23 @@
+{
+  "date": "2027-04-18",
+  "monthDay": "4/18",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Fourth Sunday of Easter",
+  "lectionary": "50",
+  "readings": {
+    "firstReading": "Acts 4:8-12",
+    "firstReadingText": "Peter, filled with the Holy Spirit, said:\n\"Leaders of the people and elders:\nIf we are being examined today\nabout a good deed done to a cripple,\nnamely, by what means he was saved,\nthen all of you and all the people of Israel should know\nthat it was in the name of Jesus Christ the Nazorean\nwhom you crucified, whom God raised from the dead;\nin his name this man stands before you healed.\nHe is the stone rejected by you, the builders, which has become the cornerstone.\nThere is no salvation through anyone else,\nnor is there any other name under heaven\ngiven to the human race by which we are to be saved.\"",
+    "psalm": "Psalm 118:1, 8-9, 21-23, 26, 28, 29",
+    "psalmRefrain": "The stone rejected by the builders has become the cornerstone.",
+    "psalmText": "R. (22) The stone rejected by the builders has become the cornerstone.\nor:\nR. Alleluia.\nGive thanks to the LORD, for he is good,\nfor his mercy endures forever.\nIt is better to take refuge in the LORD\nthan to trust in man.\nIt is better to take refuge in the LORD\nthan to trust in princes.\nR. The stone rejected by the builders has become the cornerstone.\nor:\nR. Alleluia.\nI will give thanks to you, for you have answered me\nand have been my savior.\nThe stone which the builders rejected\nhas become the cornerstone.\nBy the LORD has this been done;\nit is wonderful in our eyes.\nR. The stone rejected by the builders has become the cornerstone.\nor:\nR. Alleluia.\nBlessed is he who comes in the name of the LORD;\nwe bless you from the house of the LORD.\nI will give thanks to you, for you have answered me\nand have been my savior.\nGive thanks to the LORD, for he is good;\nfor his kindness endures forever.\nR. The stone rejected by the builders has become the cornerstone.\nor:\nR. Alleluia.",
+    "secondReading": "1 John 3:1-2",
+    "secondReadingText": "Beloved:\nSee what love the Father has bestowed on us\nthat we may be called the children of God.\nYet so we are.\nThe reason the world does not know us\nis that it did not know him.\nBeloved, we are God's children now;\nwhat we shall be has not yet been revealed.\nWe do know that when it is revealed we shall be like him,\nfor we shall see him as he is.",
+    "gospelAcclamation": "John 10:14",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the good shepherd, says the Lord;\nI know my sheep, and mine know me.\nR. Alleluia, alleluia.",
+    "gospel": "John 10:11-18",
+    "gospelText": "Jesus said:\n\"I am the good shepherd.\nA good shepherd lays down his life for the sheep.\nA hired man, who is not a shepherd\nand whose sheep are not his own,\nsees a wolf coming and leaves the sheep and runs away,\nand the wolf catches and scatters them.\nThis is because he works for pay and has no concern for the sheep.\nI am the good shepherd,\nand I know mine and mine know me,\njust as the Father knows me and I know the Father;\nand I will lay down my life for the sheep.\nI have other sheep that do not belong to this fold.\nThese also I must lead, and they will hear my voice,\nand there will be one flock, one shepherd.\nThis is why the Father loves me,\nbecause I lay down my life in order to take it up again.\nNo one takes it from me, but I lay it down on my own.\nI have power to lay it down, and power to take it up again.\nThis command I have received from my Father.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/041827.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/04-18.json"
+}

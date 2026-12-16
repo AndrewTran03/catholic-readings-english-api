@@ -1,0 +1,21 @@
+{
+  "date": "2027-07-23",
+  "monthDay": "7/23",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Sixteenth Week in Ordinary Time",
+  "lectionary": "399",
+  "readings": {
+    "firstReading": "Exodus 20:1-17",
+    "firstReadingText": "In those days:\nGod delivered all these commandments:\n“I, the LORD, am your God,\nwho brought you out of the land of Egypt, that place of slavery.\nYou shall not have other gods besides me.\nYou shall not carve idols for yourselves\nin the shape of anything in the sky above\nor on the earth below or in the waters beneath the earth;\nyou shall not bow down before them or worship them.\nFor I, the LORD, your God, am a jealous God,\ninflicting punishment for their fathers’ wickedness\non the children of those who hate me,\ndown to the third and fourth generation;\nbut bestowing mercy down to the thousandth generation\non the children of those who love me and keep my commandments.\n“You shall not take the name of the LORD, your God, in vain.\nFor the LORD will not leave unpunished\nhim who takes his name in vain.\n“Remember to keep holy the sabbath day.\nSix days you may labor and do all your work,\nbut the seventh day is the sabbath of the LORD, your God.\nNo work may be done then either by you, or your son or daughter,\nor your male or female slave, or your beast,\nor by the alien who lives with you.\nIn six days the LORD made the heavens and the earth,\nthe sea and all that is in them;\nbut on the seventh day he rested.\nThat is why the LORD has blessed the sabbath day and made it holy.\n“Honor your father and your mother,\nthat you may have a long life in the land\nwhich the LORD, your God, is giving you.\n“You shall not kill.\n“You shall not commit adultery.\n“You shall not steal.\n“You shall not bear false witness against your neighbor.\n“You shall not covet your neighbor’s house.\nYou shall not covet your neighbor’s wife,\nnor his male or female slave, nor his ox or ass,\nnor anything else that belongs to him.”",
+    "psalm": "Psalm 19:8, 9, 10, 11",
+    "psalmRefrain": "Lord, you have the words of everlasting life.",
+    "psalmText": "R. (John 6:68c) Lord, you have the words of everlasting life.\nThe law of the LORD is perfect,\nrefreshing the soul;\nThe decree of the LORD is trustworthy,\ngiving wisdom to the simple.\nR. Lord, you have the words of everlasting life.\nThe precepts of the LORD are right,\nrejoicing the heart;\nThe command of the LORD is clear,\nenlightening the eye.\nR. Lord, you have the words of everlasting life.\nThe fear of the LORD is pure,\nenduring forever;\nThe ordinances of the LORD are true,\nall of them just.\nR. Lord, you have the words of everlasting life.\nThey are more precious than gold,\nthan a heap of purest gold;\nSweeter also than syrup\nor honey from the comb.\nR. Lord, you have the words of everlasting life.",
+    "gospelAcclamation": "See Luke 8:15",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are they who have kept the word with a generous heart\nand yield a harvest through perseverance.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 13:18-23",
+    "gospelText": "Jesus said to his disciples:\n“Hear the parable of the sower.\nThe seed sown on the path is the one who hears the word of the Kingdom\nwithout understanding it,\nand the Evil One comes and steals away\nwhat was sown in his heart.\nThe seed sown on rocky ground\nis the one who hears the word and receives it at once with joy.\nBut he has no root and lasts only for a time.\nWhen some tribulation or persecution comes because of the word,\nhe immediately falls away.\nThe seed sown among thorns is the one who hears the word,\nbut then worldly anxiety and the lure of riches choke the word\nand it bears no fruit.\nBut the seed sown on rich soil\nis the one who hears the word and understands it,\nwho indeed bears fruit and yields a hundred or sixty or thirtyfold.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/072327.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/07-23.json"
+}

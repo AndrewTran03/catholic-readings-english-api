@@ -1,0 +1,21 @@
+{
+  "date": "2027-07-12",
+  "monthDay": "7/12",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Fifteenth Week in Ordinary Time",
+  "lectionary": "389",
+  "readings": {
+    "firstReading": "Exodus 1:8-14, 22",
+    "firstReadingText": "A new king, who knew nothing of Joseph, came to power in Egypt.\nHe said to his subjects,\"Look how numerous and powerful\nthe people of the children of Israel are growing, more so than we ourselves!\nCome, let us deal shrewdly with them to stop their increase;\notherwise, in time of war they too may join our enemies\nto fight against us, and so leave our country.\"\nAccordingly, taskmasters were set over the children of Israel\nto oppress them with forced labor.\nThus they had to build for Pharaoh\nthe supply cities of Pithom and Raamses.\nYet the more they were oppressed,\nthe more they multiplied and spread.\nThe Egyptians, then, dreaded the children of Israel\nand reduced them to cruel slavery,\nmaking life bitter for them with hard work in mortar and brick\nand all kinds of field work—the whole cruel fate of slaves.\nPharaoh then commanded all his subjects,\n\"Throw into the river every boy that is born to the Hebrews,\nbut you may let all the girls live.\"",
+    "psalm": "Psalm 124:1b-3, 4-6, 7-8",
+    "psalmRefrain": "Our help is in the name of the Lord.",
+    "psalmText": "R. (8a) Our help is in the name of the Lord.\nHad not the LORD been with us–\nlet Israel say, had not the LORD been with us–\nWhen men rose up against us,\nthen would they have swallowed us alive,\nWhen their fury was inflamed against us.\nR. Our help is in the name of the Lord.\nThen would the waters have overwhelmed us;\nThe torrent would have swept over us;\nover us then would have swept\nthe raging waters.\nBlessed be the LORD, who did not leave us\na prey to their teeth.\nR. Our help is in the name of the Lord.\nWe were rescued like a bird\nfrom the fowlers' snare;\nBroken was the snare,\nand we were freed.\nOur help is in the name of the LORD,\nwho made heaven and earth.\nR. Our help is in the name of the Lord.",
+    "gospelAcclamation": "Matthew 5:10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are they who are persecuted for the sake of righteousness,\nfor theirs is the Kingdom of heaven.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 10:34—11:1",
+    "gospelText": "Jesus said to his Apostles:\n\"Do not think that I have come to bring peace upon the earth.\nI have come to bring not peace but the sword.\nFor I have come to set\na man against his father,\na daughter against her mother,\nand a daughter-in-law against her mother-in-law;\nand one's enemies will be those of his household.\n\"Whoever loves father or mother more than me is not worthy of me,\nand whoever loves son or daughter more than me is not worthy of me;\nand whoever does not take up his cross\nand follow after me is not worthy of me.\nWhoever finds his life will lose it,\nand whoever loses his life for my sake will find it.\n\"Whoever receives you receives me,\nand whoever receives me receives the one who sent me.\nWhoever receives a prophet because he is a prophet\nwill receive a prophet's reward,\nand whoever receives a righteous man\nbecause he is righteous\nwill receive a righteous man's reward.\nAnd whoever gives only a cup of cold water\nto one of these little ones to drink\nbecause he is a disciple–\namen, I say to you, he will surely not lose his reward.\"\nWhen Jesus finished giving these commands to his Twelve disciples,\nhe went away from that place to teach and to preach in their towns."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/071227.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/07-12.json"
+}

@@ -1,0 +1,23 @@
+{
+  "date": "2027-10-24",
+  "monthDay": "10/24",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thirtieth Sunday in Ordinary Time",
+  "lectionary": "149",
+  "readings": {
+    "firstReading": "Jeremiah 31:7-9",
+    "firstReadingText": "Thus says the LORD:\nShout with joy for Jacob,\nexult at the head of the nations;\nproclaim your praise and say:\nThe LORD has delivered his people,\nthe remnant of Israel.\nBehold, I will bring them back\nfrom the land of the north;\nI will gather them from the ends of the world,\nwith the blind and the lame in their midst,\nthe mothers and those with child;\nthey shall return as an immense throng.\nThey departed in tears,\nbut I will console them and guide them;\nI will lead them to brooks of water,\non a level road, so that none shall stumble.\nFor I am a father to Israel,\nEphraim is my first-born.",
+    "psalm": "Psalm 126:1-2, 2-3, 4-5, 6",
+    "psalmRefrain": "The Lord has done great things for us; we are filled with joy.",
+    "psalmText": "R. (3) The Lord has done great things for us; we are filled with joy.\nWhen the LORD brought back the captives of Zion,\nwe were like men dreaming.\nThen our mouth was filled with laughter,\nand our tongue with rejoicing.\nR. The Lord has done great things for us; we are filled with joy.\nThen they said among the nations,\n\"The LORD has done great things for them.\"\nThe LORD has done great things for us;\nwe are glad indeed.\nR. The Lord has done great things for us; we are filled with joy.\nRestore our fortunes, O LORD,\nlike the torrents in the southern desert.\nThose that sow in tears\nshall reap rejoicing.\nR. The Lord has done great things for us; we are filled with joy.\nAlthough they go forth weeping,\ncarrying the seed to be sown,\nThey shall come back rejoicing,\ncarrying their sheaves.\nR. The Lord has done great things for us; we are filled with joy.",
+    "secondReading": "Hebrews 5:1-6",
+    "secondReadingText": "Brothers and sisters:\nEvery high priest is taken from among men\nand made their representative before God,\nto offer gifts and sacrifices for sins.\nHe is able to deal patiently with the ignorant and erring,\nfor he himself is beset by weakness\nand so, for this reason, must make sin offerings for himself\nas well as for the people.\nNo one takes this honor upon himself\nbut only when called by God,\njust as Aaron was.\nIn the same way,\nit was not Christ who glorified himself in becoming high priest,\nbut rather the one who said to him:\nYou are my son:\nthis day I have begotten you;\njust as he says in another place:\nYou are a priest forever\naccording to the order of Melchizedek.",
+    "gospelAcclamation": "Cf. 2 Timothy 1:10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOur Savior Jesus Christ destroyed death\nand brought life to light through the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 10:46-52",
+    "gospelText": "As Jesus was leaving Jericho with his disciples and a sizable crowd,\nBartimaeus, a blind man, the son of Timaeus,\nsat by the roadside begging.\nOn hearing that it was Jesus of Nazareth,\nhe began to cry out and say,\n\"Jesus, son of David, have pity on me.\"\nAnd many rebuked him, telling him to be silent.\nBut he kept calling out all the more,\n\"Son of David, have pity on me.\"\nJesus stopped and said,\"Call him.\"\nSo they called the blind man, saying to him,\n\"Take courage; get up, Jesus is calling you.\"\nHe threw aside his cloak, sprang up, and came to Jesus.\nJesus said to him in reply,\"What do you want me to do for you?\"\nThe blind man replied to him,\"Master, I want to see.\"\nJesus told him,\"Go your way; your faith has saved you.\"\nImmediately he received his sight\nand followed him on the way."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/102427.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/10-24.json"
+}

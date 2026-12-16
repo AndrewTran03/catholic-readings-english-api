@@ -1,0 +1,21 @@
+{
+  "date": "2027-02-20",
+  "monthDay": "2/20",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Saturday of the First Week of Lent",
+  "lectionary": "229",
+  "readings": {
+    "firstReading": "Deuteronomy 26:16-19",
+    "firstReadingText": "Moses spoke to the people, saying:\n\"This day the LORD, your God,\ncommands you to observe these statutes and decrees.\nBe careful, then,\nto observe them with all your heart and with all your soul.\nToday you are making this agreement with the LORD:\nhe is to be your God and you are to walk in his ways\nand observe his statutes, commandments and decrees,\nand to hearken to his voice.\nAnd today the LORD is making this agreement with you:\nyou are to be a people peculiarly his own, as he promised you;\nand provided you keep all his commandments,\nhe will then raise you high in praise and renown and glory\nabove all other nations he has made,\nand you will be a people sacred to the LORD, your God,\nas he promised.\"",
+    "psalm": "Psalm 119:1-2, 4-5, 7-8",
+    "psalmRefrain": "Blessed are they who follow the law of the Lord!",
+    "psalmText": "R. (1b) Blessed are they who follow the law of the Lord!\nBlessed are they whose way is blameless,\nwho walk in the law of the LORD.\nBlessed are they who observe his decrees,\nwho seek him with all their heart.\nR. Blessed are they who follow the law of the Lord!\nYou have commanded that your precepts\nbe diligently kept.\nOh, that I might be firm in the ways\nof keeping your statutes!\nR. Blessed are they who follow the law of the Lord!\nI will give you thanks with an upright heart,\nwhen I have learned your just ordinances.\nI will keep your statutes;\ndo not utterly forsake me.\nR. Blessed are they who follow the law of the Lord!",
+    "gospelAcclamation": "2 Corinthians 6:2b",
+    "gospelAcclamationText": "Behold, now is a very acceptable time;\nbehold, now is the day of salvation.",
+    "gospel": "Matthew 5:43-48",
+    "gospelText": "Jesus said to his disciples:\n\"You have heard that it was said,\nYou shall love your neighbor and hate your enemy.\nBut I say to you, love your enemies,\nand pray for those who persecute you,\nthat you may be children of your heavenly Father,\nfor he makes his sun rise on the bad and the good,\nand causes rain to fall on the just and the unjust.\nFor if you love those who love you, what recompense will you have?\nDo not the tax collectors do the same?\nAnd if you greet your brothers and sisters only,\nwhat is unusual about that?\nDo not the pagans do the same?\nSo be perfect, just as your heavenly Father is perfect.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/022027.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/02-20.json"
+}

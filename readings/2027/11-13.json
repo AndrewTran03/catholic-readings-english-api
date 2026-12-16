@@ -1,0 +1,21 @@
+{
+  "date": "2027-11-13",
+  "monthDay": "11/13",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Frances Xavier Cabrini, Virgin [In the Dioceses of the United States]",
+  "lectionary": "496",
+  "readings": {
+    "firstReading": "Wisdom 18:14-16; 19:6-9",
+    "firstReadingText": "When peaceful stillness compassed everything\nand the night in its swift course was half spent,\nYour all-powerful word, from heaven’s royal throne\nbounded, a fierce warrior, into the doomed land,\nbearing the sharp sword of your inexorable decree.\nAnd as he alighted, he filled every place with death;\nhe still reached to heaven, while he stood upon the earth.\nFor all creation, in its several kinds, was being made over anew,\nserving its natural laws,\nthat your children might be preserved unharmed.\nThe cloud overshadowed their camp;\nand out of what had before been water, dry land was seen emerging:\nOut of the Red Sea an unimpeded road,\nand a grassy plain out of the mighty flood.\nOver this crossed the whole nation sheltered by your hand,\nafter they beheld stupendous wonders.\nFor they ranged about like horses,\nand bounded about like lambs,\npraising you, O Lord! their deliverer.",
+    "psalm": "Psalm 105:2-3, 36-37, 42-43",
+    "psalmRefrain": "Remember the marvels the Lord has done!",
+    "psalmText": "R. (5a) Remember the marvels the Lord has done!\nor:\nR. Alleluia.\nSing to him, sing his praise,\nproclaim all his wondrous deeds.\nGlory in his holy name;\nrejoice, O hearts that seek the LORD!\nR. Remember the marvels the Lord has done!\nor:\nR. Alleluia.\nThen he struck every firstborn throughout their land,\nthe first fruits of all their manhood.\nAnd he led them forth laden with silver and gold,\nwith not a weakling among their tribes.\nR. Remember the marvels the Lord has done!\nor:\nR. Alleluia.\nFor he remembered his holy word\nto his servant Abraham.\nAnd he led forth his people with joy;\nwith shouts of joy, his chosen ones.\nR. Remember the marvels the Lord has done!\nor:\nR. Alleluia.",
+    "gospelAcclamation": "See 2 Thessalonians 2:14",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nGod has called us through the Gospel,\nto possess the glory of our Lord Jesus Christ.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 18:1-8",
+    "gospelText": "Jesus told his disciples a parable\nabout the necessity for them to pray always without becoming weary.\nHe said, “There was a judge in a certain town\nwho neither feared God nor respected any human being.\nAnd a widow in that town used to come to him and say,\n‘Render a just decision for me against my adversary.’\nFor a long time the judge was unwilling, but eventually he thought,\n‘While it is true that I neither fear God nor respect any human being,\nbecause this widow keeps bothering me\nI shall deliver a just decision for her\nlest she finally come and strike me.’”\nThe Lord said, “Pay attention to what the dishonest judge says.\nWill not God then secure the rights of his chosen ones\nwho call out to him day and night?\nWill he be slow to answer them?\nI tell you, he will see to it that justice is done for them speedily.\nBut when the Son of Man comes, will he find faith on earth?”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/111327.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/11-13.json"
+}

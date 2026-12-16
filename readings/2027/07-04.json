@@ -1,0 +1,23 @@
+{
+  "date": "2027-07-04",
+  "monthDay": "7/4",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Fourteenth Sunday in Ordinary Time",
+  "lectionary": "101",
+  "readings": {
+    "firstReading": "Ezekiel 2:2-5",
+    "firstReadingText": "As the LORD spoke to me, the spirit entered into me\nand set me on my feet,\nand I heard the one who was speaking say to me:\nSon of man, I am sending you to the Israelites,\nrebels who have rebelled against me;\nthey and their ancestors have revolted against me to this very day.\nHard of face and obstinate of heart\nare they to whom I am sending you.\nBut you shall say to them: Thus says the LORD GOD!\nAnd whether they heed or resist—for they are a rebellious house—\nthey shall know that a prophet has been among them.",
+    "psalm": "Psalm 123:1-2, 2, 3-4",
+    "psalmRefrain": "Our eyes are fixed on the Lord, pleading for his mercy.",
+    "psalmText": "R. (2cd) Our eyes are fixed on the Lord, pleading for his mercy.\nTo you I lift up my eyes\nwho are enthroned in heaven —\nAs the eyes of servants\nare on the hands of their masters.\nR. Our eyes are fixed on the Lord, pleading for his mercy.\nAs the eyes of a maid\nare on the hands of her mistress,\nSo are our eyes on the LORD, our God,\ntill he have pity on us.\nR. Our eyes are fixed on the Lord, pleading for his mercy.\nHave pity on us, O LORD, have pity on us,\nfor we are more than sated with contempt;\nour souls are more than sated\nwith the mockery of the arrogant,\nwith the contempt of the proud.\nR. Our eyes are fixed on the Lord, pleading for his mercy.",
+    "secondReading": "2 Corinthians 12:7-10",
+    "secondReadingText": "Brothers and sisters:\nThat I, Paul, might not become too elated,\nbecause of the abundance of the revelations,\na thorn in the flesh was given to me, an angel of Satan,\nto beat me, to keep me from being too elated.\nThree times I begged the Lord about this, that it might leave me,\nbut he said to me, “My grace is sufficient for you,\nfor power is made perfect in weakness.”\nI will rather boast most gladly of my weaknesses,\nin order that the power of Christ may dwell with me.\nTherefore, I am content with weaknesses, insults,\nhardships, persecutions, and constraints,\nfor the sake of Christ;\nfor when I am weak, then I am strong.",
+    "gospelAcclamation": "Cf. Luke 4:18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Spirit of the Lord is upon me,\nfor he sent me to bring glad tidings to the poor.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 6:1-6",
+    "gospelText": "Jesus departed from there and came to his native place, accompanied by his disciples.\nWhen the sabbath came he began to teach in the synagogue,\nand many who heard him were astonished.\nThey said, “Where did this man get all this?\nWhat kind of wisdom has been given him?\nWhat mighty deeds are wrought by his hands!\nIs he not the carpenter, the son of Mary,\nand the brother of James and Joses and Judas and Simon?\nAnd are not his sisters here with us?”\nAnd they took offense at him.\nJesus said to them,\n“A prophet is not without honor except in his native place\nand among his own kin and in his own house.”\nSo he was not able to perform any mighty deed there,\napart from curing a few sick people by laying his hands on them.\nHe was amazed at their lack of faith."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/070427.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/07-04.json"
+}

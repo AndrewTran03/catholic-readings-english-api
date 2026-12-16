@@ -1,0 +1,21 @@
+{
+  "date": "2027-09-28",
+  "monthDay": "9/28",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Twenty-sixth Week in Ordinary Time",
+  "lectionary": "456",
+  "readings": {
+    "firstReading": "Zechariah 8:20-23",
+    "firstReadingText": "Thus says the LORD of hosts:\nThere shall yet come peoples,\nthe inhabitants of many cities;\nand the inhabitants of one city shall approach those of another,\nand say,\"Come! let us go to implore the favor of the LORD\";\nand,\"I too will go to seek the LORD.\"\nMany peoples and strong nations shall come\nto seek the LORD of hosts in Jerusalem\nand to implore the favor of the LORD.\nThus says the LORD of hosts:\nIn those days ten men of every nationality,\nspeaking different tongues, shall take hold,\nyes, take hold of every Jew by the edge of his garment and say,\n\"Let us go with you, for we have heard that God is with you.\"",
+    "psalm": "Psalm 87:1b-3, 4-5, 6-7",
+    "psalmRefrain": "God is with us.",
+    "psalmText": "R. (Zec 8:23) God is with us.\nHis foundation upon the holy mountains\nthe LORD loves:\nThe gates of Zion,\nmore than any dwelling of Jacob.\nGlorious things are said of you,\nO city of God!\nR. God is with us.\nI tell of Egypt and Babylon\namong those that know the LORD;\nOf Philistia, Tyre, Ethiopia:\n\"This man was born there.\"\nAnd of Zion they shall say:\n\"One and all were born in her;\nAnd he who has established her\nis the Most High LORD.\"\nR. God is with us.\nThey shall note, when the peoples are enrolled:\n\"This man was born there.\"\nAnd all shall sing, in their festive dance:\n\"My home is within you.\"\nR. God is with us.",
+    "gospelAcclamation": "Mark 10:45",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Son of Man came to serve\nand to give his life as a ransom for many.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 9:51-56",
+    "gospelText": "When the days for Jesus to be taken up were fulfilled,\nhe resolutely determined to journey to Jerusalem,\nand he sent messengers ahead of him.\nOn the way they entered a Samaritan village\nto prepare for his reception there,\nbut they would not welcome him\nbecause the destination of his journey was Jerusalem.\nWhen the disciples James and John saw this they asked,\n\"Lord, do you want us to call down fire from heaven\nto consume them?\"\nJesus turned and rebuked them,\nand they journeyed to another village."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/092827.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/09-28.json"
+}

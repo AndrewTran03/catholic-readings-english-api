@@ -1,0 +1,21 @@
+{
+  "date": "2027-10-21",
+  "monthDay": "10/21",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Twenty-ninth Week in Ordinary Time",
+  "lectionary": "476",
+  "readings": {
+    "firstReading": "Romans 6:19-23",
+    "firstReadingText": "Brothers and sisters:\nI am speaking in human terms because of the weakness of your nature.\nFor just as you presented the parts of your bodies as slaves to impurity\nand to lawlessness for lawlessness,\nso now present them as slaves to righteousness for sanctification.\nFor when you were slaves of sin, you were free from righteousness.\nBut what profit did you get then\nfrom the things of which you are now ashamed?\nFor the end of those things is death.\nBut now that you have been freed from sin and have become slaves of God,\nthe benefit that you have leads to sanctification,\nand its end is eternal life.\nFor the wages of sin is death,\nbut the gift of God is eternal life in Christ Jesus our Lord.",
+    "psalm": "Psalm 1:1-2, 3, 4 and 6",
+    "psalmRefrain": "Blessed are they who hope in the Lord.",
+    "psalmText": "R. (Ps 40:5) Blessed are they who hope in the Lord.\nBlessed the man who follows not\nthe counsel of the wicked\nNor walks in the way of sinners,\nnor sits in the company of the insolent,\nBut delights in the law of the LORD\nand meditates on his law day and night.\nR. Blessed are they who hope in the Lord.\nHe is like a tree\nplanted near running water,\nThat yields its fruit in due season,\nand whose leaves never fade.\nWhatever he does, prospers.\nR. Blessed are they who hope in the Lord.\nNot so the wicked, not so;\nthey are like chaff which the wind drives away.\nFor the LORD watches over the way of the just,\nbut the way of the wicked vanishes.\nR. Blessed are they who hope in the Lord.",
+    "gospelAcclamation": "Philippians 3:8-9",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI consider all things so much rubbish\nthat I may gain Christ and be found in him.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 12:49-53",
+    "gospelText": "Jesus said to his disciples:\n\"I have come to set the earth on fire,\nand how I wish it were already blazing!\nThere is a baptism with which I must be baptized,\nand how great is my anguish until it is accomplished!\nDo you think that I have come to establish peace on the earth?\nNo, I tell you, but rather division.\nFrom now on a household of five will be divided,\nthree against two and two against three;\na father will be divided against his son\nand a son against his father,\na mother against her daughter\nand a daughter against her mother,\na mother-in-law against her daughter-in-law\nand a daughter-in-law against her mother-in-law.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/102127.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/10-21.json"
+}

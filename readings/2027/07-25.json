@@ -1,0 +1,23 @@
+{
+  "date": "2027-07-25",
+  "monthDay": "7/25",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Seventeenth Sunday in Ordinary Time",
+  "lectionary": "110",
+  "readings": {
+    "firstReading": "2 Kings 4:42-44",
+    "firstReadingText": "A man came from Baal-shalishah bringing to Elisha, the man of God,\ntwenty barley loaves made from the firstfruits,\nand fresh grain in the ear.\nElisha said,\"Give it to the people to eat.\"\nBut his servant objected,\n\"How can I set this before a hundred people?\"\nElisha insisted,\"Give it to the people to eat.\"\n\"For thus says the LORD,\n'They shall eat and there shall be some left over.'\"\nAnd when they had eaten, there was some left over,\nas the LORD had said.",
+    "psalm": "Psalm 145:10-11, 15-16, 17-18",
+    "psalmRefrain": "The hand of the Lord feeds us; he answers all our needs.",
+    "psalmText": "R. (cf. 16) The hand of the Lord feeds us; he answers all our needs.\nLet all your works give you thanks, O LORD,\nand let your faithful ones bless you.\nLet them discourse of the glory of your kingdom\nand speak of your might.\nR. The hand of the Lord feeds us; he answers all our needs.\nThe eyes of all look hopefully to you,\nand you give them their food in due season;\nyou open your hand\nand satisfy the desire of every living thing.\nR. The hand of the Lord feeds us; he answers all our needs.\nThe LORD is just in all his ways\nand holy in all his works.\nThe LORD is near to all who call upon him,\nto all who call upon him in truth.\nR. The hand of the Lord feeds us; he answers all our needs.",
+    "secondReading": "Ephesians 4:1-6",
+    "secondReadingText": "Brothers and sisters:\nI, a prisoner for the Lord,\nurge you to live in a manner worthy of the call you have received,\nwith all humility and gentleness, with patience,\nbearing with one another through love,\nstriving to preserve the unity of the spirit through the bond of peace:\none body and one Spirit,\nas you were also called to the one hope of your call;\none Lord, one faith, one baptism;\none God and Father of all,\nwho is over all and through all and in all.",
+    "gospelAcclamation": "Luke 7:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nA great prophet has risen in our midst.\nGod has visited his people.\nR. Alleluia, alleluia.",
+    "gospel": "John 6:1-15",
+    "gospelText": "Jesus went across the Sea of Galilee.\nA large crowd followed him,\nbecause they saw the signs he was performing on the sick.\nJesus went up on the mountain,\nand there he sat down with his disciples.\nThe Jewish feast of Passover was near.\nWhen Jesus raised his eyes\nand saw that a large crowd was coming to him,\nhe said to Philip,\n\"Where can we buy enough food for them to eat?\"\nHe said this to test him,\nbecause he himself knew what he was going to do.\nPhilip answered him,\n\"Two hundred days' wages worth of food would not be enough\nfor each of them to have a little.\"\nOne of his disciples,\nAndrew, the brother of Simon Peter, said to him,\n\"There is a boy here who has five barley loaves and two fish;\nbut what good are these for so many?\"\nJesus said,\"Have the people recline.\"\nNow there was a great deal of grass in that place.\nSo the men reclined, about five thousand in number.\nThen Jesus took the loaves, gave thanks,\nand distributed them to those who were reclining,\nand also as much of the fish as they wanted.\nWhen they had had their fill, he said to his disciples,\n\"Gather the fragments left over,\nso that nothing will be wasted.\"\nSo they collected them,\nand filled twelve wicker baskets with fragments\nfrom the five barley loaves\nthat had been more than they could eat.\nWhen the people saw the sign he had done, they said,\n\"This is truly the Prophet, the one who is to come into the world.\"\nSince Jesus knew that they were going to come and carry him off\nto make him king,\nhe withdrew again to the mountain alone."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/072527.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/07-25.json"
+}

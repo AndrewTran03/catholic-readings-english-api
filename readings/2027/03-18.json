@@ -1,0 +1,21 @@
+{
+  "date": "2027-03-18",
+  "monthDay": "3/18",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Thursday of the Fifth Week of Lent",
+  "lectionary": "254",
+  "readings": {
+    "firstReading": "Genesis 17:3-9",
+    "firstReadingText": "When Abram prostrated himself, God spoke to him:\n“My covenant with you is this:\nyou are to become the father of a host of nations.\nNo longer shall you be called Abram;\nyour name shall be Abraham,\nfor I am making you the father of a host of nations.\nI will render you exceedingly fertile;\nI will make nations of you;\nkings shall stem from you.\nI will maintain my covenant with you\nand your descendants after you\nthroughout the ages as an everlasting pact,\nto be your God and the God of your descendants after you.\nI will give to you\nand to your descendants after you\nthe land in which you are now staying,\nthe whole land of Canaan, as a permanent possession;\nand I will be their God.”\nGod also said to Abraham:\n“On your part, you and your descendants after you\nmust keep my covenant throughout the ages.”",
+    "psalm": "Psalm 105:4-5, 6-7, 8-9",
+    "psalmRefrain": "The Lord remembers his covenant for ever.",
+    "psalmText": "R. (8a) The Lord remembers his covenant for ever.\nLook to the LORD in his strength;\nseek to serve him constantly.\nRecall the wondrous deeds that he has wrought,\nhis portents, and the judgments he has uttered.\nR. The Lord remembers his covenant for ever.\nYou descendants of Abraham, his servants,\nsons of Jacob, his chosen ones!\nHe, the LORD, is our God;\nthroughout the earth his judgments prevail.\nR. The Lord remembers his covenant for ever.\nHe remembers forever his covenant\nwhich he made binding for a thousand generations –\nWhich he entered into with Abraham\nand by his oath to Isaac.\nR. The Lord remembers his covenant for ever.",
+    "gospelAcclamation": "Psalm 95:8",
+    "gospelAcclamationText": "If today you hear his voice,\nharden not your hearts.",
+    "gospel": "John 8:51-59",
+    "gospelText": "Jesus said to the Jews:\n“Amen, amen, I say to you,\nwhoever keeps my word will never see death.”\nSo the Jews said to him,\n“Now we are sure that you are possessed.\nAbraham died, as did the prophets, yet you say,\n‘Whoever keeps my word will never taste death.’\nAre you greater than our father Abraham, who died?\nOr the prophets, who died?\nWho do you make yourself out to be?”\nJesus answered, “If I glorify myself, my glory is worth nothing;\nbut it is my Father who glorifies me,\nof whom you say, ‘He is our God.’\nYou do not know him, but I know him.\nAnd if I should say that I do not know him,\nI would be like you a liar.\nBut I do know him and I keep his word.\nAbraham your father rejoiced to see my day;\nhe saw it and was glad.”\nSo the Jews said to him,\n“You are not yet fifty years old and you have seen Abraham?”\nJesus said to them, “Amen, amen, I say to you,\nbefore Abraham came to be, I AM.”\nSo they picked up stones to throw at him;\nbut Jesus hid and went out of the temple area."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/031827.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/03-18.json"
+}

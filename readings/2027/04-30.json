@@ -1,0 +1,21 @@
+{
+  "date": "2027-04-30",
+  "monthDay": "4/30",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Friday of the Fifth Week of Easter",
+  "lectionary": "289",
+  "readings": {
+    "firstReading": "Acts 15:22-31",
+    "firstReadingText": "The Apostles and presbyters, in agreement with the whole Church,\ndecided to choose representatives\nand to send them to Antioch with Paul and Barnabas.\nThe ones chosen were Judas, who was called Barsabbas,\nand Silas, leaders among the brothers.\nThis is the letter delivered by them:\n\"The Apostles and the presbyters, your brothers,\nto the brothers in Antioch, Syria, and Cilicia\nof Gentile origin: greetings.\nSince we have heard that some of our number\nwho went out without any mandate from us\nhave upset you with their teachings\nand disturbed your peace of mind,\nwe have with one accord decided to choose representatives\nand to send them to you along with our beloved Barnabas and Paul,\nwho have dedicated their lives to the name of our Lord Jesus Christ.\nSo we are sending Judas and Silas\nwho will also convey this same message by word of mouth:\n'It is the decision of the Holy Spirit and of us\nnot to place on you any burden beyond these necessities,\nnamely, to abstain from meat sacrificed to idols,\nfrom blood, from meats of strangled animals,\nand from unlawful marriage.\nIf you keep free of these,\nyou will be doing what is right. Farewell.'\"\nAnd so they were sent on their journey.\nUpon their arrival in Antioch\nthey called the assembly together and delivered the letter.\nWhen the people read it, they were delighted with the exhortation.",
+    "psalm": "Psalm 57:8-9, 10 and 12",
+    "psalmRefrain": "I will give you thanks among the peoples, O Lord.",
+    "psalmText": "R. (10a) I will give you thanks among the peoples, O Lord.\nor:\nR. Alleluia.\nMy heart is steadfast, O God; my heart is steadfast;\nI will sing and chant praise.\nAwake, O my soul; awake, lyre and harp!\nI will wake the dawn.\nR. I will give you thanks among the peoples, O Lord.\nor:\nR. Alleluia.\nI will give thanks to you among the peoples, O LORD,\nI will chant your praise among the nations.\nFor your mercy towers to the heavens,\nand your faithfulness to the skies.\nBe exalted above the heavens, O God;\nabove all the earth be your glory!\nR. I will give you thanks among the peoples, O Lord.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 15:15b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI call you my friends, says the Lord,\nfor I have made known to you all that the Father has told me.\nR. Alleluia, alleluia.",
+    "gospel": "John 15:12-17",
+    "gospelText": "Jesus said to his disciples:\n\"This is my commandment: love one another as I love you.\nNo one has greater love than this,\nto lay down one's life for one's friends.\nYou are my friends if you do what I command you.\nI no longer call you slaves,\nbecause a slave does not know what his master is doing.\nI have called you friends,\nbecause I have told you everything I have heard from my Father.\nIt was not you who chose me, but I who chose you\nand appointed you to go and bear fruit that will remain,\nso that whatever you ask the Father in my name he may give you.\nThis I command you: love one another.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/043027.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/04-30.json"
+}

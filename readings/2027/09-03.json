@@ -1,0 +1,21 @@
+{
+  "date": "2027-09-03",
+  "monthDay": "9/3",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Gregory the Great, Pope and Doctor of the Church",
+  "lectionary": "435",
+  "readings": {
+    "firstReading": "Colossians 1:15-20",
+    "firstReadingText": "Brothers and sisters:\nChrist Jesus is the image of the invisible God,\nthe firstborn of all creation.\nFor in him were created all things in heaven and on earth,\nthe visible and the invisible,\nwhether thrones or dominions or principalities or powers;\nall things were created through him and for him.\nHe is before all things,\nand in him all things hold together.\nHe is the head of the Body, the Church.\nHe is the beginning, the firstborn from the dead,\nthat in all things he himself might be preeminent.\nFor in him all the fullness was pleased to dwell,\nand through him to reconcile all things for him,\nmaking peace by the Blood of his cross\nthrough him, whether those on earth or those in heaven.",
+    "psalm": "Psalm 100:1b-2, 3, 4, 5",
+    "psalmRefrain": "Come with joy into the presence of the Lord.",
+    "psalmText": "R. (2b) Come with joy into the presence of the Lord.\nSing joyfully to the LORD, all you lands;\nserve the LORD with gladness;\ncome before him with joyful song.\nR. Come with joy into the presence of the Lord.\nKnow that the LORD is God;\nhe made us, his we are;\nhis people, the flock he tends.\nR. Come with joy into the presence of the Lord.\nEnter his gates with thanksgiving,\nhis courts with praise;\nGive thanks to him; bless his name.\nR. Come with joy into the presence of the Lord.\nFor he is good,\nthe LORD, whose kindness endures forever,\nand his faithfulness, to all generations.\nR. Come with joy into the presence of the Lord.",
+    "gospelAcclamation": "John 8:12",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the light of the world, says the Lord;\nwhoever follows me will have the light of life.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 5:33-39",
+    "gospelText": "The scribes and Pharisees said to Jesus,\n\"The disciples of John the Baptist fast often and offer prayers,\nand the disciples of the Pharisees do the same;\nbut yours eat and drink.\"\nJesus answered them,\"Can you make the wedding guests fast\nwhile the bridegroom is with them?\nBut the days will come, and when the bridegroom is taken away from them,\nthen they will fast in those days.\"\nAnd he also told them a parable.\n\"No one tears a piece from a new cloak to patch an old one.\nOtherwise, he will tear the new\nand the piece from it will not match the old cloak.\nLikewise, no one pours new wine into old wineskins.\nOtherwise, the new wine will burst the skins,\nand it will be spilled, and the skins will be ruined.\nRather, new wine must be poured into fresh wineskins.\nAnd no one who has been drinking old wine desires new,\nfor he says, 'The old is good.'\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/090327.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/09-03.json"
+}

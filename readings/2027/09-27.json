@@ -1,0 +1,21 @@
+{
+  "date": "2027-09-27",
+  "monthDay": "9/27",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Vincent de Paul, Priest",
+  "lectionary": "455",
+  "readings": {
+    "firstReading": "Zechariah 8:1-8",
+    "firstReadingText": "This word of the LORD of hosts came:\nThus says the LORD of hosts:\nI am intensely jealous for Zion,\nstirred to jealous wrath for her.\nThus says the LORD:\nI will return to Zion,\nand I will dwell within Jerusalem;\nJerusalem shall be called the faithful city,\nand the mountain of the LORD of hosts,\nthe holy mountain.\nThus says the LORD of hosts: Old men and old women,\neach with staff in hand because of old age,\nshall again sit in the streets of Jerusalem.\nThe city shall be filled with boys and girls playing in its streets.\nThus says the LORD of hosts:\nEven if this should seem impossible\nin the eyes of the remnant of this people,\nshall it in those days be impossible in my eyes also,\nsays the LORD of hosts?\nThus says the LORD of hosts:\nLo, I will rescue my people from the land of the rising sun,\nand from the land of the setting sun.\nI will bring them back to dwell within Jerusalem.\nThey shall be my people, and I will be their God,\nwith faithfulness and justice.",
+    "psalm": "Psalm 102:16-18, 19-21, 29 and 22-23",
+    "psalmRefrain": "The Lord will build up Zion again, and appear in all his glory.",
+    "psalmText": "R. (17) The Lord will build up Zion again, and appear in all his glory.\nThe nations shall revere your name, O LORD,\nand all the kings of the earth your glory,\nWhen the LORD has rebuilt Zion\nand appeared in his glory;\nWhen he has regarded the prayer of the destitute,\nand not despised their prayer.\nR. The Lord will build up Zion again, and appear in all his glory.\nLet this be written for the generation to come,\nand let his future creatures praise the Lord:\n“The LORD looked down from his holy height,\nfrom heaven he beheld the earth,\nTo hear the groaning of the prisoners,\nto release those doomed to die.”\nR. The Lord will build up Zion again, and appear in all his glory.\nThe children of your servants shall abide,\nand their posterity shall continue in your presence.\nThat the name of the LORD may be declared in Zion;\nand his praise, in Jerusalem,\nWhen the peoples gather together,\nand the kingdoms, to serve the LORD.\nR. The Lord will build up Zion again, and appear in all his glory.",
+    "gospelAcclamation": "Mark 10:45",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Son of Man came to serve\nand to give his life as a ransom for many.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 9:46-50",
+    "gospelText": "An argument arose among the disciples\nabout which of them was the greatest.\nJesus realized the intention of their hearts and took a child\nand placed it by his side and said to them,\n“Whoever receives this child in my name receives me,\nand whoever receives me receives the one who sent me.\nFor the one who is least among all of you\nis the one who is the greatest.”\nThen John said in reply,\n“Master, we saw someone casting out demons in your name\nand we tried to prevent him\nbecause he does not follow in our company.”\nJesus said to him,\n“Do not prevent him, for whoever is not against you is for you.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/092727.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/09-27.json"
+}

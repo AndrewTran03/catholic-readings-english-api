@@ -1,0 +1,21 @@
+{
+  "date": "2027-08-09",
+  "monthDay": "8/9",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Nineteenth Week in Ordinary Time",
+  "lectionary": "413",
+  "readings": {
+    "firstReading": "Deuteronomy 10:12-22",
+    "firstReadingText": "Moses said to the people:\n\"And now, Israel, what does the LORD, your God, ask of you\nbut to fear the LORD, your God, and follow his ways exactly,\nto love and serve the LORD, your God,\nwith all your heart and all your soul,\nto keep the commandments and statutes of the LORD\nwhich I enjoin on you today for your own good?\nThink! The heavens, even the highest heavens,\nbelong to the LORD, your God,\nas well as the earth and everything on it.\nYet in his love for your fathers the LORD was so attached to them\nas to choose you, their descendants,\nin preference to all other peoples, as indeed he has now done.\nCircumcise your hearts, therefore, and be no longer stiff-necked.\nFor the LORD, your God, is the God of gods,\nthe LORD of lords, the great God, mighty and awesome,\nwho has no favorites, accepts no bribes;\nwho executes justice for the orphan and the widow,\nand befriends the alien, feeding and clothing him.\nSo you too must befriend the alien,\nfor you were once aliens yourselves in the land of Egypt.\nThe LORD, your God, shall you fear, and him shall you serve;\nhold fast to him and swear by his name.\nHe is your glory, he, your God,\nwho has done for you those great and terrible things\nwhich your own eyes have seen.\nYour ancestors went down to Egypt seventy strong,\nand now the LORD, your God,\nhas made you as numerous as the stars of the sky.\"",
+    "psalm": "Psalm 147:12-13, 14-15, 19-20",
+    "psalmRefrain": "Praise the Lord, Jerusalem.",
+    "psalmText": "R. (12a) Praise the Lord, Jerusalem.\nGlorify the LORD, O Jerusalem;\npraise your God, O Zion.\nFor he has strengthened the bars of your gates;\nhe has blessed your children within you.\nR. Praise the Lord, Jerusalem.\nHe has granted peace in your borders;\nwith the best of wheat he fills you.\nHe sends forth his command to the earth;\nswiftly runs his word!\nR. Praise the Lord, Jerusalem.\nHe has proclaimed his word to Jacob,\nhis statutes and his ordinances to Israel.\nHe has not done thus for any other nation;\nhis ordinances he has not made known to them. Alleluia.\nR. Praise the Lord, Jerusalem.",
+    "gospelAcclamation": "See 2 Thessalonians 2:14",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nGod has called you through the Gospel\nto possess the glory of our Lord Jesus Christ.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 17:22-27",
+    "gospelText": "As Jesus and his disciples were gathering in Galilee,\nJesus said to them,\n\"The Son of Man is to be handed over to men,\nand they will kill him, and he will be raised on the third day.\"\nAnd they were overwhelmed with grief.\nWhen they came to Capernaum,\nthe collectors of the temple tax approached Peter and said,\n\"Does not your teacher pay the temple tax?\"\n\"Yes,\"he said.\nWhen he came into the house, before he had time to speak,\nJesus asked him,\"What is your opinion, Simon?\nFrom whom do the kings of the earth take tolls or census tax?\nFrom their subjects or from foreigners?\"\nWhen he said,\"From foreigners,\"Jesus said to him,\n\"Then the subjects are exempt.\nBut that we may not offend them, go to the sea, drop in a hook,\nand take the first fish that comes up.\nOpen its mouth and you will find a coin worth twice the temple tax.\nGive that to them for me and for you.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/080927.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/08-09.json"
+}

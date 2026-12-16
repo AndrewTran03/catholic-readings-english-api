@@ -1,0 +1,21 @@
+{
+  "date": "2027-06-01",
+  "monthDay": "6/1",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Justin, Martyr",
+  "lectionary": "354",
+  "readings": {
+    "firstReading": "Tobit 2:9-14",
+    "firstReadingText": "On the night of Pentecost, after I had buried the dead,\nI, Tobit, went into my courtyard\nto sleep next to the courtyard wall.\nMy face was uncovered because of the heat.\nI did not know there were birds perched on the wall above me,\ntill their warm droppings settled in my eyes, causing cataracts.\nI went to see some doctors for a cure\nbut the more they anointed my eyes with various salves,\nthe worse the cataracts became,\nuntil I could see no more.\nFor four years I was deprived of eyesight, and\nall my kinsmen were grieved at my condition.\nAhiqar, however, took care of me for two years,\nuntil he left for Elymais.\nAt that time, my wife Anna worked for hire\nat weaving cloth, the kind of work women do.\nWhen she sent back the goods to their owners, they would pay her.\nLate in winter on the seventh of Dystrus,\nshe finished the cloth and sent it back to the owners.\nThey paid her the full salary\nand also gave her a young goat for the table.\nOn entering my house the goat began to bleat.\nI called to my wife and said: “Where did this goat come from?\nPerhaps it was stolen! Give it back to its owners;\nwe have no right to eat stolen food!”\nShe said to me, “It was given to me as a bonus over and above my wages.”\nYet I would not believe her,\nand told her to give it back to its owners.\nI became very angry with her over this.\nSo she retorted: “Where are your charitable deeds now?\nWhere are your virtuous acts?\nSee! Your true character is finally showing itself!”",
+    "psalm": "Psalm 112:1-2, 7-8, 9",
+    "psalmRefrain": "The heart of the just one is firm, trusting in the Lord.",
+    "psalmText": "R. (see 7c) The heart of the just one is firm, trusting in the Lord.\nor:\nR. Alleluia.\nBlessed the man who fears the LORD,\nwho greatly delights in his commands.\nHis posterity shall be mighty upon the earth;\nthe upright generation shall be blessed.\nR. The heart of the just one is firm, trusting in the Lord.\nor:\nR. Alleluia.\nAn evil report he shall not fear;\nhis heart is firm, trusting in the LORD.\nHis heart is steadfast; he shall not fear\ntill he looks down upon his foes.\nR. The heart of the just one is firm, trusting in the Lord.\nor:\nR. Alleluia.\nLavishly he gives to the poor;\nhis generosity shall endure forever;\nhis horn shall be exalted in glory.\nR. The heart of the just one is firm, trusting in the Lord.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "See Ephesians 1:17-18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMay the Father of our Lord Jesus Christ\nenlighten the eyes of our hearts,\nthat we may know what is the hope\nthat belongs to his call.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 12:13-17",
+    "gospelText": "Some Pharisees and Herodians were sent\nto Jesus to ensnare him in his speech.\nThey came and said to him,\n“Teacher, we know that you are a truthful man\nand that you are not concerned with anyone’s opinion.\nYou do not regard a person’s status\nbut teach the way of God in accordance with the truth.\nIs it lawful to pay the census tax to Caesar or not?\nShould we pay or should we not pay?”\nKnowing their hypocrisy he said to them,\n“Why are you testing me?\nBring me a denarius to look at.”\nThey brought one to him and he said to them,\n“Whose image and inscription is this?”\nThey replied to him, “Caesar’s.”\nSo Jesus said to them,\n“Repay to Caesar what belongs to Caesar\nand to God what belongs to God.”\nThey were utterly amazed at him."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/060127.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/06-01.json"
+}

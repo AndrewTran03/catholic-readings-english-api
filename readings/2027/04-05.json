@@ -1,0 +1,23 @@
+{
+  "date": "2027-04-05",
+  "monthDay": "4/5",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Solemnity of the Annunciation of the Lord",
+  "lectionary": "545",
+  "readings": {
+    "firstReading": "Isaiah 7:10-14; 8:10",
+    "firstReadingText": "The LORD spoke to Ahaz, saying:\nAsk for a sign from the LORD, your God;\nlet it be deep as the nether world, or high as the sky!\nBut Ahaz answered,\n“I will not ask! I will not tempt the LORD!”\nThen Isaiah said:\nListen, O house of David!\nIs it not enough for you to weary people,\nmust you also weary my God?\nTherefore the Lord himself will give you this sign:\nthe virgin shall be with child, and bear a son,\nand shall name him Emmanuel,\nwhich means “God is with us!”",
+    "psalm": "Psalm 40:7-8a, 8b-9, 10, 11",
+    "psalmRefrain": "Here I am, Lord; I come to do your will.",
+    "psalmText": "R. (8a and 9a) Here I am, Lord; I come to do your will.\nSacrifice or oblation you wished not,\nbut ears open to obedience you gave me.\nHolocausts or sin-offerings you sought not;\nthen said I, “Behold I come.”\nR. Here I am, Lord; I come to do your will.\n“In the written scroll it is prescribed for me,\nTo do your will, O my God, is my delight,\nand your law is within my heart!”\nR. Here I am, Lord; I come to do your will.\nI announced your justice in the vast assembly;\nI did not restrain my lips, as you, O LORD, know.\nR. Here I am, Lord; I come to do your will.\nYour justice I kept not hid within my heart;\nyour faithfulness and your salvation I have spoken of;\nI have made no secret of your kindness and your truth\nin the vast assembly.\nR. Here I am, Lord; I come to do your will.",
+    "secondReading": "Hebrews 10:4-10",
+    "secondReadingText": "Brothers and sisters:\nIt is impossible that the blood of bulls and goats\ntake away sins.\nFor this reason, when Christ came into the world, he said:\n“Sacrifice and offering you did not desire,\nbut a body you prepared for me;\nin holocausts and sin offerings you took no delight.\nThen I said, ‘As is written of me in the scroll,\nbehold, I come to do your will, O God.’”\nFirst he says, “Sacrifices and offerings,\nholocausts and sin offerings,\nyou neither desired nor delighted in.”\nThese are offered according to the law.\nThen he says, “Behold, I come to do your will.”\nHe takes away the first to establish the second.\nBy this “will,” we have been consecrated\nthrough the offering of the Body of Jesus Christ once for all.",
+    "gospelAcclamation": "John 1:14ab",
+    "gospelAcclamationText": "The Word of God became flesh and made his dwelling among us;\nand we saw his glory.",
+    "gospel": "Luke 1:26-38",
+    "gospelText": "The angel Gabriel was sent from God\nto a town of Galilee called Nazareth,\nto a virgin betrothed to a man named Joseph,\nof the house of David,\nand the virgin’s name was Mary.\nAnd coming to her, he said,\n“Hail, full of grace! The Lord is with you.”\nBut she was greatly troubled at what was said\nand pondered what sort of greeting this might be.\nThen the angel said to her,\n“Do not be afraid, Mary,\nfor you have found favor with God.\nBehold, you will conceive in your womb and bear a son,\nand you shall name him Jesus.\nHe will be great and will be called Son of the Most High,\nand the Lord God will give him the throne of David his father,\nand he will rule over the house of Jacob forever,\nand of his Kingdom there will be no end.”\nBut Mary said to the angel,\n“How can this be,\nsince I have no relations with a man?”\nAnd the angel said to her in reply,\n“The Holy Spirit will come upon you,\nand the power of the Most High will overshadow you.\nTherefore the child to be born\nwill be called holy, the Son of God.\nAnd behold, Elizabeth, your relative,\nhas also conceived a son in her old age,\nand this is the sixth month for her who was called barren;\nfor nothing will be impossible for God.”\nMary said, “Behold, I am the handmaid of the Lord.\nMay it be done to me according to your word.”\nThen the angel departed from her."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/040527.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/04-05.json"
+}

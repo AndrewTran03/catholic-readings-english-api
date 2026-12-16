@@ -1,0 +1,20 @@
+{
+  "date": "2027-12-21",
+  "monthDay": "12/21",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Tuesday of the Fourth Week of Advent",
+  "lectionary": "197",
+  "readings": {
+    "firstReading": "Song of Songs 2:8-14",
+    "firstReadingText": "Hark! my lover–here he comes\nspringing across the mountains,\nleaping across the hills.\nMy lover is like a gazelle\nor a young stag.\nHere he stands behind our wall,\ngazing through the windows,\npeering through the lattices.\nMy lover speaks; he says to me,\n\"Arise, my beloved, my dove, my beautiful one,\nand come!\n\"For see, the winter is past,\nthe rains are over and gone.\nThe flowers appear on the earth,\nthe time of pruning the vines has come,\nand the song of the dove is heard in our land.\nThe fig tree puts forth its figs,\nand the vines, in bloom, give forth fragrance.\nArise, my beloved, my beautiful one,\nand come!\n\"O my dove in the clefts of the rock,\nin the secret recesses of the cliff,\nLet me see you,\nlet me hear your voice,\nFor your voice is sweet,\nand you are lovely.\"",
+    "psalm": "Psalm 33:2-3, 11-12, 20-21",
+    "psalmRefrain": "Exult, you just, in the Lord! Sing to him a new song.",
+    "psalmText": "R. (1a; 3a) Exult, you just, in the Lord! Sing to him a new song.\nGive thanks to the LORD on the harp;\nwith the ten-stringed lyre chant his praises.\nSing to him a new song;\npluck the strings skillfully, with shouts of gladness.\nR. Exult, you just, in the Lord! Sing to him a new song.\nBut the plan of the LORD stands forever;\nthe design of his heart, through all generations.\nBlessed the nation whose God is the LORD,\nthe people he has chosen for his own inheritance.\nR. Exult, you just, in the Lord! Sing to him a new song.\nOur soul waits for the LORD,\nwho is our help and our shield,\nFor in him our hearts rejoice;\nin his holy name we trust.\nR. Exult, you just, in the Lord! Sing to him a new song.",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nO Emmanuel, our King and Giver of Law:\ncome to save us, Lord our God!\nR. Alleluia, alleluia.",
+    "gospel": "Luke 1:39-45",
+    "gospelText": "Mary set out in those days\nand traveled to the hill country in haste\nto a town of Judah,\nwhere she entered the house of Zechariah\nand greeted Elizabeth.\nWhen Elizabeth heard Mary's greeting,\nthe infant leaped in her womb,\nand Elizabeth, filled with the Holy Spirit,\ncried out in a loud voice and said,\n\"Most blessed are you among women,\nand blessed is the fruit of your womb.\nAnd how does this happen to me,\nthat the mother of my Lord should come to me?\nFor at the moment the sound of your greeting reached my ears,\nthe infant in my womb leaped for joy.\nBlessed are you who believed\nthat what was spoken to you by the Lord\nwould be fulfilled.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/122127.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/12-21.json"
+}

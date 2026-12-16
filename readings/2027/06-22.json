@@ -1,0 +1,21 @@
+{
+  "date": "2027-06-22",
+  "monthDay": "6/22",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Twelfth Week in Ordinary Time",
+  "lectionary": "372",
+  "readings": {
+    "firstReading": "Genesis 13:2, 5-18",
+    "firstReadingText": "Abram was very rich in livestock, silver, and gold.\nLot, who went with Abram, also had flocks and herds and tents,\nso that the land could not support them if they stayed together;\ntheir possessions were so great that they could not dwell together.\nThere were quarrels between the herdsmen of Abram's livestock\nand those of Lot's.\n(At this time the Canaanites and the Perizzites\nwere occupying the land.)\nSo Abram said to Lot:\n\"Let there be no strife between you and me,\nor between your herdsmen and mine, for we are kinsmen.\nIs not the whole land at your disposal?\nPlease separate from me.\nIf you prefer the left, I will go to the right;\nif you prefer the right, I will go to the left.\"\nLot looked about and saw how well watered\nthe whole Jordan Plain was as far as Zoar,\nlike the LORD's own garden, or like Egypt.\n(This was before the LORD had destroyed Sodom and Gomorrah.)\nLot, therefore, chose for himself the whole Jordan Plain\nand set out eastward.\nThus they separated from each other;\nAbram stayed in the land of Canaan,\nwhile Lot settled among the cities of the Plain,\npitching his tents near Sodom.\nNow the inhabitants of Sodom were very wicked\nin the sins they committed against the LORD.\nAfter Lot had left, the LORD said to Abram:\n\"Look about you, and from where you are,\ngaze to the north and south, east and west;\nall the land that you see I will give to you\nand your descendants forever.\nI will make your descendants like the dust of the earth;\nif anyone could count the dust of the earth,\nyour descendants too might be counted.\nSet forth and walk about in the land, through its length and breadth,\nfor to you I will give it.\"\nAbram moved his tents and went on to settle\nnear the terebinth of Mamre, which is at Hebron.\nThere he built an altar to the LORD.",
+    "psalm": "Psalm 15:2-3a, 3bc-4ab, 5",
+    "psalmRefrain": "He who does justice will live in the presence of the Lord.",
+    "psalmText": "R. (1b) He who does justice will live in the presence of the Lord.\nHe who walks blamelessly and does justice;\nwho thinks the truth in his heart\nand slanders not with his tongue.\nR. He who does justice will live in the presence of the Lord.\nWho harms not his fellow man,\nnor takes up a reproach against his neighbor;\nBy whom the reprobate is despised,\nwhile he honors those who fear the LORD.\nR. He who does justice will live in the presence of the Lord.\nWho lends not his money at usury\nand accepts no bribe against the innocent.\nHe who does these things\nshall never be disturbed.\nR. He who does justice will live in the presence of the Lord.",
+    "gospelAcclamation": "John 8:12",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the light of the world, says the Lord;\nwhoever follows me will have the light of life.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 7:6, 12-14",
+    "gospelText": "Jesus said to his disciples:\n\"Do not give what is holy to dogs, or throw your pearls before swine,\nlest they trample them underfoot, and turn and tear you to pieces.\n\"Do to others whatever you would have them do to you.\nThis is the Law and the Prophets.\n\"Enter through the narrow gate;\nfor the gate is wide and the road broad that leads to destruction,\nand those who enter through it are many.\nHow narrow the gate and constricted the road that leads to life.\nAnd those who find it are few.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/062227.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/06-22.json"
+}

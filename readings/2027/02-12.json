@@ -1,0 +1,21 @@
+{
+  "date": "2027-02-12",
+  "monthDay": "2/12",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Friday after Ash Wednesday",
+  "lectionary": "221",
+  "readings": {
+    "firstReading": "Isaiah 58:1-9a",
+    "firstReadingText": "Thus says the Lord GOD:\nCry out full-throated and unsparingly,\nlift up your voice like a trumpet blast;\nTell my people their wickedness,\nand the house of Jacob their sins.\nThey seek me day after day,\nand desire to know my ways,\nLike a nation that has done what is just\nand not abandoned the law of their God;\nThey ask me to declare what is due them,\npleased to gain access to God.\n“Why do we fast, and you do not see it?\nafflict ourselves, and you take no note of it?”\nLo, on your fast day you carry out your own pursuits,\nand drive all your laborers.\nYes, your fast ends in quarreling and fighting,\nstriking with wicked claw.\nWould that today you might fast\nso as to make your voice heard on high!\nIs this the manner of fasting I wish,\nof keeping a day of penance:\nThat a man bow his head like a reed\nand lie in sackcloth and ashes?\nDo you call this a fast,\na day acceptable to the LORD?\nThis, rather, is the fasting that I wish:\nreleasing those bound unjustly,\nuntying the thongs of the yoke;\nSetting free the oppressed,\nbreaking every yoke;\nSharing your bread with the hungry,\nsheltering the oppressed and the homeless;\nClothing the naked when you see them,\nand not turning your back on your own.\nThen your light shall break forth like the dawn,\nand your wound shall quickly be healed;\nYour vindication shall go before you,\nand the glory of the LORD shall be your rear guard.\nThen you shall call, and the LORD will answer,\nyou shall cry for help, and he will say: Here I am!",
+    "psalm": "Psalm 51:3-4, 5-6ab, 18-19",
+    "psalmRefrain": "A heart contrite and humbled, O God, you will not spurn.",
+    "psalmText": "R. (19b) A heart contrite and humbled, O God, you will not spurn.\nHave mercy on me, O God, in your goodness;\nin the greatness of your compassion wipe out my offense.\nThoroughly wash me from my guilt\nand of my sin cleanse me.\nR. A heart contrite and humbled, O God, you will not spurn.\nFor I acknowledge my offense,\nand my sin is before me always:\n“Against you only have I sinned,\nand done what is evil in your sight.”\nR. A heart contrite and humbled, O God, you will not spurn.\nFor you are not pleased with sacrifices;\nshould I offer a burnt offering, you would not accept it.\nMy sacrifice, O God, is a contrite spirit;\na heart contrite and humbled, O God, you will not spurn.\nR. A heart contrite and humbled, O God, you will not spurn.",
+    "gospelAcclamation": "See Amos 5:14",
+    "gospelAcclamationText": "Seek good and not evil so that you may live,\nand the Lord will be with you.",
+    "gospel": "Matthew 9:14-15",
+    "gospelText": "The disciples of John approached Jesus and said,\n“Why do we and the Pharisees fast much,\nbut your disciples do not fast?”\nJesus answered them, “Can the wedding guests mourn\nas long as the bridegroom is with them?\nThe days will come when the bridegroom is taken away from them,\nand then they will fast.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/021227.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/02-12.json"
+}

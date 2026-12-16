@@ -1,0 +1,20 @@
+{
+  "date": "2027-12-18",
+  "monthDay": "12/18",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Saturday of the Third Week of Advent",
+  "lectionary": "194",
+  "readings": {
+    "firstReading": "Jeremiah 23:5-8",
+    "firstReadingText": "Behold, the days are coming, says the LORD,\nwhen I will raise up a righteous shoot to David;\nAs king he shall reign and govern wisely,\nhe shall do what is just and right in the land.\nIn his days Judah shall be saved,\nIsrael shall dwell in security.\nThis is the name they give him:\n“The LORD our justice.”\nTherefore, the days will come, says the LORD,\nwhen they shall no longer say, “As the LORD lives,\nwho brought the children of Israel out of the land of Egypt”;\nbut rather,\"As the LORD lives,\nwho brought the descendants of the house of Israel\nup from the land of the north”–\nand from all the lands to which I banished them;\nthey shall again live on their own land.",
+    "psalm": "Psalm 72:1-2, 12-13, 18-19",
+    "psalmRefrain": "Justice shall flourish in his time, and fullness of peace for ever.",
+    "psalmText": "R. (see 7) Justice shall flourish in his time, and fullness of peace for ever.\nO God, with your judgment endow the king,\nand with your justice, the king’s son;\nHe shall govern your people with justice\nand your afflicted ones with judgment.\nR. Justice shall flourish in his time, and fullness of peace for ever.\nFor he shall rescue the poor when he cries out,\nand the afflicted when he has no one to help him.\nHe shall have pity for the lowly and the poor;\nthe lives of the poor he shall save.\nR. Justice shall flourish in his time, and fullness of peace for ever.\nBlessed be the LORD, the God of Israel,\nwho alone does wondrous deeds.\nAnd blessed forever be his glorious name;\nmay the whole earth be filled with his glory.\nR. Justice shall flourish in his time, and fullness of peace for ever.",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nO Leader of the House of Israel,\ngiver of the Law to Moses on Sinai:\ncome to rescue us with your mighty power!\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 1:18-25",
+    "gospelText": "This is how the birth of Jesus Christ came about.\nWhen his mother Mary was betrothed to Joseph,\nbut before they lived together,\nshe was found with child through the Holy Spirit.\nJoseph her husband, since he was a righteous man,\nyet unwilling to expose her to shame,\ndecided to divorce her quietly.\nSuch was his intention when, behold,\nthe angel of the Lord appeared to him in a dream and said,\n“Joseph, son of David,\ndo not be afraid to take Mary your wife into your home.\nFor it is through the Holy Spirit\nthat this child has been conceived in her.\nShe will bear a son and you are to name him Jesus,\nbecause he will save his people from their sins.”\nAll this took place to fulfill\nwhat the Lord had said through the prophet:\nBehold, the virgin shall be with child and bear a son,\nand they shall name him Emmanuel,\nwhich means “God is with us.”\nWhen Joseph awoke,\nhe did as the angel of the Lord had commanded him\nand took his wife into his home.\nHe had no relations with her until she bore a son,\nand he named him Jesus."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/121827.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/12-18.json"
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2027-05-31",
+  "monthDay": "5/31",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Feast of the Visitation of the Blessed Virgin Mary",
+  "lectionary": "572",
+  "readings": {
+    "firstReading": "Zephaniah 3:14-18a",
+    "firstReadingText": "Shout for joy, O daughter Zion!\nSing joyfully, O Israel!\nBe glad and exult with all your heart,\nO daughter Jerusalem!\nThe LORD has removed the judgment against you,\nhe has turned away your enemies;\nThe King of Israel, the LORD, is in your midst,\nyou have no further misfortune to fear.\nOn that day, it shall be said to Jerusalem:\nFear not, O Zion, be not discouraged!\nThe LORD, your God, is in your midst,\na mighty savior;\nHe will rejoice over you with gladness,\nand renew you in his love,\nHe will sing joyfully because of you,\nas one sings at festivals.\nOr\nRomans 12:9-16\nBrothers and sisters:\nLet love be sincere;\nhate what is evil,\nhold on to what is good;\nlove one another with mutual affection;\nanticipate one another in showing honor.\nDo not grow slack in zeal,\nbe fervent in spirit,\nserve the Lord.\nRejoice in hope,\nendure in affliction,\npersevere in prayer.\nContribute to the needs of the holy ones,\nexercise hospitality.\nBless those who persecute you,\nbless and do not curse them.\nRejoice with those who rejoice,\nweep with those who weep.\nHave the same regard for one another;\ndo not be haughty but associate with the lowly;\ndo not be wise in your own estimation.",
+    "psalm": "Isaiah 12:2-3, 4bcd, 5-6",
+    "psalmRefrain": "Among you is the great and Holy One of Israel.",
+    "psalmText": "R. (6) Among you is the great and Holy One of Israel.\nGod indeed is my savior;\nI am confident and unafraid.\nMy strength and my courage is the LORD,\nand he has been my savior.\nWith joy you will draw water\nat the fountain of salvation.\nR. Among you is the great and Holy One of Israel.\nGive thanks to the LORD, acclaim his name;\namong the nations make known his deeds,\nproclaim how exalted is his name.\nR. Among you is the great and Holy One of Israel.\nSing praise to the LORD for his glorious achievement;\nlet this be known throughout all the earth.\nShout with exultation, O city of Zion,\nfor great in your midst\nis the Holy One of Israel!\nR. Among you is the great and Holy One of Israel.",
+    "gospelAcclamation": "See Luke 1:45",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, O Virgin Mary, who believed\nthat what was spoken to you by the Lord would be fulfilled.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 1:39-56",
+    "gospelText": "Mary set out\nand traveled to the hill country in haste\nto a town of Judah,\nwhere she entered the house of Zechariah\nand greeted Elizabeth.\nWhen Elizabeth heard Mary’s greeting,\nthe infant leaped in her womb,\nand Elizabeth, filled with the Holy Spirit,\ncried out in a loud voice and said,\n“Most blessed are you among women,\nand blessed is the fruit of your womb.\nAnd how does this happen to me,\nthat the mother of my Lord should come to me?\nFor at the moment the sound of your greeting reached my ears,\nthe infant in my womb leaped for joy.\nBlessed are you who believed\nthat what was spoken to you by the Lord\nwould be fulfilled.”\nAnd Mary said:\n“My soul proclaims the greatness of the Lord;\nmy spirit rejoices in God my Savior,\nfor he has looked with favor on his lowly servant.\nFrom this day all generations will call me blessed:\nthe Almighty has done great things for me,\nand holy is his Name.\nHe has mercy on those who fear him\nin every generation.\nHe has shown the strength of his arm,\nhe has scattered the proud in their conceit.\nHe has cast down the mighty from their thrones,\nand has lifted up the lowly.\nHe has filled the hungry with good things,\nand the rich he has sent away empty.\nHe has come to the help of his servant Israel\nfor he has remembered his promise of mercy,\nthe promise he made to our fathers,\nto Abraham and his children for ever.”\nMary remained with her about three months\nand then returned to her home."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/053127.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/05-31.json"
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2027-07-05",
+  "monthDay": "7/5",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Fourteenth Week in Ordinary Time",
+  "lectionary": "383",
+  "readings": {
+    "firstReading": "Genesis 28:10-22a",
+    "firstReadingText": "Jacob departed from Beer-sheba and proceeded toward Haran.\nWhen he came upon a certain shrine, as the sun had already set,\nhe stopped there for the night.\nTaking one of the stones at the shrine, he put it under his head\nand lay down to sleep at that spot.\nThen he had a dream: a stairway rested on the ground,\nwith its top reaching to the heavens;\nand God's messengers were going up and down on it.\nAnd there was the LORD standing beside him and saying:\n\"I, the LORD, am the God of your forefather Abraham\nand the God of Isaac;\nthe land on which you are lying\nI will give to you and your descendants.\nThese shall be as plentiful as the dust of the earth,\nand through them you shall spread out east and west, north and south.\nIn you and your descendants\nall the nations of the earth shall find blessing.\nKnow that I am with you;\nI will protect you wherever you go,\nand bring you back to this land.\nI will never leave you until I have done what I promised you.\"\nWhen Jacob awoke from his sleep, he exclaimed,\n\"Truly, the LORD is in this spot, although I did not know it!\"\nIn solemn wonder he cried out:\"How awesome is this shrine!\nThis is nothing else but an abode of God,\nand that is the gateway to heaven!\"\nEarly the next morning Jacob took the stone\nthat he had put under his head,\nset it up as a memorial stone, and poured oil on top of it.\nHe called the site Bethel,\nwhereas the former name of the town had been Luz.\nJacob then made this vow:\"If God remains with me,\nto protect me on this journey I am making\nand to give me enough bread to eat and clothing to wear,\nand I come back safe to my father's house, the LORD shall be my God.\nThis stone that I have set up as a memorial stone shall be God's abode.\"",
+    "psalm": "Psalm 91:1-2, 3-4, 14-15ab",
+    "psalmRefrain": "In you, my God, I place my trust.",
+    "psalmText": "R.(see 2b) In you, my God, I place my trust.\nYou who dwell in the shelter of the Most High,\nwho abide in the shadow of the Almighty,\nSay to the LORD,\"My refuge and my fortress,\nmy God, in whom I trust.\"\nR. In you, my God, I place my trust.\nFor he will rescue you from the snare of the fowler,\nfrom the destroying pestilence.\nWith his pinions he will cover you,\nand under his wings you shall take refuge.\nR. In you, my God, I place my trust.\nBecause he clings to me, I will deliver him;\nI will set him on high because he acknowledges my name.\nHe shall call upon me, and I will answer him;\nI will be with him in distress.\nR. In you, my God, I place my trust.",
+    "gospelAcclamation": "See 2 Timothy 1:10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOur Savior Jesus Christ has destroyed death\nand brought life to light through the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 9:18-26",
+    "gospelText": "While Jesus was speaking, an official came forward,\nknelt down before him, and said,\n\"My daughter has just died.\nBut come, lay your hand on her, and she will live.\"\nJesus rose and followed him, and so did his disciples.\nA woman suffering hemorrhages for twelve years came up behind him\nand touched the tassel on his cloak.\nShe said to herself,\"If only I can touch his cloak, I shall be cured.\"\nJesus turned around and saw her, and said,\n\"Courage, daughter! Your faith has saved you.\"\nAnd from that hour the woman was cured.\nWhen Jesus arrived at the official's house\nand saw the flute players and the crowd who were making a commotion,\nhe said,\"Go away! The girl is not dead but sleeping.\"\nAnd they ridiculed him.\nWhen the crowd was put out, he came and took her by the hand,\nand the little girl arose.\nAnd news of this spread throughout all that land."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/070527.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/07-05.json"
+}

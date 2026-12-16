@@ -1,0 +1,21 @@
+{
+  "date": "2027-02-16",
+  "monthDay": "2/16",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Tuesday of the First Week of Lent",
+  "lectionary": "225",
+  "readings": {
+    "firstReading": "Isaiah 55:10-11",
+    "firstReadingText": "Thus says the LORD:\nJust as from the heavens\nthe rain and snow come down\nAnd do not return there\ntill they have watered the earth,\nmaking it fertile and fruitful,\nGiving seed to the one who sows\nand bread to the one who eats,\nSo shall my word be\nthat goes forth from my mouth;\nIt shall not return to me void,\nbut shall do my will,\nachieving the end for which I sent it.",
+    "psalm": "Psalm 34:4-5, 6-7, 16-17, 18-19",
+    "psalmRefrain": "From all their distress God rescues the just.",
+    "psalmText": "R. (18b) From all their distress God rescues the just.\nGlorify the LORD with me,\nlet us together extol his name.\nI sought the LORD, and he answered me\nand delivered me from all my fears.\nR. From all their distress God rescues the just.\nLook to him that you may be radiant with joy,\nand your faces may not blush with shame.\nWhen the poor one called out, the LORD heard,\nand from all his distress he saved him.\nR. From all their distress God rescues the just.\nThe LORD has eyes for the just,\nand ears for their cry.\nThe LORD confronts the evildoers,\nto destroy remembrance of them from the earth.\nR. From all their distress God rescues the just.\nWhen the just cry out, the LORD hears them,\nand from all their distress he rescues them.\nThe LORD is close to the brokenhearted;\nand those who are crushed in spirit he saves.\nR. From all their distress God rescues the just.",
+    "gospelAcclamation": "Matthew 4:4b",
+    "gospelAcclamationText": "One does not live on bread alone,\nbut on every word that comes forth from the mouth of God.",
+    "gospel": "Matthew 6:7-15",
+    "gospelText": "Jesus said to his disciples:\n“In praying, do not babble like the pagans,\nwho think that they will be heard because of their many words.\nDo not be like them.\nYour Father knows what you need before you ask him.\n“This is how you are to pray:\nOur Father who art in heaven,\nhallowed be thy name,\nthy Kingdom come,\nthy will be done,\non earth as it is in heaven.\nGive us this day our daily bread;\nand forgive us our trespasses,\nas we forgive those who trespass against us;\nand lead us not into temptation,\nbut deliver us from evil.\n“If you forgive men their transgressions,\nyour heavenly Father will forgive you.\nBut if you do not forgive men,\nneither will your Father forgive your transgressions.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/021627.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/02-16.json"
+}

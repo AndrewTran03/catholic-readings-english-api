@@ -1,0 +1,23 @@
+{
+  "date": "2027-11-25",
+  "monthDay": "11/25",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thanksgiving Day [In the Dioceses of the United States]",
+  "lectionary": "943-947",
+  "readings": {
+    "firstReading": "Sirach 50:22-24",
+    "firstReadingText": "And now, bless the God of all,\nwho has done wondrous things on earth;\nWho fosters people’s growth from their mother’s womb,\nand fashions them according to his will!\nMay he grant you joy of heart\nand may peace abide among you;\nMay his goodness toward us endure in Israel\nto deliver us in our days.",
+    "psalm": "Psalm 145:2-3, 4-5, 6-7, 8-9, 10-11",
+    "psalmRefrain": "I will praise your name for ever, Lord.",
+    "psalmText": "R. (see 1) I will praise your name for ever, Lord.\nEvery day will I bless you,\nand I will praise your name forever and ever.\nGreat is the LORD and highly to be praised;\nhis greatness is unsearchable.\nR. I will praise your name for ever, Lord.\nGeneration after generation praises your works\nand proclaims your might.\nThey speak of the splendor of your glorious majesty\nand tell of your wondrous works.\nR. I will praise your name for ever, Lord.\nThey discourse of the power of your terrible deeds\nand declare your greatness.\nThey publish the fame of your abundant goodness\nand joyfully sing of your justice.\nR. I will praise your name for ever, Lord.\nThe LORD is gracious and merciful,\nslow to anger and of great kindness.\nThe LORD is good to all\nand compassionate toward all his works.\nR. I will praise your name for ever, Lord.\nLet all your works give you thanks, O LORD,\nand let your faithful ones bless you.\nLet them discourse of the glory of your Kingdom\nand speak of your might.\nR. I will praise your name for ever, Lord",
+    "secondReading": "1 Corinthians 1:3-9",
+    "secondReadingText": "Brothers and sisters:\nGrace to you and peace from God our Father\nand the Lord Jesus Christ.\nI give thanks to my God always on your account\nfor the grace of God bestowed on you in Christ Jesus,\nthat in him you were enriched in every way,\nwith all discourse and all knowledge,\nas the testimony to Christ was confirmed among you,\nso that you are not lacking in any spiritual gift\nas you wait for the revelation of our Lord Jesus Christ.\nHe will keep you firm to the end,\nirreproachable on the day of our Lord Jesus Christ.\nGod is faithful,\nand by him you were called to fellowship with his Son, Jesus Christ our Lord.",
+    "gospelAcclamation": "1 Thessalonians 5:18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIn all circumstances, give thanks,\nfor this is the will of God for you in Christ Jesus.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 17:11-19",
+    "gospelText": "As Jesus continued his journey to Jerusalem,\nhe traveled through Samaria and Galilee.\nAs he was entering a village, ten persons with leprosy met him.\nThey stood at a distance from him and raised their voices, saying,\n“Jesus, Master! Have pity on us!”\nAnd when he saw them, he said,\n“Go show yourselves to the priests.”\nAs they were going they were cleansed.\nAnd one of them, realizing he had been healed,\nreturned, glorifying God in a loud voice;\nand he fell at the feet of Jesus and thanked him.\nHe was a Samaritan.\nJesus said in reply,\n“Ten were cleansed, were they not?\nWhere are the other nine?\nHas none but this foreigner returned to give thanks to God?”\nThen he said to him, “Stand up and go;\nyour faith has saved you.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/112527-Thanksgiving.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/11-25.json"
+}

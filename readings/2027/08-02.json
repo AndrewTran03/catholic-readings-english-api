@@ -1,0 +1,21 @@
+{
+  "date": "2027-08-02",
+  "monthDay": "8/2",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the Eighteenth Week in Ordinary Time",
+  "lectionary": "407",
+  "readings": {
+    "firstReading": "Numbers 11:4b-15",
+    "firstReadingText": "The children of Israel lamented,\n\"Would that we had meat for food!\nWe remember the fish we used to eat without cost in Egypt,\nand the cucumbers, the melons, the leeks,\nthe onions, and the garlic.\nBut now we are famished;\nwe see nothing before us but this manna.\"\nManna was like coriander seed and had the color of resin.\nWhen they had gone about and gathered it up,\nthe people would grind it between millstones or pound it in a mortar,\nthen cook it in a pot and make it into loaves,\nwhich tasted like cakes made with oil.\nAt night, when the dew fell upon the camp, the manna also fell.\nWhen Moses heard the people, family after family,\ncrying at the entrance of their tents,\nso that the LORD became very angry, he was grieved.\n\"Why do you treat your servant so badly?\"Moses asked the LORD.\n\"Why are you so displeased with me\nthat you burden me with all this people?\nWas it I who conceived all this people?\nOr was it I who gave them birth,\nthat you tell me to carry them at my bosom,\nlike a foster father carrying an infant,\nto the land you have promised under oath to their fathers?\nWhere can I get meat to give to all this people?\nFor they are crying to me,\n'Give us meat for our food.'\nI cannot carry all this people by myself,\nfor they are too heavy for me.\nIf this is the way you will deal with me,\nthen please do me the favor of killing me at once,\nso that I need no longer face this distress.\"",
+    "psalm": "Psalm 81:12-13, 14-15, 16-17",
+    "psalmRefrain": "Sing with joy to God our help.",
+    "psalmText": "R. (2a) Sing with joy to God our help.\n\"My people heard not my voice,\nand Israel obeyed me not;\nSo I gave them up to the hardness of their hearts;\nthey walked according to their own counsels.\"\nR. Sing with joy to God our help.\n\"If only my people would hear me,\nand Israel walk in my ways,\nQuickly would I humble their enemies;\nagainst their foes I would turn my hand.\"\nR. Sing with joy to God our help.\n\"Those who hated the LORD would seek to flatter me,\nbut their fate would endure forever,\nWhile Israel I would feed with the best of wheat,\nand with honey from the rock I would fill them.\"\nR. Sing with joy to God our help.",
+    "gospelAcclamation": "Matthew 4:4",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOne does not live on bread alone,\nbut on every word that comes forth from the mouth of God.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 14:13-21",
+    "gospelText": "When Jesus heard of the death of John the Baptist,\nhe withdrew in a boat to a deserted place by himself.\nThe crowds heard of this and followed him on foot from their towns.\nWhen he disembarked and saw the vast crowd,\nhis heart was moved with pity for them, and he cured their sick.\nWhen it was evening, the disciples approached him and said,\n\"This is a deserted place and it is already late;\ndismiss the crowds so that they can go to the villages\nand buy food for themselves.\"\nHe said to them,\"There is no need for them to go away;\ngive them some food yourselves.\"\nBut they said to him,\n\"Five loaves and two fish are all we have here.\"\nThen he said,\"Bring them here to me,\"\nand he ordered the crowds to sit down on the grass.\nTaking the five loaves and the two fish, and looking up to heaven,\nhe said the blessing, broke the loaves,\nand gave them to the disciples,\nwho in turn gave them to the crowds.\nThey all ate and were satisfied,\nand they picked up the fragments left over–\ntwelve wicker baskets full.\nThose who ate were about five thousand men,\nnot counting women and children."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/080227.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/08-02.json"
+}

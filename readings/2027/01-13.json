@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-13",
+  "monthDay": "1/13",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the First Week in Ordinary Time",
+  "lectionary": "307",
+  "readings": {
+    "firstReading": "Hebrews 2:14-18",
+    "firstReadingText": "Since the children share in blood and Flesh,\nJesus likewise shared in them,\nthat through death he might destroy the one\nwho has the power of death, that is, the Devil,\nand free those who through fear of death\nhad been subject to slavery all their life.\nSurely he did not help angels\nbut rather the descendants of Abraham;\ntherefore, he had to become like his brothers and sisters in every way,\nthat he might be a merciful and faithful high priest before God\nto expiate the sins of the people.\nBecause he himself was tested through what he suffered,\nhe is able to help those who are being tested.",
+    "psalm": "Psalm 105:1-2, 3-4, 6-7, 8-9",
+    "psalmRefrain": "The Lord remembers his covenant for ever.",
+    "psalmText": "R. (8a) The Lord remembers his covenant for ever.\nor:\nR. Alleluia.\nGive thanks to the LORD, invoke his name;\nmake known among the nations his deeds.\nSing to him, sing his praise,\nproclaim all his wondrous deeds.\nR. (8a) The Lord remembers his covenant for ever.\nor:\nR. Alleluia.\nGlory in his holy name;\nrejoice, O hearts that seek the LORD!\nLook to the LORD in his strength;\nseek to serve him constantly.\nR. (8a) The Lord remembers his covenant for ever.\nor:\nR. Alleluia.\nYou descendants of Abraham, his servants,\nsons of Jacob, his chosen ones!\nHe, the LORD, is our God;\nthroughout the earth his judgments prevail.\nR. (8a) The Lord remembers his covenant for ever.\nor:\nR. Alleluia.\nHe remembers forever his covenant\nwhich he made binding for a thousand generations--\nWhich he entered into with Abraham\nand by his oath to Isaac.\nR. (8a) The Lord remembers his covenant for ever.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 10:27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord.\nI know them, and they follow me.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 1:29-39",
+    "gospelText": "On leaving the synagogue\nJesus entered the house of Simon and Andrew with James and John.\nSimon’s mother-in-law lay sick with a fever.\nThey immediately told him about her.\nHe approached, grasped her hand, and helped her up.\nThen the fever left her and she waited on them.\nWhen it was evening, after sunset,\nthey brought to him all who were ill or possessed by demons.\nThe whole town was gathered at the door.\nHe cured many who were sick with various diseases,\nand he drove out many demons,\nnot permitting them to speak because they knew him.\nRising very early before dawn,\nhe left and went off to a deserted place, where he prayed.\nSimon and those who were with him pursued him\nand on finding him said, “Everyone is looking for you.”\nHe told them, “Let us go on to the nearby villages\nthat I may preach there also.\nFor this purpose have I come.”\nSo he went into their synagogues, preaching and driving out demons\nthroughout the whole of Galilee."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/011327.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/01-13.json"
+}

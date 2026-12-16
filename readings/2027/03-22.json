@@ -1,0 +1,20 @@
+{
+  "date": "2027-03-22",
+  "monthDay": "3/22",
+  "season": "Holy Week",
+  "source": "usccb",
+  "title": "Monday of Holy Week",
+  "lectionary": "257",
+  "readings": {
+    "firstReading": "Isaiah 42:1-7",
+    "firstReadingText": "Here is my servant whom I uphold,\nmy chosen one with whom I am pleased,\nUpon whom I have put my Spirit;\nhe shall bring forth justice to the nations,\nNot crying out, not shouting,\nnot making his voice heard in the street.\nA bruised reed he shall not break,\nand a smoldering wick he shall not quench,\nUntil he establishes justice on the earth;\nthe coastlands will wait for his teaching.\nThus says God, the LORD,\nwho created the heavens and stretched them out,\nwho spreads out the earth with its crops,\nWho gives breath to its people\nand spirit to those who walk on it:\nI, the LORD, have called you for the victory of justice,\nI have grasped you by the hand;\nI formed you, and set you\nas a covenant of the people,\na light for the nations,\nTo open the eyes of the blind,\nto bring out prisoners from confinement,\nand from the dungeon, those who live in darkness.",
+    "psalm": "Psalm 27:1, 2, 3, 13-14",
+    "psalmRefrain": "The Lord is my light and my salvation.",
+    "psalmText": "R. (1a) The Lord is my light and my salvation.\nThe LORD is my light and my salvation;\nwhom should I fear?\nThe LORD is my life's refuge;\nof whom should I be afraid?\nR. The Lord is my light and my salvation.\nWhen evildoers come at me\nto devour my flesh,\nMy foes and my enemies\nthemselves stumble and fall.\nR. The Lord is my light and my salvation.\nThough an army encamp against me,\nmy heart will not fear;\nThough war be waged upon me,\neven then will I trust.\nR. The Lord is my light and my salvation.\nI believe that I shall see the bounty of the LORD\nin the land of the living.\nWait for the LORD with courage;\nbe stouthearted, and wait for the LORD.\nR. The Lord is my light and my salvation.",
+    "gospelAcclamationText": "Hail to you, our King;\nyou alone are compassionate with our faults.",
+    "gospel": "John 12:1-11",
+    "gospelText": "Six days before Passover Jesus came to Bethany,\nwhere Lazarus was, whom Jesus had raised from the dead.\nThey gave a dinner for him there, and Martha served,\nwhile Lazarus was one of those reclining at table with him.\nMary took a liter of costly perfumed oil\nmade from genuine aromatic nard\nand anointed the feet of Jesus and dried them with her hair;\nthe house was filled with the fragrance of the oil.\nThen Judas the Iscariot, one of his disciples,\nand the one who would betray him, said,\n\"Why was this oil not sold for three hundred days' wages\nand given to the poor?\"\nHe said this not because he cared about the poor\nbut because he was a thief and held the money bag\nand used to steal the contributions.\nSo Jesus said,\"Leave her alone.\nLet her keep this for the day of my burial.\nYou always have the poor with you, but you do not always have me.\"\nThe large crowd of the Jews found out that he was there and came,\nnot only because of him, but also to see Lazarus,\nwhom he had raised from the dead.\nAnd the chief priests plotted to kill Lazarus too,\nbecause many of the Jews were turning away\nand believing in Jesus because of him."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/032227.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/03-22.json"
+}

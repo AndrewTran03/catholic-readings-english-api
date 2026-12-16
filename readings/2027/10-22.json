@@ -1,0 +1,21 @@
+{
+  "date": "2027-10-22",
+  "monthDay": "10/22",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Twenty-ninth Week in Ordinary Time",
+  "lectionary": "477",
+  "readings": {
+    "firstReading": "Romans 7:18-25a",
+    "firstReadingText": "Brothers and sisters:\nI know that good does not dwell in me, that is, in my flesh.\nThe willing is ready at hand, but doing the good is not.\nFor I do not do the good I want,\nbut I do the evil I do not want.\nNow if I do what I do not want, it is no longer I who do it,\nbut sin that dwells in me.\nSo, then, I discover the principle\nthat when I want to do right, evil is at hand.\nFor I take delight in the law of God, in my inner self,\nbut I see in my members another principle\nat war with the law of my mind,\ntaking me captive to the law of sin that dwells in my members.\nMiserable one that I am!\nWho will deliver me from this mortal body?\nThanks be to God through Jesus Christ our Lord.",
+    "psalm": "Psalm 119:66, 68, 76, 77, 93, 94",
+    "psalmRefrain": "Lord, teach me your statutes.",
+    "psalmText": "R. (68b) Lord, teach me your statutes.\nTeach me wisdom and knowledge,\nfor in your commands I trust.\nR. Lord, teach me your statutes.\nYou are good and bountiful;\nteach me your statutes.\nR. Lord, teach me your statutes.\nLet your kindness comfort me\naccording to your promise to your servants.\nR. Lord, teach me your statutes.\nLet your compassion come to me that I may live,\nfor your law is my delight.\nR. Lord, teach me your statutes.\nNever will I forget your precepts,\nfor through them you give me life.\nR. Lord, teach me your statutes.\nI am yours; save me,\nfor I have sought your precepts.\nR. Lord, teach me your statutes.",
+    "gospelAcclamation": "See Matthew 11:25",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, Father, Lord of heaven and earth;\nyou have revealed to little ones the mysteries of the Kingdom.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 12:54-59",
+    "gospelText": "Jesus said to the crowds,\n\"When you see a cloud rising in the west\nyou say immediately that it is going to rain–and so it does;\nand when you notice that the wind is blowing from the south\nyou say that it is going to be hot–and so it is.\nYou hypocrites!\nYou know how to interpret the appearance of the earth and the sky;\nwhy do you not know how to interpret the present time?\n\"Why do you not judge for yourselves what is right?\nIf you are to go with your opponent before a magistrate,\nmake an effort to settle the matter on the way;\notherwise your opponent will turn you over to the judge,\nand the judge hand you over to the constable,\nand the constable throw you into prison.\nI say to you, you will not be released\nuntil you have paid the last penny.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/102227.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/10-22.json"
+}

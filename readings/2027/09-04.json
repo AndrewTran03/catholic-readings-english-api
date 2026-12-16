@@ -1,0 +1,21 @@
+{
+  "date": "2027-09-04",
+  "monthDay": "9/4",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Twenty-second Week in Ordinary Time",
+  "lectionary": "436",
+  "readings": {
+    "firstReading": "Colossians 1:21-23",
+    "firstReadingText": "Brothers and sisters:\nYou once were alienated and hostile in mind because of evil deeds;\nGod has now reconciled you\nin the fleshly Body of Christ through his death,\nto present you holy, without blemish,\nand irreproachable before him,\nprovided that you persevere in the faith,\nfirmly grounded, stable,\nand not shifting from the hope of the Gospel that you heard,\nwhich has been preached to every creature under heaven,\nof which I, Paul, am a minister.",
+    "psalm": "Psalm 54:3-4, 6 and 8",
+    "psalmRefrain": "God himself is my help.",
+    "psalmText": "R. (6) God himself is my help.\nO God, by your name save me,\nand by your might defend my cause.\nO God, hear my prayer;\nhearken to the words of my mouth.\nR. God himself is my help.\nBehold, God is my helper;\nthe Lord sustains my life.\nFreely will I offer you sacrifice;\nI will praise your name, O LORD, for its goodness.\nR. God himself is my help.",
+    "gospelAcclamation": "John 14:6",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the way and the truth and the life, says the Lord;\nno one comes to the Father except through me.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 6:1-5",
+    "gospelText": "While Jesus was going through a field of grain on a sabbath,\nhis disciples were picking the heads of grain,\nrubbing them in their hands, and eating them.\nSome Pharisees said,\n“Why are you doing what is unlawful on the sabbath?”\nJesus said to them in reply,\n“Have you not read what David did\nwhen he and those who were with him were hungry?\nHow he went into the house of God, took the bread of offering,\nwhich only the priests could lawfully eat,\nate of it, and shared it with his companions?”\nThen he said to them, “The Son of Man is lord of the sabbath.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/090427.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/09-04.json"
+}

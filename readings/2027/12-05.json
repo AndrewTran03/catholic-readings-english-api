@@ -1,0 +1,23 @@
+{
+  "date": "2027-12-05",
+  "monthDay": "12/5",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Second Sunday of Advent",
+  "lectionary": "6",
+  "readings": {
+    "firstReading": "Baruch 5:1-9",
+    "firstReadingText": "Jerusalem, take off your robe of mourning and misery;\nput on the splendor of glory from God forever:\nwrapped in the cloak of justice from God,\nbear on your head the mitre\nthat displays the glory of the eternal name.\nFor God will show all the earth your splendor:\nyou will be named by God forever\nthe peace of justice, the glory of God’s worship.\nUp, Jerusalem! stand upon the heights;\nlook to the east and see your children\ngathered from the east and the west\nat the word of the Holy One,\nrejoicing that they are remembered by God.\nLed away on foot by their enemies they left you:\nbut God will bring them back to you\nborne aloft in glory as on royal thrones.\nFor God has commanded\nthat every lofty mountain be made low,\nand that the age-old depths and gorges\nbe filled to level ground,\nthat Israel may advance secure in the glory of God.\nThe forests and every fragrant kind of tree\nhave overshadowed Israel at God’s command;\nfor God is leading Israel in joy\nby the light of his glory,\nwith his mercy and justice for company.",
+    "psalm": "Psalm 126:1-2, 2-3, 4-5, 6.",
+    "psalmRefrain": "The Lord has done great things for us; we are filled with joy.",
+    "psalmText": "R. (3) The Lord has done great things for us; we are filled with joy.\nWhen the LORD brought back the captives of Zion,\nwe were like men dreaming.\nThen our mouth was filled with laughter,\nand our tongue with rejoicing.\nR. The Lord has done great things for us; we are filled with joy.\nThen they said among the nations,\n“The LORD has done great things for them.”\nThe LORD has done great things for us;\nwe are glad indeed.\nR. The Lord has done great things for us; we are filled with joy.\nRestore our fortunes, O LORD,\nlike the torrents in the southern desert.\nThose who sow in tears\nshall reap rejoicing.\nR. The Lord has done great things for us; we are filled with joy.\nAlthough they go forth weeping,\ncarrying the seed to be sown,\nThey shall come back rejoicing,\ncarrying their sheaves.\nR. The Lord has done great things for us; we are filled with joy.",
+    "secondReading": "Philippians 1:4-6, 8-11",
+    "secondReadingText": "Brothers and sisters:\nI pray always with joy in my every prayer for all of you,\nbecause of your partnership for the gospel\nfrom the first day until now.\nI am confident of this,\nthat the one who began a good work in you\nwill continue to complete it\nuntil the day of Christ Jesus.\nGod is my witness,\nhow I long for all of you with the affection of Christ Jesus.\nAnd this is my prayer:\nthat your love may increase ever more and more\nin knowledge and every kind of perception,\nto discern what is of value,\nso that you may be pure and blameless for the day of Christ,\nfilled with the fruit of righteousness\nthat comes through Jesus Christ\nfor the glory and praise of God.",
+    "gospelAcclamation": "Luke 3:4, 6",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nPrepare the way of the Lord, make straight his paths:\nall flesh shall see the salvation of God.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 3:1-6",
+    "gospelText": "In the fifteenth year of the reign of Tiberius Caesar,\nwhen Pontius Pilate was governor of Judea,\nand Herod was tetrarch of Galilee,\nand his brother Philip tetrarch of the region\nof Ituraea and Trachonitis,\nand Lysanias was tetrarch of Abilene,\nduring the high priesthood of Annas and Caiaphas,\nthe word of God came to John the son of Zechariah in the desert.\nJohn went throughout the whole region of the Jordan,\nproclaiming a baptism of repentance for the forgiveness of sins,\nas it is written in the book of the words of the prophet Isaiah:\nA voice of one crying out in the desert:\n“Prepare the way of the Lord,\nmake straight his paths.\nEvery valley shall be filled\nand every mountain and hill shall be made low.\nThe winding roads shall be made straight,\nand the rough ways made smooth,\nand all flesh shall see the salvation of God.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/120527.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/12-05.json"
+}

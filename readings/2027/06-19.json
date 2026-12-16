@@ -1,0 +1,21 @@
+{
+  "date": "2027-06-19",
+  "monthDay": "6/19",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Eleventh Week in Ordinary Time",
+  "lectionary": "370",
+  "readings": {
+    "firstReading": "2 Corinthians 12:1-10",
+    "firstReadingText": "Brothers and sisters:\nI must boast; not that it is profitable,\nbut I will go on to visions and revelations of the Lord.\nI know a man in Christ who, fourteen years ago\n(whether in the body or out of the body I do not know, God knows),\nwas caught up to the third heaven.\nAnd I know that this man\n(whether in the body or out of the body I do not know, God knows)\nwas caught up into Paradise and heard ineffable things,\nwhich no one may utter.\nAbout this man I will boast,\nbut about myself I will not boast, except about my weaknesses.\nAlthough if I should wish to boast, I would not be foolish,\nfor I would be telling the truth.\nBut I refrain, so that no one may think more of me\nthan what he sees in me or hears from me\nbecause of the abundance of the revelations.\nTherefore, that I might not become too elated,\na thorn in the flesh was given to me, an angel of Satan,\nto beat me, to keep me from being too elated.\nThree times I begged the Lord about this, that it might leave me,\nbut he said to me, “My grace is sufficient for you,\nfor power is made perfect in weakness.”\nI will rather boast most gladly of my weaknesses,\nin order that the power of Christ may dwell with me.\nTherefore, I am content with weaknesses, insults,\nhardships, persecutions, and constraints,\nfor the sake of Christ;\nfor when I am weak, then I am strong.",
+    "psalm": "Psalm 34:8-9, 10-11, 12-13",
+    "psalmRefrain": "Taste and see the goodness of the Lord.",
+    "psalmText": "R. (9a) Taste and see the goodness of the Lord.\nThe angel of the LORD encamps\naround those who fear him, and delivers them.\nTaste and see how good the LORD is;\nblessed the man who takes refuge in him.\nR. Taste and see the goodness of the Lord.\nFear the LORD, you his holy ones,\nfor nought is lacking to those who fear him.\nThe great grow poor and hungry;\nbut those who seek the LORD want for no good thing.\nR. Taste and see the goodness of the Lord.\nCome, children, hear me;\nI will teach you the fear of the LORD.\nWhich of you desires life,\nand takes delight in prosperous days?\nR. Taste and see the goodness of the Lord.",
+    "gospelAcclamation": "2 Corinthians 8:9",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nJesus Christ became poor although he was rich,\nso that by his poverty you might become rich.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 6:24-34",
+    "gospelText": "Jesus said to his disciples:\n“No one can serve two masters.\nHe will either hate one and love the other,\nor be devoted to one and despise the other.\nYou cannot serve God and mammon.\n“Therefore I tell you, do not worry about your life,\nwhat you will eat or drink,\nor about your body, what you will wear.\nIs not life more than food and the body more than clothing?\nLook at the birds in the sky;\nthey do not sow or reap, they gather nothing into barns,\nyet your heavenly Father feeds them.\nAre not you more important than they?\nCan any of you by worrying add a single moment to your life-span?\nWhy are you anxious about clothes?\nLearn from the way the wild flowers grow.\nThey do not work or spin.\nBut I tell you that not even Solomon in all his splendor\nwas clothed like one of them.\nIf God so clothes the grass of the field,\nwhich grows today and is thrown into the oven tomorrow,\nwill he not much more provide for you, O you of little faith?\nSo do not worry and say, ‘What are we to eat?’\nor ‘What are we to drink?’ or ‘What are we to wear?’\nAll these things the pagans seek.\nYour heavenly Father knows that you need them all.\nBut seek first the Kingdom of God and his righteousness,\nand all these things will be given you besides.\nDo not worry about tomorrow; tomorrow will take care of itself.\nSufficient for a day is its own evil.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/061927.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/06-19.json"
+}

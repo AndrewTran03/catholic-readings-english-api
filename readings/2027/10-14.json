@@ -1,0 +1,21 @@
+{
+  "date": "2027-10-14",
+  "monthDay": "10/14",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Twenty-eighth Week in Ordinary Time",
+  "lectionary": "470",
+  "readings": {
+    "firstReading": "Romans 3:21-30",
+    "firstReadingText": "Brothers and sisters:\nNow the righteousness of God has been manifested apart from the law,\nthough testified to by the law and the prophets,\nthe righteousness of God through faith in Jesus Christ\nfor all who believe.\nFor there is no distinction;\nall have sinned and are deprived of the glory of God.\nThey are justified freely by his grace\nthrough the redemption in Christ Jesus,\nwhom God set forth as an expiation,\nthrough faith, by his Blood, to prove his righteousness\nbecause of the forgiveness of sins previously committed,\nthrough the forbearance of God–\nto prove his righteousness in the present time,\nthat he might be righteous\nand justify the one who has faith in Jesus.\nWhat occasion is there then for boasting? It is ruled out.\nOn what principle, that of works?\nNo, rather on the principle of faith.\nFor we consider that a person is justified by faith\napart from works of the law.\nDoes God belong to Jews alone?\nDoes he not belong to Gentiles, too?\nYes, also to Gentiles, for God is one\nand will justify the circumcised on the basis of faith\nand the uncircumcised through faith.",
+    "psalm": "Psalm 130:1b-2, 3-4, 5-6ab",
+    "psalmRefrain": "With the Lord there is mercy, and fullness of redemption.",
+    "psalmText": "R. (7) With the Lord there is mercy, and fullness of redemption.\nOut of the depths I cry to you, O LORD;\nLORD, hear my voice!\nLet your ears be attentive\nto my voice in supplication.\nR. With the Lord there is mercy, and fullness of redemption.\nIf you, O LORD, mark iniquities,\nLord, who can stand?\nBut with you is forgiveness,\nthat you may be revered.\nR. With the Lord there is mercy, and fullness of redemption.\nI trust in the LORD;\nmy soul trusts in his word.\nMy soul waits for the LORD\nmore than sentinels wait for the dawn.\nR. With the Lord there is mercy, and fullness of redemption.",
+    "gospelAcclamation": "John 14:6",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the way and the truth and the life, says the Lord;\nno one comes to the Father except through me.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 11:47-54",
+    "gospelText": "The Lord said:\n\"Woe to you who build the memorials of the prophets\nwhom your fathers killed.\nConsequently, you bear witness and give consent\nto the deeds of your ancestors,\nfor they killed them and you do the building.\nTherefore, the wisdom of God said,\n'I will send to them prophets and Apostles;\nsome of them they will kill and persecute'\nin order that this generation might be charged\nwith the blood of all the prophets\nshed since the foundation of the world,\nfrom the blood of Abel to the blood of Zechariah\nwho died between the altar and the temple building.\nYes, I tell you, this generation will be charged with their blood!\nWoe to you, scholars of the law!\nYou have taken away the key of knowledge.\nYou yourselves did not enter and you stopped those trying to enter.\"\nWhen Jesus left, the scribes and Pharisees\nbegan to act with hostility toward him\nand to interrogate him about many things,\nfor they were plotting to catch him at something he might say."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/101427.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/10-14.json"
+}

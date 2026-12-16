@@ -1,0 +1,21 @@
+{
+  "date": "2027-06-25",
+  "monthDay": "6/25",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Twelfth Week in Ordinary Time",
+  "lectionary": "375",
+  "readings": {
+    "firstReading": "Genesis 17:1, 9-10, 15-22",
+    "firstReadingText": "When Abram was ninety-nine years old, the LORD appeared to him\nand said: “I am God the Almighty.\nWalk in my presence and be blameless.”\nGod also said to Abraham:\n“On your part, you and your descendants after you\nmust keep my covenant throughout the ages.\nThis is my covenant with you and your descendants after you\nthat you must keep:\nevery male among you shall be circumcised.”\nGod further said to Abraham:\n“As for your wife Sarai, do not call her Sarai;\nher name shall be Sarah.\nI will bless her, and I will give you a son by her.\nHim also will I bless; he shall give rise to nations,\nand rulers of peoples shall issue from him.”\nAbraham prostrated himself and laughed as he said to himself,\n“Can a child be born to a man who is a hundred years old?\nOr can Sarah give birth at ninety?”\nThen Abraham said to God,\n“Let but Ishmael live on by your favor!”\nGod replied: “Nevertheless, your wife Sarah is to bear you a son,\nand you shall call him Isaac.\nI will maintain my covenant with him as an everlasting pact,\nto be his God and the God of his descendants after him.\nAs for Ishmael, I am heeding you: I hereby bless him.\nI will make him fertile and will multiply him exceedingly.\nHe shall become the father of twelve chieftains,\nand I will make of him a great nation.\nBut my covenant I will maintain with Isaac,\nwhom Sarah shall bear to you by this time next year.”\nWhen he had finished speaking with him, God departed from Abraham.",
+    "psalm": "Psalm 128:1-2, 3, 4-5",
+    "psalmRefrain": "See how the Lord blesses those who fear him.",
+    "psalmText": "R. (4) See how the Lord blesses those who fear him.\nBlessed are you who fear the LORD,\nwho walk in his ways!\nFor you shall eat the fruit of your handiwork;\nblessed shall you be, and favored.\nR. See how the Lord blesses those who fear him.\nYour wife shall be like a fruitful vine\nin the recesses of your home;\nYour children like olive plants\naround your table.\nR. See how the Lord blesses those who fear him.\nBehold, thus is the man blessed\nwho fears the LORD.\nThe LORD bless you from Zion:\nmay you see the prosperity of Jerusalem\nall the days of your life.\nR. See how the Lord blesses those who fear him.",
+    "gospelAcclamation": "Matthew 8:17",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nChrist took away our infirmities\nand bore our diseases.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 8:1-4",
+    "gospelText": "When Jesus came down from the mountain, great crowds followed him.\nAnd then a leper approached, did him homage, and said,\n“Lord, if you wish, you can make me clean.”\nHe stretched out his hand, touched him, and said,\n“I will do it. Be made clean.”\nHis leprosy was cleansed immediately.\nThen Jesus said to him, “See that you tell no one,\nbut go show yourself to the priest,\nand offer the gift that Moses prescribed;\nthat will be proof for them.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/062527.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/06-25.json"
+}

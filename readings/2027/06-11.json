@@ -1,0 +1,21 @@
+{
+  "date": "2027-06-11",
+  "monthDay": "6/11",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Barnabas, Apostle",
+  "lectionary": "580/363",
+  "readings": {
+    "firstReading": "Acts 11:21b-26; 13:1-3",
+    "firstReadingText": "In those days a great number who believed turned to the Lord.\nThe news about them reached the ears of the Church in Jerusalem,\nand they sent Barnabas to go to Antioch.\nWhen he arrived and saw the grace of God,\nhe rejoiced and encouraged them all\nto remain faithful to the Lord in firmness of heart,\nfor he was a good man, filled with the Holy Spirit and faith.\nAnd a large number of people was added to the Lord.\nThen he went to Tarsus to look for Saul,\nand when he had found him he brought him to Antioch.\nFor a whole year they met with the Church\nand taught a large number of people,\nand it was in Antioch that the disciples\nwere first called Christians.\nNow there were in the Church at Antioch prophets and teachers:\nBarnabas, Symeon who was called Niger,\nLucius of Cyrene,\nManaen who was a close friend of Herod the tetrarch, and Saul.\nWhile they were worshiping the Lord and fasting, the Holy Spirit said,\n“Set apart for me Barnabas and Saul\nfor the work to which I have called them.”\nThen, completing their fasting and prayer,\nthey laid hands on them and sent them off.",
+    "psalm": "Psalm 98:1, 2-3ab, 3cd-4, 5-6",
+    "psalmRefrain": "The Lord has revealed to the nations his saving power.",
+    "psalmText": "R. (see 2b) The Lord has revealed to the nations his saving power.\nSing to the LORD a new song,\nfor he has done wondrous deeds;\nHis right hand has won victory for him,\nhis holy arm.\nR. The Lord has revealed to the nations his saving power.\nThe LORD has made his salvation known:\nin the sight of the nations he has revealed his justice.\nHe has remembered his kindness and his faithfulness\ntoward the house of Israel.\nR. The Lord has revealed to the nations his saving power.\nAll the ends of the earth have seen\nthe salvation by our God.\nSing joyfully to the LORD, all you lands;\nbreak into song; sing praise.\nR. The Lord has revealed to the nations his saving power.\nSing praise to the LORD with the harp,\nwith the harp and melodious song.\nWith trumpets and the sound of the horn\nsing joyfully before the King, the LORD.\nR. The Lord has revealed to the nations his saving power.",
+    "gospelAcclamation": "Philippians 2:15d, 16a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nShine like lights in the world,\nas you hold on to the word of life.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 5:27-32",
+    "gospelText": "Jesus said to his disciples:\n\"You have heard that it was said, You shall not commit adultery.\nBut I say to you,\neveryone who looks at a woman with lust\nhas already committed adultery with her in his heart.\nIf your right eye causes you to sin,\ntear it out and throw it away.\nIt is better for you to lose one of your members\nthan to have your whole body thrown into Gehenna.\nAnd if your right hand causes you to sin,\ncut it off and throw it away.\nIt is better for you to lose one of your members\nthan to have your whole body go into Gehenna.\n\"It was also said,\nWhoever divorces his wife must give her a bill of divorce.\nBut I say to you,\nwhoever divorces his wife (unless the marriage is unlawful)\ncauses her to commit adultery,\nand whoever marries a divorced woman commits adultery.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/061127.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/06-11.json"
+}

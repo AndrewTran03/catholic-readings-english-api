@@ -1,0 +1,23 @@
+{
+  "date": "2027-06-20",
+  "monthDay": "6/20",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Twelfth Sunday in Ordinary Time",
+  "lectionary": "95",
+  "readings": {
+    "firstReading": "Job 38:1, 8-11",
+    "firstReadingText": "The Lord addressed Job out of the storm and said:\nWho shut within doors the sea,\nwhen it burst forth from the womb;\nwhen I made the clouds its garment\nand thick darkness its swaddling bands?\nWhen I set limits for it\nand fastened the bar of its door,\nand said: Thus far shall you come but no farther,\nand here shall your proud waves be stilled!",
+    "psalm": "Psalm 107:23-24, 25-26, 28-29, 30-31",
+    "psalmRefrain": "Give thanks to the Lord, his love is everlasting.",
+    "psalmText": "R. (1b) Give thanks to the Lord, his love is everlasting.\nor:\nR. Alleluia.\nThey who sailed the sea in ships,\ntrading on the deep waters,\nThese saw the works of the LORD\nand his wonders in the abyss.\nR. Give thanks to the Lord, his love is everlasting.\nor:\nR. Alleluia.\nHis command raised up a storm wind\nwhich tossed its waves on high.\nThey mounted up to heaven; they sank to the depths;\ntheir hearts melted away in their plight.\nR. Give thanks to the Lord, his love is everlasting.\nor:\nR. Alleluia.\nThey cried to the LORD in their distress;\nfrom their straits he rescued them,\nHe hushed the storm to a gentle breeze,\nand the billows of the sea were stilled.\nR. Give thanks to the Lord, his love is everlasting.\nor:\nR. Alleluia.\nThey rejoiced that they were calmed,\nand he brought them to their desired haven.\nLet them give thanks to the LORD for his kindness\nand his wondrous deeds to the children of men.\nR. Give thanks to the Lord, his love is everlasting.\nor:\nR. Alleluia.",
+    "secondReading": "2 Corinthians 5:14-17",
+    "secondReadingText": "Brothers and sisters:\nThe love of Christ impels us,\nonce we have come to the conviction that one died for all;\ntherefore, all have died.\nHe indeed died for all,\nso that those who live might no longer live for themselves\nbut for him who for their sake died and was raised.\nConsequently, from now on we regard no one according to the flesh;\neven if we once knew Christ according to the flesh,\nyet now we know him so no longer.\nSo whoever is in Christ is a new creation:\nthe old things have passed away;\nbehold, new things have come.",
+    "gospelAcclamation": "Luke 7:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nA great prophet has risen in our midst\nGod has visited his people.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 4:35-41",
+    "gospelText": "On that day, as evening drew on, Jesus said to his disciples:\n“Let us cross to the other side.”\nLeaving the crowd, they took Jesus with them in the boat just as he was.\nAnd other boats were with him.\nA violent squall came up and waves were breaking over the boat,\nso that it was already filling up.\nJesus was in the stern, asleep on a cushion.\nThey woke him and said to him,\n“Teacher, do you not care that we are perishing?”\nHe woke up,\nrebuked the wind, and said to the sea, “Quiet! Be still!”\nThe wind ceased and there was great calm.\nThen he asked them, “Why are you terrified?\nDo you not yet have faith?”\nThey were filled with great awe and said to one another,\n“Who then is this whom even wind and sea obey?”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/062027.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/06-20.json"
+}

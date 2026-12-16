@@ -1,0 +1,21 @@
+{
+  "date": "2027-11-04",
+  "monthDay": "11/4",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Charles Borromeo, Bishop",
+  "lectionary": "488",
+  "readings": {
+    "firstReading": "Romans 14:7-12",
+    "firstReadingText": "Brothers and sisters:\nNone of us lives for oneself, and no one dies for oneself.\nFor if we live, we live for the Lord,\nand if we die, we die for the Lord;\nso then, whether we live or die, we are the Lord's.\nFor this is why Christ died and came to life,\nthat he might be Lord of both the dead and the living.\nWhy then do you judge your brother or sister?\nOr you, why do you look down on your brother or sister?\nFor we shall all stand before the judgment seat of God;\nfor it is written:\nAs I live, says the Lord, every knee shall bend before me,\nand every tongue shall give praise to God.\nSo then each of us shall give an account of himself to God.",
+    "psalm": "Psalm 27:1bcde, 4, 13-14",
+    "psalmRefrain": "I believe that I shall see the good things of the Lord in the land of the living.",
+    "psalmText": "R. (13) I believe that I shall see the good things of the Lord in the land of the living.\nThe LORD is my light and my salvation;\nwhom should I fear?\nThe LORD is my life's refuge;\nof whom should I be afraid?\nR. I believe that I shall see the good things of the Lord in the land of the living.\nOne thing I ask of the LORD;\nthis I seek:\nTo dwell in the house of the LORD\nall the days of my life,\nThat I may gaze on the loveliness of the LORD\nand contemplate his temple.\nR. I believe that I shall see the good things of the Lord in the land of the living.\nI believe that I shall see the bounty of the LORD\nin the land of the living.\nWait for the LORD with courage;\nbe stouthearted, and wait for the LORD.\nR. I believe that I shall see the good things of the Lord in the land of the living.",
+    "gospelAcclamation": "Matthew 11:28",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nCome to me, all you who labor and are burdened,\nand I will give you rest, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 15:1-10",
+    "gospelText": "The tax collectors and sinners were all drawing near to listen to Jesus,\nbut the Pharisees and scribes began to complain, saying,\n\"This man welcomes sinners and eats with them.\"\nSo Jesus addressed this parable to them.\n\"What man among you having a hundred sheep and losing one of them\nwould not leave the ninety-nine in the desert\nand go after the lost one until he finds it?\nAnd when he does find it,\nhe sets it on his shoulders with great joy\nand, upon his arrival home,\nhe calls together his friends and neighbors and says to them,\n'Rejoice with me because I have found my lost sheep.'\nI tell you, in just the same way\nthere will be more joy in heaven over one sinner who repents\nthan over ninety-nine righteous people\nwho have no need of repentance.\n\"Or what woman having ten coins and losing one\nwould not light a lamp and sweep the house,\nsearching carefully until she finds it?\nAnd when she does find it,\nshe calls together her friends and neighbors\nand says to them,\n'Rejoice with me because I have found the coin that I lost.'\nIn just the same way, I tell you,\nthere will be rejoicing among the angels of God\nover one sinner who repents.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/110427.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/11-04.json"
+}

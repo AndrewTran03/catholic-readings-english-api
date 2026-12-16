@@ -1,0 +1,21 @@
+{
+  "date": "2027-02-23",
+  "monthDay": "2/23",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Tuesday of the Second Week of Lent",
+  "lectionary": "231",
+  "readings": {
+    "firstReading": "Isaiah 1:10, 16-20",
+    "firstReadingText": "Hear the word of the LORD,\nprinces of Sodom!\nListen to the instruction of our God,\npeople of Gomorrah!\nWash yourselves clean!\nPut away your misdeeds from before my eyes;\ncease doing evil; learn to do good.\nMake justice your aim: redress the wronged,\nhear the orphan's plea, defend the widow.\nCome now, let us set things right,\nsays the LORD:\nThough your sins be like scarlet,\nthey may become white as snow;\nThough they be crimson red,\nthey may become white as wool.\nIf you are willing, and obey,\nyou shall eat the good things of the land;\nBut if you refuse and resist,\nthe sword shall consume you:\nfor the mouth of the LORD has spoken!",
+    "psalm": "Psalm 50:8-9, 16bc-17, 21 and 23",
+    "psalmRefrain": "To the upright I will show the saving power of God.",
+    "psalmText": "R. (23b) To the upright I will show the saving power of God.\n\"Not for your sacrifices do I rebuke you,\nfor your burnt offerings are before me always.\nI take from your house no bullock,\nno goats out of your fold.\"\nR. To the upright I will show the saving power of God.\n\"Why do you recite my statutes,\nand profess my covenant with your mouth,\nThough you hate discipline\nand cast my words behind you?\"\nR. To the upright I will show the saving power of God.\n\"When you do these things, shall I be deaf to it?\nOr do you think that I am like yourself?\nI will correct you by drawing them up before your eyes.\nHe that offers praise as a sacrifice glorifies me;\nand to him that goes the right way I will show the salvation of God.\"\nR. To the upright I will show the saving power of God.",
+    "gospelAcclamation": "Ezekiel 18:31",
+    "gospelAcclamationText": "Cast away from you all the crimes you have committed, says the LORD,\nand make for yourselves a new heart and a new spirit.",
+    "gospel": "Matthew 23:1-12",
+    "gospelText": "Jesus spoke to the crowds and to his disciples, saying,\n\"The scribes and the Pharisees\nhave taken their seat on the chair of Moses.\nTherefore, do and observe all things whatsoever they tell you,\nbut do not follow their example.\nFor they preach but they do not practice.\nThey tie up heavy burdens hard to carry\nand lay them on people's shoulders,\nbut they will not lift a finger to move them.\nAll their works are performed to be seen.\nThey widen their phylacteries and lengthen their tassels.\nThey love places of honor at banquets, seats of honor in synagogues,\ngreetings in marketplaces, and the salutation 'Rabbi.'\nAs for you, do not be called 'Rabbi.'\nYou have but one teacher, and you are all brothers.\nCall no one on earth your father;\nyou have but one Father in heaven.\nDo not be called 'Master';\nyou have but one master, the Christ.\nThe greatest among you must be your servant.\nWhoever exalts himself will be humbled;\nbut whoever humbles himself will be exalted.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/022327.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/02-23.json"
+}

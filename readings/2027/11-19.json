@@ -1,0 +1,21 @@
+{
+  "date": "2027-11-19",
+  "monthDay": "11/19",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Thirty-third Week in Ordinary Time",
+  "lectionary": "501",
+  "readings": {
+    "firstReading": "1 Maccabees 4:36-37, 52-59",
+    "firstReadingText": "Judas and his brothers said,\n“Now that our enemies have been crushed,\nlet us go up to purify the sanctuary and rededicate it.”\nSo the whole army assembled, and went up to Mount Zion.\nEarly in the morning on the twenty-fifth day of the ninth month,\nthat is, the month of Chislev,\nin the year one hundred and forty-eight,\nthey arose and offered sacrifice according to the law\non the new altar of burnt offerings that they had made.\nOn the anniversary of the day on which the Gentiles had defiled it,\non that very day it was reconsecrated\nwith songs, harps, flutes, and cymbals.\nAll the people prostrated themselves and adored and praised Heaven,\nwho had given them success.\nFor eight days they celebrated the dedication of the altar\nand joyfully offered burnt offerings and sacrifices\nof deliverance and praise.\nThey ornamented the facade of the temple with gold crowns and shields;\nthey repaired the gates and the priests’ chambers\nand furnished them with doors.\nThere was great joy among the people\nnow that the disgrace of the Gentiles was removed.\nThen Judas and his brothers and the entire congregation of Israel\ndecreed that the days of the dedication of the altar\nshould be observed with joy and gladness\non the anniversary every year for eight days,\nfrom the twenty-fifth day of the month Chislev.",
+    "psalm": "1 Chronicles 29:10bcd, 11abc, 11d-12a, 12bcd",
+    "psalmRefrain": "We praise your glorious name, O mighty God.",
+    "psalmText": "R. (13b) We praise your glorious name, O mighty God.\n“Blessed may you be, O LORD,\nGod of Israel our father,\nfrom eternity to eternity.”\nR. We praise your glorious name, O mighty God.\n“Yours, O LORD, are grandeur and power,\nmajesty, splendor, and glory.\nFor all in heaven and on earth is yours.”\nR. We praise your glorious name, O mighty God.\n“Yours, O LORD, is the sovereignty;\nyou are exalted as head over all.\nRiches and honor are from you.”\nR. We praise your glorious name, O mighty God.\n“You have dominion over all,\nIn your hand are power and might;\nit is yours to give grandeur and strength to all.”\nR. We praise your glorious name, O mighty God.",
+    "gospelAcclamation": "John 10:27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 19:45-48",
+    "gospelText": "Jesus entered the temple area and proceeded to drive out\nthose who were selling things, saying to them,\n“It is written, My house shall be a house of prayer,\nbut you have made it a den of thieves.”\nAnd every day he was teaching in the temple area.\nThe chief priests, the scribes, and the leaders of the people, meanwhile,\nwere seeking to put him to death,\nbut they could find no way to accomplish their purpose\nbecause all the people were hanging on his words."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/111927.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/11-19.json"
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2027-06-18",
+  "monthDay": "6/18",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Eleventh Week in Ordinary Time",
+  "lectionary": "369",
+  "readings": {
+    "firstReading": "2 Corinthians 11:18, 21-30",
+    "firstReadingText": "Brothers and sisters:\nSince many boast according to the flesh, I too will boast.\nTo my shame I say that we were too weak!\nBut what anyone dares to boast of\n(I am speaking in foolishness)\nI also dare.\nAre they Hebrews? So am I.\nAre they children of Israel? So am I.\nAre they descendants of Abraham? So am I.\nAre they ministers of Christ?\n(I am talking like an insane person).\nI am still more, with far greater labors,\nfar more imprisonments, far worse beatings,\nand numerous brushes with death.\nFive times at the hands of the Jews\nI received forty lashes minus one.\nThree times I was beaten with rods, once I was stoned,\nthree times I was shipwrecked,\nI passed a night and a day on the deep;\non frequent journeys, in dangers from rivers,\ndangers from robbers, dangers from my own race,\ndangers from Gentiles, dangers in the city,\ndangers in the wilderness, dangers at sea,\ndangers among false brothers;\nin toil and hardship, through many sleepless nights,\nthrough hunger and thirst, through frequent fastings,\nthrough cold and exposure.\nAnd apart from these things, there is the daily pressure upon me\nof my anxiety for all the churches.\nWho is weak, and I am not weak?\nWho is led to sin, and I am not indignant?\nIf I must boast, I will boast of the things that show my weakness.",
+    "psalm": "Psalm 34:2-3, 4-5, 6-7",
+    "psalmRefrain": "From all their distress God rescues the just.",
+    "psalmText": "R. (see 18b) From all their distress God rescues the just.\nI will bless the LORD at all times;\nhis praise shall be ever in my mouth.\nLet my soul glory in the LORD;\nthe lowly will hear me and be glad.\nR. From all their distress God rescues the just.\nGlorify the LORD with me,\nlet us together extol his name.\nI sought the LORD, and he answered me\nand delivered me from all my fears.\nR. From all their distress God rescues the just.\nLook to him that you may be radiant with joy,\nand your faces may not blush with shame.\nWhen the poor one called out, the LORD heard,\nand from all his distress he saved him.\nR. From all their distress God rescues the just.",
+    "gospelAcclamation": "Matthew 5:3",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are the poor in spirit;\nfor theirs is the Kingdom of heaven.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 6:19-23",
+    "gospelText": "Jesus said to his disciples:\n“Do not store up for yourselves treasures on earth,\nwhere moth and decay destroy, and thieves break in and steal.\nBut store up treasures in heaven,\nwhere neither moth nor decay destroys, nor thieves break in and steal.\nFor where your treasure is, there also will your heart be.\n“The lamp of the body is the eye.\nIf your eye is sound, your whole body will be filled with light;\nbut if your eye is bad, your whole body will be in darkness.\nAnd if the light in you is darkness, how great will the darkness be.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/061827.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/06-18.json"
+}

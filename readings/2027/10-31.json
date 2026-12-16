@@ -1,0 +1,23 @@
+{
+  "date": "2027-10-31",
+  "monthDay": "10/31",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thirty-first Sunday in Ordinary Time",
+  "lectionary": "152",
+  "readings": {
+    "firstReading": "Deuteronomy 6:2-6",
+    "firstReadingText": "Moses spoke to the people, saying:\n\"Fear the LORD, your God,\nand keep, throughout the days of your lives,\nall his statutes and commandments which I enjoin on you,\nand thus have long life.\nHear then, Israel, and be careful to observe them,\nthat you may grow and prosper the more,\nin keeping with the promise of the LORD, the God of your fathers,\nto give you a land flowing with milk and honey.\n\"Hear, O Israel! The LORD is our God, the LORD alone!\nTherefore, you shall love the LORD, your God,\nwith all your heart,\nand with all your soul,\nand with all your strength.\nTake to heart these words which I enjoin on you today.\"",
+    "psalm": "Psalm 18:2-3, 3-4, 47, 51",
+    "psalmRefrain": "I love you, Lord, my strength.",
+    "psalmText": "R. (2) I love you, Lord, my strength.\nI love you, O LORD, my strength,\nO LORD, my rock, my fortress, my deliverer.\nR. I love you, Lord, my strength.\nMy God, my rock of refuge,\nmy shield, the horn of my salvation, my stronghold!\nPraised be the LORD, I exclaim,\nand I am safe from my enemies.\nR. I love you, Lord, my strength.\nThe LORD lives! And blessed be my rock!\nExtolled be God my savior.\nYou who gave great victories to your king\nand showed kindness to your anointed.\nR. I love you, Lord, my strength.",
+    "secondReading": "Hebrews 7:23-28",
+    "secondReadingText": "Brothers and sisters:\nThe levitical priests were many\nbecause they were prevented by death from remaining in office,\nbut Jesus, because he remains forever,\nhas a priesthood that does not pass away.\nTherefore, he is always able to save those who approach God through him,\nsince he lives forever to make intercession for them.\nIt was fitting that we should have such a high priest:\nholy, innocent, undefiled, separated from sinners,\nhigher than the heavens.\nHe has no need, as did the high priests,\nto offer sacrifice day after day,\nfirst for his own sins and then for those of the people;\nhe did that once for all when he offered himself.\nFor the law appoints men subject to weakness to be high priests,\nbut the word of the oath, which was taken after the law,\nappoints a son,\nwho has been made perfect forever.",
+    "gospelAcclamation": "John 14:23",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nWhoever loves me will keep my word, says the Lord;\nand my father will love him and we will come to him.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 12:28b-34",
+    "gospelText": "One of the scribes came to Jesus and asked him,\n\"Which is the first of all the commandments?\"\nJesus replied,\"The first is this:\nHear, O Israel!\nThe Lord our God is Lord alone!\nYou shall love the Lord your God with all your heart,\nwith all your soul,\nwith all your mind,\nand with all your strength.\nThe second is this:\nYou shall love your neighbor as yourself.\nThere is no other commandment greater than these.\"\nThe scribe said to him,\"Well said, teacher.\nYou are right in saying,\n'He is One and there is no other than he.'\nAnd 'to love him with all your heart,\nwith all your understanding,\nwith all your strength,\nand to love your neighbor as yourself'\nis worth more than all burnt offerings and sacrifices.\"\nAnd when Jesus saw that he answered with understanding,\nhe said to him,\n\"You are not far from the kingdom of God.\"\nAnd no one dared to ask him any more questions."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/103127.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/10-31.json"
+}

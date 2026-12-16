@@ -194,7 +194,10 @@ function hasText(value) {
  * @returns {string}
  */
 function renderCollapsibleText(text, label) {
-  if (!hasText(text)) return "";
+  if (!hasText(text)) {
+    return "";
+  }
+
   return `<details class="reading-details"><summary>${escapeHtml(label)}</summary><div class="reading-block">${escapeHtml(text)}</div></details>`;
 }
 

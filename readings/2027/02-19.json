@@ -1,0 +1,21 @@
+{
+  "date": "2027-02-19",
+  "monthDay": "2/19",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Friday of the First Week of Lent",
+  "lectionary": "228",
+  "readings": {
+    "firstReading": "Ezekiel 18:21-28",
+    "firstReadingText": "Thus says the Lord GOD:\nIf the wicked man turns away from all the sins he committed,\nif he keeps all my statutes and does what is right and just,\nhe shall surely live, he shall not die.\nNone of the crimes he committed shall be remembered against him;\nhe shall live because of the virtue he has practiced.\nDo I indeed derive any pleasure from the death of the wicked?\nsays the Lord GOD.\nDo I not rather rejoice when he turns from his evil way\nthat he may live?\nAnd if the virtuous man turns from the path of virtue to do evil,\nthe same kind of abominable things that the wicked man does,\ncan he do this and still live?\nNone of his virtuous deeds shall be remembered,\nbecause he has broken faith and committed sin;\nbecause of this, he shall die.\nYou say,\"The LORD's way is not fair!\"\nHear now, house of Israel:\nIs it my way that is unfair, or rather, are not your ways unfair?\nWhen someone virtuous turns away from virtue to commit iniquity, and dies,\nit is because of the iniquity he committed that he must die.\nBut if the wicked, turning from the wickedness he has committed,\ndoes what is right and just,\nhe shall preserve his life;\nsince he has turned away from all the sins that he committed,\nhe shall surely live, he shall not die.",
+    "psalm": "Psalm 130:1-2, 3-4, 5-7a, 7bc-8",
+    "psalmRefrain": "If you, O Lord, mark iniquities, who can stand?",
+    "psalmText": "R. (3) If you, O Lord, mark iniquities, who can stand?\nOut of the depths I cry to you, O LORD;\nLORD, hear my voice!\nLet your ears be attentive\nto my voice in supplication.\nR. If you, O Lord, mark iniquities, who can stand?\nIf you, O LORD, mark iniquities,\nLORD, who can stand?\nBut with you is forgiveness,\nthat you may be revered.\nR. If you, O Lord, mark iniquities, who can stand?\nI trust in the LORD;\nmy soul trusts in his word.\nMy soul waits for the LORD\nmore than sentinels wait for the dawn.\nLet Israel wait for the LORD.\nR. If you, O Lord, mark iniquities, who can stand?\nFor with the LORD is kindness\nand with him is plenteous redemption;\nAnd he will redeem Israel\nfrom all their iniquities.\nR. If you, O Lord, mark iniquities, who can stand?",
+    "gospelAcclamation": "Ezekiel 18:31",
+    "gospelAcclamationText": "Cast away from you all the crimes you have committed, says the LORD,\nAnd make for yourselves a new heart and a new spirit.",
+    "gospel": "Matthew 5:20-26",
+    "gospelText": "Jesus said to his disciples:\n\"I tell you,\nunless your righteousness surpasses that\nof the scribes and Pharisees,\nyou will not enter into the Kingdom of heaven.\n\"You have heard that it was said to your ancestors,\nYou shall not kill; and whoever kills will be liable to judgment.\nBut I say to you, whoever is angry with his brother\nwill be liable to judgment,\nand whoever says to his brother, Raqa,\nwill be answerable to the Sanhedrin,\nand whoever says, 'You fool,' will be liable to fiery Gehenna.\nTherefore, if you bring your gift to the altar,\nand there recall that your brother\nhas anything against you,\nleave your gift there at the altar,\ngo first and be reconciled with your brother,\nand then come and offer your gift.\nSettle with your opponent quickly while on the way to court.\nOtherwise your opponent will hand you over to the judge,\nand the judge will hand you over to the guard,\nand you will be thrown into prison.\nAmen, I say to you,\nyou will not be released until you have paid the last penny.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/021927.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/02-19.json"
+}

@@ -1,0 +1,23 @@
+{
+  "date": "2027-12-19",
+  "monthDay": "12/19",
+  "season": "Advent",
+  "source": "usccb",
+  "title": "Fourth Sunday of Advent",
+  "lectionary": "12",
+  "readings": {
+    "firstReading": "Micah 5:1-4a",
+    "firstReadingText": "Thus says the LORD:\nYou, Bethlehem-Ephrathah\ntoo small to be among the clans of Judah,\nfrom you shall come forth for me\none who is to be ruler in Israel;\nwhose origin is from of old,\nfrom ancient times.\nTherefore the Lord will give them up, until the time\nwhen she who is to give birth has borne,\nand the rest of his kindred shall return\nto the children of Israel.\nHe shall stand firm and shepherd his flock\nby the strength of the LORD,\nin the majestic name of the LORD, his God;\nand they shall remain, for now his greatness\nshall reach to the ends of the earth;\nhe shall be peace.",
+    "psalm": "Psalm 80:2-3, 15-16, 18-19",
+    "psalmRefrain": "Lord, make us turn to you; let us see your face and we shall be saved.",
+    "psalmText": "R. (4) Lord, make us turn to you; let us see your face and we shall be saved.\nO shepherd of Israel, hearken,\nfrom your throne upon the cherubim, shine forth.\nRouse your power,\nand come to save us.\nR. Lord, make us turn to you; let us see your face and we shall be saved.\nOnce again, O LORD of hosts,\nlook down from heaven, and see;\ntake care of this vine,\nand protect what your right hand has planted\nthe son of man whom you yourself made strong.\nR. Lord, make us turn to you; let us see your face and we shall be saved.\nMay your help be with the man of your right hand,\nwith the son of man whom you yourself made strong.\nThen we will no more withdraw from you;\ngive us new life, and we will call upon your name.\nR. Lord, make us turn to you; let us see your face and we shall be saved.",
+    "secondReading": "Hebrews 10:5-10",
+    "secondReadingText": "Brothers and sisters:\nWhen Christ came into the world, he said:\n\"Sacrifice and offering you did not desire,\nbut a body you prepared for me;\nin holocausts and sin offerings you took no delight.\nThen I said, 'As is written of me in the scroll,\nbehold, I come to do your will, O God.'\"\nFirst he says,\"Sacrifices and offerings,\nholocausts and sin offerings,\nyou neither desired nor delighted in.\"\nThese are offered according to the law.\nThen he says,:Behold, I come to do your will.\"\nHe takes away the first to establish the second.\nBy this\"will,\"we have been consecrated\nthrough the offering of the body of Jesus Christ once for all.",
+    "gospelAcclamation": "Luke 1:38",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBehold, I am the handmaid of the Lord.\nMay it be done to me according to your word.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 1:39-45",
+    "gospelText": "Mary set out\nand traveled to the hill country in haste\nto a town of Judah,\nwhere she entered the house of Zechariah\nand greeted Elizabeth.\nWhen Elizabeth heard Mary's greeting,\nthe infant leaped in her womb,\nand Elizabeth, filled with the Holy Spirit,\ncried out in a loud voice and said,\n\"Blessed are you among women,\nand blessed is the fruit of your womb.\nAnd how does this happen to me,\nthat the mother of my Lord should come to me?\nFor at the moment the sound of your greeting reached my ears,\nthe infant in my womb leaped for joy.\nBlessed are you who believed\nthat what was spoken to you by the Lord\nwould be fulfilled.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/121927.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/12-19.json"
+}

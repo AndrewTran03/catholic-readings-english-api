@@ -26,6 +26,18 @@
         "usccb": 365
       },
       "gapDates": []
+    },
+    "2027": {
+      "count": 365,
+      "expectedDays": 365,
+      "missingCount": 0,
+      "complete": true,
+      "firstDate": "2027-01-01",
+      "lastDate": "2027-12-31",
+      "sources": {
+        "usccb": 365
+      },
+      "gapDates": []
     }
   }
 }

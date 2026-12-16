@@ -1,0 +1,21 @@
+{
+  "date": "2027-02-03",
+  "monthDay": "2/3",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Fourth Week in Ordinary Time",
+  "lectionary": "325",
+  "readings": {
+    "firstReading": "Hebrews 12:4-7, 11-15",
+    "firstReadingText": "Brothers and sisters:\nIn your struggle against sin\nyou have not yet resisted to the point of shedding blood.\nYou have also forgotten the exhortation addressed to you as children:\nMy son, do not disdain the discipline of the Lord\nor lose heart when reproved by him;\nfor whom the Lord loves, he disciplines;\nhe scourges every son he acknowledges.\nEndure your trials as “discipline”;\nGod treats you as his sons.\nFor what\"son” is there whom his father does not discipline?\nAt the time, all discipline seems a cause not for joy but for pain,\nyet later it brings the peaceful fruit of righteousness\nto those who are trained by it.\nSo strengthen your drooping hands and your weak knees.\nMake straight paths for your feet,\nthat what is lame may not be dislocated but healed.\nStrive for peace with everyone,\nand for that holiness without which no one will see the Lord.\nSee to it that no one be deprived of the grace of God,\nthat no bitter root spring up and cause trouble,\nthrough which many may become defiled.",
+    "psalm": "Psalm 103:1-2, 13-14, 17-18a",
+    "psalmRefrain": "The Lord’s kindness is everlasting to those who fear him.",
+    "psalmText": "R. (see 17) The Lord’s kindness is everlasting to those who fear him.\nBless the LORD, O my soul;\nand all my being, bless his holy name.\nBless the LORD, O my soul,\nand forget not all his benefits.\nR. The Lord’s kindness is everlasting to those who fear him.\nAs a father has compassion on his children,\nso the LORD has compassion on those who fear him,\nFor he knows how we are formed;\nhe remembers that we are dust.\nR. The Lord’s kindness is everlasting to those who fear him.\nBut the kindness of the LORD is from eternity\nto eternity toward those who fear him,\nAnd his justice toward children’s children\namong those who keep his covenant.\nR. The Lord’s kindness is everlasting to those who fear him.",
+    "gospelAcclamation": "John 10:27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 6:1-6",
+    "gospelText": "Jesus departed from there and came to his native place,\naccompanied by his disciples.\nWhen the sabbath came he began to teach in the synagogue,\nand many who heard him were astonished.\nThey said, “Where did this man get all this?\nWhat kind of wisdom has been given him?\nWhat mighty deeds are wrought by his hands!\nIs he not the carpenter, the son of Mary,\nand the brother of James and Joseph and Judas and Simon?\nAnd are not his sisters here with us?”\nAnd they took offense at him.\nJesus said to them,\n“A prophet is not without honor except in his native place\nand among his own kin and in his own house.”\nSo he was not able to perform any mighty deed there,\napart from curing a few sick people by laying his hands on them.\nHe was amazed at their lack of faith."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/020327.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/02-03.json"
+}

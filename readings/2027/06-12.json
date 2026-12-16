@@ -1,0 +1,21 @@
+{
+  "date": "2027-06-12",
+  "monthDay": "6/12",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Tenth Week in Ordinary Time",
+  "lectionary": "364",
+  "readings": {
+    "firstReading": "2 Corinthians 5:14-21",
+    "firstReadingText": "Brothers and sisters:\nThe love of Christ impels us,\nonce we have come to the conviction that one died for all;\ntherefore, all have died.\nHe indeed died for all,\nso that those who live might no longer live for themselves\nbut for him who for their sake died and was raised.\nConsequently, from now on we regard no one according to the flesh;\neven if we once knew Christ according to the flesh,\nyet now we know him so no longer.\nSo whoever is in Christ is a new creation:\nthe old things have passed away;\nbehold, new things have come.\nAnd all this is from God,\nwho has reconciled us to himself through Christ\nand given us the ministry of reconciliation,\nnamely, God was reconciling the world to himself in Christ,\nnot counting their trespasses against them\nand entrusting to us the message of reconciliation.\nSo we are ambassadors for Christ,\nas if God were appealing through us.\nWe implore you on behalf of Christ,\nbe reconciled to God.\nFor our sake he made him to be sin who did not know sin,\nso that we might become the righteousness of God in him.",
+    "psalm": "Psalm 103:1-2, 3-4, 9-10, 11-12",
+    "psalmRefrain": "The Lord is kind and merciful.",
+    "psalmText": "R.(8a) The Lord is kind and merciful.\nBless the LORD, O my soul;\nand all my being, bless his holy name.\nBless the LORD, O my soul,\nand forget not all his benefits.\nR. The Lord is kind and merciful.\nHe pardons all your iniquities,\nhe heals all your ills.\nHe redeems your life from destruction,\nhe crowns you with kindness and compassion.\nR. The Lord is kind and merciful.\nHe will not always chide,\nnor does he keep his wrath forever.\nNot according to our sins does he deal with us,\nnor does he requite us according to our crimes.\nR. The Lord is kind and merciful.\nFor as the heavens are high above the earth,\nso surpassing is his kindness toward those who fear him.\nAs far as the east is from the west,\nso far has he put our transgressions from us.\nR. The Lord is kind and merciful.",
+    "gospelAcclamation": "Psalm 119:36a, 29b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nIncline my heart, O God, to your decrees;\nand favor me with your law.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 5:33-37",
+    "gospelText": "Jesus said to his disciples:\n\"You have heard that it was said to your ancestors,\nDo not take a false oath,\nbut make good to the Lord all that you vow.\nBut I say to you, do not swear at all;\nnot by heaven, for it is God's throne;\nnor by the earth, for it is his footstool;\nnor by Jerusalem, for it is the city of the great King.\nDo not swear by your head,\nfor you cannot make a single hair white or black.\nLet your 'Yes' mean 'Yes,' and your 'No' mean 'No.'\nAnything more is from the Evil One.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/061227.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/06-12.json"
+}

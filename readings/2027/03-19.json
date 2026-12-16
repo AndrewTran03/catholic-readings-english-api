@@ -1,0 +1,23 @@
+{
+  "date": "2027-03-19",
+  "monthDay": "3/19",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Solemnity of Saint Joseph, Spouse of the Blessed Virgin Mary",
+  "lectionary": "543",
+  "readings": {
+    "firstReading": "2 Samuel 7:4-5a, 12-14a, 16",
+    "firstReadingText": "The LORD spoke to Nathan and said:\n\"Go, tell my servant David,\n'When your time comes and you rest with your ancestors,\nI will raise up your heir after you, sprung from your loins,\nand I will make his kingdom firm.\nIt is he who shall build a house for my name.\nAnd I will make his royal throne firm forever.\nI will be a father to him,\nand he shall be a son to me.\nYour house and your kingdom shall endure forever before me;\nyour throne shall stand firm forever.'\"",
+    "psalm": "Psalm 89:2-3, 4-5, 27 and 29",
+    "psalmRefrain": "The son of David will live for ever.",
+    "psalmText": "R. (37) The son of David will live for ever.\nThe promises of the LORD I will sing forever;\nthrough all generations my mouth shall proclaim your faithfulness,\nFor you have said,\"My kindness is established forever\";\nin heaven you have confirmed your faithfulness.\nR. The son of David will live for ever.\n\"I have made a covenant with my chosen one,\nI have sworn to David my servant:\nForever will I confirm your posterity\nand establish your throne for all generations.\"\nR. The son of David will live for ever.\n\"He shall say of me, 'You are my father,\nmy God, the Rock, my savior.'\nForever I will maintain my kindness toward him,\nand my covenant with him stands firm.\"\nR. The son of David will live for ever.",
+    "secondReading": "Romans 4:13, 16-18, 22",
+    "secondReadingText": "Brothers and sisters:\nIt was not through the law\nthat the promise was made to Abraham and his descendants\nthat he would inherit the world,\nbut through the righteousness that comes from faith.\nFor this reason, it depends on faith,\nso that it may be a gift,\nand the promise may be guaranteed to all his descendants,\nnot to those who only adhere to the law\nbut to those who follow the faith of Abraham,\nwho is the father of all of us, as it is written,\nI have made you father of many nations.\nHe is our father in the sight of God,\nin whom he believed, who gives life to the dead\nand calls into being what does not exist.\nHe believed, hoping against hope,\nthat he would become the father of many nations,\naccording to what was said, Thus shall your descendants be.\nThat is why it was credited to him as righteousness.",
+    "gospelAcclamation": "Psalm 84:5",
+    "gospelAcclamationText": "Blessed are those who dwell in your house, O Lord;\nthey never cease to praise you.",
+    "gospel": "Matthew 1:16, 18-21, 24a",
+    "gospelText": "Jacob was the father of Joseph, the husband of Mary.\nOf her was born Jesus who is called the Christ.\nNow this is how the birth of Jesus Christ came about.\nWhen his mother Mary was betrothed to Joseph,\nbut before they lived together,\nshe was found with child through the Holy Spirit.\nJoseph her husband, since he was a righteous man,\nyet unwilling to expose her to shame,\ndecided to divorce her quietly.\nSuch was his intention when, behold,\nthe angel of the Lord appeared to him in a dream and said,\n“Joseph, son of David,\ndo not be afraid to take Mary your wife into your home.\nFor it is through the Holy Spirit\nthat this child has been conceived in her.\nShe will bear a son and you are to name him Jesus,\nbecause he will save his people from their sins.”\nWhen Joseph awoke,\nhe did as the angel of the Lord had commanded him\nand took his wife into his home."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/031927.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/03-19.json"
+}

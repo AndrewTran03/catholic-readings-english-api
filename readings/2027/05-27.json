@@ -1,0 +1,21 @@
+{
+  "date": "2027-05-27",
+  "monthDay": "5/27",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Eighth Week in Ordinary Time",
+  "lectionary": "350",
+  "readings": {
+    "firstReading": "Sirach 42:15-25",
+    "firstReadingText": "Now will I recall God’s works;\nwhat I have seen, I will describe.\nAt God’s word were his works brought into being;\nthey do his will as he has ordained for them.\nAs the rising sun is clear to all,\nso the glory of the LORD fills all his works;\nYet even God’s holy ones must fail\nin recounting the wonders of the LORD,\nThough God has given these, his hosts, the strength\nto stand firm before his glory.\nHe plumbs the depths and penetrates the heart;\ntheir innermost being he understands.\nThe Most High possesses all knowledge,\nand sees from of old the things that are to come:\nHe makes known the past and the future,\nand reveals the deepest secrets.\nNo understanding does he lack;\nno single thing escapes him.\nPerennial is his almighty wisdom;\nhe is from all eternity one and the same,\nWith nothing added, nothing taken away;\nno need of a counselor for him!\nHow beautiful are all his works!\neven to the spark and fleeting vision!\nThe universe lives and abides forever;\nto meet each need, each creature is preserved.\nAll of them differ, one from another,\nyet none of them has he made in vain,\nFor each in turn, as it comes, is good;\ncan one ever see enough of their splendor?",
+    "psalm": "Psalm 33:2-3, 4-5, 6-7, 8-9",
+    "psalmRefrain": "By the word of the Lord the heavens were made.",
+    "psalmText": "R. (6a) By the word of the Lord the heavens were made.\nGive thanks to the LORD on the harp;\nwith the ten-stringed lyre chant his praises.\nSing to him a new song;\npluck the strings skillfully, with shouts of gladness.\nR. By the word of the Lord the heavens were made.\nFor upright is the word of the LORD\nand all his works are trustworthy.\nHe loves justice and right;\nof the kindness of the LORD the earth is full.\nR. By the word of the Lord the heavens were made.\nBy the word of the Lord the heavens were made;\nby the breath of his mouth all their host.\nHe gathers the waters of the sea as in a flask;\nin cellars he confines the deep.\nR. By the word of the Lord the heavens were made.\nLet all the earth fear the Lord;\nlet all who dwell in the world revere him.\nFor he spoke, and it was made;\nhe commanded, and it stood forth.\nR. By the word of the Lord the heavens were made.",
+    "gospelAcclamation": "John 8:12",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the light of the world, says the Lord;\nwhoever follows me will have the light of life.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 10:46-52",
+    "gospelText": "As Jesus was leaving Jericho with his disciples and a sizable crowd,\nBartimaeus, a blind man, the son of Timaeus,\nsat by the roadside begging.\nOn hearing that it was Jesus of Nazareth,\nhe began to cry out and say,\n“Jesus, son of David, have pity on me.”\nAnd many rebuked him, telling him to be silent.\nBut he kept calling out all the more, “Son of David, have pity on me.”\nJesus stopped and said, “Call him.”\nSo they called the blind man, saying to him,\n“Take courage; get up, Jesus is calling you.”\nHe threw aside his cloak, sprang up, and came to Jesus.\nJesus said to him in reply, “What do you want me to do for you?”\nThe blind man replied to him, “Master, I want to see.”\nJesus told him, ‘Go your way; your faith has saved you.”\nImmediately he received his sight\nand followed him on the way."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/052727.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/05-27.json"
+}

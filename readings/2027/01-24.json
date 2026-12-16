@@ -1,0 +1,23 @@
+{
+  "date": "2027-01-24",
+  "monthDay": "1/24",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Third Sunday in Ordinary Time",
+  "lectionary": "68",
+  "readings": {
+    "firstReading": "Jonah 3:1-5, 10",
+    "firstReadingText": "The word of the LORD came to Jonah, saying:\n\"Set out for the great city of Nineveh,\nand announce to it the message that I will tell you.\"\nSo Jonah made ready and went to Nineveh,\naccording to the LORD'S bidding.\nNow Nineveh was an enormously large city;\nit took three days to go through it.\nJonah began his journey through the city,\nand had gone but a single day's walk announcing,\n\"Forty days more and Nineveh shall be destroyed,\"\nwhen the people of Nineveh believed God;\nthey proclaimed a fast\nand all of them, great and small, put on sackcloth.\nWhen God saw by their actions how they turned from their evil way,\nhe repented of the evil that he had threatened to do to them;\nhe did not carry it out.",
+    "psalm": "Psalm 25:4-5, 6-7, 8-9",
+    "psalmRefrain": "Teach me your ways, O Lord.",
+    "psalmText": "R. (4a) Teach me your ways, O Lord.\nYour ways, O LORD, make known to me;\nteach me your paths,\nGuide me in your truth and teach me,\nfor you are God my savior.\nR. Teach me your ways, O Lord.\nRemember that your compassion, O LORD,\nand your love are from of old.\nIn your kindness remember me,\nbecause of your goodness, O LORD.\nR. Teach me your ways, O Lord.\nGood and upright is the LORD;\nthus he shows sinners the way.\nHe guides the humble to justice\nand teaches the humble his way.\nR. Teach me your ways, O Lord.",
+    "secondReading": "1 Corinthians 7:29-31",
+    "secondReadingText": "I tell you, brothers and sisters, the time is running out.\nFrom now on, let those having wives act as not having them,\nthose weeping as not weeping,\nthose rejoicing as not rejoicing,\nthose buying as not owning,\nthose using the world as not using it fully.\nFor the world in its present form is passing away.",
+    "gospelAcclamation": "Mark 1:15",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe kingdom of God is at hand.\nRepent and believe in the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 1:14-20",
+    "gospelText": "After John had been arrested,\nJesus came to Galilee proclaiming the gospel of God:\n\"This is the time of fulfillment.\nThe kingdom of God is at hand.\nRepent, and believe in the gospel.\"\nAs he passed by the Sea of Galilee,\nhe saw Simon and his brother Andrew casting their nets into the sea;\nthey were fishermen.\nJesus said to them,\n\"Come after me, and I will make you fishers of men.\"\nThen they abandoned their nets and followed him.\nHe walked along a little farther\nand saw James, the son of Zebedee, and his brother John.\nThey too were in a boat mending their nets.\nThen he called them.\nSo they left their father Zebedee in the boat\nalong with the hired men and followed him."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/012427.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/01-24.json"
+}

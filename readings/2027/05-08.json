@@ -1,0 +1,21 @@
+{
+  "date": "2027-05-08",
+  "monthDay": "5/8",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Saturday of the Sixth Week of Easter",
+  "lectionary": "296",
+  "readings": {
+    "firstReading": "Acts 18:23-28",
+    "firstReadingText": "After staying in Antioch some time,\nPaul left and traveled in orderly sequence\nthrough the Galatian country and Phrygia,\nbringing strength to all the disciples.\nA Jew named Apollos, a native of Alexandria,\nan eloquent speaker, arrived in Ephesus.\nHe was an authority on the Scriptures.\nHe had been instructed in the Way of the Lord and,\nwith ardent spirit, spoke and taught accurately about Jesus,\nalthough he knew only the baptism of John.\nHe began to speak boldly in the synagogue;\nbut when Priscilla and Aquila heard him,\nthey took him aside\nand explained to him the Way of God more accurately.\nAnd when he wanted to cross to Achaia,\nthe brothers encouraged him\nand wrote to the disciples there to welcome him.\nAfter his arrival he gave great assistance\nto those who had come to believe through grace.\nHe vigorously refuted the Jews in public,\nestablishing from the Scriptures that the Christ is Jesus.",
+    "psalm": "Psalm 47:2-3, 8-9, 10",
+    "psalmRefrain": "God is king of all the earth.",
+    "psalmText": "R. (8a) God is king of all the earth.\nor:\nR. Alleluia.\nAll you peoples, clap your hands;\nshout to God with cries of gladness.\nFor the LORD, the Most High, the awesome,\nis the great king over all the earth.\nR. God is king of all the earth.\nor:\nR. Alleluia.\nFor king of all the earth is God;\nsing hymns of praise.\nGod reigns over the nations,\nGod sits upon his holy throne.\nR. God is king of all the earth.\nor:\nR. Alleluia.\nThe princes of the peoples are gathered together\nwith the people of the God of Abraham.\nFor God’s are the guardians of the earth;\nhe is supreme.\nR. God is king of all the earth.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 16:28",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI came from the Father and have come into the world;\nnow I am leaving the world and going back to the Father.\nR. Alleluia, alleluia.",
+    "gospel": "John 16:23b-28",
+    "gospelText": "Jesus said to his disciples:\n“Amen, amen, I say to you,\nwhatever you ask the Father in my name he will give you.\nUntil now you have not asked anything in my name;\nask and you will receive, so that your joy may be complete.\n“I have told you this in figures of speech.\nThe hour is coming when I will no longer speak to you in figures\nbut I will tell you clearly about the Father.\nOn that day you will ask in my name,\nand I do not tell you that I will ask the Father for you.\nFor the Father himself loves you, because you have loved me\nand have come to believe that I came from God.\nI came from the Father and have come into the world.\nNow I am leaving the world and going back to the Father.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/050827.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/05-08.json"
+}

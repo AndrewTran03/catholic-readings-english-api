@@ -1,0 +1,23 @@
+{
+  "date": "2027-11-21",
+  "monthDay": "11/21",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "The Solemnity of Our Lord Jesus Christ, King of the Universe",
+  "lectionary": "161",
+  "readings": {
+    "firstReading": "Daniel 7:13-14",
+    "firstReadingText": "As the visions during the night continued, I saw\none like a Son of man coming,\non the clouds of heaven;\nwhen he reached the Ancient One\nand was presented before him,\nthe one like a Son of man received dominion, glory, and kingship;\nall peoples, nations, and languages serve him.\nHis dominion is an everlasting dominion\nthat shall not be taken away,\nhis kingship shall not be destroyed.",
+    "psalm": "Psalm 93:1, 1-2, 5",
+    "psalmRefrain": "The Lord is king; he is robed in majesty.",
+    "psalmText": "R. (1a) The Lord is king; he is robed in majesty.\nThe LORD is king, in splendor robed;\nrobed is the LORD and girt about with strength.\nR. The Lord is king; he is robed in majesty.\nAnd he has made the world firm,\nnot to be moved.\nYour throne stands firm from of old;\nfrom everlasting you are, O LORD.\nR. The Lord is king; he is robed in majesty.\nYour decrees are worthy of trust indeed;\nholiness befits your house,\nO LORD, for length of days.\nR. The Lord is king; he is robed in majesty.",
+    "secondReading": "Revelation 1:5-8",
+    "secondReadingText": "Jesus Christ is the faithful witness,\nthe firstborn of the dead and ruler of the kings of the earth.\nTo him who loves us and has freed us from our sins by his blood,\nwho has made us into a kingdom, priests for his God and Father,\nto him be glory and power forever and ever. Amen.\nBehold, he is coming amid the clouds,\nand every eye will see him,\neven those who pierced him.\nAll the peoples of the earth will lament him.\nYes. Amen.\n\"I am the Alpha and the Omega,\"says the Lord God,\n\"the one who is and who was and who is to come, the almighty.\"",
+    "gospelAcclamation": "Mark 11:9, 10",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed is he who comes in the name of the Lord!\nBlessed is the kingdom of our father David that is to come!\nR. Alleluia, alleluia.",
+    "gospel": "John 18:33b-37",
+    "gospelText": "Pilate said to Jesus,\n\"Are you the King of the Jews?\"\nJesus answered,\"Do you say this on your own\nor have others told you about me?\"\nPilate answered,\"I am not a Jew, am I?\nYour own nation and the chief priests handed you over to me.\nWhat have you done?\"\nJesus answered,\"My kingdom does not belong to this world.\nIf my kingdom did belong to this world,\nmy attendants would be fighting\nto keep me from being handed over to the Jews.\nBut as it is, my kingdom is not here.\"\nSo Pilate said to him,\"Then you are a king?\"\nJesus answered,\"You say I am a king.\nFor this I was born and for this I came into the world,\nto testify to the truth.\nEveryone who belongs to the truth listens to my voice.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/112127.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/11-21.json"
+}

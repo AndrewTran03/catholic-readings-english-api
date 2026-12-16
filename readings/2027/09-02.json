@@ -1,0 +1,21 @@
+{
+  "date": "2027-09-02",
+  "monthDay": "9/2",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Thursday of the Twenty-second Week in Ordinary Time",
+  "lectionary": "434",
+  "readings": {
+    "firstReading": "Colossians 1:9-14",
+    "firstReadingText": "Brothers and sisters:\nFrom the day we heard about you, we do not cease praying for you\nand asking that you may be filled with the knowledge of God's will\nthrough all spiritual wisdom and understanding\nto walk in a manner worthy of the Lord,\nso as to be fully pleasing, in every good work bearing fruit\nand growing in the knowledge of God,\nstrengthened with every power, in accord with his glorious might,\nfor all endurance and patience,\nwith joy giving thanks to the Father, who has made you fit to share\nin the inheritance of the holy ones in light.\nHe delivered us from the power of darkness\nand transferred us to the Kingdom of his beloved Son,\nin whom we have redemption, the forgiveness of sins.",
+    "psalm": "Psalm 98:2-3ab, 3cd-4, 5-6",
+    "psalmRefrain": "The Lord has made known his salvation.",
+    "psalmText": "R. (2) The Lord has made known his salvation.\nThe LORD has made his salvation known:\nin the sight of the nations he has revealed his justice.\nHe has remembered his kindness and his faithfulness\ntoward the house of Israel.\nR. The Lord has made known his salvation.\nAll the ends of the earth have seen\nthe salvation by our God.\nSing joyfully to the LORD, all you lands;\nbreak into song; sing praise.\nR. The Lord has made known his salvation.\nSing praise to the LORD with the harp,\nwith the harp and melodious song.\nWith trumpets and the sound of the horn\nsing joyfully before the King, the LORD.\nR. The Lord has made known his salvation.",
+    "gospelAcclamation": "Matthew 4:19",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nCome after me, says the Lord,\nand I will make you fishers of men.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 5:1-11",
+    "gospelText": "While the crowd was pressing in on Jesus and listening to the word of God,\nhe was standing by the Lake of Gennesaret.\nHe saw two boats there alongside the lake;\nthe fishermen had disembarked and were washing their nets.\nGetting into one of the boats, the one belonging to Simon,\nhe asked him to put out a short distance from the shore.\nThen he sat down and taught the crowds from the boat.\nAfter he had finished speaking, he said to Simon,\n\"Put out into deep water and lower your nets for a catch.\"\nSimon said in reply,\n\"Master, we have worked hard all night and have caught nothing,\nbut at your command I will lower the nets.\"\nWhen they had done this, they caught a great number of fish\nand their nets were tearing.\nThey signaled to their partners in the other boat\nto come to help them.\nThey came and filled both boats\nso that the boats were in danger of sinking.\nWhen Simon Peter saw this, he fell at the knees of Jesus and said,\n\"Depart from me, Lord, for I am a sinful man.\"\nFor astonishment at the catch of fish they had made seized him\nand all those with him,\nand likewise James and John, the sons of Zebedee,\nwho were partners of Simon.\nJesus said to Simon,\"Do not be afraid;\nfrom now on you will be catching men.\"\nWhen they brought their boats to the shore,\nthey left everything and followed him."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/090227.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/09-02.json"
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-20",
+  "monthDay": "1/20",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Second Week in Ordinary Time",
+  "lectionary": "313",
+  "readings": {
+    "firstReading": "Hebrews 7:1-3, 15-17",
+    "firstReadingText": "Melchizedek, king of Salem and priest of God Most High,\nmet Abraham as he returned from his defeat of the kings\nand blessed him.\nAnd Abraham apportioned to him a tenth of everything.\nHis name first means righteous king,\nand he was also\"king of Salem,\"that is, king of peace.\nWithout father, mother, or ancestry,\nwithout beginning of days or end of life,\nthus made to resemble the Son of God, he remains a priest forever.\nIt is even more obvious if another priest is raised up\nafter the likeness of Melchizedek, who has become so,\nnot by a law expressed in a commandment concerning physical descent\nbut by the power of a life that cannot be destroyed.\nFor it is testified:\nYou are a priest forever according to the order of Melchizedek.",
+    "psalm": "Psalm 110:1, 2, 3, 4",
+    "psalmRefrain": "You are a priest for ever, in the line of Melchizedek.",
+    "psalmText": "R. (4b) You are a priest for ever, in the line of Melchizedek.\nThe LORD said to my Lord:\"Sit at my right hand\ntill I make your enemies your footstool.\"\nR. You are a priest for ever, in the line of Melchizedek.\nThe scepter of your power the LORD will stretch forth from Zion:\n\"Rule in the midst of your enemies.\"\nR. You are a priest for ever, in the line of Melchizedek.\n\"Yours is princely power in the day of your birth, in holy splendor;\nbefore the daystar, like the dew, I have begotten you.\"\nR. You are a priest for ever, in the line of Melchizedek.\nThe LORD has sworn, and he will not repent:\n\"You are a priest forever, according to the order of Melchizedek.\"\nR. You are a priest for ever, in the line of Melchizedek.",
+    "gospelAcclamation": "See Matthew 4:23",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nJesus preached the Gospel of the Kingdom\nand cured every disease among the people.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 3:1-6",
+    "gospelText": "Jesus entered the synagogue.\nThere was a man there who had a withered hand.\nThey watched Jesus closely\nto see if he would cure him on the sabbath\nso that they might accuse him.\nHe said to the man with the withered hand,\n\"Come up here before us.\"\nThen he said to the Pharisees,\n\"Is it lawful to do good on the sabbath rather than to do evil,\nto save life rather than to destroy it?\"\nBut they remained silent.\nLooking around at them with anger\nand grieved at their hardness of heart,\nJesus said to the man,\"Stretch out your hand.\"\nHe stretched it out and his hand was restored.\nThe Pharisees went out and immediately took counsel\nwith the Herodians against him to put him to death."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/012027.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/01-20.json"
+}

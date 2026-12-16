@@ -1,0 +1,21 @@
+{
+  "date": "2027-08-21",
+  "monthDay": "8/21",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Pius X, Pope",
+  "lectionary": "424",
+  "readings": {
+    "firstReading": "Ruth 2:1-3, 8-11; 4:13-17",
+    "firstReadingText": "Naomi had a prominent kinsman named Boaz,\nof the clan of her husband Elimelech.\nRuth the Moabite said to Naomi,\n\"Let me go and glean ears of grain in the field\nof anyone who will allow me that favor.\"\nNaomi said to her,\"Go, my daughter,\"and she went.\nThe field she entered to glean after the harvesters\nhappened to be the section belonging to Boaz\nof the clan of Elimelech.\nBoaz said to Ruth,\"Listen, my daughter!\nDo not go to glean in anyone else's field;\nyou are not to leave here.\nStay here with my women servants.\nWatch to see which field is to be harvested, and follow them;\nI have commanded the young men to do you no harm.\nWhen you are thirsty, you may go and drink from the vessels\nthe young men have filled.\"\nCasting herself prostrate upon the ground, Ruth said to him,\n\"Why should I, a foreigner, be favored with your notice?\"\nBoaz answered her:\n\"I have had a complete account of what you have done\nfor your mother-in-law after your husband's death;\nyou have left your father and your mother and the land of your birth,\nand have come to a people whom you did not know previously.\"\nBoaz took Ruth.\nWhen they came together as man and wife,\nthe LORD enabled her to conceive and she bore a son.\nThen the women said to Naomi,\n\"Blessed is the LORD who has not failed\nto provide you today with an heir!\nMay he become famous in Israel!\nHe will be your comfort and the support of your old age,\nfor his mother is the daughter-in-law who loves you.\nShe is worth more to you than seven sons!\"\nNaomi took the child, placed him on her lap, and became his nurse.\nAnd the neighbor women gave him his name,\nat the news that a grandson had been born to Naomi.\nThey called him Obed.\nHe was the father of Jesse, the father of David.",
+    "psalm": "Psalm 128:1b-2, 3, 4, 5",
+    "psalmRefrain": "See how the Lord blesses those who fear him.",
+    "psalmText": "R. (4) See how the Lord blesses those who fear him.\nBlessed are you who fear the LORD,\nwho walk in his ways!\nFor you shall eat the fruit of your handiwork;\nblessed shall you be, and favored.\nR. See how the Lord blesses those who fear him.\nYour wife shall be like a fruitful vine\nin the recesses of your home;\nYour children like olive plants\naround your table.\nR. See how the Lord blesses those who fear him.\nBehold, thus is the man blessed\nwho fears the LORD.\nR. See how the Lord blesses those who fear him.\nThe LORD bless you from Zion:\nmay you see the prosperity of Jerusalem\nall the days of your life.\nR. See how the Lord blesses those who fear him.",
+    "gospelAcclamation": "Matthew 23:9b, 10b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nYou have but one Father in heaven;\nyou have but one master, the Christ.\nR. Alleluia, alleluia.",
+    "gospel": "Matthew 23:1-12",
+    "gospelText": "Jesus spoke to the crowds and to his disciples, saying,\n\"The scribes and the Pharisees\nhave taken their seat on the chair of Moses.\nTherefore, do and observe all things whatsoever they tell you,\nbut do not follow their example.\nFor they preach but they do not practice.\nThey tie up heavy burdens hard to carry\nand lay them on people's shoulders,\nbut they will not lift a finger to move them.\nAll their works are performed to be seen.\nThey widen their phylacteries and lengthen their tassels.\nThey love places of honor at banquets, seats of honor in synagogues,\ngreetings in marketplaces, and the salutation 'Rabbi.'\nAs for you, do not be called 'Rabbi.'\nYou have but one teacher, and you are all brothers.\nCall no one on earth your father;\nyou have but one Father in heaven.\nDo not be called 'Master';\nyou have but one master, the Christ.\nThe greatest among you must be your servant.\nWhoever exalts himself will be humbled;\nbut whoever humbles himself will be exalted.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/082127.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/08-21.json"
+}

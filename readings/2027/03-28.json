@@ -1,0 +1,23 @@
+{
+  "date": "2027-03-28",
+  "monthDay": "3/28",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "The Resurrection of the Lord - The Mass of Easter Day",
+  "lectionary": "42",
+  "readings": {
+    "firstReading": "Acts 10:34a, 37-43",
+    "firstReadingText": "Peter proceeded to speak and said:\n“You know what has happened all over Judea,\nbeginning in Galilee after the baptism\nthat John preached,\nhow God anointed Jesus of Nazareth\nwith the Holy Spirit and power.\nHe went about doing good\nand healing all those oppressed by the devil,\nfor God was with him.\nWe are witnesses of all that he did\nboth in the country of the Jews and in Jerusalem.\nThey put him to death by hanging him on a tree.\nThis man God raised on the third day and granted that he be visible,\nnot to all the people, but to us,\nthe witnesses chosen by God in advance,\nwho ate and drank with him after he rose from the dead.\nHe commissioned us to preach to the people\nand testify that he is the one appointed by God\nas judge of the living and the dead.\nTo him all the prophets bear witness,\nthat everyone who believes in him\nwill receive forgiveness of sins through his name.”",
+    "psalm": "Psalm 118:1-2, 16-17, 22-23",
+    "psalmRefrain": "This is the day the Lord has made; let us rejoice and be glad.",
+    "psalmText": "R. (24) This is the day the Lord has made; let us rejoice and be glad.\nor:\nR. Alleluia.\nGive thanks to the LORD, for he is good,\nfor his mercy endures forever.\nLet the house of Israel say,\n“His mercy endures forever.”\nR. This is the day the Lord has made; let us rejoice and be glad.\nor:\nR. Alleluia.\n“The right hand of the LORD has struck with power;\nthe right hand of the LORD is exalted.\nI shall not die, but live,\nand declare the works of the LORD.”\nR. This is the day the Lord has made; let us rejoice and be glad.\nor:\nR. Alleluia.\nThe stone which the builders rejected\nhas become the cornerstone.\nBy the LORD has this been done;\nit is wonderful in our eyes.\nR. This is the day the Lord has made; let us rejoice and be glad.\nor:\nR. Alleluia.",
+    "secondReading": "Colossians 3:1-4",
+    "secondReadingText": "Brothers and sisters:\nIf then you were raised with Christ, seek what is above,\nwhere Christ is seated at the right hand of God.\nThink of what is above, not of what is on earth.\nFor you have died, and your life is hidden with Christ in God.\nWhen Christ your life appears,\nthen you too will appear with him in glory.",
+    "gospelAcclamation": "Cf. 1 Corinthians 5:7",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nChrist, our paschal lamb, has been sacrificed;\nlet us then feast with joy in the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "John 20:1-9",
+    "gospelText": "On the first day of the week,\nMary of Magdala came to the tomb early in the morning,\nwhile it was still dark,\nand saw the stone removed from the tomb.\nSo she ran and went to Simon Peter\nand to the other disciple whom Jesus loved, and told them,\n“They have taken the Lord from the tomb,\nand we don’t know where they put him.”\nSo Peter and the other disciple went out and came to the tomb.\nThey both ran, but the other disciple ran faster than Peter\nand arrived at the tomb first;\nhe bent down and saw the burial cloths there, but did not go in.\nWhen Simon Peter arrived after him,\nhe went into the tomb and saw the burial cloths there,\nand the cloth that had covered his head,\nnot with the burial cloths but rolled up in a separate place.\nThen the other disciple also went in,\nthe one who had arrived at the tomb first,\nand he saw and believed.\nFor they did not yet understand the Scripture\nthat he had to rise from the dead."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/032827.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/03-28.json"
+}

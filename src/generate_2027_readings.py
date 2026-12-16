@@ -28,7 +28,7 @@ def main() -> None:
         delay=args.delay,
         start_date=date.fromisoformat(args.start_date) if args.start_date else None,
         end_date=date.fromisoformat(args.end_date) if args.end_date else None,
-        constants=constants.URL_OVERRIDES,
+        url_overrides=constants.URL_OVERRIDES,
     )
 
 

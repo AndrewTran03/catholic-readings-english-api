@@ -1,0 +1,21 @@
+{
+  "date": "2027-10-15",
+  "monthDay": "10/15",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saint Teresa of Jesus, Virgin and Doctor of the Church",
+  "lectionary": "471",
+  "readings": {
+    "firstReading": "Romans 4:1-8",
+    "firstReadingText": "Brothers and sisters:\nWhat can we say that Abraham found,\nour ancestor according to the flesh?\nIndeed, if Abraham was justified on the basis of his works,\nhe has reason to boast;\nbut this was not so in the sight of God.\nFor what does the Scripture say?\nAbraham believed God, and it was credited to him as righteousness.\nA worker's wage is credited not as a gift, but as something due.\nBut when one does not work,\nyet believes in the one who justifies the ungodly,\nhis faith is credited as righteousness.\nSo also David declares the blessedness of the person\nto whom God credits righteousness apart from works:\nBlessed are they whose iniquities are forgiven\nand whose sins are covered.\nBlessed is the man whose sin the Lord does not record.",
+    "psalm": "Psalm 32:1b-2, 5, 11",
+    "psalmRefrain": "I turn to you, Lord, in time of trouble, and you fill me with the joy of salvation.",
+    "psalmText": "R. (see 7) I turn to you, Lord, in time of trouble, and you fill me with the joy of salvation.\nBlessed is he whose fault is taken away,\nwhose sin is covered.\nBlessed the man to whom the LORD imputes not guilt,\nin whose spirit there is no guile.\nR. I turn to you, Lord, in time of trouble, and you fill me with the joy of salvation.\nThen I acknowledged my sin to you,\nmy guilt I covered not.\nI said,\"I confess my faults to the LORD,\"\nand you took away the guilt of my sin.\nR. I turn to you, Lord, in time of trouble, and you fill me with the joy of salvation.\nBe glad in the LORD and rejoice, you just;\nexult, all you upright of heart.\nR. I turn to you, Lord, in time of trouble, and you fill me with the joy of salvation.",
+    "gospelAcclamation": "Psalm 33:22",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMay your kindness, O LORD, be upon us;\nwho have put our hope in you.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 12:1-7",
+    "gospelText": "At that time:\nSo many people were crowding together\nthat they were trampling one another underfoot.\nJesus began to speak, first to his disciples,\n\"Beware of the leaven–that is, the hypocrisy–of the Pharisees.\n\"There is nothing concealed that will not be revealed,\nnor secret that will not be known.\nTherefore whatever you have said in the darkness\nwill be heard in the light,\nand what you have whispered behind closed doors\nwill be proclaimed on the housetops.\nI tell you, my friends,\ndo not be afraid of those who kill the body\nbut after that can do no more.\nI shall show you whom to fear.\nBe afraid of the one who after killing\nhas the power to cast into Gehenna;\nyes, I tell you, be afraid of that one.\nAre not five sparrows sold for two small coins?\nYet not one of them has escaped the notice of God.\nEven the hairs of your head have all been counted.\nDo not be afraid.\nYou are worth more than many sparrows.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/101527.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/10-15.json"
+}

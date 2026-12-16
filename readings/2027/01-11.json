@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-11",
+  "monthDay": "1/11",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Monday of the First Week in Ordinary Time",
+  "lectionary": "305",
+  "readings": {
+    "firstReading": "Hebrews 1:1-6",
+    "firstReadingText": "Brothers and sisters:\nIn times past, God spoke in partial and various ways\nto our ancestors through the prophets;\nin these last days, he spoke to us through the Son,\nwhom he made heir of all things\nand through whom he created the universe,\nwho is the refulgence of his glory,\nthe very imprint of his being,\nand who sustains all things by his mighty word.\nWhen he had accomplished purification from sins,\nhe took his seat at the right hand of the Majesty on high,\nas far superior to the angels\nas the name he has inherited is more excellent than theirs.\nFor to which of the angels did God ever say:\nYou are my Son; this day I have begotten you?\nOr again:\nI will be a father to him, and he shall be a Son to me?\nAnd again, when he leads the first born into the world, he says:\nLet all the angels of God worship him.",
+    "psalm": "Psalm 97:1 and 2b, 6 and 7c, 9",
+    "psalmRefrain": "Let all his angels worship him.",
+    "psalmText": "R. (see 7c) Let all his angels worship him.\nThe LORD is king; let the earth rejoice;\nlet the many isles be glad.\nJustice and judgment are the foundation of his throne.\nR. Let all his angels worship him.\nThe heavens proclaim his justice,\nand all peoples see his glory.\nLet all his angels worship him.\nR. Let all his angels worship him.\nBecause you, O LORD, are the Most High over all the earth,\nexalted far above all gods.\nR. Let all his angels worship him.",
+    "gospelAcclamation": "Mark 1:15",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Kingdom of God is at hand;\nrepent and believe in the Gospel.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 1:14-20",
+    "gospelText": "After John had been arrested,\nJesus came to Galilee proclaiming the Gospel of God:\n“This is the time of fulfillment.\nThe Kingdom of God is at hand.\nRepent, and believe in the Gospel.”\nAs he passed by the Sea of Galilee,\nhe saw Simon and his brother Andrew casting their nets into the sea;\nthey were fishermen.\nJesus said to them,\n“Come after me, and I will make you fishers of men.”\nThen they left their nets and followed him.\nHe walked along a little farther\nand saw James, the son of Zebedee, and his brother John.\nThey too were in a boat mending their nets.\nThen he called them.\nSo they left their father Zebedee in the boat\nalong with the hired men and followed him."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/011127.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/01-11.json"
+}

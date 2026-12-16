@@ -1,0 +1,21 @@
+{
+  "date": "2027-09-16",
+  "monthDay": "9/16",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Saints Cornelius, Pope, and Saint Cyprian, Bishop, Martyrs",
+  "lectionary": "446",
+  "readings": {
+    "firstReading": "1 Timothy 4:12-16",
+    "firstReadingText": "Beloved:\nLet no one have contempt for your youth,\nbut set an example for those who believe,\nin speech, conduct, love, faith, and purity.\nUntil I arrive, attend to the reading, exhortation, and teaching.\nDo not neglect the gift you have,\nwhich was conferred on you through the prophetic word\nwith the imposition of hands by the presbyterate.\nBe diligent in these matters, be absorbed in them,\nso that your progress may be evident to everyone.\nAttend to yourself and to your teaching;\npersevere in both tasks,\nfor by doing so you will save\nboth yourself and those who listen to you.",
+    "psalm": "Psalm 111:7-8, 9, 10",
+    "psalmRefrain": "How great are the works of the Lord!",
+    "psalmText": "R.(2) How great are the works of the Lord!\nThe works of his hands are faithful and just;\nsure are all his precepts,\nReliable forever and ever,\nwrought in truth and equity.\nR. How great are the works of the Lord!\nHe has sent deliverance to his people;\nhe has ratified his covenant forever;\nholy and awesome is his name.\nR. How great are the works of the Lord!\nThe fear of the LORD is the beginning of wisdom;\nprudent are all who live by it.\nHis praise endures forever.\nR. How great are the works of the Lord!",
+    "gospelAcclamation": "Matthew 11:28",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nCome to me, all you who labor and are burdened,\nand I will give you rest, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 7:36-50",
+    "gospelText": "A certain Pharisee invited Jesus to dine with him,\nand he entered the Pharisee's house and reclined at table.\nNow there was a sinful woman in the city\nwho learned that he was at table in the house of the Pharisee.\nBringing an alabaster flask of ointment,\nshe stood behind him at his feet weeping\nand began to bathe his feet with her tears.\nThen she wiped them with her hair,\nkissed them, and anointed them with the ointment.\nWhen the Pharisee who had invited him saw this he said to himself,\n\"If this man were a prophet,\nhe would know who and what sort of woman this is who is touching him,\nthat she is a sinner.\"\nJesus said to him in reply,\n\"Simon, I have something to say to you.\"\n\"Tell me, teacher,\"he said.\n\"Two people were in debt to a certain creditor;\none owed five hundred days' wages and the other owed fifty.\nSince they were unable to repay the debt, he forgave it for both.\nWhich of them will love him more?\"\nSimon said in reply,\n\"The one, I suppose, whose larger debt was forgiven.\"\nHe said to him,\"You have judged rightly.\"\nThen he turned to the woman and said to Simon,\n\"Do you see this woman?\nWhen I entered your house, you did not give me water for my feet,\nbut she has bathed them with her tears\nand wiped them with her hair.\nYou did not give me a kiss,\nbut she has not ceased kissing my feet since the time I entered.\nYou did not anoint my head with oil,\nbut she anointed my feet with ointment.\nSo I tell you, her many sins have been forgiven;\nhence, she has shown great love.\nBut the one to whom little is forgiven, loves little.\"\nHe said to her,\"Your sins are forgiven.\"\nThe others at table said to themselves,\n\"Who is this who even forgives sins?\"\nBut he said to the woman,\n\"Your faith has saved you; go in peace.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/091627.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/09-16.json"
+}

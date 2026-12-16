@@ -1,0 +1,21 @@
+{
+  "date": "2027-10-16",
+  "monthDay": "10/16",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Saturday of the Twenty-eighth Week in Ordinary Time",
+  "lectionary": "472",
+  "readings": {
+    "firstReading": "Romans 4:13, 16-18",
+    "firstReadingText": "Brothers and sisters:\nIt was not through the law\nthat the promise was made to Abraham and his descendants\nthat he would inherit the world,\nbut through the righteousness that comes from faith.\nFor this reason, it depends on faith,\nso that it may be a gift,\nand the promise may be guaranteed to all his descendants,\nnot to those who only adhere to the law\nbut to those who follow the faith of Abraham,\nwho is the father of all of us, as it is written,\nI have made you father of many nations.\nHe is our father in the sight of God,\nin whom he believed, who gives life to the dead\nand calls into being what does not exist.\nHe believed, hoping against hope,\nthat he would become the father of many nations,\naccording to what was said, Thus shall your descendants be.",
+    "psalm": "Psalm 105:6-7, 8-9, 42-43",
+    "psalmRefrain": "The Lord remembers his covenant for ever.",
+    "psalmText": "R. (8a) The Lord remembers his covenant for ever.\nYou descendants of Abraham, his servants,\nsons of Jacob, his chosen ones!\nHe, the LORD, is our God;\nthroughout the earth his judgments prevail.\nR. The Lord remembers his covenant for ever.\nHe remembers forever his covenant\nwhich he made binding for a thousand generations –\nWhich he entered into with Abraham\nand by his oath to Isaac.\nR. The Lord remembers his covenant for ever.\nFor he remembered his holy word\nto his servant Abraham.\nAnd he led forth his people with joy;\nwith shouts of joy, his chosen ones.\nR. The Lord remembers his covenant for ever.",
+    "gospelAcclamation": "John 15:26b, 27a",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Spirit of truth will testify to me, says the Lord,\nand you also will testify.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 12:8-12",
+    "gospelText": "Jesus said to his disciples:\n\"I tell you,\neveryone who acknowledges me before others\nthe Son of Man will acknowledge before the angels of God.\nBut whoever denies me before others\nwill be denied before the angels of God.\n\"Everyone who speaks a word against the Son of Man will be forgiven,\nbut the one who blasphemes against the Holy Spirit\nwill not be forgiven.\nWhen they take you before synagogues and before rulers and authorities,\ndo not worry about how or what your defense will be\nor about what you are to say.\nFor the Holy Spirit will teach you at that moment what you should say.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/101627.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/10-16.json"
+}

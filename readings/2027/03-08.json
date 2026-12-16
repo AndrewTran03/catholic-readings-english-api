@@ -1,0 +1,21 @@
+{
+  "date": "2027-03-08",
+  "monthDay": "3/8",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Monday of the Fourth Week of Lent",
+  "lectionary": "244",
+  "readings": {
+    "firstReading": "Isaiah 65:17-21",
+    "firstReadingText": "Thus says the LORD:\nLo, I am about to create new heavens\nand a new earth;\nThe things of the past shall not be remembered\nor come to mind.\nInstead, there shall always be rejoicing and happiness\nin what I create;\nFor I create Jerusalem to be a joy\nand its people to be a delight;\nI will rejoice in Jerusalem\nand exult in my people.\nNo longer shall the sound of weeping be heard there,\nor the sound of crying;\nNo longer shall there be in it\nan infant who lives but a few days,\nor an old man who does not round out his full lifetime;\nHe dies a mere youth who reaches but a hundred years,\nand he who fails of a hundred shall be thought accursed.\nThey shall live in the houses they build,\nand eat the fruit of the vineyards they plant.",
+    "psalm": "Psalm 30:2 and 4, 5-6, 11-12a and 13b",
+    "psalmRefrain": "I will praise you, Lord, for you have rescued me.",
+    "psalmText": "R. (2a) I will praise you, Lord, for you have rescued me.\nI will extol you, O LORD, for you drew me clear\nand did not let my enemies rejoice over me.\nO LORD, you brought me up from the nether world;\nyou preserved me from among those going down into the pit.\nR. I will praise you, Lord, for you have rescued me.\nSing praise to the LORD, you his faithful ones,\nand give thanks to his holy name.\nFor his anger lasts but a moment;\na lifetime, his good will.\nAt nightfall, weeping enters in,\nbut with the dawn, rejoicing.\nR. I will praise you, Lord, for you have rescued me.\n“Hear, O LORD, and have pity on me;\nO LORD, be my helper.”\nYou changed my mourning into dancing;\nO LORD, my God, forever will I give you thanks.\nR. I will praise you, Lord, for you have rescued me.",
+    "gospelAcclamation": "Amos 5:14",
+    "gospelAcclamationText": "Seek good and not evil so that you may live,\nand the LORD will be with you.",
+    "gospel": "John 4:43-54",
+    "gospelText": "At that time Jesus left [Samaria] for Galilee.\nFor Jesus himself testified\nthat a prophet has no honor in his native place.\nWhen he came into Galilee, the Galileans welcomed him,\nsince they had seen all he had done in Jerusalem at the feast;\nfor they themselves had gone to the feast.\nThen he returned to Cana in Galilee,\nwhere he had made the water wine.\nNow there was a royal official whose son was ill in Capernaum.\nWhen he heard that Jesus had arrived in Galilee from Judea,\nhe went to him and asked him to come down\nand heal his son, who was near death.\nJesus said to him,\n“Unless you people see signs and wonders, you will not believe.”\nThe royal official said to him,\n“Sir, come down before my child dies.”\nJesus said to him, “You may go; your son will live.”\nThe man believed what Jesus said to him and left.\nWhile the man was on his way back,\nhis slaves met him and told him that his boy would live.\nHe asked them when he began to recover.\nThey told him,\n“The fever left him yesterday, about one in the afternoon.”\nThe father realized that just at that time Jesus had said to him,\n“Your son will live,”\nand he and his whole household came to believe.\nNow this was the second sign Jesus did\nwhen he came to Galilee from Judea."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/030827.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/03-08.json"
+}

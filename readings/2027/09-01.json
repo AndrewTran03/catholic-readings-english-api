@@ -1,0 +1,21 @@
+{
+  "date": "2027-09-01",
+  "monthDay": "9/1",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Twenty-second Week in Ordinary Time",
+  "lectionary": "433",
+  "readings": {
+    "firstReading": "Colossians 1:1-8",
+    "firstReadingText": "Paul, an Apostle of Christ Jesus by the will of God,\nand Timothy our brother,\nto the holy ones and faithful brothers and sisters in Christ in Colossae:\ngrace to you and peace from God our Father.\nWe always give thanks to God, the Father of our Lord Jesus Christ,\nwhen we pray for you,\nfor we have heard of your faith in Christ Jesus\nand the love that you have for all the holy ones\nbecause of the hope reserved for you in heaven.\nOf this you have already heard\nthrough the word of truth, the Gospel, that has come to you.\nJust as in the whole world it is bearing fruit and growing,\nso also among you,\nfrom the day you heard it and came to know the grace of God in truth,\nas you learned it from Epaphras our beloved fellow slave,\nwho is a trustworthy minister of Christ on your behalf\nand who also told us of your love in the Spirit.",
+    "psalm": "Psalm 52:10, 11",
+    "psalmRefrain": "I trust in the mercy of God for ever.",
+    "psalmText": "R. (10) I trust in the mercy of God for ever.\nI, like a green olive tree\nin the house of God,\nTrust in the mercy of God\nforever and ever.\nR. I trust in the mercy of God for ever.\nI will thank you always for what you have done,\nand proclaim the goodness of your name\nbefore your faithful ones.\nR. I trust in the mercy of God for ever.",
+    "gospelAcclamation": "Luke 4:18",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Lord sent me to bring glad tidings to the poor\nand to proclaim liberty to captives.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 4:38-44",
+    "gospelText": "After Jesus left the synagogue, he entered the house of Simon.\nSimon's mother-in-law was afflicted with a severe fever,\nand they interceded with him about her.\nHe stood over her, rebuked the fever, and it left her.\nShe got up immediately and waited on them.\nAt sunset, all who had people sick with various diseases brought them to him.\nHe laid his hands on each of them and cured them.\nAnd demons also came out from many, shouting,\"You are the Son of God.\"\nBut he rebuked them and did not allow them to speak\nbecause they knew that he was the Christ.\nAt daybreak, Jesus left and went to a deserted place.\nThe crowds went looking for him, and when they came to him,\nthey tried to prevent him from leaving them.\nBut he said to them,\"To the other towns also\nI must proclaim the good news of the Kingdom of God,\nbecause for this purpose I have been sent.\"\nAnd he was preaching in the synagogues of Judea."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/090127.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/09-01.json"
+}

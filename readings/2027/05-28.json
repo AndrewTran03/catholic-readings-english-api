@@ -1,0 +1,21 @@
+{
+  "date": "2027-05-28",
+  "monthDay": "5/28",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Friday of the Eighth Week in Ordinary Time",
+  "lectionary": "351",
+  "readings": {
+    "firstReading": "Sirach 44:1, 9-13",
+    "firstReadingText": "Now will I praise those godly men,\nour ancestors, each in his own time.\nBut of others there is no memory,\nfor when they ceased, they ceased.\nAnd they are as though they had not lived,\nthey and their children after them.\nYet these also were godly men\nwhose virtues have not been forgotten;\nTheir wealth remains in their families,\ntheir heritage with their descendants;\nThrough God’s covenant with them their family endures,\ntheir posterity, for their sake.\nAnd for all time their progeny will endure,\ntheir glory will never be blotted out.",
+    "psalm": "Psalm 149:1b-2, 3-4, 5-6a and 9b",
+    "psalmRefrain": "The Lord takes delight in his people.",
+    "psalmText": "R. (see 4a) The Lord takes delight in his people.\nor:\nR. Alleluia.\nSing to the LORD a new song\nof praise in the assembly of the faithful.\nLet Israel be glad in their maker,\nlet the children of Zion rejoice in their king.\nR. The Lord takes delight in his people.\nor:\nR. Alleluia.\nLet them praise his name in the festive dance,\nlet them sing praise to him with timbrel and harp.\nFor the LORD loves his people,\nand he adorns the lowly with victory.\nR. The Lord takes delight in his people.\nor:\nR. Alleluia.\nLet the faithful exult in glory;\nlet them sing for joy upon their couches;\nLet the high praises of God be in their throats.\nThis is the glory of all his faithful. Alleluia.\nR. The Lord takes delight in his people.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "See John 15:16",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI chose you from the world,\nto go and bear fruit that will last, says the Lord.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 11:11-26",
+    "gospelText": "Jesus entered Jerusalem and went into the temple area.\nHe looked around at everything and, since it was already late,\nwent out to Bethany with the Twelve.\nThe next day as they were leaving Bethany he was hungry.\nSeeing from a distance a fig tree in leaf,\nhe went over to see if he could find anything on it.\nWhen he reached it he found nothing but leaves;\nit was not the time for figs.\nAnd he said to it in reply, “May no one ever eat of your fruit again!”\nAnd his disciples heard it.\nThey came to Jerusalem,\nand on entering the temple area\nhe began to drive out those selling and buying there.\nHe overturned the tables of the money changers\nand the seats of those who were selling doves.\nHe did not permit anyone to carry anything through the temple area.\nThen he taught them saying, “Is it not written:\nMy house shall be called a house of prayer for all peoples?\nBut you have made it a den of thieves.”\nThe chief priests and the scribes came to hear of it\nand were seeking a way to put him to death,\nyet they feared him\nbecause the whole crowd was astonished at his teaching.\nWhen evening came, they went out of the city.\nEarly in the morning, as they were walking along,\nthey saw the fig tree withered to its roots.\nPeter remembered and said to him, “Rabbi, look!\nThe fig tree that you cursed has withered.”\nJesus said to them in reply, “Have faith in God.\nAmen, I say to you, whoever says to this mountain,\n‘Be lifted up and thrown into the sea,’\nand does not doubt in his heart\nbut believes that what he says will happen,\nit shall be done for him.\nTherefore I tell you, all that you ask for in prayer,\nbelieve that you will receive it and it shall be yours.\nWhen you stand to pray,\nforgive anyone against whom you have a grievance,\nso that your heavenly Father may in turn\nforgive you your transgressions.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/052827.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/05-28.json"
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2027-02-24",
+  "monthDay": "2/24",
+  "season": "Lent",
+  "source": "usccb",
+  "title": "Wednesday of the Second Week of Lent",
+  "lectionary": "232",
+  "readings": {
+    "firstReading": "Jeremiah 18:18-20",
+    "firstReadingText": "The people of Judah and the citizens of Jerusalem said,\n\"Come, let us contrive a plot against Jeremiah.\nIt will not mean the loss of instruction from the priests,\nnor of counsel from the wise, nor of messages from the prophets.\nAnd so, let us destroy him by his own tongue;\nlet us carefully note his every word.\"\nHeed me, O LORD,\nand listen to what my adversaries say.\nMust good be repaid with evil\nthat they should dig a pit to take my life?\nRemember that I stood before you\nto speak in their behalf,\nto turn away your wrath from them.",
+    "psalm": "Psalm 31:5-6, 14, 15-16",
+    "psalmRefrain": "Save me, O Lord, in your kindness.",
+    "psalmText": "R. (17b) Save me, O Lord, in your kindness.\nYou will free me from the snare they set for me,\nfor you are my refuge.\nInto your hands I commend my spirit;\nyou will redeem me, O LORD, O faithful God.\nR. Save me, O Lord, in your kindness.\nI hear the whispers of the crowd, that frighten me from every side,\nas they consult together against me, plotting to take my life.\nR. Save me, O Lord, in your kindness.\nBut my trust is in you, O LORD;\nI say,\"You are my God.\"\nIn your hands is my destiny; rescue me\nfrom the clutches of my enemies and my persecutors.\nR. Save me, O Lord, in your kindness.",
+    "gospelAcclamation": "John 8:12",
+    "gospelAcclamationText": "I am the light of the world, says the Lord;\nwhoever follows me will have the light of life.",
+    "gospel": "Matthew 20:17-28",
+    "gospelText": "As Jesus was going up to Jerusalem,\nhe took the Twelve disciples aside by themselves,\nand said to them on the way,\n\"Behold, we are going up to Jerusalem,\nand the Son of Man will be handed over to the chief priests\nand the scribes,\nand they will condemn him to death,\nand hand him over to the Gentiles\nto be mocked and scourged and crucified,\nand he will be raised on the third day.\"\nThen the mother of the sons of Zebedee approached Jesus with her sons\nand did him homage, wishing to ask him for something.\nHe said to her,\"What do you wish?\"\nShe answered him,\n\"Command that these two sons of mine sit,\none at your right and the other at your left, in your kingdom.\"\nJesus said in reply,\n\"You do not know what you are asking.\nCan you drink the chalice that I am going to drink?\"\nThey said to him,\"We can.\"\nHe replied,\n\"My chalice you will indeed drink,\nbut to sit at my right and at my left,\nthis is not mine to give\nbut is for those for whom it has been prepared by my Father.\"\nWhen the ten heard this,\nthey became indignant at the two brothers.\nBut Jesus summoned them and said,\n\"You know that the rulers of the Gentiles lord it over them,\nand the great ones make their authority over them felt.\nBut it shall not be so among you.\nRather, whoever wishes to be great among you shall be your servant;\nwhoever wishes to be first among you shall be your slave.\nJust so, the Son of Man did not come to be served but to serve\nand to give his life as a ransom for many.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/022427.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/02-24.json"
+}

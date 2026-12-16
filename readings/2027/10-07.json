@@ -1,0 +1,21 @@
+{
+  "date": "2027-10-07",
+  "monthDay": "10/7",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Memorial of Our Lady of the Rosary",
+  "lectionary": "464",
+  "readings": {
+    "firstReading": "Malachi 3:13-20b",
+    "firstReadingText": "You have defied me in word, says the LORD,\nyet you ask,\"What have we spoken against you?\"\nYou have said,\"It is vain to serve God,\nand what do we profit by keeping his command,\nAnd going about in penitential dress\nin awe of the LORD of hosts?\nRather must we call the proud blessed;\nfor indeed evildoers prosper,\nand even tempt God with impunity.\"\nThen they who fear the LORD spoke with one another,\nand the LORD listened attentively;\nAnd a record book was written before him\nof those who fear the LORD and trust in his name.\nAnd they shall be mine, says the LORD of hosts,\nmy own special possession, on the day I take action.\nAnd I will have compassion on them,\nas a man has compassion on his son who serves him.\nThen you will again see the distinction\nbetween the just and the wicked;\nBetween the one who serves God,\nand the one who does not serve him.\nFor lo, the day is coming, blazing like an oven,\nwhen all the proud and all evildoers will be stubble,\nAnd the day that is coming will set them on fire,\nleaving them neither root nor branch,\nsays the LORD of hosts.\nBut for you who fear my name, there will arise\nthe sun of justice with its healing rays.",
+    "psalm": "Psalm 1:1-2, 3, 4 and 6",
+    "psalmRefrain": "Blessed are they who hope in the Lord.",
+    "psalmText": "R. (Ps 40:5a) Blessed are they who hope in the Lord.\nBlessed the man who follows not\nthe counsel of the wicked\nNor walks in the way of sinners,\nnor sits in the company of the insolent,\nBut delights in the law of the LORD\nand meditates on his law day and night.\nR. Blessed are they who hope in the Lord.\nHe is like a tree\nplanted near running water,\nThat yields its fruit in due season,\nand whose leaves never fade.\nWhatever he does, prospers.\nR. Blessed are they who hope in the Lord.\nNot so the wicked, not so;\nthey are like chaff which the wind drives away.\nFor the LORD watches over the way of the just,\nbut the way of the wicked vanishes.\nR. Blessed are they who hope in the Lord.",
+    "gospelAcclamation": "See Acts 16:14b",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nOpen our hearts, O Lord,\nto listen to the words of your Son.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 11:5-13",
+    "gospelText": "Jesus said to his disciples:\n\"Suppose one of you has a friend\nto whom he goes at midnight and says,\n'Friend, lend me three loaves of bread,\nfor a friend of mine has arrived at my house from a journey\nand I have nothing to offer him,'\nand he says in reply from within,\n'Do not bother me; the door has already been locked\nand my children and I are already in bed.\nI cannot get up to give you anything.'\nI tell you, if he does not get up to give him the loaves\nbecause of their friendship,\nhe will get up to give him whatever he needs\nbecause of his persistence.\n\"And I tell you, ask and you will receive;\nseek and you will find;\nknock and the door will be opened to you.\nFor everyone who asks, receives;\nand the one who seeks, finds;\nand to the one who knocks, the door will be opened.\nWhat father among you would hand his son a snake\nwhen he asks for a fish?\nOr hand him a scorpion when he asks for an egg?\nIf you then, who are wicked,\nknow how to give good gifts to your children,\nhow much more will the Father in heaven give the Holy Spirit\nto those who ask him?\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/100727.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/10-07.json"
+}

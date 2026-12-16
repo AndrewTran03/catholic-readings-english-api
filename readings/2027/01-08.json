@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-08",
+  "monthDay": "1/8",
+  "season": "Christmas",
+  "source": "usccb",
+  "title": "Friday after Epiphany",
+  "lectionary": "216",
+  "readings": {
+    "firstReading": "1 John 5:5-13",
+    "firstReadingText": "Beloved:\nWho indeed is the victor over the world\nbut the one who believes that Jesus is the Son of God?\nThis is the one who came through water and Blood, Jesus Christ,\nnot by water alone, but by water and Blood.\nThe Spirit is the one who testifies,\nand the Spirit is truth.\nSo there are three who testify,\nthe Spirit, the water, and the Blood,\nand the three are of one accord.\nIf we accept human testimony,\nthe testimony of God is surely greater.\nNow the testimony of God is this,\nthat he has testified on behalf of his Son.\nWhoever believes in the Son of God\nhas this testimony within himself.\nWhoever does not believe God has made him a liar\nby not believing the testimony God has given about his Son.\nAnd this is the testimony:\nGod gave us eternal life,\nand this life is in his Son.\nWhoever possesses the Son has life;\nwhoever does not possess the Son of God does not have life.\nI write these things to you so that you may know\nthat you have eternal life,\nyou who believe in the name of the Son of God.",
+    "psalm": "Psalm 147:12-13, 14-15, 19-20",
+    "psalmRefrain": "Praise the Lord, Jerusalem.",
+    "psalmText": "R. (12a) Praise the Lord, Jerusalem.\nor:\nR. Alleluia.\nGlorify the LORD, O Jerusalem;\npraise your God, O Zion.\nFor he has strengthened the bars of your gates;\nhe has blessed your children within you.\nR. Praise the Lord, Jerusalem.\nor:\nR. Alleluia.\nHe has granted peace in your borders;\nwith the best of wheat he fills you.\nHe sends forth his command to the earth;\nswiftly runs his word!\nR. Praise the Lord, Jerusalem.\nor:\nR. Alleluia.\nHe has proclaimed his word to Jacob,\nhis statutes and his ordinances to Israel.\nHe has not done thus for any other nation;\nhis ordinances he has not made known to them. Alleluia.\nR. Praise the Lord, Jerusalem.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "See Matthew 4:23",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nJesus proclaimed the Gospel of the Kingdom\nand cured every disease among the people.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 5:12-16",
+    "gospelText": "It happened that there was a man full of leprosy in one of the towns where Jesus was;\nand when he saw Jesus,\nhe fell prostrate, pleaded with him, and said,\n“Lord, if you wish, you can make me clean.”\nJesus stretched out his hand, touched him, and said,\n“I do will it. Be made clean.”\nAnd the leprosy left him immediately.\nThen he ordered him not to tell anyone, but\n“Go, show yourself to the priest and offer for your cleansing\nwhat Moses prescribed; that will be proof for them.”\nThe report about him spread all the more,\nand great crowds assembled to listen to him\nand to be cured of their ailments,\nbut he would withdraw to deserted places to pray."
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/010827.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/01-08.json"
+}

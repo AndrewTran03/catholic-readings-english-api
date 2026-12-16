@@ -1,0 +1,23 @@
+{
+  "date": "2027-10-17",
+  "monthDay": "10/17",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Twenty-ninth Sunday in Ordinary Time",
+  "lectionary": "146",
+  "readings": {
+    "firstReading": "Isaiah 53:10-11",
+    "firstReadingText": "The LORD was pleased\nto crush him in infirmity.\nIf he gives his life as an offering for sin,\nhe shall see his descendants in a long life,\nand the will of the LORD shall be accomplished through him.\nBecause of his affliction\nhe shall see the light in fullness\nof days;\nthrough his suffering, my servant shall justify many,\nand their guilt he shall bear.",
+    "psalm": "Psalm 33:4-5, 18-19, 20, 22",
+    "psalmRefrain": "Lord, let your mercy be on us, as we place our trust in you.",
+    "psalmText": "R. (22) Lord, let your mercy be on us, as we place our trust in you.\nUpright is the word of the LORD,\nand all his works are trustworthy.\nHe loves justice and right;\nof the kindness of the LORD the earth is full.\nR. Lord, let your mercy be on us, as we place our trust in you.\nSee, the eyes of the LORD are upon those who fear him,\nupon those who hope for his kindness,\nTo deliver them from death\nand preserve them in spite of famine.\nR. Lord, let your mercy be on us, as we place our trust in you.\nOur soul waits for the LORD,\nwho is our help and our shield.\nMay your kindness, O LORD, be upon us\nwho have put our hope in you.\nR. Lord, let your mercy be on us, as we place our trust in you.",
+    "secondReading": "Hebrews 4:14-16",
+    "secondReadingText": "Brothers and sisters:\nSince we have a great high priest who has passed through the heavens,\nJesus, the Son of God,\nlet us hold fast to our confession.\nFor we do not have a high priest\nwho is unable to sympathize with our weaknesses,\nbut one who has similarly been tested in every way,\nyet without sin.\nSo let us confidently approach the throne of grace\nto receive mercy and to find grace for timely help.",
+    "gospelAcclamation": "Mark 10:45",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nThe Son of Man came to serve\nand to give his life as a ransom for many.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 10:35-45 or 10:42-45",
+    "gospelText": "James and John, the sons of Zebedee, came to Jesus and said to him,\n\"Teacher, we want you to do for us whatever we ask of you.\"\nHe replied,\"What do you wish me to do for you?\"\nThey answered him,\"Grant that in your glory\nwe may sit one at your right and the other at your left.\"\nJesus said to them,\"You do not know what you are asking.\nCan you drink the cup that I drink\nor be baptized with the baptism with which I am baptized?\"\nThey said to him,\"We can.\"\nJesus said to them,\"The cup that I drink, you will drink,\nand with the baptism with which I am baptized, you will be baptized;\nbut to sit at my right or at my left is not mine to give\nbut is for those for whom it has been prepared.\"\nWhen the ten heard this, they became indignant at James and John.\nJesus summoned them and said to them,\n\"You know that those who are recognized as rulers over the Gentiles\nlord it over them,\nand their great ones make their authority over them felt.\nBut it shall not be so among you.\nRather, whoever wishes to be great among you will be your servant;\nwhoever wishes to be first among you will be the slave of all.\nFor the Son of Man did not come to be served\nbut to serve and to give his life as a ransom for many.\"\nOR:\nJesus summoned the twelve and said to them,\n\"You know that those who are recognized as rulers over the Gentiles\nlord it over them,\nand their great ones make their authority over them felt.\nBut it shall not be so among you.\nRather, whoever wishes to be great among you will be your servant;\nwhoever wishes to be first among you will be the slave of all.\nFor the Son of Man did not come to be served\nbut to serve and to give his life as a ransom for many.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/101727.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/10-17.json"
+}

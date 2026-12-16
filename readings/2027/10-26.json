@@ -1,0 +1,21 @@
+{
+  "date": "2027-10-26",
+  "monthDay": "10/26",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Tuesday of the Thirtieth Week in Ordinary Time",
+  "lectionary": "480",
+  "readings": {
+    "firstReading": "Romans 8:18-25",
+    "firstReadingText": "Brothers and sisters:\nI consider that the sufferings of this present time are as nothing\ncompared with the glory to be revealed for us.\nFor creation awaits with eager expectation\nthe revelation of the children of God;\nfor creation was made subject to futility,\nnot of its own accord but because of the one who subjected it,\nin hope that creation itself\nwould be set free from slavery to corruption\nand share in the glorious freedom of the children of God.\nWe know that all creation is groaning in labor pains even until now;\nand not only that, but we ourselves,\nwho have the firstfruits of the Spirit,\nwe also groan within ourselves\nas we wait for adoption, the redemption of our bodies.\nFor in hope we were saved.\nNow hope that sees for itself is not hope.\nFor who hopes for what one sees?\nBut if we hope for what we do not see, we wait with endurance.",
+    "psalm": "Psalm 126:1b-2ab, 2cd-3, 4-5, 6",
+    "psalmRefrain": "The Lord has done marvels for us.",
+    "psalmText": "R. (3a) The Lord has done marvels for us.\nWhen the LORD brought back the captives of Zion,\nwe were like men dreaming.\nThen our mouth was filled with laughter,\nand our tongue with rejoicing.\nR. The Lord has done marvels for us.\nThen they said among the nations,\n\"The LORD has done great things for them.\"\nThe LORD has done great things for us;\nwe are glad indeed.\nR. The Lord has done marvels for us.\nRestore our fortunes, O LORD,\nlike the torrents in the southern desert.\nThose that sow in tears\nshall reap rejoicing.\nR. The Lord has done marvels for us.\nAlthough they go forth weeping,\ncarrying the seed to be sown,\nThey shall come back rejoicing,\ncarrying their sheaves.\nR. The Lord has done marvels for us.",
+    "gospelAcclamation": "See Matthew 11:25",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nBlessed are you, Father, Lord of heaven and earth;\nyou have revealed to little ones the mysteries of the Kingdom.\nR. Alleluia, alleluia.",
+    "gospel": "Luke 13:18-21",
+    "gospelText": "Jesus said,\"What is the Kingdom of God like?\nTo what can I compare it?\nIt is like a mustard seed that a man took and planted in the garden.\nWhen it was fully grown, it became a large bush\nand the birds of the sky dwelt in its branches.\"\nAgain he said,\"To what shall I compare the Kingdom of God?\nIt is like yeast that a woman took\nand mixed in with three measures of wheat flour\nuntil the whole batch of dough was leavened.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/102627.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/10-26.json"
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2027-04-29",
+  "monthDay": "4/29",
+  "season": "Easter",
+  "source": "usccb",
+  "title": "Memorial of Saint Catherine of Siena, Virgin and Doctor of the Church",
+  "lectionary": "288",
+  "readings": {
+    "firstReading": "Acts 15:7-21",
+    "firstReadingText": "After much debate had taken place,\nPeter got up and said to the Apostles and the presbyters,\n“My brothers, you are well aware that from early days\nGod made his choice among you that through my mouth\nthe Gentiles would hear the word of the Gospel and believe.\nAnd God, who knows the heart,\nbore witness by granting them the Holy Spirit\njust as he did us.\nHe made no distinction between us and them,\nfor by faith he purified their hearts.\nWhy, then, are you now putting God to the test\nby placing on the shoulders of the disciples\na yoke that neither our ancestors nor we have been able to bear?\nOn the contrary, we believe that we are saved\nthrough the grace of the Lord Jesus, in the same way as they.”\nThe whole assembly fell silent,\nand they listened\nwhile Paul and Barnabas described the signs and wonders\nGod had worked among the Gentiles through them.\nAfter they had fallen silent, James responded,\n“My brothers, listen to me.\nSymeon has described how God first concerned himself\nwith acquiring from among the Gentiles a people for his name.\nThe words of the prophets agree with this, as is written:\nAfter this I shall return\nand rebuild the fallen hut of David;\nfrom its ruins I shall rebuild it\nand raise it up again,\nso that the rest of humanity may seek out the Lord,\neven all the Gentiles on whom my name is invoked.\nThus says the Lord who accomplishes these things,\nknown from of old.\nIt is my judgment, therefore,\nthat we ought to stop troubling the Gentiles who turn to God,\nbut tell them by letter to avoid pollution from idols,\nunlawful marriage, the meat of strangled animals, and blood.\nFor Moses, for generations now,\nhas had those who proclaim him in every town,\nas he has been read in the synagogues every sabbath.”",
+    "psalm": "Psalm 96:1-2a, 2b-3, 10",
+    "psalmRefrain": "Proclaim God’s marvelous deeds to all the nations.",
+    "psalmText": "R. (3) Proclaim God’s marvelous deeds to all the nations.\nor:\nR. Alleluia.\nSing to the LORD a new song;\nsing to the LORD, all you lands.\nSing to the LORD; bless his name.\nR. Proclaim God’s marvelous deeds to all the nations.\nor:\nR. Alleluia.\nAnnounce his salvation, day after day.\nTell his glory among the nations;\namong all peoples, his wondrous deeds.\nR. Proclaim God’s marvelous deeds to all the nations.\nor:\nR. Alleluia.\nSay among the nations: The LORD is king.\nHe has made the world firm, not to be moved;\nhe governs the peoples with equity.\nR. Proclaim God’s marvelous deeds to all the nations.\nor:\nR. Alleluia.",
+    "gospelAcclamation": "John 10:27",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia.",
+    "gospel": "John 15:9-11",
+    "gospelText": "Jesus said to his disciples:\n“As the Father loves me, so I also love you.\nRemain in my love.\nIf you keep my commandments, you will remain in my love,\njust as I have kept my Father’s commandments\nand remain in his love.\n“I have told you this so that\nmy joy might be in you and\nyour joy might be complete.”"
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/042927.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/04-29.json"
+}

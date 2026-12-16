@@ -1,0 +1,21 @@
+{
+  "date": "2027-05-19",
+  "monthDay": "5/19",
+  "season": "Ordinary Time",
+  "source": "usccb",
+  "title": "Wednesday of the Seventh Week in Ordinary Time",
+  "lectionary": "343",
+  "readings": {
+    "firstReading": "Sirach 4:11-19",
+    "firstReadingText": "Wisdom breathes life into her children\nand admonishes those who seek her.\nHe who loves her loves life;\nthose who seek her will be embraced by the Lord.\nHe who holds her fast inherits glory;\nwherever he dwells, the LORD bestows blessings.\nThose who serve her serve the Holy One;\nthose who love her the LORD loves.\nHe who obeys her judges nations;\nhe who hearkens to her dwells in her inmost chambers.\nIf one trusts her, he will possess her;\nhis descendants too will inherit her.\nShe walks with him as a stranger\nand at first she puts him to the test;\nFear and dread she brings upon him\nand tries him with her discipline\nuntil she try him by her laws and trust his soul.\nThen she comes back to bring him happiness\nand reveal her secrets to them\nand she will heap upon him\ntreasures of knowledge and an understanding of justice.\nBut if he fails her, she will abandon him\nand deliver him into the hands of despoilers.",
+    "psalm": "Psalm 119:165, 168, 171, 172, 174, 175",
+    "psalmRefrain": "O Lord, great peace have they who love your law.",
+    "psalmText": "R. (165a) O Lord, great peace have they who love your law.\nThose who love your law have great peace,\nand for them there is no stumbling block.\nR. O Lord, great peace have they who love your law.\nI keep your precepts and your decrees,\nfor all my ways are before you.\nR. O Lord, great peace have they who love your law.\nMy lips pour forth your praise,\nbecause you teach me your statutes.\nR. O Lord, great peace have they who love your law.\nMay my tongue sing of your promise,\nfor all your commands are just.\nR. O Lord, great peace have they who love your law.\nI long for your salvation, O LORD,\nand your law is my delight.\nR. O Lord, great peace have they who love your law.\nLet my soul live to praise you,\nand may your ordinances help me.\nR. O Lord, great peace have they who love your law.",
+    "gospelAcclamation": "John 14:6",
+    "gospelAcclamationText": "R. Alleluia, alleluia.\nI am the way and the truth and the life, says the Lord;\nno one comes to the Father except through me.\nR. Alleluia, alleluia.",
+    "gospel": "Mark 9:38-40",
+    "gospelText": "John said to Jesus,\n\"Teacher, we saw someone driving out demons in your name,\nand we tried to prevent him because he does not follow us.\"\nJesus replied,\"Do not prevent him.\nThere is no one who performs a mighty deed in my name\nwho can at the same time speak ill of me.\nFor whoever is not against us is for us.\""
+  },
+  "sourceLink": "https://bible.usccb.org/bible/readings/051927.cfm",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-english-api/readings/2027/05-19.json"
+}
