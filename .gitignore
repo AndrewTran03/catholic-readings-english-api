@@ -22,3 +22,6 @@ ENV/
 
 # PyTest
 .pytest_cache/
+
+# Local Top-Level Binaries
+.bin/
