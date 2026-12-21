@@ -1,4 +1,4 @@
-attrs==25.3.0
+attrs==26.1.0
 beautifulsoup4==4.15.0
 certifi==2026.10.23
 curl_cffi==0.17.1
