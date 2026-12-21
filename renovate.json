@@ -1,0 +1,36 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "commitMessagePrefix": "[CREA-0000] (Renovate-Bot) ",
+  "extends": [
+    "config:recommended"
+  ],
+  "timezone": "America/New_York",
+  "minimumReleaseAge": "3 days",
+  "labels": [
+    "dependency-update"
+  ],
+  "major": {
+    "labels": [
+      "major",
+      "dependency-update"
+    ]
+  },
+  "packageRules": [
+    {
+      "groupName": "All non-major dependencies",
+      "groupSlug": "all-minor-patch",
+      "matchUpdateTypes": [
+        "minor",
+        "patch"
+      ],
+      "schedule": [
+        "before 4am on the first day of the month"
+      ],
+      "matchPackageNames": [
+        "*"
+      ]
+    }
+  ],
+  "prConcurrentLimit": 10,
+  "prHourlyLimit": 10
+}
