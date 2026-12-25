@@ -1,5 +1,5 @@
 beautifulsoup4==4.15.0
 curl_cffi==0.17.1
-pytest==8.3.5
+pytest==9.2.0
 requests==2.34.2
 ruff==0.17.5
